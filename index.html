@@ -110,34 +110,6 @@
   }
   .pill.muted { color: var(--muted); background: rgba(255, 255, 255, 0.04); border-color: var(--line-soft); }
 
-  .cta-box {
-    margin-top: 26px; padding: 18px;
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.16), rgba(212, 175, 55, 0.04) 55%, rgba(38, 72, 140, 0.16));
-    border: 1px solid rgba(212, 175, 55, 0.34); border-radius: 20px;
-  }
-  .cta-btn {
-    display: flex; align-items: center; justify-content: space-between; gap: 14px;
-    width: 100%; text-decoration: none; color: #14120a;
-    background: linear-gradient(100deg, #e7c763, var(--gold) 55%, #c39d30);
-    border-radius: 14px; padding: 17px 20px;
-    font-size: clamp(15px, 2.6vw, 18px); font-weight: 800; letter-spacing: -0.01em;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-    transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
-  }
-  .cta-btn:hover, .cta-btn:focus-visible {
-    transform: translateY(-2px); filter: brightness(1.05);
-    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.4); outline: none;
-  }
-  .cta-btn .arrow {
-    flex: 0 0 auto; font-size: 20px; line-height: 1;
-    width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
-    background: rgba(11, 18, 32, 0.16);
-  }
-  .cta-sub {
-    margin: 11px 2px 0; font-size: 12.5px; color: var(--muted);
-    display: flex; flex-wrap: wrap; gap: 4px 14px;
-  }
-
   /* ── Sections ── */
   .section { padding: 34px 0 6px; scroll-margin-top: 76px; }
   .sec-head { margin-bottom: 16px; }
@@ -248,6 +220,30 @@
   }
   .points li strong { color: #f6f8fc; font-weight: 700; }
 
+  /* ── Sector Focus: Financials | Key Sectors ── */
+  .sector-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .sector-card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 20px 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    min-width: 0;
+  }
+  .sector-card.fin { border-top: 2px solid rgba(212, 175, 55, 0.55); }
+  .sector-card.key { border-top: 2px solid rgba(212, 175, 55, 0.55); }
+  .sector-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+  .sector-title { margin: 0; font-size: clamp(18px, 2.9vw, 21px); font-weight: 800; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; }
+  .sector-card .block-label:first-of-type { margin-top: 4px; }
+  .tickers { list-style: none; margin: 9px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tickers li {
+    display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px 7px;
+    padding: 5px 9px; border-radius: 10px;
+    background: rgba(11, 18, 32, 0.55); border: 1px solid var(--line-soft);
+    font-size: 12.5px; font-weight: 700; line-height: 1.3; color: #e8edf6;
+  }
+  .tickers li .chg { font-size: 11.5px; padding: 1px 6px; }
+  .tickers .tkr-val { font-size: 11.5px; font-weight: 600; color: var(--muted); }
+
   /* ── Footer ── */
   .site-footer {
     margin-top: 46px; padding: 26px 0 calc(30px + env(safe-area-inset-bottom));
@@ -264,9 +260,10 @@
   }
   @media (min-width: 760px) {
     .hero { padding: 62px 0 22px; }
-    .cta-box { padding: 22px; }
     .market-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     .market-card { padding: 22px 22px 20px; }
+    .sector-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .sector-card { padding: 22px 22px 20px; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -288,6 +285,7 @@
     <nav class="site-nav" aria-label="페이지 내 이동">
       <a href="#mood">시장 분위기</a>
       <a href="#markets">한국·미국</a>
+      <a href="#sectors">섹터</a>
       <a href="chart.html">차트</a>
     </nav>
   </div>
@@ -307,17 +305,6 @@
         <span class="pill muted">한국 마감 2026-12-23 (수)</span>
       </div>
 
-      <div class="cta-box">
-        <a class="cta-btn" href="chart.html">
-          <span>📈 주요 종목 차트 보기</span>
-          <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <div class="cta-sub">
-          <span>한국 37종목 · 미국 56종목</span>
-          <span>2025-01-02 ~ 2026-12-23</span>
-          <span>일봉·주봉·월봉 · 이평선·볼린저·일목·MACD</span>
-        </div>
-      </div>
     </section>
 
     <!-- Market Mood: full width -->
@@ -369,7 +356,7 @@
       <div class="sec-head">
         <p class="eyebrow">Korea &amp; US Close</p>
         <h2 id="markets-title">한국 · 미국 증시 마감</h2>
-        <p class="sec-sub">2026-12-23 (수) 마감 · 금융주 흐름은 2026-12-24 (목) 기준.</p>
+        <p class="sec-sub">2026-12-23 (수) 마감 · 금융주·주요 섹터는 아래 ‘섹터 포커스’에 정리했습니다.</p>
       </div>
 
       <div class="market-grid">
@@ -386,17 +373,9 @@
             <li><span class="mname">원/달러</span><span class="mval">1,338.9원</span><span class="chg down">-0.4원</span></li>
           </ul>
 
-          <p class="block-label">수급 · 특징주</p>
+          <p class="block-label">수급</p>
           <ul class="points">
             <li>코스피 기관 <strong>+9,596억 원</strong> 순매수 · 개인 <strong>-9,839억 원</strong> 순매도 (장중 5,312.77까지), 코스닥 개인 <strong>+1,293억 원</strong> 순매수.</li>
-            <li>삼성전자 <strong>+1.06%(180,800원)</strong> · SK하이닉스 <strong>-0.42%(1,177,000원)</strong>로 반도체는 혼조.</li>
-            <li>원전·건설 강세: 한전기술 +10.24% · 두산에너빌리티 +7.71% · 현대건설 +8.55% · 계룡건설 +10.99%.</li>
-          </ul>
-
-          <p class="block-label">국내 금융·배당 포인트 <span class="date-tag">2026-12-24</span></p>
-          <ul class="points">
-            <li>4대 금융그룹 합산 당기순이익 컨센서스 <strong>20조 5,351억 원</strong>, 사상 첫 20조 원 돌파 전망.</li>
-            <li>증권주 예상 배당수익률 7%대 — 삼성증권 7.81% · 한국금융지주 7.47% · NH투자증권 7.42% · 키움증권 7.21%.</li>
           </ul>
 
           <p class="block-label">일정</p>
@@ -420,18 +399,89 @@
           <p class="block-label">핵심 흐름</p>
           <ul class="points">
             <li>미·중 <strong>무역휴전 6개월 연장</strong>(2027-07-10까지) 발표에 장 막판 상승 탄력. 다우는 9거래일 만에 5만선 회복, 나스닥은 1개월래 최고 마감.</li>
-            <li>전일 급락했던 <strong>엔비디아(+4%대)·브로드컴(+3% 가까이)</strong> 등 반도체·AI주가 하루 만에 반등.</li>
             <li>예상보다 높게 나온 11월 PCE 물가 부담에도 연말 랠리 지속.</li>
-          </ul>
-
-          <p class="block-label">미국 금융주 <span class="date-tag">2026-12-24</span></p>
-          <ul class="points">
-            <li>XLF <strong>55.51달러 (+0.47%)</strong>, 대형은행·결제주 일제 반등: WFC +1.42% · BAC +0.77% · GS +0.51% · MA +0.48% · JPM +0.43% · V +0.39% · MS +0.23%.</li>
           </ul>
 
           <p class="block-label">일정</p>
           <ul class="points">
             <li>24일(목) 크리스마스이브 <strong>조기 마감</strong>(미 동부 오후 1시) · 25일(금) 성탄절 <strong>휴장</strong>.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sector Focus: Financials | Today's Key Sectors -->
+    <section class="section" id="sectors" aria-labelledby="sectors-title">
+      <div class="sec-head">
+        <p class="eyebrow">Sector Focus</p>
+        <h2 id="sectors-title">섹터 포커스</h2>
+        <p class="sec-sub">금융주 섹터는 2026-12-24 (목) 브리핑, 오늘의 주요 섹터는 2026-12-23 (수) 마감 기준입니다.</p>
+      </div>
+
+      <div class="sector-grid">
+
+        <!-- Financials -->
+        <article class="sector-card fin" aria-labelledby="sec-fin">
+          <div class="sector-head">
+            <h3 class="sector-title" id="sec-fin"><span aria-hidden="true">🏦</span>금융주 섹터</h3>
+            <span class="market-date">2026-12-24 목 브리핑 기준</span>
+          </div>
+
+          <p class="block-label">미국 · 글로벌</p>
+          <ul class="points">
+            <li><strong>XLF 55.51달러 (+0.47%)</strong> — 미·중 무역휴전 6개월 연장 소식과 함께 대형은행·결제주 동반 반등.</li>
+          </ul>
+          <ul class="tickers" aria-label="미국 금융주 등락률">
+            <li>WFC<span class="chg up">+1.42%</span></li>
+            <li>BAC<span class="chg up">+0.77%</span></li>
+            <li>GS<span class="chg up">+0.51%</span></li>
+            <li>MA<span class="chg up">+0.48%</span></li>
+            <li>JPM<span class="chg up">+0.43%</span></li>
+            <li>V<span class="chg up">+0.39%</span></li>
+            <li>MS<span class="chg up">+0.23%</span></li>
+          </ul>
+          <ul class="points" style="margin-top:9px">
+            <li>미 국채 10년물 <strong>5.03%</strong> · 2년물 <strong>4.86%</strong>.</li>
+          </ul>
+
+          <p class="block-label">한국 금융 · 증권</p>
+          <ul class="points">
+            <li>4대 금융그룹 합산 당기순이익 컨센서스 <strong>20조 5,351억 원</strong> — 사상 첫 20조 원 돌파 전망.</li>
+            <li>주요 증권주 예상 배당수익률 7%대 — <strong>삼성증권 7.81% · 한국금융지주 7.47% · NH투자증권 7.42% · 키움증권 7.21%</strong>.</li>
+          </ul>
+        </article>
+
+        <!-- Today's Key Sectors -->
+        <article class="sector-card key" aria-labelledby="sec-key">
+          <div class="sector-head">
+            <h3 class="sector-title" id="sec-key"><span aria-hidden="true">⚡</span>오늘의 주요 섹터</h3>
+            <span class="market-date">2026-12-23 수 마감 기준</span>
+          </div>
+
+          <p class="block-label">미국 AI · 반도체</p>
+          <ul class="points">
+            <li>전일 대중 수출통제 여파로 급락했던 <strong>엔비디아(+4%대) · 브로드컴(+3% 가까이)</strong>이 하루 만에 낙폭 대부분 되돌리며 나스닥 반등 견인.</li>
+          </ul>
+
+          <p class="block-label">한국 원전 · 건설 · 방산</p>
+          <ul class="points">
+            <li>인프라·에너지·방산 테마 강세.</li>
+          </ul>
+          <ul class="tickers" aria-label="한국 원전·건설 강세 종목">
+            <li>한전기술<span class="chg up">+10.24%</span></li>
+            <li>두산에너빌리티<span class="chg up">+7.71%</span></li>
+            <li>현대건설<span class="chg up">+8.55%</span></li>
+            <li>계룡건설<span class="chg up">+10.99%</span></li>
+          </ul>
+
+          <p class="block-label">한국 반도체 <span class="date-tag">혼조</span></p>
+          <ul class="tickers" aria-label="한국 반도체 종목">
+            <li>삼성전자<span class="tkr-val">180,800원</span><span class="chg up">+1.06%</span></li>
+            <li>SK하이닉스<span class="tkr-val">1,177,000원</span><span class="chg down">-0.42%</span></li>
+          </ul>
+          <ul class="points" style="margin-top:9px">
+            <li>코스닥은 소부장 중심으로 약세 마감.</li>
           </ul>
         </article>
 
