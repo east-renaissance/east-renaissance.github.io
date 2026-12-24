@@ -140,19 +140,30 @@
   .mood-lead strong { color: #f8f5ea; font-weight: 700; }
   .mood-lead .hl-gold { color: var(--gold-light); font-weight: 700; }
 
+  .metric-groups { display: flex; flex-direction: column; gap: 14px; }
+  .metric-group { min-width: 0; }
+  .metric-group-label {
+    display: flex; align-items: center; gap: 8px;
+    margin: 0 0 6px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em;
+    color: var(--gold); line-height: 1.4;
+  }
+  .metric-group-label::after { content: ""; flex: 1; height: 1px; background: var(--line-soft); }
   .metric-bar {
     list-style: none; margin: 0; padding: 0;
-    display: flex; flex-wrap: wrap; gap: 8px;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px; align-items: stretch;
   }
   .mbar-item {
-    display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px 7px;
-    padding: 7px 11px; border-radius: 12px;
+    display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start;
+    gap: 4px; min-height: 78px; min-width: 0;
+    padding: 10px 12px; border-radius: 12px;
     background: rgba(11, 18, 32, 0.55); border: 1px solid var(--line-soft);
-    font-size: 12.5px; line-height: 1.3; min-width: 0;
+    font-size: 12.5px; line-height: 1.3;
   }
-  .mbar-name { font-size: 12px; font-weight: 600; color: var(--muted); }
-  .mbar-val { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; }
-  .mbar-sub { font-size: 11.5px; color: var(--faint); }
+  .mbar-name { font-size: 12px; font-weight: 600; color: var(--muted); line-height: 1.35; }
+  .mbar-main { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 7px; min-width: 0; }
+  .mbar-val { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; line-height: 1.3; }
+  .mbar-sub { margin-top: auto; padding-top: 2px; font-size: 11.5px; color: var(--faint); line-height: 1.35; }
   .mbar-item .chg { font-size: 11.5px; padding: 1px 7px; }
 
   .chg {
@@ -176,7 +187,7 @@
     background: #0b1220; border: 3px solid var(--gold-light);
     transform: translate(-50%, -50%); box-shadow: 0 0 0 2px rgba(11, 18, 32, 0.9);
   }
-  .mbar-meter { display: inline-block; width: 64px; margin-left: 2px; vertical-align: middle; }
+  .mbar-meter { display: block; width: 100%; margin: 4px 0 0; }
   .mbar-meter .meter-bar { height: 6px; }
   .mbar-meter .meter-pin { width: 10px; height: 10px; border-width: 2px; }
 
@@ -259,6 +270,20 @@
   @media (min-width: 620px) {
     .mood-card { padding: 24px 26px 22px; }
   }
+  @media (max-width: 900px) {
+    .metric-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 480px) {
+    .metric-groups { gap: 12px; }
+    .metric-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .mbar-item { padding: 9px 10px; min-height: 74px; }
+    .mbar-val { font-size: 13.5px; }
+    .mbar-name { font-size: 11.5px; }
+    .mbar-sub { font-size: 11px; }
+  }
+  @media (max-width: 340px) {
+    .metric-bar { grid-template-columns: minmax(0, 1fr); }
+  }
   @media (min-width: 760px) {
     .hero { padding: 62px 0 22px; }
     .market-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -324,45 +349,81 @@
           반대편에는 <strong>미국 11월 근원 PCE 전년비 3.4%</strong>와 <strong>국채 10년물 5.03% · 2년물 4.86%(각 +1bp) · 10년 실질금리 2.86%</strong>라는 고금리 벽이 버티고 있습니다. 연준 12월 점도표는 현재 <strong>4.00~4.25%</strong>를 2026년 말 <strong>4.1%</strong>로 유지한 뒤 <span class="hl-gold">2027년 말 4.6%(9월 대비 +0.5%p)</span>로 다시 올리는 경로를 그렸습니다(2028년 4.1% · 2029년 3.6% · 장기중립 3.4%). 2027년 점 분포도 18명 중 17명이 2회 이상 인상을 예상하며, 다음 FOMC(2027-01-26~27)의 +25bp 확률은 약 84~86%입니다. 물가와 금리가 쉽게 내려오지 않는 만큼 지수 방향성보다 업종·종목별 차별화가 이어지는 장세로 읽힙니다.
         </p>
 
-        <ul class="metric-bar" aria-label="주요 거시·심리 지표">
-          <li class="mbar-item">
-            <span class="mbar-name">VIX</span><span class="mbar-val">15.68</span><span class="chg down">-9.63%</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">VKOSPI</span><span class="mbar-val">41.59</span><span class="chg up">+1.34%</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">CNN 공포·탐욕</span><span class="mbar-val">49</span><span class="chg flat">중립</span>
-            <span class="mbar-meter" role="img" aria-label="CNN 공포·탐욕 지수 49, 중립"><span class="meter-bar"><span class="meter-pin" style="left:49%"></span></span></span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">BofA Bull &amp; Bear</span><span class="mbar-val">5.6</span><span class="chg flat">중립</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">CBOE P/C</span><span class="mbar-val">0.89</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">미 10Y / 2Y</span><span class="mbar-val">5.03% / 4.86%</span><span class="mbar-sub">각 +1bp</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name" title="미 5년 기대인플레">T5YIE</span><span class="mbar-val">2.18%</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">기준금리</span><span class="mbar-val">4.00–4.25%</span><span class="mbar-sub">(2027 점도표 4.6%)</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">미 ISM 제조업(11월)</span><span class="mbar-val">55.4</span><span class="chg down">-0.1</span><span class="mbar-sub">11개월 연속 확장</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">미 실업률(11월)</span><span class="mbar-val">4.0%</span><span class="mbar-sub">비농업 고용 -6,000명</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">컨퍼런스보드 LEI(11월)</span><span class="mbar-val">98.8</span><span class="chg down">-0.5% MoM</span>
-          </li>
-          <li class="mbar-item">
-            <span class="mbar-name">한국 OECD CLI(11월)</span><span class="mbar-val">101.28</span><span class="chg down">-0.31</span><span class="mbar-sub">5개월 연속 하락</span>
-          </li>
-        </ul>
+        <div class="metric-groups" aria-label="주요 거시·심리 지표">
+
+          <div class="metric-group">
+            <p class="metric-group-label" id="mg-mood">변동성 · 투자 심리</p>
+            <ul class="metric-bar" aria-labelledby="mg-mood">
+              <li class="mbar-item">
+                <span class="mbar-name">VIX</span>
+                <span class="mbar-main"><span class="mbar-val">15.68</span><span class="chg down">-9.63%</span></span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">VKOSPI</span>
+                <span class="mbar-main"><span class="mbar-val">41.59</span><span class="chg up">+1.34%</span></span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">CNN 공포·탐욕</span>
+                <span class="mbar-main"><span class="mbar-val">49</span><span class="chg flat">중립</span></span>
+                <span class="mbar-meter" role="img" aria-label="CNN 공포·탐욕 지수 49, 중립"><span class="meter-bar"><span class="meter-pin" style="left:49%"></span></span></span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">BofA Bull &amp; Bear</span>
+                <span class="mbar-main"><span class="mbar-val">5.6</span><span class="chg flat">중립</span></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="metric-group">
+            <p class="metric-group-label" id="mg-rates">옵션 · 금리 · 연준</p>
+            <ul class="metric-bar" aria-labelledby="mg-rates">
+              <li class="mbar-item">
+                <span class="mbar-name">CBOE P/C</span>
+                <span class="mbar-main"><span class="mbar-val">0.89</span></span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">미 10Y / 2Y</span>
+                <span class="mbar-main"><span class="mbar-val">5.03% / 4.86%</span></span>
+                <span class="mbar-sub">각 +1bp</span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name" title="미 5년 기대인플레">T5YIE</span>
+                <span class="mbar-main"><span class="mbar-val">2.18%</span></span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">기준금리</span>
+                <span class="mbar-main"><span class="mbar-val">4.00–4.25%</span></span>
+                <span class="mbar-sub">(2027 점도표 4.6%)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="metric-group">
+            <p class="metric-group-label" id="mg-real">실물 · 경기선행</p>
+            <ul class="metric-bar" aria-labelledby="mg-real">
+              <li class="mbar-item">
+                <span class="mbar-name">미 ISM 제조업(11월)</span>
+                <span class="mbar-main"><span class="mbar-val">55.4</span><span class="chg down">-0.1</span></span>
+                <span class="mbar-sub">11개월 연속 확장</span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">미 실업률(11월)</span>
+                <span class="mbar-main"><span class="mbar-val">4.0%</span></span>
+                <span class="mbar-sub">비농업 고용 -6,000명</span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">컨퍼런스보드 LEI(11월)</span>
+                <span class="mbar-main"><span class="mbar-val">98.8</span><span class="chg down">-0.5% MoM</span></span>
+              </li>
+              <li class="mbar-item">
+                <span class="mbar-name">한국 OECD CLI(11월)</span>
+                <span class="mbar-main"><span class="mbar-val">101.28</span><span class="chg down">-0.31</span></span>
+                <span class="mbar-sub">5개월 연속 하락</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
       </div>
     </section>
 
