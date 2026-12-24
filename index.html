@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="Renaissance Investor — 경제적 자유를 향한 시장 기록. 매일의 미국·한국 증시 마감과 글로벌 은행·증권주 브리핑, 관심종목 캔들차트를 한곳에.">
+<title>Renaissance Investor — 경제적 자유를 향한 시장 기록</title>
+<style>
+  :root {
+    --navy: #0b1220;
+    --navy-2: #0f1930;
+    --panel: #111c31;
+    --panel-2: #0e1729;
+    --line: rgba(212, 175, 55, 0.18);
+    --line-soft: rgba(255, 255, 255, 0.08);
+    --gold: #d4af37;
+    --gold-light: #ecd07a;
+    --text: #eef1f7;
+    --muted: #9aa7bd;
+    --faint: #6f7c92;
+    --up: #ff7b72;
+    --up-bg: rgba(255, 123, 114, 0.12);
+    --down: #6aa9ff;
+    --down-bg: rgba(106, 169, 255, 0.12);
+    --flat: #c3ccdb;
+    --flat-bg: rgba(195, 204, 219, 0.10);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1100px 520px at 85% -10%, rgba(212, 175, 55, 0.13), transparent 60%),
+      radial-gradient(900px 600px at -10% 30%, rgba(38, 72, 140, 0.28), transparent 60%),
+      var(--navy);
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.6;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 18px; }
+
+  /* ── Header ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(11, 18, 32, 0.86);
+    backdrop-filter: saturate(140%) blur(10px);
+    -webkit-backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    min-height: 62px; padding-top: 8px; padding-bottom: 8px;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; min-width: 0; }
+  .brand-mark {
+    flex: 0 0 auto; width: 36px; height: 36px; border-radius: 10px;
+    display: grid; place-items: center;
+    border: 1px solid var(--gold); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 19px;
+    background: linear-gradient(145deg, rgba(212, 175, 55, 0.20), rgba(212, 175, 55, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 16px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav { display: flex; gap: 4px; flex: 0 0 auto; }
+  .site-nav a {
+    text-decoration: none; font-size: 13px; font-weight: 600; color: var(--muted);
+    padding: 8px 11px; border-radius: 999px; transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(212, 175, 55, 0.10); outline: none; }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .site-nav a { padding: 8px 8px; font-size: 12.5px; }
+  }
+
+  /* ── Hero ── */
+  .hero { padding: 46px 0 18px; }
+  .eyebrow {
+    margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .hero h1 {
+    margin: 0; font-size: clamp(27px, 5.2vw, 42px); line-height: 1.24; font-weight: 800;
+    letter-spacing: -0.025em; color: #f7f4ea;
+  }
+  .hero h1 .accent {
+    background: linear-gradient(100deg, var(--gold-light), var(--gold) 55%, #b8912a);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero p.lead { margin: 14px 0 0; color: var(--muted); font-size: clamp(14px, 2.2vw, 16px); max-width: 640px; }
+  .hero-meta {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12.5px; font-weight: 600; color: var(--gold-light);
+    background: rgba(212, 175, 55, 0.10); border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 12px;
+  }
+  .pill.muted { color: var(--muted); background: rgba(255, 255, 255, 0.04); border-color: var(--line-soft); }
+
+  .cta-box {
+    margin-top: 26px; padding: 18px;
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.16), rgba(212, 175, 55, 0.04) 55%, rgba(38, 72, 140, 0.16));
+    border: 1px solid rgba(212, 175, 55, 0.34); border-radius: 20px;
+  }
+  .cta-btn {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    width: 100%; text-decoration: none; color: #14120a;
+    background: linear-gradient(100deg, #e7c763, var(--gold) 55%, #c39d30);
+    border-radius: 14px; padding: 17px 20px;
+    font-size: clamp(15px, 2.6vw, 18px); font-weight: 800; letter-spacing: -0.01em;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+  }
+  .cta-btn:hover, .cta-btn:focus-visible {
+    transform: translateY(-2px); filter: brightness(1.05);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.4); outline: none;
+  }
+  .cta-btn .arrow {
+    flex: 0 0 auto; font-size: 20px; line-height: 1;
+    width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+    background: rgba(11, 18, 32, 0.16);
+  }
+  .cta-sub {
+    margin: 11px 2px 0; font-size: 12.5px; color: var(--muted);
+    display: flex; flex-wrap: wrap; gap: 4px 14px;
+  }
+
+  /* ── Sections ── */
+  .section { padding: 34px 0 6px; }
+  .sec-head { margin-bottom: 16px; }
+  .sec-head h2 { margin: 0; font-size: clamp(20px, 3.4vw, 26px); font-weight: 800; letter-spacing: -0.02em; }
+  .sec-head .sec-sub { margin: 5px 0 0; font-size: 13px; color: var(--muted); }
+
+  .grid-cards {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px;
+  }
+  .mcard, .log-card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 18px 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    min-width: 0;
+  }
+  .mcard-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  .tag {
+    display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em;
+    padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line);
+    color: var(--gold-light); background: rgba(212, 175, 55, 0.10); white-space: nowrap;
+  }
+  .tag.us { color: #ffd28a; background: rgba(255, 180, 80, 0.10); border-color: rgba(255, 180, 80, 0.28); }
+  .tag.kr { color: #8fd0ff; background: rgba(120, 190, 255, 0.10); border-color: rgba(120, 190, 255, 0.28); }
+  .tag.bank { color: #c7b3ff; background: rgba(170, 140, 255, 0.10); border-color: rgba(170, 140, 255, 0.28); }
+  .tag.macro { color: #9fe3c0; background: rgba(110, 220, 165, 0.10); border-color: rgba(110, 220, 165, 0.28); }
+  .mcard-date { font-size: 12px; color: var(--faint); white-space: nowrap; }
+  .mcard h3, .log-card h3 { margin: 0 0 10px; font-size: 17px; font-weight: 800; letter-spacing: -0.015em; }
+
+  .metrics { list-style: none; margin: 0 0 12px; padding: 0; border-top: 1px solid var(--line-soft); }
+  .metrics li {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 10px;
+    padding: 8px 0; border-bottom: 1px solid var(--line-soft);
+  }
+  .mname { font-size: 13.5px; color: var(--muted); }
+  .mval { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; }
+  .chg {
+    font-size: 12.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    border: 1px solid transparent; white-space: nowrap; text-align: right;
+  }
+  .chg.up { color: var(--up); background: var(--up-bg); border-color: rgba(255, 123, 114, 0.25); }
+  .chg.down { color: var(--down); background: var(--down-bg); border-color: rgba(106, 169, 255, 0.25); }
+  .chg.flat { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); font-weight: 600; }
+  .chg.none { color: var(--faint); background: transparent; border-color: transparent; padding-right: 0; }
+
+  .points { margin: 0; padding: 0; list-style: none; }
+  .points li {
+    position: relative; padding-left: 14px; font-size: 13.5px; color: #cdd6e4; margin-top: 6px;
+  }
+  .points li::before {
+    content: ""; position: absolute; left: 1px; top: 0.62em;
+    width: 5px; height: 5px; border-radius: 50%; background: var(--gold);
+  }
+  .points li strong { color: #f6f8fc; font-weight: 700; }
+  .note {
+    margin: 12px 0 0; padding: 9px 11px; border-radius: 10px;
+    background: rgba(11, 18, 32, 0.55); border: 1px dashed var(--line);
+    font-size: 12.5px; color: var(--muted);
+  }
+
+  /* meter for sentiment */
+  .meter { margin: 2px 0 12px; }
+  .meter-labels { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--faint); margin-bottom: 5px; }
+  .meter-bar {
+    position: relative; height: 8px; border-radius: 999px;
+    background: linear-gradient(90deg, #6aa9ff 0%, #8ab4e8 25%, #cfd6e2 50%, #e7c763 75%, #ff7b72 100%);
+  }
+  .meter-pin {
+    position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%;
+    background: #0b1220; border: 3px solid var(--gold-light);
+    transform: translate(-50%, -50%); box-shadow: 0 0 0 2px rgba(11, 18, 32, 0.9);
+  }
+
+  /* ── Archive ── */
+  .filters { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+  .filter-btn {
+    font: inherit; font-size: 13px; font-weight: 600; color: var(--muted);
+    background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line-soft);
+    padding: 7px 13px; border-radius: 999px; cursor: pointer;
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .filter-btn:hover { color: var(--gold-light); border-color: var(--line); }
+  .filter-btn.active { color: #14120a; background: linear-gradient(100deg, var(--gold-light), var(--gold)); border-color: var(--gold); }
+  .filter-btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 2px; }
+  .log-list { display: grid; gap: 14px; }
+  .log-card { transition: border-color .2s ease; }
+  .log-card:hover { border-color: rgba(212, 175, 55, 0.4); }
+  .log-card[hidden] { display: none; }
+  .log-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .log-date { font-size: 12.5px; font-weight: 700; color: var(--gold-light); letter-spacing: 0.01em; }
+  .log-sep { color: var(--faint); }
+  .log-cat { font-size: 12.5px; color: var(--muted); }
+  .log-card h3 { margin-bottom: 8px; }
+  .log-card .metrics { margin-bottom: 10px; }
+  .log-foot { margin-top: 12px; font-size: 12px; color: var(--faint); }
+  .empty-note {
+    margin-top: 6px; font-size: 13px; color: var(--muted);
+    border-left: 2px solid var(--gold); padding: 4px 0 4px 12px;
+  }
+
+  /* ── Footer ── */
+  .site-footer {
+    margin-top: 46px; padding: 26px 0 calc(30px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    background: rgba(8, 13, 24, 0.6);
+  }
+  .site-footer .wrap { display: flex; flex-direction: column; gap: 6px; }
+  .site-footer .foot-brand { font-family: Georgia, "Times New Roman", serif; font-weight: 700; color: var(--gold-light); font-size: 15px; }
+  .site-footer .foot-line { font-size: 12.5px; color: var(--muted); }
+  .site-footer .foot-disc { font-size: 12px; color: var(--faint); }
+
+  @media (min-width: 760px) {
+    .hero { padding: 62px 0 22px; }
+    .grid-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cta-box { padding: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Renaissance Investor 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">Renaissance Investor</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="페이지 내 이동">
+      <a href="#summary">시장 요약</a>
+      <a href="#archive">투자 기록</a>
+      <a href="chart.html">차트</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Daily Market Record · 2026-12-24</p>
+      <h1 id="hero-title">경제적 자유를 향한<br><span class="accent">시장 기록</span></h1>
+      <p class="lead">매일의 미국·한국 증시 마감과 글로벌 금융주 흐름을 기록하고, 2년치 관심종목 캔들차트를 한곳에서 봅니다.</p>
+      <div class="hero-meta">
+        <span class="pill">📅 업데이트 2026-12-24 (목)</span>
+        <span class="pill muted">미국 마감 2026-12-23 (수)</span>
+        <span class="pill muted">한국 마감 2026-12-23 (수)</span>
+      </div>
+
+      <div class="cta-box">
+        <a class="cta-btn" href="chart.html">
+          <span>📈 관심종목 2년치 캔들차트 열기 (93종목 · HTS 스타일)</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <div class="cta-sub">
+          <span>한국 37종목 · 미국 56종목</span>
+          <span>2025-01-02 ~ 2026-12-23</span>
+          <span>일봉·주봉·월봉 · 이평선·볼린저·일목·MACD</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Summary -->
+    <section class="section" id="summary" aria-labelledby="summary-title">
+      <div class="sec-head">
+        <p class="eyebrow">Market Snapshot</p>
+        <h2 id="summary-title">최근 시장 지표 요약</h2>
+        <p class="sec-sub">확인된 최신 마감 수치만 정리했습니다. 수치는 각 시장의 마감 기준입니다.</p>
+      </div>
+
+      <div class="grid-cards">
+
+        <!-- US -->
+        <article class="mcard" aria-labelledby="c-us">
+          <div class="mcard-top">
+            <span class="tag us">미국 증시</span>
+            <span class="mcard-date">2026-12-23 (수) 마감</span>
+          </div>
+          <h3 id="c-us">미국 증시 마감</h3>
+          <ul class="metrics">
+            <li><span class="mname">나스닥 종합</span><span class="mval">25,028.96</span><span class="chg up">+1.14%</span></li>
+            <li><span class="mname">S&amp;P 500</span><span class="mval">7,378.44</span><span class="chg up">+0.82%</span></li>
+            <li><span class="mname">다우존스30</span><span class="mval">50,106.46</span><span class="chg up">+0.65%</span></li>
+          </ul>
+          <ul class="points">
+            <li>미·중 <strong>무역휴전 6개월 연장</strong>(2027-07-10까지) 발표에 장 막판 상승 탄력.</li>
+            <li>전일 급락했던 <strong>엔비디아(+4%대)·브로드컴(+3% 가까이)</strong> 반등.</li>
+            <li>24일(목) 크리스마스이브 <strong>조기 마감</strong>(미 동부 오후 1시) · 25일(금) 성탄절 휴장.</li>
+          </ul>
+        </article>
+
+        <!-- KR -->
+        <article class="mcard" aria-labelledby="c-kr">
+          <div class="mcard-top">
+            <span class="tag kr">한국 증시</span>
+            <span class="mcard-date">2026-12-23 (수) 마감</span>
+          </div>
+          <h3 id="c-kr">한국 증시 마감</h3>
+          <ul class="metrics">
+            <li><span class="mname">코스피</span><span class="mval">5,223.44</span><span class="chg up">+0.97%</span></li>
+            <li><span class="mname">코스닥</span><span class="mval">740.53</span><span class="chg down">-0.50%</span></li>
+            <li><span class="mname">원/달러</span><span class="mval">1,338.9원</span><span class="chg down">-0.4원</span></li>
+          </ul>
+          <ul class="points">
+            <li>코스피는 기관 순매수에 <strong>5,220선 회복</strong>, 코스닥은 소부장 약세로 하락.</li>
+            <li>삼성전자 +1.06% · SK하이닉스 -0.42%로 반도체는 혼조.</li>
+            <li>25일(금) 성탄절 <strong>휴장</strong>.</li>
+          </ul>
+        </article>
+
+        <!-- Banks / Brokers -->
+        <article class="mcard" aria-labelledby="c-bank">
+          <div class="mcard-top">
+            <span class="tag bank">글로벌 은행·증권주</span>
+            <span class="mcard-date">2026-12-24 (목) 브리핑</span>
+          </div>
+          <h3 id="c-bank">글로벌 은행·증권주 브리핑</h3>
+          <ul class="metrics">
+            <li><span class="mname">XLF (미국 금융 ETF)</span><span class="mval">55.51달러</span><span class="chg up">+0.47%</span></li>
+            <li><span class="mname">WFC · BAC · GS</span><span class="mval">+1.42% · +0.77% · +0.51%</span><span class="chg up">상승</span></li>
+            <li><span class="mname">MA · JPM · V · MS</span><span class="mval">+0.48% · +0.43% · +0.39% · +0.23%</span><span class="chg up">상승</span></li>
+            <li><span class="mname">미 국채 10년물 · 2년물</span><span class="mval">5.03% · 4.86%</span><span class="chg none">—</span></li>
+          </ul>
+          <ul class="points">
+            <li>4대 금융그룹 합산 순이익 컨센서스 <strong>20조 5,351억 원</strong> 돌파 전망.</li>
+            <li>주요 증권주 배당수익률 <strong>7%대</strong>: 삼성증권 7.81% · 한국금융지주 7.47% · NH투자증권 7.42% · 키움증권 7.21%.</li>
+          </ul>
+        </article>
+
+        <!-- Macro -->
+        <article class="mcard" aria-labelledby="c-macro">
+          <div class="mcard-top">
+            <span class="tag macro">거시·심리</span>
+            <span class="mcard-date">2026-12-23 기준</span>
+          </div>
+          <h3 id="c-macro">주요 거시·심리 지표</h3>
+          <div class="meter" aria-label="CNN 공포·탐욕 지수 49 (중립)">
+            <div class="meter-labels"><span>공포</span><span>중립</span><span>탐욕</span></div>
+            <div class="meter-bar"><span class="meter-pin" style="left:49%"></span></div>
+          </div>
+          <ul class="metrics">
+            <li><span class="mname">VIX</span><span class="mval">15.68</span><span class="chg down">-9.63%</span></li>
+            <li><span class="mname">VKOSPI</span><span class="mval">41.59</span><span class="chg up">+1.34%</span></li>
+            <li><span class="mname">CNN 공포·탐욕</span><span class="mval">49</span><span class="chg flat">중립</span></li>
+            <li><span class="mname">BofA Bull &amp; Bear</span><span class="mval">5.6</span><span class="chg flat">중립</span></li>
+            <li><span class="mname">CBOE Put/Call</span><span class="mval">0.89</span><span class="chg none">—</span></li>
+            <li><span class="mname">미 5년 기대인플레 (T5YIE)</span><span class="mval">2.18%</span><span class="chg none">—</span></li>
+            <li><span class="mname">연준 기준금리</span><span class="mval">4.00–4.25%</span><span class="chg flat">점도표 4.6%</span></li>
+          </ul>
+          <p class="note">연준 2027년 점도표 중앙값 4.6%.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Archive -->
+    <section class="section" id="archive" aria-labelledby="archive-title">
+      <div class="sec-head">
+        <p class="eyebrow">Archive</p>
+        <h2 id="archive-title">투자 기록 아카이브</h2>
+        <p class="sec-sub">장 마감 후 기록이 날짜별 카드로 누적됩니다.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="기록 분류 필터">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" class="filter-btn" data-filter="us" aria-pressed="false">미국</button>
+        <button type="button" class="filter-btn" data-filter="kr" aria-pressed="false">한국</button>
+        <button type="button" class="filter-btn" data-filter="bank" aria-pressed="false">은행·증권</button>
+        <button type="button" class="filter-btn" data-filter="macro" aria-pressed="false">거시·심리</button>
+      </div>
+
+      <div class="log-list" id="logList">
+
+        <article class="log-card" data-cat="macro">
+          <div class="log-head">
+            <span class="log-date">2026-12-23 (수)</span><span class="log-sep">·</span><span class="log-cat">거시·심리 지표</span>
+            <span class="tag macro">거시·심리</span>
+          </div>
+          <h3>주요 거시·심리 지표 점검</h3>
+          <ul class="metrics">
+            <li><span class="mname">VIX</span><span class="mval">15.68</span><span class="chg down">-9.63%</span></li>
+            <li><span class="mname">VKOSPI</span><span class="mval">41.59</span><span class="chg up">+1.34%</span></li>
+            <li><span class="mname">CNN 공포·탐욕</span><span class="mval">49</span><span class="chg flat">중립</span></li>
+            <li><span class="mname">BofA Bull &amp; Bear</span><span class="mval">5.6</span><span class="chg flat">중립</span></li>
+            <li><span class="mname">CBOE Put/Call</span><span class="mval">0.89</span><span class="chg none">—</span></li>
+            <li><span class="mname">미 5년 기대인플레 (T5YIE)</span><span class="mval">2.18%</span><span class="chg none">—</span></li>
+            <li><span class="mname">연준 기준금리</span><span class="mval">4.00–4.25%</span><span class="chg flat">2027 점도표 4.6%</span></li>
+          </ul>
+          <ul class="points">
+            <li>미국 변동성(VIX)은 하루 만에 <strong>9%대 하락</strong>하며 15선대로 내려왔고, 국내 변동성(VKOSPI)은 41선을 유지.</li>
+            <li>공포·탐욕 지수 49, BofA Bull &amp; Bear 5.6으로 심리 지표는 모두 <strong>중립 구간</strong>.</li>
+            <li>5년 기대인플레 2.18%, 연준 기준금리 4.00–4.25%(2027년 점도표 중앙값 4.6%).</li>
+          </ul>
+        </article>
+
+        <article class="log-card" data-cat="bank">
+          <div class="log-head">
+            <span class="log-date">2026-12-24 (목)</span><span class="log-sep">·</span><span class="log-cat">아침 브리핑</span>
+            <span class="tag bank">은행·증권</span>
+          </div>
+          <h3>글로벌 은행·증권주 아침 브리핑</h3>
+          <ul class="metrics">
+            <li><span class="mname">XLF</span><span class="mval">55.51달러</span><span class="chg up">+0.47%</span></li>
+            <li><span class="mname">웰스파고 (WFC)</span><span class="mval">—</span><span class="chg up">+1.42%</span></li>
+            <li><span class="mname">BofA (BAC)</span><span class="mval">—</span><span class="chg up">+0.77%</span></li>
+            <li><span class="mname">골드만삭스 (GS)</span><span class="mval">—</span><span class="chg up">+0.51%</span></li>
+            <li><span class="mname">마스터카드 (MA)</span><span class="mval">—</span><span class="chg up">+0.48%</span></li>
+            <li><span class="mname">JP모건 (JPM)</span><span class="mval">—</span><span class="chg up">+0.43%</span></li>
+            <li><span class="mname">비자 (V)</span><span class="mval">—</span><span class="chg up">+0.39%</span></li>
+            <li><span class="mname">모건스탠리 (MS)</span><span class="mval">—</span><span class="chg up">+0.23%</span></li>
+          </ul>
+          <ul class="points">
+            <li>미·중 무역휴전 6개월 연장 소식과 함께 대형은행·결제주가 고르게 반등.</li>
+            <li>미 국채 <strong>10년물 5.03% · 2년물 4.86%</strong>.</li>
+            <li>4대 금융그룹 합산 당기순이익 컨센서스 <strong>20조 5,351억 원</strong>, 사상 첫 20조 원 돌파 전망.</li>
+            <li>주요 증권주 예상 배당수익률 7%대 — 삼성증권 7.81% · 한국금융지주 7.47% · NH투자증권 7.42% · 키움증권 7.21%.</li>
+          </ul>
+        </article>
+
+        <article class="log-card" data-cat="us">
+          <div class="log-head">
+            <span class="log-date">2026-12-23 (수) 마감</span><span class="log-sep">·</span><span class="log-cat">미국 증시 마감 시황</span>
+            <span class="tag us">미국</span>
+          </div>
+          <h3>미국 증시 마감 시황</h3>
+          <ul class="metrics">
+            <li><span class="mname">나스닥 종합</span><span class="mval">25,028.96</span><span class="chg up">+1.14%</span></li>
+            <li><span class="mname">S&amp;P 500</span><span class="mval">7,378.44</span><span class="chg up">+0.82%</span></li>
+            <li><span class="mname">다우존스30</span><span class="mval">50,106.46</span><span class="chg up">+0.65%</span></li>
+          </ul>
+          <ul class="points">
+            <li>미·중 <strong>무역휴전 6개월 연장</strong>(2027-07-10까지) 발표에 장 막판 상승 탄력이 강해짐. 다우는 9거래일 만에 5만선 회복, 나스닥은 1개월래 최고 마감.</li>
+            <li>전일 대중 반도체 수출통제 여파로 급락했던 <strong>엔비디아(+4%대)·브로드컴(+3% 가까이)</strong> 등 반도체·AI주가 하루 만에 낙폭 대부분을 되돌림.</li>
+            <li>예상보다 높게 나온 11월 PCE 물가 부담에도 연말 랠리 지속.</li>
+            <li>24일(목) 크리스마스이브는 <strong>미 동부 오후 1시 조기 마감</strong>, 25일(금)은 성탄절 휴장.</li>
+          </ul>
+        </article>
+
+        <article class="log-card" data-cat="kr">
+          <div class="log-head">
+            <span class="log-date">2026-12-23 (수) 마감</span><span class="log-sep">·</span><span class="log-cat">한국 증시 마감 시황</span>
+            <span class="tag kr">한국</span>
+          </div>
+          <h3>한국 증시 마감 시황</h3>
+          <ul class="metrics">
+            <li><span class="mname">코스피</span><span class="mval">5,223.44</span><span class="chg up">+0.97%</span></li>
+            <li><span class="mname">코스닥</span><span class="mval">740.53</span><span class="chg down">-0.50%</span></li>
+            <li><span class="mname">원/달러</span><span class="mval">1,338.9원</span><span class="chg down">-0.4원</span></li>
+          </ul>
+          <ul class="points">
+            <li>코스피는 기관 <strong>+9,596억 원</strong> 순매수, 개인 -9,839억 원. 장중 5,312.77까지 오른 뒤 상승폭 일부 반납.</li>
+            <li>코스닥은 개인 +1,293억 원 순매수에도 외국인·기관 매도에 소부장 중심 약세.</li>
+            <li>반도체 혼조: 삼성전자 <strong>+1.06%(180,800원)</strong> · SK하이닉스 <strong>-0.42%(1,177,000원)</strong>.</li>
+            <li>원전·건설·방산 강세: 한전기술 +10.24% · 두산에너빌리티 +7.71% · 현대건설 +8.55% · 계룡건설 +10.99%.</li>
+            <li>25일(금) 성탄절 휴장.</li>
+          </ul>
+        </article>
+
+      </div>
+      <p class="empty-note">새 기록은 이 목록 맨 위에 추가됩니다. 투자 참고용 공개 기록이며 종목 추천이 아닙니다.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="foot-brand">© Renaissance Investor (@east-renaissance)</span>
+    <span class="foot-line">© Renaissance Investor (@east-renaissance) · 투자 참고용 공개 기록</span>
+    <span class="foot-disc">본 페이지의 수치와 내용은 공개된 시장 정보를 정리한 것으로, 투자 권유나 종목 추천이 아닙니다. 투자 판단의 책임은 투자자 본인에게 있습니다.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#logList .log-card');
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.getAttribute('data-filter');
+      btns.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      cards.forEach(function (c) {
+        c.hidden = !(f === 'all' || c.getAttribute('data-cat') === f);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
