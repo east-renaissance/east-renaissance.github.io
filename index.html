@@ -133,9 +133,10 @@
     min-width: 0;
   }
   .mood-lead {
-    margin: 0 0 16px; font-size: clamp(14.5px, 2.3vw, 16.5px); line-height: 1.75;
+    margin: 0 0 12px; font-size: clamp(14.5px, 2.3vw, 16.5px); line-height: 1.75;
     color: #dde4ef; letter-spacing: -0.005em;
   }
+  .mood-lead:last-of-type { margin-bottom: 16px; }
   .mood-lead strong { color: #f8f5ea; font-weight: 700; }
   .mood-lead .hl-gold { color: var(--gold-light); font-weight: 700; }
 
@@ -317,8 +318,10 @@
 
       <div class="mood-card">
         <p class="mood-lead">
-          <strong>미·중 무역휴전 6개월 연장</strong>으로 위험선호가 일부 살아났고, VIX는 9%대 하락하며 <span class="hl-gold">CNN 공포·탐욕 49 · BofA Bull &amp; Bear 5.6 모두 중립 구간</span>입니다.
-          다만 <strong>미 10년물 5.03% 고금리</strong>와 <strong>2027년 연준 점도표 4.6%</strong> 부담 속에 업종별 차별화가 진행 중입니다.
+          <strong>미·중 무역휴전 6개월 연장(2027-07-10까지)</strong>으로 위험선호가 일부 회복됐습니다. VIX는 <strong>15.68(-9.63%)</strong>로 9%대 하락했고 <span class="hl-gold">CNN 공포·탐욕 49 · BofA Bull &amp; Bear 5.6은 모두 중립 구간</span>으로, 투자심리는 과열과 공포 사이의 균형을 보여줍니다. 다만 <strong>VKOSPI 41.59(+1.34%)</strong>가 반등한 점은 국내 변동성 부담이 여전하다는 뜻입니다.
+        </p>
+        <p class="mood-lead">
+          반대편에는 <strong>미국 11월 근원 PCE 전년비 3.4%</strong>와 <strong>국채 10년물 5.03% · 2년물 4.86%(각 +1bp) · 10년 실질금리 2.86%</strong>라는 고금리 벽이 버티고 있습니다. 연준 12월 점도표는 현재 <strong>4.00~4.25%</strong>를 2026년 말 <strong>4.1%</strong>로 유지한 뒤 <span class="hl-gold">2027년 말 4.6%(9월 대비 +0.5%p)</span>로 다시 올리는 경로를 그렸습니다(2028년 4.1% · 2029년 3.6% · 장기중립 3.4%). 2027년 점 분포도 18명 중 17명이 2회 이상 인상을 예상하며, 다음 FOMC(2027-01-26~27)의 +25bp 확률은 약 84~86%입니다. 물가와 금리가 쉽게 내려오지 않는 만큼 지수 방향성보다 업종·종목별 차별화가 이어지는 장세로 읽힙니다.
         </p>
 
         <ul class="metric-bar" aria-label="주요 거시·심리 지표">
@@ -339,13 +342,25 @@
             <span class="mbar-name">CBOE P/C</span><span class="mbar-val">0.89</span>
           </li>
           <li class="mbar-item">
-            <span class="mbar-name">미 10Y / 2Y</span><span class="mbar-val">5.03% / 4.86%</span>
+            <span class="mbar-name">미 10Y / 2Y</span><span class="mbar-val">5.03% / 4.86%</span><span class="mbar-sub">각 +1bp</span>
           </li>
           <li class="mbar-item">
             <span class="mbar-name" title="미 5년 기대인플레">T5YIE</span><span class="mbar-val">2.18%</span>
           </li>
           <li class="mbar-item">
             <span class="mbar-name">기준금리</span><span class="mbar-val">4.00–4.25%</span><span class="mbar-sub">(2027 점도표 4.6%)</span>
+          </li>
+          <li class="mbar-item">
+            <span class="mbar-name">미 ISM 제조업(11월)</span><span class="mbar-val">55.4</span><span class="chg down">-0.1</span><span class="mbar-sub">11개월 연속 확장</span>
+          </li>
+          <li class="mbar-item">
+            <span class="mbar-name">미 실업률(11월)</span><span class="mbar-val">4.0%</span><span class="mbar-sub">비농업 고용 -6,000명</span>
+          </li>
+          <li class="mbar-item">
+            <span class="mbar-name">컨퍼런스보드 LEI(11월)</span><span class="mbar-val">98.8</span><span class="chg down">-0.5% MoM</span>
+          </li>
+          <li class="mbar-item">
+            <span class="mbar-name">한국 OECD CLI(11월)</span><span class="mbar-val">101.28</span><span class="chg down">-0.31</span><span class="mbar-sub">5개월 연속 하락</span>
           </li>
         </ul>
       </div>
@@ -373,14 +388,24 @@
             <li><span class="mname">원/달러</span><span class="mval">1,338.9원</span><span class="chg down">-0.4원</span></li>
           </ul>
 
-          <p class="block-label">수급</p>
+          <p class="block-label">지수 · 수급</p>
           <ul class="points">
-            <li>코스피 기관 <strong>+9,596억 원</strong> 순매수 · 개인 <strong>-9,839억 원</strong> 순매도 (장중 5,312.77까지), 코스닥 개인 <strong>+1,293억 원</strong> 순매수.</li>
+            <li>코스피는 <strong>+50.03p(+0.97%)</strong> 올라 5,200선에 안착했습니다. 장중 <strong>5,312.77</strong>까지 상승했다가 오후 들어 상승폭을 일부 반납했습니다.</li>
+            <li>코스피 수급은 기관 <strong>+9,596억 원</strong>(투신 +6,034억 · 사모펀드 +5,225억) 순매수, 개인 <strong>-9,839억 원</strong> 순매도로 엇갈렸습니다. 외국인은 집계 기준에 따라 잠정 -30억 원·통합 +59억 원으로 보도가 갈렸고, 통합 기준으로는 14거래일 만의 순매수 전환입니다. 미래대응기금 여유자금 위탁 운용 개시(연말까지 39.4조 원 전입 예정)가 기관 매수 여력을 뒷받침했습니다.</li>
+            <li>코스닥은 <strong>-3.74p(-0.50%)</strong> 하락했습니다. 개인이 <strong>+1,293억 원</strong> 순매수로 받아냈지만 외국인(-863~-878억 원)과 기관(-533~-534억 원)이 동반 매도하며 지수를 눌렀습니다.</li>
+            <li>원/달러는 주간 종가(오후 3시 30분) 기준 소폭 하락(원화 강세)했으며, 일부 매체는 1,339.0원으로 표기했습니다.</li>
           </ul>
 
-          <p class="block-label">일정</p>
+          <p class="block-label">거시 · 대외</p>
           <ul class="points">
-            <li>25일(금) 성탄절 <strong>휴장</strong>.</li>
+            <li><strong>한국 11월 수출 +100.2% YoY</strong>(1,216.4억 달러, 무역수지 +486.1억 달러, 12/1 발표)로 전년 동기 대비 두 배로 늘었고, <strong>12월 1~20일 잠정 +83.5% YoY</strong>(788.6억 달러, 일평균 +95.4%, 12/21 발표)로 고성장 흐름이 이어지고 있습니다.</li>
+            <li><strong>한국 OECD 경기선행지수(CLI) 11월 101.28(-0.31)</strong> — 2026년 6월 정점(102.42)을 찍고 7월 하락 전환(102.37)한 뒤 <strong>5개월 연속 둔화</strong> 국면입니다. 주가 지수도 CLI 구성 요소에 포함되므로, 선행지수의 방향 전환 여부를 지수 흐름과 함께 봐야 합니다.</li>
+          </ul>
+
+          <p class="block-label">일정 · 체크포인트</p>
+          <ul class="points">
+            <li>25일(금) 성탄절 <strong>휴장</strong> — 24일(목)이 휴장 전 마지막 정규장입니다.</li>
+            <li>연말 <strong>배당락</strong>과 기관·외국인 수급 변동성이 커질 수 있는 구간이며, 환율이 <strong>1,330~1,340원대</strong>에 안착하는지가 다음 관전 포인트입니다.</li>
           </ul>
         </article>
 
@@ -396,15 +421,24 @@
             <li><span class="mname">다우존스30</span><span class="mval">50,106.46</span><span class="chg up">+0.65%</span></li>
           </ul>
 
-          <p class="block-label">핵심 흐름</p>
+          <p class="block-label">지수 · 핵심 흐름</p>
           <ul class="points">
-            <li>미·중 <strong>무역휴전 6개월 연장</strong>(2027-07-10까지) 발표에 장 막판 상승 탄력. 다우는 9거래일 만에 5만선 회복, 나스닥은 1개월래 최고 마감.</li>
-            <li>예상보다 높게 나온 11월 PCE 물가 부담에도 연말 랠리 지속.</li>
+            <li>나스닥은 <strong>+282.98p(+1.14%)</strong> 오르며 <strong>1개월래 최고</strong>로 마감했고, S&amp;P 500은 <strong>+60.37p(+0.82%)</strong>, 다우존스30은 <strong>+325.23p(+0.65%)</strong>로 <strong>9거래일 만에 5만선을 회복</strong>했습니다.</li>
+            <li>미·중 <strong>무역휴전 6개월 연장</strong>(2027-07-10까지) 발표에 장 막판 상승 탄력이 붙었고, 예상보다 높게 나온 11월 PCE 물가 부담에도 연말 랠리가 이어졌습니다.</li>
           </ul>
 
-          <p class="block-label">일정</p>
+          <p class="block-label">거시 · 소비 · 경기</p>
+          <ul class="points">
+            <li>소매판매(11월 속보) <strong>7,487억 달러</strong>(0.0% MoM / +6.2% YoY) — 전월 대비 보합이지만 전년 대비로는 견조한 소비 흐름을 확인했습니다.</li>
+            <li>내구재 신규주문(11월) <strong>+5.0% YoY</strong>(-1.6% MoM, 3,406억 달러), 국방제외 내구재 <strong>-2.1% MoM</strong> — 세부 항목별 온도차가 크게 나타났습니다.</li>
+            <li>NAHB 주택시장지수(12월) <strong>24</strong> — 예상·전월 25를 밑돌며 <strong>2012년 4월 이후 약 15년 최저</strong>입니다. 신규 민간 주택 건축허가(11월)도 <strong>121만 4,000건(-6.4% MoM)</strong>으로 줄어 고금리가 주택 경기를 누르고 있습니다.</li>
+            <li>미국 수입 증가율(10월) <strong>+5.8% MoM / +33.4% YoY</strong> — 국제수지 기준 총수입 4,516억 달러이며, 상품 수입은 +6.7% MoM / +41.5% YoY로 더 가팔랐습니다.</li>
+          </ul>
+
+          <p class="block-label">일정 · 체크포인트</p>
           <ul class="points">
             <li>24일(목) 크리스마스이브 <strong>조기 마감</strong>(미 동부 오후 1시) · 25일(금) 성탄절 <strong>휴장</strong>.</li>
+            <li>다음 발표: <strong>ISM 제조업 2027-01-05</strong> · <strong>미국 무역수지 2027-01-07</strong> · <strong>컨퍼런스보드 LEI 2027-01-21</strong>. 연준 다음 FOMC는 2027-01-26~27입니다.</li>
           </ul>
         </article>
 
@@ -430,7 +464,7 @@
 
           <p class="block-label">미국 · 글로벌</p>
           <ul class="points">
-            <li><strong>XLF 55.51달러 (+0.47%)</strong> — 미·중 무역휴전 6개월 연장 소식과 함께 대형은행·결제주 동반 반등.</li>
+            <li><strong>XLF 55.51달러 (+0.47%)</strong> — 미·중 무역휴전 6개월 연장 소식과 함께 대형은행·결제주가 동반 반등했습니다(일부 호가 기준 +0.49%).</li>
           </ul>
           <ul class="tickers" aria-label="미국 금융주 등락률">
             <li>WFC<span class="chg up">+1.42%</span></li>
@@ -442,12 +476,15 @@
             <li>MS<span class="chg up">+0.23%</span></li>
           </ul>
           <ul class="points" style="margin-top:9px">
-            <li>미 국채 10년물 <strong>5.03%</strong> · 2년물 <strong>4.86%</strong>.</li>
+            <li>다만 연초 대비로는 <strong>6대 대형은행 주가가 동반 마이너스</strong>로, S&amp;P 500 상승과 디커플링된 흐름입니다 — <strong>2000년 이후 처음</strong> 맞는 구도입니다.</li>
+            <li>미 국채 10년물 <strong>5.03%</strong> · 2년물 <strong>4.86%</strong>(각 +1bp) · 10년 실질금리 <strong>2.86%</strong> — 고금리는 순이자이익에는 우호적이지만 조달비용과 대출 건전성·주택/소비 둔화에는 부담으로 작용하는 양면성이 있습니다.</li>
           </ul>
 
           <p class="block-label">한국 금융 · 증권</p>
           <ul class="points">
-            <li>4대 금융그룹 합산 당기순이익 컨센서스 <strong>20조 5,351억 원</strong> — 사상 첫 20조 원 돌파 전망.</li>
+            <li>4대 금융그룹 합산 당기순이익 컨센서스 <strong>20조 5,351억 원</strong> — 사상 첫 20조 원 돌파 전망입니다.</li>
+            <li>반면 국내 증권업은 4분기 실적이 전년 대비 <strong>-25~-32%</strong> 감익 컨센서스로, 금융지주와 증권사 간 실적 온도차가 뚜렷합니다.</li>
+            <li>한국금융지주가 한국투자증권에 <strong>4조 2,500억 원</strong> 규모의 자본 지원을 결정하고 카디프생명 인수로 선회한 점도 함께 거론됩니다.</li>
             <li>주요 증권주 예상 배당수익률 7%대 — <strong>삼성증권 7.81% · 한국금융지주 7.47% · NH투자증권 7.42% · 키움증권 7.21%</strong>.</li>
           </ul>
         </article>
@@ -461,18 +498,28 @@
 
           <p class="block-label">미국 AI · 반도체</p>
           <ul class="points">
-            <li>전일 대중 수출통제 여파로 급락했던 <strong>엔비디아(+4%대) · 브로드컴(+3% 가까이)</strong>이 하루 만에 낙폭 대부분 되돌리며 나스닥 반등 견인.</li>
+            <li>전일 대중 수출통제 여파로 급락했던 <strong>엔비디아(+4%대) · 브로드컴(+3% 가까이)</strong>이 하루 만에 낙폭 대부분을 되돌리며 나스닥(1개월래 최고 마감) 반등을 견인했습니다.</li>
+            <li>11월 PCE 물가 부담에도 연말 <strong>AI·기술주 중심 저가 매수세</strong>가 유입된 흐름으로, 대형 기술주가 지수 반등의 중심에 섰습니다.</li>
           </ul>
 
           <p class="block-label">한국 원전 · 건설 · 방산</p>
           <ul class="points">
-            <li>인프라·에너지·방산 테마 강세.</li>
+            <li>EU 체코 두코바니 원전 지원 승인에 한전기술·두산에너빌리티·한화에어로스페이스가, 정부 제2차 공공기관 지방 이전(174개) 발표에 현대건설·계룡건설이 강세를 보이며 전력 인프라·원전·건설·방산 테마로 기관 수급이 집중됐습니다.</li>
           </ul>
           <ul class="tickers" aria-label="한국 원전·건설 강세 종목">
             <li>한전기술<span class="chg up">+10.24%</span></li>
             <li>두산에너빌리티<span class="chg up">+7.71%</span></li>
+            <li>한화에어로스페이스<span class="chg up">+2.20%</span></li>
             <li>현대건설<span class="chg up">+8.55%</span></li>
             <li>계룡건설<span class="chg up">+10.99%</span></li>
+          </ul>
+          <ul class="points" style="margin-top:9px">
+            <li>중국 희토류 수출 제한 우려가 겹치며 소재 종목에도 매수세가 몰렸습니다 — 유니온머티리얼은 상한가까지 올랐습니다.</li>
+          </ul>
+          <ul class="tickers" aria-label="희토류·소재 테마 강세 종목">
+            <li>유니온머티리얼<span class="chg up">+30.00%</span></li>
+            <li>LS에코에너지<span class="chg up">+29.80%</span></li>
+            <li>유니온<span class="chg up">+23.08%</span></li>
           </ul>
 
           <p class="block-label">한국 반도체 <span class="date-tag">혼조</span></p>
@@ -481,7 +528,8 @@
             <li>SK하이닉스<span class="tkr-val">1,177,000원</span><span class="chg down">-0.42%</span></li>
           </ul>
           <ul class="points" style="margin-top:9px">
-            <li>코스닥은 소부장 중심으로 약세 마감.</li>
+            <li>대형 반도체는 삼성전자 선방·SK하이닉스 소폭 하락으로 내부 차별화가 이어졌습니다. 미 대중 반도체 수출통제법 통과와 S&amp;P의 엔비디아 신용등급 강등(AA→AA-), 트럼프 대통령의 서명 유보 발언이 교차한 영향입니다.</li>
+            <li>코스닥은 외국인과 기관이 동반 매도한 가운데 소부장(소재·부품·장비) 중심으로 약세 마감했습니다.</li>
           </ul>
         </article>
 
