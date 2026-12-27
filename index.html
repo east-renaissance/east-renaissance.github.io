@@ -312,6 +312,13 @@
   .spot-chips .reduce { color: var(--down); background: var(--down-bg); border-color: rgba(106, 169, 255, 0.25); }
   .spot-chips .sold { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); }
   .spot-summary { margin: 8px 0 0; font-size: 12.5px; line-height: 1.65; color: #cdd6e4; }
+  .spot-stock { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line-soft); }
+  .spot-stock .spot-stats { margin-top: 0; }
+  .spot-stock .spot-stat .v em { font-style: normal; font-size: 11.5px; font-weight: 700; color: var(--up); margin-left: 3px; }
+  .spot-stock .spot-stat .v.flat { font-size: 13.5px; color: var(--flat); }
+  .spot-points { margin-top: 9px; }
+  .spot-points li { font-size: 12.5px; }
+  .spot-src { margin: 8px 0 0; font-size: 11px; color: var(--faint); }
 
   /* ── Footer ── */
   .site-footer {
@@ -432,6 +439,24 @@
             <div class="spot-chips"><b class="new">NEW 1</b><b class="add">ADD 4</b><b class="reduce">REDUCE 6</b><b class="sold">SOLD OUT 0</b></div>
             <p class="spot-summary">Bending Spoons 신규 매수, Lennar(+98.6%)·Delta(+12.4%)·Macy's 확대. 뱅크오브아메리카(-5.7%)·VeriSign(-34.1%)·Capital One(-61.7%) 축소, 전량 매도 없음.</p>
           </div>
+        </div>
+        <div class="spot-stock">
+          <p class="spot-label">보유 1순위 종목 분석 · AAPL Apple Inc. <span>2026-12-24 종가 기준</span></p>
+          <div class="spot-stats">
+            <div class="spot-stat"><span class="k">최근 종가</span><span class="v">$345.67<em>+0.95%</em></span></div>
+            <div class="spot-stat"><span class="k">시가총액</span><span class="v">$5.02T</span></div>
+            <div class="spot-stat"><span class="k">PER (TTM)</span><span class="v">38.5배</span></div>
+            <div class="spot-stat"><span class="k">PBR</span><span class="v">44.8배</span></div>
+            <div class="spot-stat"><span class="k">버크셔 13F 비중</span><span class="v">24.95%</span></div>
+            <div class="spot-stat"><span class="k">Q2→Q3 변동</span><span class="v flat">변동 없음</span></div>
+          </div>
+          <ul class="points spot-points">
+            <li><strong>핵심 사업</strong> — iPhone(분기 매출의 약 절반) 중심에 Mac·iPad·웨어러블, 고마진 서비스(App Store·iCloud·구독)가 더해진 구조. FY26 4분기(9/26 마감) 매출 <strong>$114.5B(+12% YoY)</strong>·EPS <strong>$2.10(+14% YoY)</strong>로 9월 분기 사상 최대, iPhone $57.6B(+17% YoY)·서비스 $31.6B 사상 최고를 기록했다.</li>
+            <li><strong>투자 포인트</strong> — 사상 최대 활성 기기 설치 기반, iPhone 18 Pro·iPhone Duo·새 Siri AI 사이클, 분기 영업현금흐름 $28B와 자사주 매입(발행주식 -1.9% YoY).</li>
+            <li><strong>리스크</strong> — 메모리 가격 상승·Siri AI 비용으로 12월 분기 총마진 가이던스 45–46% 제시, 서비스 성장률 10% 미만(2022년 이후 최저), PER 38.5배로 10년 중앙값(27.5배) 상회.</li>
+            <li><strong>버크셔 13F</strong> — 1위 보유 종목, 비중 <strong>24.95%</strong>($75.90B · 227,917,808주). Q2→Q3 주식 수 변동 없음(비중 24.95% 유지).</li>
+          </ul>
+          <p class="spot-src">출처: Yahoo Finance 종가(2026-12-24) · Apple FY26 Q4 실적(2026-11-02) · StockAnalysis(2026-12-27)</p>
         </div>
       </article>
     </section>
