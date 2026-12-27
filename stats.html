@@ -173,7 +173,12 @@
     text-align: center; font-size: 10px; font-weight: 700; color: var(--muted);
     white-space: nowrap; line-height: 1.2; min-height: 12px;
   }
+  .bv-short { display: none; }
   @media (min-width: 560px) { .bar-val { font-size: 11px; } }
+  @media (max-width: 559px) {
+    .bar-val .bv-full { display: none; }
+    .bar-val .bv-short { display: inline; }
+  }
   .bar-track {
     position: relative; height: 120px;
     border-bottom: 1px solid var(--line-soft);
@@ -503,8 +508,11 @@
       if (v !== null && max > 0 && v > 0) h = Math.max(3, Math.round(v / max * 100));
       var cls = 'bar-col' + (isToday ? ' today' : '') + (v === null ? ' fail' : (v === 0 ? ' zero' : ''));
       var tip = isoDate(d) + ' (' + DOW[d.dow] + ') · ' + (v === null ? '집계 실패' : fmt(v) + '명');
+      var fullTxt = v === null ? '–' : fmt(v);
+      var shortTxt = fullTxt;
+      if (v !== null && v >= 1000) shortTxt = (v >= 100000 ? Math.round(v / 1000) : (v / 1000).toFixed(1)) + 'k';
       html += '<div class="' + cls + '" title="' + tip + '">' +
-        '<span class="bar-val">' + (v === null ? '–' : fmt(v)) + '</span>' +
+        '<span class="bar-val"><span class="bv-full">' + fullTxt + '</span><span class="bv-short">' + shortTxt + '</span></span>' +
         '<span class="bar-track"><i class="bar-fill" style="height:' + h + '%"></i></span>' +
         '<span class="bar-date"><span class="bd-m">' + pad(d.m) + '/</span>' + pad(d.d) + '</span>' +
         '</div>';
