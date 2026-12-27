@@ -256,6 +256,63 @@
   .tickers li .chg { font-size: 11.5px; padding: 1px 6px; }
   .tickers .tkr-val { font-size: 11.5px; font-weight: 600; color: var(--muted); }
 
+  /* ── 13F Spotlight ── */
+  .spot13f { padding-top: 20px; }
+  .spot-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 12px; }
+  .spot-more {
+    display: inline-flex; align-items: center; gap: 4px; text-decoration: none;
+    font-size: 12.5px; font-weight: 700; color: #0b1220;
+    background: linear-gradient(100deg, var(--gold-light), var(--gold));
+    border-radius: 999px; padding: 7px 14px; white-space: nowrap;
+  }
+  .spot-card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-top: 2px solid rgba(212, 175, 55, 0.65);
+    border-radius: var(--radius); padding: 18px 18px 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22); min-width: 0;
+  }
+  .spot-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 10px; }
+  .spot-who { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
+  .spot-rank {
+    flex: 0 0 auto; font-family: Georgia, "Times New Roman", serif; font-size: 13px; font-weight: 700;
+    color: var(--gold); border: 1px solid var(--line); border-radius: 8px; padding: 2px 6px; margin-top: 3px;
+    background: rgba(212, 175, 55, 0.06); white-space: nowrap;
+  }
+  .spot-name { margin: 0; font-size: clamp(18px, 3vw, 21px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
+  .spot-name .pen { font-size: 12.5px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin-left: 4px; }
+  .spot-firm { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+  .spot-style {
+    font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px;
+    border: 1px solid var(--line-soft); color: var(--muted); white-space: nowrap;
+  }
+  .spot-desc { margin: 10px 0 0; font-size: 13.5px; color: #cdd6e4; line-height: 1.65; }
+  .spot-stats { margin-top: 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .spot-stat { padding: 8px 10px; border-radius: 12px; background: rgba(11, 18, 32, 0.55); border: 1px solid var(--line-soft); min-width: 0; }
+  .spot-stat .k { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; color: var(--faint); }
+  .spot-stat .v { display: block; font-size: clamp(14px, 2.6vw, 17px); font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; white-space: nowrap; }
+  .spot-cols { margin-top: 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .spot-label { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: var(--gold); }
+  .spot-label span { font-weight: 600; letter-spacing: 0; color: var(--faint); margin-left: 4px; }
+  .spot-top3 { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .spot-top3 li {
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 8px;
+    padding: 7px 10px; border-radius: 10px; background: rgba(11, 18, 32, 0.45); border: 1px solid var(--line-soft);
+    font-size: 12.5px;
+  }
+  .spot-tkr { font-weight: 800; color: var(--gold-light); letter-spacing: 0.02em; }
+  .spot-hname { color: #dde4ef; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .spot-hname em { font-style: normal; font-size: 11px; color: var(--faint); margin-left: 4px; }
+  .spot-pct { font-weight: 800; color: #f4f6fb; }
+  .spot-bar { grid-column: 1 / -1; display: block; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
+  .spot-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  .spot-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .spot-chips b { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+  .spot-chips .new { color: var(--gold-light); background: rgba(212, 175, 55, 0.14); border-color: rgba(212, 175, 55, 0.3); }
+  .spot-chips .add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 123, 114, 0.25); }
+  .spot-chips .reduce { color: var(--down); background: var(--down-bg); border-color: rgba(106, 169, 255, 0.25); }
+  .spot-chips .sold { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); }
+  .spot-summary { margin: 8px 0 0; font-size: 12.5px; line-height: 1.65; color: #cdd6e4; }
+
   /* ── Footer ── */
   .site-footer {
     margin-top: 46px; padding: 26px 0 calc(30px + env(safe-area-inset-bottom));
@@ -290,6 +347,8 @@
     .market-card { padding: 22px 22px 20px; }
     .sector-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     .sector-card { padding: 22px 22px 20px; }
+    .spot-card { padding: 20px 22px 18px; }
+    .spot-cols { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 16px; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -308,10 +367,7 @@
         <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
       </span>
     </a>
-    <nav class="site-nav" aria-label="페이지 내 이동">
-      <a href="#mood">시장 분위기</a>
-      <a href="#markets">한국·미국</a>
-      <a href="#sectors">섹터</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
       <a href="chart.html">차트</a>
       <a href="13f.html">13F</a>
     </nav>
@@ -334,6 +390,52 @@
       </div>
 
     </section>
+
+    <!-- 13F-SPOTLIGHT-START -->
+    <section class="section spot13f" id="spotlight-13f" aria-labelledby="spotlight-13f-title">
+      <div class="sec-head spot-head">
+        <div>
+          <p class="eyebrow">13F Spotlight · #1 / 20</p>
+          <h2 id="spotlight-13f-title">오늘의 13F 투자자</h2>
+          <p class="sec-sub">매일 아침 07:00 미국 시황 업데이트 때 20명 중 1명씩 돌아가며 보여줍니다.</p>
+        </div>
+        <a class="spot-more" href="13f.html">20명 전체 보기 →</a>
+      </div>
+      <article class="spot-card">
+        <div class="spot-top">
+          <div class="spot-who">
+            <span class="spot-rank">#1</span>
+            <div>
+              <h3 class="spot-name">버크셔 해서웨이 <span class="pen">Berkshire Hathaway</span></h3>
+              <p class="spot-firm">그레그 아벨 CEO 체제 · 핵심 7인 · Q3 2026 (기준일 2026-09-30)</p>
+            </div>
+          </div>
+          <span class="spot-style">가치투자 · 장기보유</span>
+        </div>
+        <p class="spot-desc">워런 버핏(별세)이 세운 경제적 해자·장기 복리 철학을 그레그 아벨 CEO 체제에서 계승한다. 우량 기업을 합리적 가격에 사서 오래 들고 가는 가치투자의 기준점이며, 대형 보유종목과 현금 비중의 변화가 늘 시장의 관심사다.</p>
+        <div class="spot-stats">
+          <div class="spot-stat"><span class="k">13F 평가액</span><span class="v">$304.20B</span></div>
+          <div class="spot-stat"><span class="k">보유 종목</span><span class="v">30개</span></div>
+          <div class="spot-stat"><span class="k">공시일</span><span class="v">2026-11-16</span></div>
+        </div>
+        <div class="spot-cols">
+          <div class="spot-block">
+            <p class="spot-label">상위 3개 종목 <span>비중 막대 · 전 분기 대비</span></p>
+            <ol class="spot-top3">
+              <li><span class="spot-tkr">AAPL</span><span class="spot-hname">Apple Inc. <em>변동 없음</em></span><span class="spot-pct">24.95%</span><span class="spot-bar"><i style="width:100.0%"></i></span></li>
+              <li><span class="spot-tkr">AXP</span><span class="spot-hname">American Express <em>변동 없음</em></span><span class="spot-pct">15.16%</span><span class="spot-bar"><i style="width:60.8%"></i></span></li>
+              <li><span class="spot-tkr">KO</span><span class="spot-hname">Coca Cola Co. <em>변동 없음</em></span><span class="spot-pct">11.32%</span><span class="spot-bar"><i style="width:45.4%"></i></span></li>
+            </ol>
+          </div>
+          <div class="spot-block">
+            <p class="spot-label">Q2 2026 → Q3 2026 주요 변화</p>
+            <div class="spot-chips"><b class="new">NEW 1</b><b class="add">ADD 4</b><b class="reduce">REDUCE 6</b><b class="sold">SOLD OUT 0</b></div>
+            <p class="spot-summary">Bending Spoons 신규 매수, Lennar(+98.6%)·Delta(+12.4%)·Macy's 확대. 뱅크오브아메리카(-5.7%)·VeriSign(-34.1%)·Capital One(-61.7%) 축소, 전량 매도 없음.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+    <!-- 13F-SPOTLIGHT-END -->
 
     <!-- Market Mood: full width -->
     <section class="section" id="mood" aria-labelledby="mood-title">
