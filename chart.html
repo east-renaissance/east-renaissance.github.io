@@ -352,11 +352,15 @@
     transition: background .15s ease, color .15s ease, border-color .15s ease;
   }
   .ri-back:hover, .ri-back:focus-visible { background: #d4af37; color: #0b1220; border-color: #d4af37; outline: none; }
+  .ri-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="ri-back" href="index.html" aria-label="Renaissance Investor 메인으로">← 메인으로</a>
+  <div class="ri-nav">
+    <a class="ri-back" href="index.html" aria-label="Renaissance Investor 메인으로">← 메인으로</a>
+    <a class="ri-back" href="13f.html" aria-label="13F 포트폴리오로">13F 포트폴리오 →</a>
+  </div>
   <header>
     <div>
       <h1>관심종목 차트</h1>
