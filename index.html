@@ -348,10 +348,11 @@
   .site-footer .foot-line { font-size: 13px; color: var(--muted); }
   .site-footer .foot-mark { font-family: Georgia, "Times New Roman", serif; font-weight: 700; color: var(--gold-light); font-size: 14.5px; }
   .site-footer .foot-disc { font-size: 12px; color: var(--faint); }
-  .site-footer .foot-visit { display: inline-flex; align-items: center; gap: 8px; margin-top: 2px; }
-  .site-footer .foot-visit img { display: block; height: 20px; width: auto; border-radius: 4px; border: 1px solid var(--line); }
-  .site-footer .foot-visit-fallback { font-size: 12px; color: var(--muted); }
-  .site-footer .foot-visit [hidden] { display: none !important; }
+  .site-footer .foot-visit { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 2px; font-size: 12.5px; color: var(--muted); }
+  .site-footer .foot-visit b { color: var(--gold-light); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .site-footer .foot-visit .foot-dot { color: var(--faint); }
+  .site-footer .foot-visit a { color: var(--muted); text-decoration: none; border-bottom: 1px solid rgba(212, 175, 55, 0.45); padding-bottom: 1px; transition: color .15s ease, border-color .15s ease; }
+  .site-footer .foot-visit a:hover, .site-footer .foot-visit a:focus-visible { color: var(--gold-light); border-color: var(--gold-light); outline: none; }
 
   @media (min-width: 620px) {
     .mood-card { padding: 24px 26px 22px; }
@@ -385,7 +386,7 @@
   }
 </style>
 </head>
-<body>
+<body data-page="home">
 
 <header class="site-header">
   <div class="wrap">
@@ -789,13 +790,17 @@
 <footer class="site-footer">
   <div class="wrap">
     <span class="foot-line"><span class="foot-mark">© Renaissance Investor (@east-renaissance)</span> · 투자 참고용 공개 기록</span>
-    <span class="foot-visit">
-      <img src="https://hits.sh/east-renaissance.github.io.svg?style=flat&amp;label=%EB%88%84%EC%A0%81%20%EB%B0%A9%EB%AC%B8%EC%9E%90&amp;color=111c31&amp;labelColor=0b1220&amp;logo=github&amp;logoColor=d4af37" alt="누적 방문자 수" width="103" height="20" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
-      <span class="foot-visit-fallback" hidden>누적 방문자 –</span>
+    <span class="foot-visit" aria-label="방문자 통계">
+      <span>오늘 <b id="visit-today">–</b></span>
+      <span class="foot-dot" aria-hidden="true">·</span>
+      <span>누적 <b id="visit-total">–</b></span>
+      <span class="foot-dot" aria-hidden="true">·</span>
+      <a href="stats.html" aria-label="방문자 분석 페이지 열기">분석 →</a>
     </span>
     <span class="foot-disc">본 페이지의 수치와 내용은 공개된 시장 정보를 정리한 것으로, 투자 권유나 종목 추천이 아닙니다. 투자 판단의 책임은 투자자 본인에게 있습니다.</span>
   </div>
 </footer>
 
+<script src="counter.js" defer></script>
 </body>
 </html>

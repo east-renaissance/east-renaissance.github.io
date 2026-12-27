@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="Renaissance Investor 방문자 분석 — 오늘·누적 방문자, 최근 14일 일별 추이, 페이지·기기·유입 경로 비중.">
+<meta name="robots" content="noindex">
+<title>방문자 분석 | Renaissance Investor</title>
+<style>
+  :root {
+    --navy: #0b1220;
+    --navy-2: #0f1930;
+    --panel: #111c31;
+    --panel-2: #0e1729;
+    --line: rgba(212, 175, 55, 0.18);
+    --line-soft: rgba(255, 255, 255, 0.08);
+    --gold: #d4af37;
+    --gold-light: #ecd07a;
+    --text: #eef1f7;
+    --muted: #9aa7bd;
+    --faint: #6f7c92;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1100px 520px at 85% -10%, rgba(212, 175, 55, 0.13), transparent 60%),
+      radial-gradient(900px 600px at -10% 30%, rgba(38, 72, 140, 0.28), transparent 60%),
+      var(--navy);
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.6;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 18px; width: 100%; }
+  main.wrap { flex: 1 0 auto; }
+
+  /* ── Header (index.html과 동일) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(11, 18, 32, 0.86);
+    backdrop-filter: saturate(140%) blur(10px);
+    -webkit-backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    min-height: 62px; padding-top: 8px; padding-bottom: 8px;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; min-width: 0; }
+  .brand-mark {
+    flex: 0 0 auto; width: 36px; height: 36px; border-radius: 10px;
+    display: grid; place-items: center;
+    border: 1px solid var(--gold); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 19px;
+    background: linear-gradient(145deg, rgba(212, 175, 55, 0.20), rgba(212, 175, 55, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 16px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav { display: flex; gap: 2px; flex: 0 0 auto; }
+  .site-nav a {
+    text-decoration: none; font-size: 13px; font-weight: 600; color: var(--muted);
+    padding: 8px 10px; border-radius: 999px; transition: color .15s, background .15s; white-space: nowrap;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(212, 175, 55, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(212, 175, 55, 0.12); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand-name { font-size: 14.5px; }
+    .site-nav a { padding: 7px 7px; font-size: 12px; }
+  }
+
+  /* ── Hero ── */
+  .hero { padding: 28px 0 14px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    margin: 0 0 16px; padding: 7px 14px;
+    font-size: 13px; font-weight: 600; line-height: 1; text-decoration: none;
+    color: var(--gold-light); background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.55); border-radius: 999px;
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .back-link:hover, .back-link:focus-visible { background: var(--gold); color: #0b1220; border-color: var(--gold); outline: none; }
+  .eyebrow {
+    margin: 0 0 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .hero h1 {
+    margin: 0; font-size: clamp(26px, 5vw, 40px); line-height: 1.24; font-weight: 800;
+    letter-spacing: -0.025em; color: #f7f4ea;
+  }
+  .hero h1 .accent {
+    background: linear-gradient(100deg, var(--gold-light), var(--gold) 55%, #b8912a);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero p.lead { margin: 12px 0 0; color: var(--muted); font-size: clamp(13.5px, 2.1vw, 15.5px); max-width: 660px; }
+  .hero p.lead code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; color: var(--gold-light); }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12.5px; font-weight: 600; color: var(--gold-light);
+    background: rgba(212, 175, 55, 0.10); border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 12px;
+  }
+  .pill.muted { color: var(--muted); background: rgba(255, 255, 255, 0.04); border-color: var(--line-soft); }
+
+  /* ── Summary cards ── */
+  .summary {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px; margin-top: 4px;
+  }
+  .sum-card {
+    display: flex; flex-direction: column; gap: 3px; min-width: 0;
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 12px 12px 11px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  }
+  .sum-k { font-size: 12px; font-weight: 700; color: var(--muted); line-height: 1.35; }
+  .sum-k em {
+    font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.06em;
+    color: var(--gold); border: 1px solid var(--line); border-radius: 999px;
+    padding: 1px 6px; margin-left: 4px; white-space: nowrap; vertical-align: 1px;
+  }
+  .sum-v {
+    font-size: clamp(22px, 6.4vw, 38px); font-weight: 800; letter-spacing: -0.02em;
+    color: var(--gold-light); line-height: 1.15; font-variant-numeric: tabular-nums;
+  }
+  .sum-sub { display: none; font-size: 11.5px; color: var(--faint); line-height: 1.4; }
+  @media (min-width: 680px) {
+    .summary { gap: 14px; }
+    .sum-card { padding: 18px 20px 16px; gap: 4px; }
+    .sum-k { font-size: 13px; }
+    .sum-sub { display: block; }
+  }
+
+  /* ── Cards ── */
+  .card {
+    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 16px 14px 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+    min-width: 0;
+  }
+  @media (min-width: 680px) { .card { padding: 20px 22px 18px; } }
+  .section { margin-top: 14px; }
+  .card-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; margin-bottom: 12px; }
+  .card-head h2 { margin: 0; font-size: clamp(15px, 2.4vw, 17px); font-weight: 800; letter-spacing: -0.01em; }
+  .card-sub { font-size: 11.5px; color: var(--faint); }
+
+  /* ── Daily bar chart ── */
+  .bar-chart {
+    display: grid; grid-template-columns: repeat(14, minmax(0, 1fr));
+    gap: 4px; align-items: end; padding: 4px 0 0;
+  }
+  @media (min-width: 560px) { .bar-chart { gap: 8px; } }
+  .bar-col { display: flex; flex-direction: column; align-items: stretch; gap: 4px; min-width: 0; }
+  .bar-val {
+    text-align: center; font-size: 10px; font-weight: 700; color: var(--muted);
+    white-space: nowrap; line-height: 1.2; min-height: 12px;
+  }
+  @media (min-width: 560px) { .bar-val { font-size: 11px; } }
+  .bar-track {
+    position: relative; height: 120px;
+    border-bottom: 1px solid var(--line-soft);
+    background: linear-gradient(to top, rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 100% 33.333%;
+  }
+  @media (min-width: 680px) { .bar-track { height: 168px; } }
+  .bar-fill {
+    display: block; position: absolute; left: 50%; bottom: 0;
+    transform: translateX(-50%); width: 72%; max-width: 24px;
+    border-radius: 5px 5px 0 0;
+    background: linear-gradient(180deg, rgba(212, 175, 55, 0.80), rgba(212, 175, 55, 0.30));
+    transition: height .3s ease;
+  }
+  .bar-col.today .bar-fill {
+    background: linear-gradient(180deg, #f3dc8c, #d4af37);
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.35);
+  }
+  .bar-col.today .bar-val { color: var(--gold-light); }
+  .bar-col.zero .bar-fill { background: rgba(255, 255, 255, 0.07); }
+  .bar-col.fail .bar-fill {
+    background: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.10) 0 3px, transparent 3px 6px);
+  }
+  .bar-date {
+    text-align: center; font-size: 9.5px; color: var(--faint);
+    white-space: nowrap; line-height: 1.25; padding-bottom: 1px;
+  }
+  @media (min-width: 560px) { .bar-date { font-size: 10.5px; } }
+  .bar-col.today .bar-date { color: var(--gold-light); font-weight: 700; }
+  .bd-m { display: none; }
+  @media (min-width: 560px) { .bd-m { display: inline; } }
+  .chart-note { margin: 10px 0 0; font-size: 11.5px; color: var(--faint); }
+
+  /* ── Share cards ── */
+  .share-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 14px; }
+  @media (min-width: 760px) { .share-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
+  .share-list { display: flex; flex-direction: column; gap: 13px; margin-top: 4px; }
+  .share-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
+  .share-label { font-size: 13px; font-weight: 600; color: var(--text); }
+  .share-label small { font-size: 10.5px; font-weight: 500; color: var(--faint); margin-left: 5px; }
+  .share-num { font-size: 12px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .share-num b { font-size: 13px; font-weight: 700; color: var(--text); margin-right: 6px; }
+  .share-num em { font-style: normal; color: var(--gold-light); font-weight: 700; }
+  .share-track {
+    height: 8px; border-radius: 999px; overflow: hidden;
+    background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line-soft);
+  }
+  .share-track i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(212, 175, 55, 0.55), rgba(212, 175, 55, 0.95)); transition: width .3s ease; }
+  .accent-blue .share-track i { background: linear-gradient(90deg, rgba(80, 132, 210, 0.55), rgba(120, 182, 255, 0.95)); }
+  .accent-teal .share-track i { background: linear-gradient(90deg, rgba(52, 160, 140, 0.55), rgba(110, 214, 190, 0.95)); }
+  .accent-blue .share-num em, .accent-teal .share-num em { color: var(--text); }
+
+  /* ── Notice & actions ── */
+  .notice {
+    margin-top: 16px; padding: 13px 15px;
+    border: 1px solid var(--line); border-radius: 12px;
+    background: rgba(212, 175, 55, 0.06);
+    font-size: 12.5px; color: var(--muted); line-height: 1.7;
+  }
+  .notice strong { display: block; margin-bottom: 1px; color: var(--gold-light); font-size: 12px; letter-spacing: 0.04em; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 16px 0 8px; }
+  .refresh-btn {
+    appearance: none; border: 1px solid var(--gold); border-radius: 999px;
+    background: linear-gradient(180deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.08));
+    color: var(--gold-light); font-family: inherit; font-size: 13.5px; font-weight: 700;
+    padding: 10px 20px; cursor: pointer; min-height: 42px;
+    transition: background .15s ease, color .15s ease;
+  }
+  .refresh-btn:hover, .refresh-btn:focus-visible { background: var(--gold); color: #0b1220; outline: none; }
+  .refresh-btn:disabled { opacity: 0.55; cursor: default; }
+  .actions-note { font-size: 12px; color: var(--faint); }
+
+  /* ── Footer ── */
+  .site-footer {
+    margin-top: 40px; padding: 24px 0 calc(28px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    background: rgba(8, 13, 24, 0.6);
+  }
+  .site-footer .wrap { display: flex; flex-direction: column; gap: 6px; }
+  .site-footer .foot-line { font-size: 13px; color: var(--muted); }
+  .site-footer .foot-mark { font-family: Georgia, "Times New Roman", serif; font-weight: 700; color: var(--gold-light); font-size: 14.5px; }
+  .site-footer .foot-disc { font-size: 12px; color: var(--faint); }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Renaissance Investor 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">Renaissance Investor</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="사이트 이동">
+      <a href="index.html">홈</a>
+      <a href="chart.html">차트</a>
+      <a href="13f.html">13F</a>
+      <a href="stats.html" class="active" aria-current="page">분석</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <a class="back-link" href="index.html" aria-label="Renaissance Investor 메인으로">← 메인으로</a>
+    <p class="eyebrow">Visitor Analytics</p>
+    <h1>방문자 <span class="accent">분석</span></h1>
+    <p class="lead">무가입 공개 카운터(Abacus)로 집계한 방문 통계입니다. 이 페이지는 읽기 전용(<code>/get</code>)이라 열어도 방문 수가 늘지 않습니다.</p>
+    <div class="hero-meta">
+      <span class="pill" id="pillToday">기준 불러오는 중…</span>
+      <span class="pill muted" id="pillRange">최근 14일</span>
+      <span class="pill muted" id="pillUpdated">불러오는 중…</span>
+    </div>
+  </section>
+
+  <section class="summary" aria-label="요약">
+    <div class="sum-card">
+      <span class="sum-k">오늘 방문자 <em>KST</em></span>
+      <span class="sum-v" id="sumToday">–</span>
+      <span class="sum-sub" id="sumTodayDate">–</span>
+    </div>
+    <div class="sum-card">
+      <span class="sum-k">누적 방문자</span>
+      <span class="sum-v" id="sumTotal">–</span>
+      <span class="sum-sub">사이트 전체 · 세션당 1회 집계</span>
+    </div>
+    <div class="sum-card">
+      <span class="sum-k">최근 14일 합계</span>
+      <span class="sum-v" id="sum14">–</span>
+      <span class="sum-sub">일별 방문자 합</span>
+    </div>
+  </section>
+
+  <section class="card section" aria-labelledby="daily-title">
+    <div class="card-head">
+      <h2 id="daily-title">최근 14일 일별 방문자</h2>
+      <span class="card-sub">KST 날짜 기준 · 막대 위 숫자가 해당 일 방문자 수</span>
+    </div>
+    <div class="bar-chart" id="dailyChart" role="img" aria-label="최근 14일 일별 방문자 막대 차트"></div>
+    <p class="chart-note">가장 오른쪽 진한 막대가 오늘입니다. 값이 0인 날은 막대 없이 0으로 표시됩니다.</p>
+  </section>
+
+  <section class="share-grid" aria-label="비중 분석">
+    <div class="card accent-gold">
+      <div class="card-head">
+        <h2>페이지별 비중</h2>
+        <span class="card-sub">세션당 페이지별 1회 집계</span>
+      </div>
+      <div class="share-list" id="pageShare"></div>
+    </div>
+    <div class="card accent-blue">
+      <div class="card-head">
+        <h2>기기별 비중</h2>
+        <span class="card-sub">화면 폭 768px 이하 · 모바일 UA 기준</span>
+      </div>
+      <div class="share-list" id="deviceShare"></div>
+    </div>
+    <div class="card accent-teal">
+      <div class="card-head">
+        <h2>유입 경로 비중</h2>
+        <span class="card-sub">document.referrer 호스트 기준 단순 분류</span>
+      </div>
+      <div class="share-list" id="refShare"></div>
+    </div>
+  </section>
+
+  <section class="notice" aria-label="집계 한계 안내">
+    <strong>집계 한계</strong>
+    무가입 공개 카운터(Abacus) 기반이라 봇·크롤러 조회가 포함될 수 있고, 국가·IP 등 개인정보는 수집하지 않습니다. 데이터 초기화 방지를 위해 새로고침 시 세션당 1회만 집계합니다.
+  </section>
+
+  <div class="actions">
+    <button type="button" class="refresh-btn" id="refreshBtn">새로고침</button>
+    <span class="actions-note" id="refreshNote">이 페이지는 읽기 전용이라 새로고침해도 방문 수가 늘지 않습니다.</span>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="foot-line"><span class="foot-mark">© Renaissance Investor (@east-renaissance)</span> · 투자 참고용 공개 기록</span>
+    <span class="foot-disc">방문 통계는 무가입 공개 카운터(Abacus)를 읽기 전용으로 표시한 것이며, 투자 권유나 종목 추천과 무관합니다.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var API = 'https://abacus.jasoncameron.dev';
+  var NS = 'east-renaissance-gh-stats';
+  var TIMEOUT = 4500;
+  var DAYS = 14;
+  var DOW = ['일', '월', '화', '수', '목', '금', '토'];
+
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function fmt(n) {
+    if (n === null || n === undefined || !isFinite(n)) return '–';
+    try { return Number(n).toLocaleString('ko-KR'); } catch (e) { return String(n); }
+  }
+  function wait(ms) { return new Promise(function (res) { setTimeout(res, ms); }); }
+
+  function kstDay(offsetDays) {
+    var parts = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit'
+    }).formatToParts(new Date());
+    var o = {};
+    for (var i = 0; i < parts.length; i++) o[parts[i].type] = parts[i].value;
+    var base = Date.UTC(+o.year, +o.month - 1, +o.day);
+    var d = new Date(base + offsetDays * 86400000);
+    return { y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), dow: d.getUTCDay() };
+  }
+  function isoDate(o) { return o.y + '-' + pad(o.m) + '-' + pad(o.d); }
+  function dayKey(o) { return 'd_' + o.y + pad(o.m) + pad(o.d); }
+
+  function requestOnce(key) {
+    var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, TIMEOUT) : null;
+    var opts = { method: 'GET', mode: 'cors', credentials: 'omit', cache: 'no-store' };
+    if (ctrl) opts.signal = ctrl.signal;
+    return fetch(API + '/get/' + NS + '/' + encodeURIComponent(key), opts).then(function (res) {
+      if (timer) clearTimeout(timer);
+      if (res.status === 404) return { ok: true, value: 0 };
+      if (res.status === 429) return { ok: false, status: 429, value: null };
+      if (!res.ok) return { ok: false, status: res.status, value: null };
+      return res.json().then(function (j) {
+        var n = j && typeof j.value === 'number' ? j.value : Number(j && j.value);
+        var good = typeof n === 'number' && isFinite(n);
+        return { ok: good, status: 200, value: good ? n : null };
+      });
+    }).catch(function () {
+      if (timer) clearTimeout(timer);
+      return { ok: false, status: 0, value: null };
+    });
+  }
+
+  function getValue(key) {
+    return requestOnce(key).then(function (r) {
+      if (!r.ok && r.status === 429) {
+        return wait(1500).then(function () { return requestOnce(key); });
+      }
+      return r;
+    });
+  }
+
+  function runPool(keys, limit) {
+    var results = {};
+    var idx = 0;
+    function worker() {
+      if (idx >= keys.length) return Promise.resolve();
+      var k = keys[idx++];
+      return getValue(k).then(function (r) {
+        results[k] = r.ok ? r.value : null;
+        return worker();
+      });
+    }
+    var workers = [];
+    var n = Math.min(limit, keys.length);
+    for (var i = 0; i < n; i++) workers.push(worker());
+    return Promise.all(workers).then(function () { return results; });
+  }
+
+  var days = [];
+  for (var i = DAYS - 1; i >= 0; i--) days.push(kstDay(-i));
+  var dayKeys = days.map(dayKey);
+  var pageKeys = ['p_home', 'p_chart', 'p_13f'];
+  var deviceKeys = ['dev_mobile', 'dev_desktop'];
+  var refKeys = ['ref_direct', 'ref_search', 'ref_social', 'ref_other'];
+  var allKeys = ['total'].concat(dayKeys, pageKeys, deviceKeys, refKeys);
+
+  var totalCache = {};
+  var loading = false;
+  var refreshBtn = document.getElementById('refreshBtn');
+  var refreshNote = document.getElementById('refreshNote');
+
+  function todayStamp() {
+    try {
+      return new Intl.DateTimeFormat('ko-KR', {
+        timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+      }).format(new Date());
+    } catch (e) { return new Date().toLocaleString('ko-KR'); }
+  }
+
+  function sumKnown(arr) {
+    var total = 0;
+    for (var i = 0; i < arr.length; i++) {
+      if (arr[i] === null || arr[i] === undefined) return null;
+      total += arr[i];
+    }
+    return total;
+  }
+
+  function renderSummary(results) {
+    var todayObj = days[days.length - 1];
+    var todayV = results[dayKeys[dayKeys.length - 1]];
+    var totalV = results['total'];
+    var dayVals = dayKeys.map(function (k) { return results[k]; });
+    var sum14 = sumKnown(dayVals);
+
+    document.getElementById('sumToday').textContent = fmt(todayV);
+    document.getElementById('sumTotal').textContent = fmt(totalV);
+    document.getElementById('sum14').textContent = fmt(sum14);
+    document.getElementById('sumTodayDate').textContent = isoDate(todayObj) + ' (' + DOW[todayObj.dow] + ') 기준';
+    document.getElementById('pillToday').textContent = '기준 ' + isoDate(todayObj) + ' (' + DOW[todayObj.dow] + ') KST';
+    document.getElementById('pillRange').textContent = '최근 14일 ' + pad(days[0].m) + '/' + pad(days[0].d) + ' – ' + pad(todayObj.m) + '/' + pad(todayObj.d);
+  }
+
+  function renderChart(results) {
+    var chart = document.getElementById('dailyChart');
+    var vals = dayKeys.map(function (k) { return results[k]; });
+    var max = 0;
+    for (var i = 0; i < vals.length; i++) {
+      if (vals[i] !== null && vals[i] > max) max = vals[i];
+    }
+    var html = '';
+    for (var j = 0; j < days.length; j++) {
+      var d = days[j];
+      var v = vals[j];
+      var isToday = j === days.length - 1;
+      var h = 0;
+      if (v !== null && max > 0 && v > 0) h = Math.max(3, Math.round(v / max * 100));
+      var cls = 'bar-col' + (isToday ? ' today' : '') + (v === null ? ' fail' : (v === 0 ? ' zero' : ''));
+      var tip = isoDate(d) + ' (' + DOW[d.dow] + ') · ' + (v === null ? '집계 실패' : fmt(v) + '명');
+      html += '<div class="' + cls + '" title="' + tip + '">' +
+        '<span class="bar-val">' + (v === null ? '–' : fmt(v)) + '</span>' +
+        '<span class="bar-track"><i class="bar-fill" style="height:' + h + '%"></i></span>' +
+        '<span class="bar-date"><span class="bd-m">' + pad(d.m) + '/</span>' + pad(d.d) + '</span>' +
+        '</div>';
+    }
+    chart.innerHTML = html;
+    chart.setAttribute('aria-label', '최근 14일 일별 방문자 막대 차트 — 오늘 ' + fmt(vals[vals.length - 1]) + '명, 최고 ' + fmt(max) + '명');
+  }
+
+  function renderShare(elId, defs, results) {
+    var el = document.getElementById(elId);
+    var total = 0;
+    var values = defs.map(function (d) { return results[d.key]; });
+    for (var i = 0; i < values.length; i++) {
+      if (values[i] !== null && values[i] !== undefined) total += values[i];
+    }
+    var html = '';
+    for (var j = 0; j < defs.length; j++) {
+      var d = defs[j];
+      var v = values[j];
+      var pct = (v !== null && total > 0) ? (v / total * 100) : 0;
+      var width = pct > 0 ? Math.max(1.5, pct) : 0;
+      var pctTxt = (v === null) ? '–' : (total > 0 ? pct.toFixed(1) + '%' : '0%');
+      html += '<div class="share-row" title="' + d.label + ' ' + fmt(v) + '">' +
+        '<div class="share-top">' +
+          '<span class="share-label">' + d.label + (d.hint ? '<small>' + d.hint + '</small>' : '') + '</span>' +
+          '<span class="share-num"><b>' + fmt(v) + '</b><em>' + pctTxt + '</em></span>' +
+        '</div>' +
+        '<div class="share-track"><i style="width:' + width.toFixed(1) + '%"></i></div>' +
+        '</div>';
+    }
+    el.innerHTML = html;
+  }
+
+  function renderAll(results) {
+    renderSummary(results);
+    renderChart(results);
+    renderShare('pageShare', [
+      { label: '홈', hint: 'index.html', key: 'p_home' },
+      { label: '차트', hint: 'chart.html', key: 'p_chart' },
+      { label: '13F', hint: '13f.html', key: 'p_13f' }
+    ], results);
+    renderShare('deviceShare', [
+      { label: '모바일', key: 'dev_mobile' },
+      { label: 'PC', key: 'dev_desktop' }
+    ], results);
+    renderShare('refShare', [
+      { label: '직접·내부', key: 'ref_direct' },
+      { label: '검색', key: 'ref_search' },
+      { label: 'SNS·커뮤니티', key: 'ref_social' },
+      { label: '기타', key: 'ref_other' }
+    ], results);
+
+    var failed = allKeys.filter(function (k) { return results[k] === null; });
+    document.getElementById('pillUpdated').textContent = '갱신 ' + todayStamp() + ' KST';
+    if (failed.length) {
+      refreshNote.textContent = '일부 항목(' + failed.length + '개)을 불러오지 못해 –로 표시했습니다. 잠시 후 새로고침해 보세요.';
+    } else {
+      refreshNote.textContent = '이 페이지는 읽기 전용이라 새로고침해도 방문 수가 늘지 않습니다.';
+    }
+  }
+
+  function loadStats() {
+    if (loading) return;
+    loading = true;
+    refreshBtn.disabled = true;
+    refreshBtn.textContent = '불러오는 중…';
+    document.getElementById('pillUpdated').textContent = '불러오는 중…';
+
+    runPool(allKeys, 4).then(function (results) {
+      totalCache = results;
+      renderAll(results);
+    }).catch(function () {
+      renderAll(totalCache);
+    }).then(function () {
+      loading = false;
+      refreshBtn.disabled = false;
+      refreshBtn.textContent = '새로고침';
+    });
+  }
+
+  refreshBtn.addEventListener('click', loadStats);
+  loadStats();
+})();
+</script>
+</body>
+</html>

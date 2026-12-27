@@ -353,9 +353,18 @@
   }
   .ri-back:hover, .ri-back:focus-visible { background: #d4af37; color: #0b1220; border-color: #d4af37; outline: none; }
   .ri-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+  /* Visitor footer (Renaissance Investor 공용) */
+  .ri-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 26px 0 0; padding: 16px 2px 0; border-top: 1px solid rgba(212, 175, 55, 0.45); font-size: 12.5px; color: var(--quiet); }
+  .ri-foot b { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .ri-foot a { color: var(--text); text-decoration: none; border-bottom: 1px solid rgba(212, 175, 55, 0.75); padding-bottom: 1px; transition: color .15s ease, border-color .15s ease; }
+  .ri-foot a:hover, .ri-foot a:focus-visible { color: #8a6d1a; border-color: #8a6d1a; outline: none; }
+  @media (prefers-color-scheme: dark) {
+    .ri-foot a:hover, .ri-foot a:focus-visible { color: #ecd07a; border-color: #ecd07a; }
+  }
 </style>
 </head>
-<body>
+<body data-page="chart">
 <div class="wrap">
   <div class="ri-nav">
     <a class="ri-back" href="index.html" aria-label="Renaissance Investor 메인으로">← 메인으로</a>
@@ -445,6 +454,13 @@
       <div class="stock-list" id="stockList"></div>
     </div>
   </div>
+  <footer class="ri-foot" aria-label="방문자 통계">
+    <span>오늘 <b id="visit-today">–</b></span>
+    <span aria-hidden="true">·</span>
+    <span>누적 <b id="visit-total">–</b></span>
+    <span aria-hidden="true">·</span>
+    <a href="stats.html" aria-label="방문자 분석 페이지 열기">분석 →</a>
+  </footer>
 </div>
 
 <script>
@@ -1029,5 +1045,6 @@ window.STOCK_DATA={"u":"2026-12-24","r":"2025-01-02 ~ 2026-12-24","st":[{"m":"KR
   renderDetail();
 })();
 </script>
+<script src="counter.js" defer></script>
 </body>
 </html>
