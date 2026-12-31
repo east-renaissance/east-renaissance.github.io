@@ -336,7 +336,7 @@
   }
   .row {
     display: grid;
-    grid-template-columns: minmax(0, 1.35fr) 54px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
     align-items: center;
     gap: 8px;
     padding: 10px;
@@ -924,19 +924,6 @@ window.STOCK_DATA={"u":"2026-12-30","r":"2025-01-02 ~ 2026-12-30","st":[{"m":"KR
     return { macd, sig, osc };
   }
 
-  function sparkSVG(vals) {
-    if (!vals.length) return '';
-    const W = 54, H = 22, P = 2;
-    const mn = Math.min(...vals), mx = Math.max(...vals), span = mx - mn || 1;
-    const pts = vals.map((c, i) => {
-      const x = P + (i / Math.max(1, vals.length - 1)) * (W - P*2);
-      const y = H - P - ((c - mn) / span) * (H - P*2);
-      return `${x.toFixed(1)},${y.toFixed(1)}`;
-    }).join(' ');
-    const col = vals[vals.length - 1] >= vals[0] ? 'var(--up)' : 'var(--down)';
-    return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline fill="none" stroke="${col}" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" points="${pts}"/></svg>`;
-  }
-
   function filteredStocks() {
     const q = state.q.trim().toLowerCase();
     let arr = STOCKS.filter(s => {
@@ -980,7 +967,6 @@ window.STOCK_DATA={"u":"2026-12-30","r":"2025-01-02 ~ 2026-12-30","st":[{"m":"KR
           <div class="row-name">${s.name}</div>
           <div class="row-code">${sub}</div>
         </div>
-        ${sparkSVG(s.spark)}
         <div class="row-right">
           <div class="row-price">${fmtPriceUnit(s.lastClose, s.cur)}</div>
           <div class="row-pct"><span class="${dirCls(s.dayPct)}">일 ${fmtPct(s.dayPct)}</span> · <span class="${dirCls(s.y1Pct)}">1Y ${fmtPct(s.y1Pct)}</span></div>
