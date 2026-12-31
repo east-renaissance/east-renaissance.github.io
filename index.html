@@ -463,6 +463,9 @@
     .spot-card { padding: 18px 15px 16px; }
     .mood-card { padding: 18px 16px 16px; }
     .mval { font-size: 15.5px; }
+    /* 모바일에서 14px 본문이 줄바꿈 대신 잘리지 않도록: 변동 메모는 한 덩어리로 다음 줄에 */
+    .spot-hname { white-space: normal; }
+    .spot-hname em { display: inline-block; white-space: nowrap; }
     .spot-stats { gap: 6px; }
     .spot-stat { padding: 8px 9px; }
     .sec-details { padding: 12px 13px; }
