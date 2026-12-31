@@ -32,6 +32,9 @@
     --radius-sm: 12px;
     --shadow: 0 12px 32px rgba(2, 6, 16, 0.28);
     --header-h: 58px;
+    /* 본문 텍스트 단일 기준: 모든 본문 문단·불릿·설명 문장이 이 값을 쓴다 */
+    --body-size: 14px;
+    --body-lh: 1.65;
   }
   * { box-sizing: border-box; }
   html {
@@ -50,7 +53,7 @@
     font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
     font-variant-numeric: tabular-nums;
     font-feature-settings: "tnum";
-    line-height: 1.68;
+    line-height: 1.65;
     word-break: keep-all;
     overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
@@ -126,8 +129,8 @@
     -webkit-background-clip: text; background-clip: text; color: transparent;
   }
   .hero p.lead {
-    margin: 16px 0 0; color: var(--muted); font-size: clamp(14px, 2vw, 15.5px);
-    max-width: 620px; line-height: 1.72;
+    margin: 16px 0 0; color: var(--muted); font-size: var(--body-size);
+    max-width: 620px; line-height: var(--body-lh);
   }
   .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
   .pill {
@@ -147,7 +150,7 @@
   .sec-head .sec-no { font-family: Georgia, "Times New Roman", serif; font-size: 11px; letter-spacing: 0.08em; color: var(--gold-light); }
   .sec-head .sec-no::after { content: ""; display: inline-block; width: 16px; height: 1px; margin-left: 10px; vertical-align: middle; background: var(--line-strong); }
   .sec-head h2 { margin: 0; font-size: clamp(21px, 3.6vw, 28px); font-weight: 800; letter-spacing: -0.025em; color: #f6f4ec; line-height: 1.3; }
-  .sec-head .sec-sub { margin: 7px 0 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
+  .sec-head .sec-sub { margin: 7px 0 0; font-size: var(--body-size); color: var(--muted); line-height: var(--body-lh); }
 
   .tag {
     display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em;
@@ -168,10 +171,10 @@
   /* ── Market Mood (full width) ── */
   .mood-card { padding: 22px 20px 20px; }
   .mood-lead {
-    margin: 0 0 12px; font-size: clamp(14.5px, 2vw, 16px); line-height: 1.78;
+    margin: 0 0 12px; font-size: var(--body-size); line-height: var(--body-lh);
     color: #dde4ef; letter-spacing: -0.003em;
   }
-  .mood-lead + .mood-lead { color: #c4d0e1; font-size: clamp(13.5px, 1.8vw, 14.5px); }
+  .mood-lead + .mood-lead { color: #c4d0e1; }
   .mood-lead:last-of-type { margin-bottom: 18px; }
   .mood-lead strong { color: #f8f5ea; font-weight: 700; }
   .mood-lead .hl-gold { color: var(--gold-light); font-weight: 700; }
@@ -248,7 +251,7 @@
     display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 8px 10px;
     padding: 9px 0; border-bottom: 1px solid var(--line-soft);
   }
-  .mname { font-size: 13px; color: var(--muted); }
+  .mname { font-size: var(--body-size); color: var(--muted); }
   .mval { font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; }
 
   .block-label {
@@ -261,8 +264,8 @@
 
   .points { list-style: none; margin: 0; padding: 0; }
   .points li {
-    position: relative; padding-left: 15px; font-size: 13.5px; color: var(--text-2);
-    line-height: 1.72; margin-top: 8px;
+    position: relative; padding-left: 15px; font-size: var(--body-size); color: var(--text-2);
+    line-height: var(--body-lh); margin-top: 8px;
   }
   .points li:first-child { margin-top: 0; }
   .points li::before {
@@ -279,7 +282,7 @@
   .sector-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px; margin-bottom: 14px; }
   .sector-title { margin: 0; font-size: clamp(18px, 2.5vw, 21px); font-weight: 800; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; line-height: 1.3; }
   .sector-card .block-label:first-of-type { margin-top: 2px; }
-  .sec-summary { margin: 0; font-size: 13.5px; line-height: 1.7; color: #d6dfec; }
+  .sec-summary { margin: 0; font-size: var(--body-size); line-height: var(--body-lh); color: #d6dfec; }
   .sec-summary strong { color: #f8f6ee; font-weight: 700; }
   .tickers { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
   .tickers li {
@@ -323,12 +326,12 @@
   }
   .spot-name { margin: 0; font-size: clamp(18px, 3vw, 21px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
   .spot-name .pen { font-size: 12.5px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin-left: 4px; }
-  .spot-firm { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+  .spot-firm { margin: 2px 0 0; font-size: var(--body-size); color: var(--muted); }
   .spot-style {
     font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
     border: 1px solid var(--line-soft); color: var(--muted); white-space: nowrap;
   }
-  .spot-desc { margin: 12px 0 0; font-size: 13.5px; color: var(--text-2); line-height: 1.7; }
+  .spot-desc { margin: 12px 0 0; font-size: var(--body-size); color: var(--text-2); line-height: var(--body-lh); }
   .spot-stats { margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   .spot-stat { padding: 9px 11px; border-radius: var(--radius-sm); background: rgba(7, 12, 24, 0.55); border: 1px solid var(--line-soft); min-width: 0; }
   .spot-stat .k { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; color: var(--faint); }
@@ -340,7 +343,7 @@
   .spot-top3 li {
     display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 8px;
     padding: 7px 10px; border-radius: 10px; background: rgba(7, 12, 24, 0.45); border: 1px solid var(--line-soft);
-    font-size: 12.5px;
+    font-size: var(--body-size);
   }
   .spot-tkr { font-weight: 800; color: var(--gold-light); letter-spacing: 0.02em; }
   .spot-hname { color: #dde4ef; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -354,7 +357,7 @@
   .spot-chips .add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 134, 122, 0.28); }
   .spot-chips .reduce { color: var(--down); background: var(--down-bg); border-color: rgba(116, 179, 255, 0.28); }
   .spot-chips .sold { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); }
-  .spot-summary { margin: 8px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--text-2); }
+  .spot-summary { margin: 8px 0 0; font-size: var(--body-size); line-height: var(--body-lh); color: var(--text-2); }
   .spot-stock { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
   .spot-stock-head { margin-bottom: 12px; }
   .spot-stock-head .spot-label { margin: 0 0 5px; }
@@ -378,7 +381,6 @@
   .spot-stock .spot-stat .v em { font-style: normal; font-size: 11.5px; font-weight: 700; color: var(--up); margin-left: 3px; }
   .spot-stock .spot-stat .v.flat { font-size: 13.5px; color: var(--flat); }
   .spot-points { margin-top: 10px; }
-  .spot-points li { font-size: 13px; }
   .spot-src { margin: 10px 0 0; font-size: 11px; color: var(--faint); line-height: 1.6; }
   .spot-about {
     margin-top: 12px; padding: 14px 15px 12px; border-radius: var(--radius-sm);
@@ -461,8 +463,6 @@
     .spot-card { padding: 18px 15px 16px; }
     .mood-card { padding: 18px 16px 16px; }
     .mval { font-size: 15.5px; }
-    .mname { font-size: 12.5px; }
-    .points li { font-size: 13px; }
     .spot-stats { gap: 6px; }
     .spot-stat { padding: 8px 9px; }
     .sec-details { padding: 12px 13px; }
