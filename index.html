@@ -8,146 +8,182 @@
 <title>Renaissance Investor — 경제적 자유를 향한 시장 기록</title>
 <style>
   :root {
-    --navy: #0b1220;
-    --navy-2: #0f1930;
-    --panel: #111c31;
-    --panel-2: #0e1729;
-    --line: rgba(212, 175, 55, 0.18);
-    --line-soft: rgba(255, 255, 255, 0.08);
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --panel-2: #0d1729;
+    --line: rgba(212, 175, 55, 0.17);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(212, 175, 55, 0.36);
     --gold: #d4af37;
-    --gold-light: #ecd07a;
-    --text: #eef1f7;
-    --muted: #9aa7bd;
-    --faint: #6f7c92;
-    --up: #ff7b72;
-    --up-bg: rgba(255, 123, 114, 0.12);
-    --down: #6aa9ff;
-    --down-bg: rgba(106, 169, 255, 0.12);
+    --gold-light: #eed489;
+    --gold-dim: #b8962f;
+    --text: #edf1f8;
+    --text-2: #ccd6e6;
+    --muted: #93a1b8;
+    --faint: #6b7a92;
+    --up: #ff867a;
+    --up-bg: rgba(255, 123, 114, 0.13);
+    --down: #74b3ff;
+    --down-bg: rgba(106, 169, 255, 0.13);
     --flat: #c3ccdb;
     --flat-bg: rgba(195, 204, 219, 0.10);
-    --radius: 16px;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 12px 32px rgba(2, 6, 16, 0.28);
+    --header-h: 58px;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + 14px);
+  }
   body {
     margin: 0;
     background:
-      radial-gradient(1100px 520px at 85% -10%, rgba(212, 175, 55, 0.13), transparent 60%),
-      radial-gradient(900px 600px at -10% 30%, rgba(38, 72, 140, 0.28), transparent 60%),
-      var(--navy);
+      radial-gradient(1100px 520px at 88% -12%, rgba(212, 175, 55, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
     color: var(--text);
     font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
     font-variant-numeric: tabular-nums;
-    line-height: 1.6;
+    font-feature-settings: "tnum";
+    line-height: 1.68;
     word-break: keep-all;
     overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
+  ::selection { background: rgba(212, 175, 55, 0.28); }
   a { color: inherit; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 18px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
-  /* ── Header ── */
+  /* ── Header: slim sticky glass ── */
   .site-header {
-    position: sticky; top: 0; z-index: 20;
-    background: rgba(11, 18, 32, 0.86);
-    backdrop-filter: saturate(140%) blur(10px);
-    -webkit-backdrop-filter: saturate(140%) blur(10px);
-    border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(212, 175, 55, 0.07);
   }
   .site-header .wrap {
-    display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    min-height: 62px; padding-top: 8px; padding-bottom: 8px;
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    padding-top: 0; padding-bottom: 0;
   }
-  .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; min-width: 0; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
   .brand-mark {
-    flex: 0 0 auto; width: 36px; height: 36px; border-radius: 10px;
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
     display: grid; place-items: center;
-    border: 1px solid var(--gold); color: var(--gold-light);
-    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 19px;
-    background: linear-gradient(145deg, rgba(212, 175, 55, 0.20), rgba(212, 175, 55, 0.03));
+    border: 1px solid rgba(212, 175, 55, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.03));
   }
-  .brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
   .brand-name {
     font-family: Georgia, "Times New Roman", serif; font-weight: 700;
-    font-size: 16px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
   }
-  .brand-tag { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .site-nav { display: flex; gap: 2px; flex: 0 0 auto; }
+  .brand-tag { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
   .site-nav a {
-    text-decoration: none; font-size: 13px; font-weight: 600; color: var(--muted);
-    padding: 8px 10px; border-radius: 999px; transition: color .15s, background .15s; white-space: nowrap;
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--muted); white-space: nowrap;
+    transition: color .15s, background .15s;
   }
   .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(212, 175, 55, 0.10); outline: none; }
-  @media (max-width: 560px) {
-    .brand-tag { display: none; }
-    .brand-name { font-size: 14.5px; }
-    .site-nav a { padding: 7px 7px; font-size: 12px; }
-  }
+  .site-nav .nav-sep { flex: 0 0 auto; width: 1px; height: 18px; margin: 0 6px; background: var(--line-soft); }
+  .site-nav a.nav-page { color: var(--gold-light); }
+  .site-nav a.nav-page:hover, .site-nav a.nav-page:focus-visible { background: rgba(212, 175, 55, 0.14); }
 
   /* ── Hero ── */
-  .hero { padding: 46px 0 18px; }
+  .hero { padding: 52px 0 8px; }
   .eyebrow {
-    margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.16em;
+    margin: 0 0 10px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em;
     text-transform: uppercase; color: var(--gold);
   }
   .hero h1 {
-    margin: 0; font-size: clamp(27px, 5.2vw, 42px); line-height: 1.24; font-weight: 800;
-    letter-spacing: -0.025em; color: #f7f4ea;
+    margin: 0; font-size: clamp(28px, 6vw, 46px); line-height: 1.22; font-weight: 800;
+    letter-spacing: -0.03em; color: #f7f4ea;
   }
   .hero h1 .accent {
     background: linear-gradient(100deg, var(--gold-light), var(--gold) 55%, #b8912a);
     -webkit-background-clip: text; background-clip: text; color: transparent;
   }
-  .hero p.lead { margin: 14px 0 0; color: var(--muted); font-size: clamp(14px, 2.2vw, 16px); max-width: 640px; }
-  .hero-meta {
-    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+  .hero p.lead {
+    margin: 16px 0 0; color: var(--muted); font-size: clamp(14px, 2vw, 15.5px);
+    max-width: 620px; line-height: 1.72;
   }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
   .pill {
-    display: inline-flex; align-items: center; gap: 6px;
-    font-size: 12.5px; font-weight: 600; color: var(--gold-light);
-    background: rgba(212, 175, 55, 0.10); border: 1px solid var(--line);
-    border-radius: 999px; padding: 6px 12px;
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 12.5px; font-weight: 700; color: var(--text);
+    background: rgba(212, 175, 55, 0.09); border: 1px solid var(--line);
+    border-radius: 999px; padding: 7px 14px 7px 12px; line-height: 1.3;
   }
-  .pill.muted { color: var(--muted); background: rgba(255, 255, 255, 0.04); border-color: var(--line-soft); }
+  .pill .pill-k { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; color: var(--gold); }
+  .pill.muted { color: var(--text-2); background: rgba(255, 255, 255, 0.035); border-color: var(--line-soft); }
+  .pill.muted .pill-k { color: var(--muted); }
 
   /* ── Sections ── */
-  .section { padding: 34px 0 6px; scroll-margin-top: 76px; }
-  .sec-head { margin-bottom: 16px; }
-  .sec-head h2 { margin: 0; font-size: clamp(20px, 3.4vw, 26px); font-weight: 800; letter-spacing: -0.02em; }
-  .sec-head .sec-sub { margin: 5px 0 0; font-size: 13px; color: var(--muted); }
+  .section { padding: 58px 0 0; }
+  .sec-head { margin-bottom: 18px; }
+  .sec-head .eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 10.5px; letter-spacing: 0.2em; }
+  .sec-head .sec-no { font-family: Georgia, "Times New Roman", serif; font-size: 11px; letter-spacing: 0.08em; color: var(--gold-light); }
+  .sec-head .sec-no::after { content: ""; display: inline-block; width: 16px; height: 1px; margin-left: 10px; vertical-align: middle; background: var(--line-strong); }
+  .sec-head h2 { margin: 0; font-size: clamp(21px, 3.6vw, 28px); font-weight: 800; letter-spacing: -0.025em; color: #f6f4ec; line-height: 1.3; }
+  .sec-head .sec-sub { margin: 7px 0 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
 
   .tag {
     display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em;
     padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line);
     color: var(--gold-light); background: rgba(212, 175, 55, 0.10); white-space: nowrap;
   }
-  .tag.us { color: #ffd28a; background: rgba(255, 180, 80, 0.10); border-color: rgba(255, 180, 80, 0.28); }
-  .tag.kr { color: #8fd0ff; background: rgba(120, 190, 255, 0.10); border-color: rgba(120, 190, 255, 0.28); }
 
-  /* ── Market Mood (full width) ── */
-  .mood-card {
-    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
-    border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 20px 20px 18px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  /* shared card surface */
+  .mood-card, .market-card, .sector-card, .spot-card {
+    position: relative;
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(13, 23, 42, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
     min-width: 0;
   }
+
+  /* ── Market Mood (full width) ── */
+  .mood-card { padding: 22px 20px 20px; }
   .mood-lead {
-    margin: 0 0 12px; font-size: clamp(14.5px, 2.3vw, 16.5px); line-height: 1.75;
-    color: #dde4ef; letter-spacing: -0.005em;
+    margin: 0 0 12px; font-size: clamp(14.5px, 2vw, 16px); line-height: 1.78;
+    color: #dde4ef; letter-spacing: -0.003em;
   }
-  .mood-lead:last-of-type { margin-bottom: 16px; }
+  .mood-lead + .mood-lead { color: #c4d0e1; font-size: clamp(13.5px, 1.8vw, 14.5px); }
+  .mood-lead:last-of-type { margin-bottom: 18px; }
   .mood-lead strong { color: #f8f5ea; font-weight: 700; }
   .mood-lead .hl-gold { color: var(--gold-light); font-weight: 700; }
 
-  .metric-groups { display: flex; flex-direction: column; gap: 14px; }
+  .metric-groups { display: flex; flex-direction: column; gap: 16px; }
   .metric-group { min-width: 0; }
   .metric-group-label {
-    display: flex; align-items: center; gap: 8px;
-    margin: 0 0 6px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em;
+    display: flex; align-items: center; gap: 10px;
+    margin: 0 0 8px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.14em;
     color: var(--gold); line-height: 1.4;
   }
-  .metric-group-label::after { content: ""; flex: 1; height: 1px; background: var(--line-soft); }
+  .metric-group-label::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
   .metric-bar {
     list-style: none; margin: 0; padding: 0;
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -155,23 +191,23 @@
   }
   .mbar-item {
     display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start;
-    gap: 4px; min-height: 84px; min-width: 0;
-    padding: 10px 12px; border-radius: 12px;
-    background: rgba(11, 18, 32, 0.55); border: 1px solid var(--line-soft);
+    gap: 5px; min-height: 86px; min-width: 0;
+    padding: 12px 13px; border-radius: var(--radius-sm);
+    background: rgba(7, 12, 24, 0.55); border: 1px solid var(--line-soft);
     font-size: 12.5px; line-height: 1.3;
   }
-  .mbar-name { font-size: 12px; font-weight: 600; color: var(--muted); line-height: 1.35; }
+  .mbar-name { font-size: 11.5px; font-weight: 600; color: var(--muted); line-height: 1.4; }
   .mbar-main { display: flex; flex-wrap: wrap; align-items: center; gap: 3px 7px; min-width: 0; }
-  .mbar-val { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; line-height: 1.3; }
-  .mbar-sub { margin-top: auto; padding-top: 2px; font-size: 11.5px; color: var(--faint); line-height: 1.35; }
-  .mbar-item .chg { font-size: 11.5px; padding: 1px 7px; }
+  .mbar-val { font-size: 15px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; line-height: 1.3; }
+  .mbar-sub { margin-top: auto; padding-top: 2px; font-size: 11px; color: var(--faint); line-height: 1.4; }
+  .mbar-item .chg { font-size: 10.5px; padding: 1px 7px; }
 
   .chg {
-    font-size: 12.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
-    border: 1px solid transparent; white-space: nowrap; text-align: right;
+    display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+    border: 1px solid transparent; white-space: nowrap; text-align: right; line-height: 1.4;
   }
-  .chg.up { color: var(--up); background: var(--up-bg); border-color: rgba(255, 123, 114, 0.25); }
-  .chg.down { color: var(--down); background: var(--down-bg); border-color: rgba(106, 169, 255, 0.25); }
+  .chg.up { color: var(--up); background: var(--up-bg); border-color: rgba(255, 134, 122, 0.28); }
+  .chg.down { color: var(--down); background: var(--down-bg); border-color: rgba(116, 179, 255, 0.28); }
   .chg.flat { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); font-weight: 600; }
   .chg.none { color: var(--faint); background: transparent; border-color: transparent; padding-right: 0; }
 
@@ -184,119 +220,146 @@
   }
   .meter-pin {
     position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%;
-    background: #0b1220; border: 3px solid var(--gold-light);
-    transform: translate(-50%, -50%); box-shadow: 0 0 0 2px rgba(11, 18, 32, 0.9);
+    background: #0a1120; border: 3px solid var(--gold-light);
+    transform: translate(-50%, -50%); box-shadow: 0 0 0 2px rgba(10, 17, 32, 0.9);
   }
   .mbar-meter { display: block; width: 100%; margin: 4px 0 0; }
   .mbar-meter .meter-bar { height: 6px; }
   .mbar-meter .meter-pin { width: 10px; height: 10px; border-width: 2px; }
 
-  /* ── Markets: KR | US 50:50 ── */
-  .market-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .market-card {
-    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
-    border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 20px 20px 18px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
-    min-width: 0;
+  /* ── Markets: KR | US ── */
+  .market-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .market-card { padding: 20px 20px 18px; }
+  .market-card.kr { border-top: 2px solid rgba(116, 179, 255, 0.55); }
+  .market-card.us { border-top: 2px solid rgba(255, 180, 80, 0.55); }
+  .market-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px; margin-bottom: 12px; }
+  .market-title { margin: 0; font-size: clamp(19px, 2.6vw, 22px); font-weight: 800; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; line-height: 1.3; }
+  .market-date {
+    font-size: 11.5px; font-weight: 700; color: var(--gold-light); letter-spacing: 0.01em;
+    padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line);
+    background: rgba(212, 175, 55, 0.07); white-space: nowrap; line-height: 1.5;
   }
-  .market-card.kr { border-top: 2px solid rgba(120, 190, 255, 0.45); }
-  .market-card.us { border-top: 2px solid rgba(255, 180, 80, 0.45); }
-  .market-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
-  .market-title { margin: 0; font-size: clamp(19px, 3vw, 22px); font-weight: 800; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; }
-  .market-date { font-size: 12px; font-weight: 700; color: var(--gold-light); letter-spacing: 0.01em; white-space: nowrap; }
 
   .metrics { list-style: none; margin: 0 0 4px; padding: 0; border-top: 1px solid var(--line-soft); }
   .metrics li {
-    display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 10px;
-    padding: 8px 0; border-bottom: 1px solid var(--line-soft);
+    display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 8px 10px;
+    padding: 9px 0; border-bottom: 1px solid var(--line-soft);
   }
-  .mname { font-size: 13.5px; color: var(--muted); }
-  .mval { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; }
+  .mname { font-size: 13px; color: var(--muted); }
+  .mval { font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; }
 
   .block-label {
-    display: flex; align-items: center; gap: 8px;
-    margin: 16px 0 7px; font-size: 12px; font-weight: 700; letter-spacing: 0.05em; color: var(--gold);
+    display: flex; align-items: center; gap: 9px;
+    margin: 20px 0 9px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; color: var(--gold);
+    line-height: 1.4;
   }
-  .block-label::after { content: ""; flex: 1; height: 1px; background: var(--line-soft); }
-  .block-label .date-tag { font-weight: 600; letter-spacing: 0; color: var(--faint); font-size: 11.5px; }
+  .block-label::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line-soft), transparent); }
+  .block-label .date-tag { font-weight: 600; letter-spacing: 0; color: var(--faint); font-size: 11px; white-space: nowrap; }
 
-  .points { margin: 0; padding: 0; list-style: none; }
+  .points { list-style: none; margin: 0; padding: 0; }
   .points li {
-    position: relative; padding-left: 14px; font-size: 13.5px; color: #cdd6e4; margin-top: 6px;
+    position: relative; padding-left: 15px; font-size: 13.5px; color: var(--text-2);
+    line-height: 1.72; margin-top: 8px;
   }
   .points li:first-child { margin-top: 0; }
   .points li::before {
-    content: ""; position: absolute; left: 1px; top: 0.62em;
-    width: 5px; height: 5px; border-radius: 50%; background: var(--gold);
+    content: ""; position: absolute; left: 2px; top: 0.68em;
+    width: 5px; height: 5px; border-radius: 50%; background: var(--gold); opacity: 0.85;
   }
-  .points li strong { color: #f6f8fc; font-weight: 700; }
+  .points li strong { color: #f7f9fc; font-weight: 700; }
 
-  /* ── Sector Focus: Financials | Key Sectors ── */
-  .sector-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .sector-card {
-    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
-    border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 20px 20px 18px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
-    min-width: 0;
-  }
+  /* ── Sector Focus ── */
+  .sector-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .sector-card { padding: 20px 20px 18px; }
   .sector-card.fin { border-top: 2px solid rgba(212, 175, 55, 0.55); }
   .sector-card.key { border-top: 2px solid rgba(212, 175, 55, 0.55); }
-  .sector-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
-  .sector-title { margin: 0; font-size: clamp(18px, 2.9vw, 21px); font-weight: 800; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; }
-  .sector-card .block-label:first-of-type { margin-top: 4px; }
-  .tickers { list-style: none; margin: 9px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .sector-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px; margin-bottom: 14px; }
+  .sector-title { margin: 0; font-size: clamp(18px, 2.5vw, 21px); font-weight: 800; letter-spacing: -0.02em; display: inline-flex; align-items: center; gap: 8px; line-height: 1.3; }
+  .sector-card .block-label:first-of-type { margin-top: 2px; }
+  .sec-summary { margin: 0; font-size: 13.5px; line-height: 1.7; color: #d6dfec; }
+  .sec-summary strong { color: #f8f6ee; font-weight: 700; }
+  .tickers { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
   .tickers li {
-    display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px 7px;
-    padding: 5px 9px; border-radius: 10px;
-    background: rgba(11, 18, 32, 0.55); border: 1px solid var(--line-soft);
-    font-size: 12.5px; font-weight: 700; line-height: 1.3; color: #e8edf6;
+    display: inline-flex; align-items: center; flex-wrap: wrap; gap: 2px 6px;
+    padding: 6px 10px; border-radius: 10px;
+    background: rgba(7, 12, 24, 0.55); border: 1px solid var(--line-soft);
+    font-size: 12.5px; font-weight: 700; line-height: 1.3; color: #e9eef6;
   }
-  .tickers li .chg { font-size: 11.5px; padding: 1px 6px; }
+  .tickers li .chg { font-size: 10.5px; padding: 1px 6px; }
   .tickers .tkr-val { font-size: 11.5px; font-weight: 600; color: var(--muted); }
 
+  /* collapsible detail panels */
+  details.more { margin-top: 12px; }
+  details.more > summary {
+    list-style: none; display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px; padding: 0 16px; margin: 0;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: rgba(212, 175, 55, 0.07);
+    color: var(--gold-light); font-size: 12.5px; font-weight: 700; letter-spacing: 0.01em;
+    cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent;
+    transition: background .15s, border-color .15s;
+  }
+  details.more > summary:hover { background: rgba(212, 175, 55, 0.12); border-color: var(--line-strong); }
+  details.more > summary:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 2px; }
+  details.more > summary::-webkit-details-marker { display: none; }
+  details.more > summary::marker { content: ""; }
+  details.more > summary::after {
+    content: ""; width: 7px; height: 7px; margin-left: 1px; margin-top: -3px;
+    border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor;
+    transform: rotate(45deg); transition: transform .2s;
+  }
+  details.more[open] > summary::after { transform: rotate(-135deg); margin-top: 3px; }
+  details.more > summary .when-open { display: none; }
+  details.more[open] > summary .when-closed { display: none; }
+  details.more[open] > summary .when-open { display: inline; }
+  details.more .details-body {
+    margin-top: 10px; padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: rgba(7, 12, 24, 0.38); border: 1px solid var(--line-soft);
+  }
+
   /* ── 13F Spotlight ── */
-  .spot13f { padding-top: 20px; }
-  .spot-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 12px; }
+  .spot13f { padding-top: 58px; }
+  .spot-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px 14px; }
   .spot-more {
     display: inline-flex; align-items: center; gap: 4px; text-decoration: none;
+    min-height: 44px; padding: 0 18px;
     font-size: 12.5px; font-weight: 700; color: #0b1220;
     background: linear-gradient(100deg, var(--gold-light), var(--gold));
-    border-radius: 999px; padding: 7px 14px; white-space: nowrap;
+    border-radius: 999px; white-space: nowrap;
+    box-shadow: 0 6px 18px rgba(212, 175, 55, 0.18);
   }
+  .spot-more:hover, .spot-more:focus-visible { filter: brightness(1.06); outline: none; }
   .spot-card {
-    background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
-    border: 1px solid var(--line); border-top: 2px solid rgba(212, 175, 55, 0.65);
-    border-radius: var(--radius); padding: 18px 18px 16px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22); min-width: 0;
+    border-top: 2px solid rgba(212, 175, 55, 0.65);
+    padding: 20px 18px 18px;
   }
   .spot-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 10px; }
   .spot-who { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
   .spot-rank {
     flex: 0 0 auto; font-family: Georgia, "Times New Roman", serif; font-size: 13px; font-weight: 700;
-    color: var(--gold); border: 1px solid var(--line); border-radius: 8px; padding: 2px 6px; margin-top: 3px;
+    color: var(--gold); border: 1px solid var(--line); border-radius: 8px; padding: 2px 7px; margin-top: 4px;
     background: rgba(212, 175, 55, 0.06); white-space: nowrap;
   }
   .spot-name { margin: 0; font-size: clamp(18px, 3vw, 21px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
   .spot-name .pen { font-size: 12.5px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin-left: 4px; }
   .spot-firm { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
   .spot-style {
-    font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px;
+    font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 999px;
     border: 1px solid var(--line-soft); color: var(--muted); white-space: nowrap;
   }
-  .spot-desc { margin: 10px 0 0; font-size: 13.5px; color: #cdd6e4; line-height: 1.65; }
-  .spot-stats { margin-top: 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-  .spot-stat { padding: 8px 10px; border-radius: 12px; background: rgba(11, 18, 32, 0.55); border: 1px solid var(--line-soft); min-width: 0; }
+  .spot-desc { margin: 12px 0 0; font-size: 13.5px; color: var(--text-2); line-height: 1.7; }
+  .spot-stats { margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .spot-stat { padding: 9px 11px; border-radius: var(--radius-sm); background: rgba(7, 12, 24, 0.55); border: 1px solid var(--line-soft); min-width: 0; }
   .spot-stat .k { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.05em; color: var(--faint); }
   .spot-stat .v { display: block; font-size: clamp(14px, 2.6vw, 17px); font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; white-space: nowrap; }
-  .spot-cols { margin-top: 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .spot-label { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: var(--gold); }
+  .spot-cols { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .spot-label { margin: 0 0 7px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: var(--gold); }
   .spot-label span { font-weight: 600; letter-spacing: 0; color: var(--faint); margin-left: 4px; }
   .spot-top3 { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
   .spot-top3 li {
     display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 8px;
-    padding: 7px 10px; border-radius: 10px; background: rgba(11, 18, 32, 0.45); border: 1px solid var(--line-soft);
+    padding: 7px 10px; border-radius: 10px; background: rgba(7, 12, 24, 0.45); border: 1px solid var(--line-soft);
     font-size: 12.5px;
   }
   .spot-tkr { font-weight: 800; color: var(--gold-light); letter-spacing: 0.02em; }
@@ -308,13 +371,13 @@
   .spot-chips { display: flex; flex-wrap: wrap; gap: 5px; }
   .spot-chips b { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
   .spot-chips .new { color: var(--gold-light); background: rgba(212, 175, 55, 0.14); border-color: rgba(212, 175, 55, 0.3); }
-  .spot-chips .add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 123, 114, 0.25); }
-  .spot-chips .reduce { color: var(--down); background: var(--down-bg); border-color: rgba(106, 169, 255, 0.25); }
+  .spot-chips .add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 134, 122, 0.28); }
+  .spot-chips .reduce { color: var(--down); background: var(--down-bg); border-color: rgba(116, 179, 255, 0.28); }
   .spot-chips .sold { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); }
-  .spot-summary { margin: 8px 0 0; font-size: 12.5px; line-height: 1.65; color: #cdd6e4; }
-  .spot-stock { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line-soft); }
-  .spot-stock-head { margin-bottom: 10px; }
-  .spot-stock-head .spot-label { margin: 0 0 4px; }
+  .spot-summary { margin: 8px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--text-2); }
+  .spot-stock { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
+  .spot-stock-head { margin-bottom: 12px; }
+  .spot-stock-head .spot-label { margin: 0 0 5px; }
   .spot-stock-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0; }
   .spot-stock-title .stock-tkr {
     display: inline-flex; align-items: center; padding: 2px 10px; border-radius: 8px;
@@ -334,26 +397,30 @@
   .spot-stock .spot-stats { margin-top: 0; }
   .spot-stock .spot-stat .v em { font-style: normal; font-size: 11.5px; font-weight: 700; color: var(--up); margin-left: 3px; }
   .spot-stock .spot-stat .v.flat { font-size: 13.5px; color: var(--flat); }
-  .spot-points { margin-top: 9px; }
-  .spot-points li { font-size: 12.5px; }
-  .spot-src { margin: 8px 0 0; font-size: 11px; color: var(--faint); }
-  .spot-about { margin-top: 10px; padding: 11px 13px 10px; border-radius: 12px; background: rgba(11, 18, 32, 0.45); border: 1px solid var(--line-soft); }
-  .spot-about .spot-label { margin-bottom: 7px; }
+  .spot-points { margin-top: 10px; }
+  .spot-points li { font-size: 13px; }
+  .spot-src { margin: 10px 0 0; font-size: 11px; color: var(--faint); line-height: 1.6; }
+  .spot-about {
+    margin-top: 12px; padding: 14px 15px 12px; border-radius: var(--radius-sm);
+    background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft);
+    border-left: 2px solid rgba(212, 175, 55, 0.45);
+  }
+  .spot-about .spot-label { margin-bottom: 8px; }
 
   /* ── Footer ── */
   .site-footer {
-    margin-top: 46px; padding: 26px 0 calc(30px + env(safe-area-inset-bottom));
+    margin-top: 64px; padding: 28px 0 calc(32px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--line);
-    background: rgba(8, 13, 24, 0.6);
+    background: rgba(8, 13, 24, 0.62);
   }
-  .site-footer .wrap { display: flex; flex-direction: column; gap: 6px; }
+  .site-footer .wrap { display: flex; flex-direction: column; gap: 7px; }
   .site-footer .foot-line { font-size: 13px; color: var(--muted); }
   .site-footer .foot-mark { font-family: Georgia, "Times New Roman", serif; font-weight: 700; color: var(--gold-light); font-size: 14.5px; }
-  .site-footer .foot-disc { font-size: 12px; color: var(--faint); }
+  .site-footer .foot-disc { font-size: 12px; color: var(--faint); line-height: 1.6; }
   /* ── Footer visitor pill (navy · gold) ── */
   .visit-pill {
     display: inline-flex; align-items: stretch; align-self: center;
-    margin: 4px auto 2px; padding: 8px 16px;
+    margin: 6px auto 4px; padding: 8px 16px;
     border: 1px solid rgba(212, 175, 55, 0.28);
     border-radius: 999px;
     background: rgba(17, 28, 49, 0.72);
@@ -375,30 +442,57 @@
   .visit-pill b { font-size: 15px; font-weight: 700; letter-spacing: 0.01em; color: #ffffff; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .visit-pill #visit-total { color: #f3d98b; }
 
+  /* ── Responsive ── */
   @media (min-width: 620px) {
-    .mood-card { padding: 24px 26px 22px; }
+    .mood-card { padding: 26px 28px 24px; }
+    .market-card, .sector-card { padding: 22px 24px 20px; }
+    .spot-card { padding: 22px 24px 20px; }
   }
-  @media (max-width: 900px) {
+  @media (max-width: 960px) {
     .metric-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
+  @media (max-width: 760px) {
+    .site-nav {
+      -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent);
+      mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent);
+      padding-right: 20px;
+    }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 16px; }
+    .brand-tag { display: none; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 13.5px; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 9px; font-size: 12.5px; }
+    .site-nav .nav-sep { margin: 0 3px; }
+    .hero { padding: 40px 0 4px; }
+    .section, .spot13f { padding-top: 46px; }
+    .pill { font-size: 12px; }
+  }
   @media (max-width: 480px) {
-    .metric-groups { gap: 12px; }
+    .metric-groups { gap: 13px; }
     .metric-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-    .mbar-item { padding: 9px 10px; min-height: 74px; }
-    .mbar-val { font-size: 13.5px; }
-    .mbar-name { font-size: 11.5px; }
-    .mbar-sub { font-size: 11px; }
+    .mbar-item { padding: 10px 11px; min-height: 78px; }
+    .mbar-val { font-size: 14px; }
+    .mbar-name { font-size: 11px; }
+    .mbar-sub { font-size: 10.5px; }
+    .market-card, .sector-card { padding: 18px 16px 16px; }
+    .spot-card { padding: 18px 15px 16px; }
+    .mood-card { padding: 18px 16px 16px; }
+    .mval { font-size: 15.5px; }
+    .mname { font-size: 12.5px; }
+    .points li { font-size: 13px; }
+    .spot-stats { gap: 6px; }
+    .spot-stat { padding: 8px 9px; }
+    details.more .details-body { padding: 12px 13px; }
   }
   @media (max-width: 340px) {
     .metric-bar { grid-template-columns: minmax(0, 1fr); }
   }
-  @media (min-width: 760px) {
-    .hero { padding: 62px 0 22px; }
+  @media (min-width: 860px) {
     .market-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-    .market-card { padding: 22px 22px 20px; }
-    .sector-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-    .sector-card { padding: 22px 22px 20px; }
-    .spot-card { padding: 20px 22px 18px; }
+    .sector-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
     .spot-cols { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 16px; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -419,8 +513,13 @@
       </span>
     </a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="chart.html">차트</a>
-      <a href="13f.html">13F</a>
+      <a href="#mood">분위기</a>
+      <a href="#markets">마감</a>
+      <a href="#sectors">섹터</a>
+      <a href="#spotlight-13f">13F</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a class="nav-page" href="chart.html">관심종목 차트</a>
+      <a class="nav-page" href="13f.html">13F 전체</a>
     </nav>
   </div>
 </header>
@@ -434,10 +533,8 @@
       <h1 id="hero-title">경제적 자유를 향한<br><span class="accent">시장 기록</span></h1>
       <p class="lead">매일 업데이트되는 시장 기록입니다. 미국·한국 증시 마감부터 글로벌 금융주, 관심종목 차트, 13F 투자자 분석까지 한눈에 살펴봅니다.</p>
       <div class="hero-meta">
-        <span class="pill">📅 2026-12-31 (목) · 미국 마감 · 글로벌 금융</span>
-        <span class="pill muted">🗓 12/31 목 휴장 · 1/4(월) 새해 개장</span>
-        <span class="pill muted">미국 마감 2026-12-30 (수)</span>
-        <span class="pill muted">한국 마감 2026-12-30 (수) 20:00 최종 확정 (폐장일)</span>
+        <span class="pill"><span class="pill-k">미국 마감</span>2026-12-30 (수)</span>
+        <span class="pill muted"><span class="pill-k">한국 마감</span>2026-12-30 (수) · 폐장일</span>
       </div>
 
     </section>
@@ -445,7 +542,7 @@
     <!-- Market Mood: full width -->
     <section class="section" id="mood" aria-labelledby="mood-title">
       <div class="sec-head">
-        <p class="eyebrow">Market Mood</p>
+        <p class="eyebrow"><span class="sec-no">01</span>Market Mood</p>
         <h2 id="mood-title">전체 시장 분위기</h2>
         <p class="sec-sub">미국 2026-12-30 · 한국 2026-12-30 마감 기준</p>
       </div>
@@ -455,7 +552,7 @@
           <strong>매파적 FOMC 의사록과 AI 불확실성</strong>에 미국 위험 선호가 사흘째 후퇴하며 VIX가 <strong>16.82(+8.17%)</strong>로 올랐고, <span class="hl-gold">CNN 공포·탐욕은 44.4(전일 49.2)로 중립에서 ‘공포’ 구간으로 내려앉았습니다</span>(BofA Bull &amp; Bear 5.6은 중립 유지). 한국은 <strong>VKOSPI 41.49(-1.26%)</strong>로 41선의 높은 변동성 부담이 이어졌지만, 폐장일 비반도체 순환매로 코스닥이 3거래일 연속 상승했고 달러인덱스(DXY)는 <strong>106.98(+0.16%)</strong>로 올랐습니다.
         </p>
         <p class="mood-lead">
-          반대편에는 <strong>미 10년물 5.056%(-0.8bp) · 2년물 4.83%(-2bp)(10Y-2Y 23bp)</strong>로 국채금리는 큰 변화 없이 5%대에 머물렀습니다. 12-30 공개된 12월 FOMC 의사록은 예상보다 매파적이었고, 점도표는 현재 <strong>4.00~4.25%</strong>에서 <span class="hl-gold">2027년 말 4.50~4.75%(9월 대비 +0.5%p)</span>로 올리는 경로를 그렸습니다(2028년 4.00~4.25% · 2029년 3.50~3.75% · 장기중립 3.4%). 다음 FOMC(2027-01-26~27)의 +25bp 확률은 <strong>85%</strong>(CME FedWatch)로 높은 수준이고, 국내 경기선행지표의 둔화도 이어집니다 — <strong>한국 OECD CLI 11월 101.28(-0.31)</strong>은 2026년 6월 정점(102.42) 이후 <strong>5개월 연속 하락</strong> 중입니다. 옵션 불균형(CBOE P/C 0.83, 12/29 집계)은 중립권이고, 5년 기대인플레(T5YIE 2.15%)는 소폭 내렸습니다. 물가와 금리가 쉽게 내려오지 않는 만큼 지수 방향성보다 업종·종목별 차별화가 이어지는 장세로 읽힙니다.
+          반대편에는 <strong>미 10년물 5.056%(-0.8bp) · 2년물 4.83%(-2bp)(10Y-2Y 23bp)</strong>로 국채금리가 5%대에 머물렀습니다. 12월 FOMC 의사록이 예상보다 매파적으로 확인되며, 점도표는 현재 <strong>4.00~4.25%</strong>에서 <span class="hl-gold">2027년 말 4.50~4.75%(9월 대비 +0.5%p)</span>로 올리는 경로를 그렸습니다(2028년 4.00~4.25% · 2029년 3.50~3.75% · 장기중립 3.4%). 다음 FOMC(2027-01-26~27)의 +25bp 확률은 CME FedWatch 기준 <strong>85%</strong>로 높은 수준이고, <strong>한국 OECD CLI 11월 101.28(-0.31)</strong>은 2026년 6월 정점(102.42) 이후 <strong>5개월 연속 하락</strong> 중입니다. 옵션 불균형(CBOE P/C 0.83, 12/29 집계)은 중립권, 5년 기대인플레(T5YIE 2.15%)는 소폭 내렸습니다. 물가와 금리가 쉽게 내려오지 않는 만큼 지수 방향성보다 업종·종목별 차별화가 이어지는 장세로 읽힙니다.
         </p>
 
         <div class="metric-groups" aria-label="주요 거시·심리 지표">
@@ -539,9 +636,9 @@
     <!-- Markets: KR | US -->
     <section class="section" id="markets" aria-labelledby="markets-title">
       <div class="sec-head">
-        <p class="eyebrow">Korea &amp; US Close</p>
+        <p class="eyebrow"><span class="sec-no">02</span>Korea &amp; US Close</p>
         <h2 id="markets-title">한국 · 미국 증시 마감</h2>
-        <p class="sec-sub">한국 2026-12-30 (수) 20:00 최종 확정 (폐장일) · 미국 2026-12-30 (수) 정규장 마감 기준</p>
+        <p class="sec-sub">한국 2026-12-30 (수) 폐장일 마감 · 미국 2026-12-30 (수) 정규장 마감</p>
       </div>
 
       <div class="market-grid">
@@ -550,7 +647,7 @@
         <article class="market-card kr" aria-labelledby="m-kr">
           <div class="market-head">
             <h3 class="market-title" id="m-kr"><span aria-hidden="true">🇰🇷</span>한국</h3>
-            <span class="market-date">2026-12-30 (수) 20:00 최종 확정 (폐장일)</span>
+            <span class="market-date">2026-12-30 (수) · 폐장일 마감</span>
           </div>
           <ul class="metrics">
             <li><span class="mname">코스피</span><span class="mval">5,177.80</span><span class="chg down">-1.16%</span></li>
@@ -558,7 +655,7 @@
             <li><span class="mname">원/달러</span><span class="mval">1,333.0원</span><span class="chg up">+2.7원(+0.20%)</span></li>
           </ul>
 
-          <p class="block-label">지수 · 환율 · 수급 <span class="date-tag">장 마감 확정</span></p>
+          <p class="block-label">지수 · 환율 · 수급</p>
           <ul class="points">
             <li>코스피는 <strong>-60.64p(-1.16%)</strong> 내려 <strong>5,177.80</strong>에 마감했습니다. 시가 <strong>5,160.62</strong>(-1.49%) · 고가 <strong>5,188.46</strong>(-0.95%) · 저가 <strong>5,137.86</strong>(-1.92%)로 장중 저점 부근에서 마감했고, 거래대금은 <strong>10조 5,997억 원</strong>(12/29 대비 17.6% 감소), 상승 548 · 하락 318 · 보합 43종목(상한가 0)입니다.</li>
             <li>코스피 수급은 개인 <strong>+11,490억 원</strong> 순매수, 외국인 <strong>-2,408억 원</strong> · 기관 <strong>-9,307억 원</strong> 순매도였습니다(KRX 공식 집계: 개인 +1조 1,463억 원 · 외국인 -2,479억 원 · 기관 -9,234억 원). 외국인은 전기·전자에서 3,503억 원을 순매도했습니다.</li>
@@ -571,10 +668,10 @@
           <p class="block-label">핵심 원인</p>
           <ul class="points">
             <li><strong>12/29(화) 뉴욕증시</strong> 필라델피아 반도체지수(-1.94%) 약세와 트렌드포스의 D램 계약가 상승세 둔화 전망에 반도체 대형주가 밀리며 5,100선에서 출발했고, 연말 관망 속에 거래대금이 줄었습니다.</li>
-            <li>반면 중국 정부의 리튬배터리 생산능력 조절·수출 부가가치세 환급 축소 방침, JP모건 헬스케어 콘퍼런스 기대, 삼성바이오로직스 CMO 계약 증액(935억→2,738억 원)·임단협 가결에 수급이 2차전지·바이오로 옮겨 가며 코스닥이 +2.27% 상승했습니다.</li>
+            <li>반면 중국 정부의 리튬배터리 생산능력 조절·수출 부가가치세 환급 축소 방침과 바이오 대형주 호재(CMO 계약 증액·임단협 가결)에 수급이 2차전지·바이오로 옮겨 가며 코스닥이 +2.27% 상승했습니다.</li>
           </ul>
 
-          <p class="block-label">발표지표 <span class="date-tag">한국 11월 산업활동동향</span></p>
+          <p class="block-label">발표지표</p>
           <ul class="points">
             <li><strong>한국 11월 산업활동동향</strong>(국가데이터처, 오늘 08:00 발표) — 전산업생산 <strong>+0.6% MoM / +5.7% YoY</strong>(서비스업 +1.0% · 광공업 -0.2% · 건설기성 +4.3%), 소매판매 <strong>-1.8% MoM / -3.3% YoY</strong>(2개월 연속 감소), 설비투자 <strong>-1.3% MoM / +20.1% YoY</strong>, 동행종합지수 순환변동치 +0.3p · 선행종합지수 순환변동치 -0.4p입니다.</li>
           </ul>
@@ -590,7 +687,7 @@
         <article class="market-card us" aria-labelledby="m-us">
           <div class="market-head">
             <h3 class="market-title" id="m-us"><span aria-hidden="true">🇺🇸</span>미국</h3>
-            <span class="market-date">2026-12-30 수 마감 · 정규장</span>
+            <span class="market-date">2026-12-30 (수) · 정규장 마감</span>
           </div>
           <ul class="metrics">
             <li><span class="mname">나스닥 종합</span><span class="mval">24,729.82</span><span class="chg down">-0.83%</span></li>
@@ -598,23 +695,23 @@
             <li><span class="mname">다우존스30</span><span class="mval">49,962.51</span><span class="chg down">-0.98%</span></li>
           </ul>
 
-          <p class="block-label">지수 · 핵심 원인 <span class="date-tag">3거래일 연속 하락 · FOMC 의사록 매파</span></p>
+          <p class="block-label">지수 · 핵심 원인</p>
           <ul class="points">
             <li>나스닥은 <strong>-206.51p(-0.83%)</strong>, S&amp;P 500은 <strong>-61.96p(-0.84%)</strong>, 다우존스30은 <strong>-493.43p(-0.98%)</strong>로 3대 지수가 3거래일 연속 하락했습니다. 다우는 50,000선 아래로 마감했고, 필라델피아 반도체지수(SOX)는 <strong>9,491.35(-143.45p, -1.49%)</strong>, 러셀 2000은 <strong>2,645.17(-41.16p, -1.53%)</strong>입니다. 뉴욕증권거래소 하락 종목이 상승 종목을 3.1대 1, 나스닥은 2.6대 1로 압도했고 ‘산타 랠리’ 기대도 꺾였습니다.</li>
             <li><strong>12월 FOMC 의사록이 예상보다 매파적</strong>이었던 데다 <strong>AI 불확실성</strong>이 커지며 기술주 매도가 이어졌습니다. 뉴욕타임스의 스페이스X·앤트로픽 관련 보도로 AI 투자 지속성 논란이 다시 불거졌고, 사이버보안은 강세였습니다.</li>
-            <li>S&amp;P 500은 12월 <strong>-0.2%</strong>로 4개월 연속 월간 하락을 향하고 있어 2011년 9월 이후 가장 긴 월간 하락이 될 전망이고, 사상 최고(10/6, 7,818.93) 대비 <strong>6.23%</strong> 아래로 내려왔습니다. 미 10년물 국채금리는 <strong>5.056%(-0.8bp)</strong>로 큰 변화가 없었고(2년물 4.83%·-2bp, 10Y-2Y 23bp), 미-쿠바 긴장은 보복이 나오지 않아 일단 진정됐습니다.</li>
+            <li>S&amp;P 500은 12월 <strong>-0.2%</strong>로 4개월 연속 월간 하락을 향하고 있어 2011년 9월 이후 가장 긴 월간 하락이 될 전망이고, 사상 최고(10/6, 7,818.93) 대비 <strong>6.23%</strong> 아래로 내려왔습니다. 미 10년물 국채금리는 <strong>5.056%(-0.8bp)</strong>로 큰 변화 없이 5%대에 머물렀고, 미-쿠바 긴장은 보복이 나오지 않아 일단 진정됐습니다.</li>
           </ul>
 
-          <p class="block-label">발표지표 <span class="date-tag">12월 FOMC 의사록</span></p>
+          <p class="block-label">발표지표</p>
           <ul class="points">
             <li><strong>12월 FOMC 의사록(12월 8~9일 회의, 12-30 14:00 ET 공개)</strong> — 만장일치로 <strong>25bp 인상</strong>해 <strong>4.00~4.25%</strong>가 됐고, 의사록은 “거의 모든 참석자가 기준 전망 아래 2027년 추가 인상이 적절할 것”이라고 적었습니다. 한두 명은 이번 회의에서 <strong>50bp 인상</strong>을 할 만한 가치가 있다고 봤고, 물가 개선이 이어지지 않으면 <strong>25bp를 넘는 인상</strong>도 가능하다고 언급했습니다.</li>
-            <li>대부분 참석자는 2% 목표로의 물가 진전이 <strong>“멈춘(stalled)”</strong> 것으로 평가했고, 물가 위험이 <strong>상방으로 치우쳐 있다</strong>고 봤습니다(관세, 에너지·지정학, 데이터센터 증설 수요, 가격 결정 행태, 임금). 중립금리 추정치는 <strong>3.4%</strong>로 9월(3.2%)보다 0.2%p 높아졌고, 점도표 중간값은 2027년 <strong>2회 추가 인상</strong>(19명 중 8명은 3회)입니다. 의사록 공개 후 1월 FOMC(2027-01-26~27) <strong>+25bp 확률은 CME FedWatch 기준 85%</strong>입니다.</li>
+            <li>대부분 참석자는 2% 목표로의 물가 진전이 <strong>“멈춘(stalled)”</strong> 것으로 평가했고, 물가 위험이 <strong>상방으로 치우쳐 있다</strong>고 봤습니다(관세, 에너지·지정학, 데이터센터 증설 수요, 가격 결정 행태, 임금). 중립금리 추정치는 <strong>3.4%</strong>로 9월(3.2%)보다 0.2%p 높아졌고, 점도표에서는 2027년 <strong>2회 추가 인상</strong>이 중앙값(19명 중 8명은 3회)입니다. 의사록 공개 후 1월 FOMC(2027-01-26~27) <strong>+25bp 확률은 CME FedWatch 기준 85%</strong>입니다.</li>
           </ul>
 
           <p class="block-label">일정 · 체크포인트</p>
           <ul class="points">
             <li>미국 시장은 <strong>2027-01-01(금) 신년 휴장</strong>이고, 그 전에 미 대중 반도체 수출통제법의 자동 발효 여부가 관건입니다. 미국 다음 발표: <strong>ISM 제조업 2027-01-05</strong> · <strong>무역수지(본치) 2027-01-07</strong> · <strong>컨퍼런스보드 LEI 2027-01-21</strong>.</li>
-            <li>다음 FOMC는 <strong>2027-01-26~27</strong>이며, 1월 인상 확률은 CME FedWatch 기준 85%입니다.</li>
+            <li>다음 FOMC는 <strong>2027-01-26~27</strong>입니다.</li>
           </ul>
         </article>
 
@@ -624,7 +721,7 @@
     <!-- Sector Focus: Financials | Today's Key Sectors -->
     <section class="section" id="sectors" aria-labelledby="sectors-title">
       <div class="sec-head">
-        <p class="eyebrow">Sector Focus</p>
+        <p class="eyebrow"><span class="sec-no">03</span>Sector Focus</p>
         <h2 id="sectors-title">섹터 포커스</h2>
         <p class="sec-sub">미국 · 글로벌 금융 및 주요 섹터는 2026-12-30 (수) 마감 기준입니다.</p>
       </div>
@@ -635,13 +732,11 @@
         <article class="sector-card fin" aria-labelledby="sec-fin">
           <div class="sector-head">
             <h3 class="sector-title" id="sec-fin"><span aria-hidden="true">🏦</span>금융주 섹터</h3>
-            <span class="market-date">미국 12-30 마감 · 한국 12-30 마감(휴장)</span>
+            <span class="market-date">미국 12-30 마감 · 한국 12-30 폐장일 마감</span>
           </div>
 
-          <p class="block-label">미국 · 글로벌 <span class="date-tag">미국 12-30 마감 기준</span></p>
-          <ul class="points">
-            <li><strong>뉴욕 금융주 마감(12/30)</strong> — 2026년 12월 30일(수) 뉴욕 금융주는 일제히 조정을 받았습니다. 금융 섹터 ETF <strong>XLF 55.43달러(-0.96%)</strong>와 대형은행 <strong>JP모건 308.22달러(-0.95%) · 뱅크오브아메리카 46.70달러(-1.04%) · 웰스파고 78.48달러(-1.07%) · 씨티 110.65달러(-0.92%)</strong>가 약 1% 내렸고, 지역은행(<strong>KRE 60.10달러 -1.77% · KBE 56.24달러 -1.71%</strong>)과 투자은행(<strong>골드만삭스 803.22달러(-1.28%) · 모건스탠리 164.37달러(-1.45%)</strong>), 대체투자사(<strong>ARES 127.30달러 -2.93% · APO 114.14달러 -2.24% · KKR 91.36달러 -2.04% · BX 113.42달러 -1.60%</strong>)의 낙폭이 더 컸습니다. 결제·자산운용주도 비자 443.11달러(-0.85%) · 마스터카드 676.52달러(-0.97%) · 블랙록 1,121.94달러(-1.49%)로 약세를 보였습니다. 연말 한산한 거래 속에서 매파적 금리 환경과 규제 불확실성이 겹치며 차익실현이 우세했습니다.</li>
-          </ul>
+          <p class="block-label">미국 · 글로벌 <span class="date-tag">12/30 마감</span></p>
+          <p class="sec-summary">뉴욕 금융주는 매파적 금리 환경과 규제 불확실성이 겹치며 일제히 조정을 받았습니다. XLF 55.43달러(-0.96%), JP모건 308.22달러(-0.95%) 등이 약 1% 내렸고 지역은행·투자은행·대체투자사 낙폭이 더 컸습니다.</p>
           <ul class="tickers" aria-label="미국 금융주 등락률">
             <li>MA<span class="tkr-val">$676.52</span><span class="chg down">-0.97%</span></li>
             <li>V<span class="tkr-val">$443.11</span><span class="chg down">-0.85%</span></li>
@@ -661,16 +756,21 @@
             <li>APO<span class="tkr-val">$114.14</span><span class="chg down">-2.24%</span></li>
             <li>ARES<span class="tkr-val">$127.30</span><span class="chg down">-2.93%</span></li>
           </ul>
-          <ul class="points" style="margin-top:9px">
-            <li><strong>금리·은행 NII와 조달비용</strong> — 매파적으로 확인된 12월 FOMC 의사록 여파로 미 10년물 국채금리는 <strong>5.056%(-0.8bp)</strong>, 30년물은 <strong>5.471%(+1.1bp)</strong>, 달러인덱스(DXY)는 <strong>106.98(+0.16%)</strong>로 22개월래 고점 부근을 지켰습니다. 고금리 장기화는 대형은행의 순이자이익(NII) 방어에는 우호적이지만, 조달비용과 차주 신용 부담 우려가 지역은행·사모신용 밸류에이션을 눌렀습니다.</li>
-            <li><strong>IPO 수수료 사상 최대·사모신용 규제 점검</strong> — 파이낸셜타임스(FT)에 따르면 2026년 글로벌 은행 IPO 수수료는 전년 대비 <strong>55% 늘어난 37억 달러</strong>로 사상 최대를 기록했습니다(SpaceX·Anthropic 두 초대형 상장이 10억 달러 이상 기여). 다만 상위 25개 신규 상장 다수가 첫날 종가를 밑돌며 수수료 집중도가 커졌습니다. JPMorgan 글로벌뱅킹 공동대표는 2027년 PE 회수 수요와 중소형 M&amp;A 확산, 투자등급 회사채 <strong>2.1조 달러</strong> 발행을 전망했습니다. 한편 연준 H.8 보고서 기준 상업은행의 비예금금융기관(NDFI·사모신용 등) 대출은 <strong>2.14조 달러(+19.2% YoY)</strong>로 급증하며 규제 당국이 간접 노출을 주시하고 있고, 12/10 확정된 <strong>미국 바젤 III 최종규칙(2028-01-01 시행)</strong>도 대형은행의 내부 신용모형 폐지와 자본 배분 재편을 예고했습니다.</li>
-            <li><strong>아시아 체크포인트 — 엔화·위안화·연말 휴장</strong> — 엔/달러는 <strong>162.3~162.5엔</strong>대로 163엔선 개입 경계가 이어지고 있고, 중국 인민은행(PBOC)은 위안화 기준환율을 <strong>6.6998</strong>(2022년 7월 이후 가장 강세)로 고시했습니다. 외국인 배당 송금 수요(약 53억 달러 추정, SK하이닉스 14.1조 원 배당 포함)와 강달러가 원화 약세 압력으로 작용한 가운데 <strong>12/31(목) 일본·홍콩 증시도 휴장</strong>이며 <strong>1/1(금)</strong>은 전 세계 신정 휴장입니다.</li>
-          </ul>
+          <details class="more">
+            <summary><span class="when-closed">상세 배경 펼치기</span><span class="when-open">상세 배경 접기</span></summary>
+            <div class="details-body">
+              <ul class="points">
+                <li><strong>뉴욕 금융주 마감(12/30)</strong> — 2026년 12월 30일(수) 뉴욕 금융주는 일제히 조정을 받았습니다. 금융 섹터 ETF <strong>XLF 55.43달러(-0.96%)</strong>와 대형은행 <strong>JP모건 308.22달러(-0.95%) · 뱅크오브아메리카 46.70달러(-1.04%) · 웰스파고 78.48달러(-1.07%) · 씨티 110.65달러(-0.92%)</strong>가 약 1% 내렸고, 지역은행(<strong>KRE 60.10달러 -1.77% · KBE 56.24달러 -1.71%</strong>)과 투자은행(<strong>골드만삭스 803.22달러(-1.28%) · 모건스탠리 164.37달러(-1.45%)</strong>), 대체투자사(<strong>ARES 127.30달러 -2.93% · APO 114.14달러 -2.24% · KKR 91.36달러 -2.04% · BX 113.42달러 -1.60%</strong>)의 낙폭이 더 컸습니다. 결제·자산운용주도 비자 443.11달러(-0.85%) · 마스터카드 676.52달러(-0.97%) · 블랙록 1,121.94달러(-1.49%)로 약세를 보였습니다. 연말 한산한 거래 속에서 매파적 금리 환경과 규제 불확실성이 겹치며 차익실현이 우세했습니다.</li>
+                <li><strong>금리·은행 NII와 조달비용</strong> — 매파적으로 확인된 12월 FOMC 의사록 여파로 미 10년물 국채금리는 <strong>5.056%(-0.8bp)</strong>, 30년물은 <strong>5.471%(+1.1bp)</strong>, 달러인덱스(DXY)는 <strong>106.98(+0.16%)</strong>로 22개월래 고점 부근을 지켰습니다. 고금리 장기화는 대형은행의 순이자이익(NII) 방어에는 우호적이지만, 조달비용과 차주 신용 부담 우려가 지역은행·사모신용 밸류에이션을 눌렀습니다.</li>
+                <li><strong>IPO 수수료 사상 최대·사모신용 규제 점검</strong> — 파이낸셜타임스(FT)에 따르면 2026년 글로벌 은행 IPO 수수료는 전년 대비 <strong>55% 늘어난 37억 달러</strong>로 사상 최대를 기록했습니다(SpaceX·Anthropic 두 초대형 상장이 10억 달러 이상 기여). 다만 상위 25개 신규 상장 다수가 첫날 종가를 밑돌며 수수료 집중도가 커졌습니다. JPMorgan 글로벌뱅킹 공동대표는 2027년 PE 회수 수요와 중소형 M&amp;A 확산, 투자등급 회사채 <strong>2.1조 달러</strong> 발행을 전망했습니다. 한편 연준 H.8 보고서 기준 상업은행의 비예금금융기관(NDFI·사모신용 등) 대출은 <strong>2.14조 달러(+19.2% YoY)</strong>로 급증하며 규제 당국이 간접 노출을 주시하고 있고, 12/10 확정된 <strong>미국 바젤 III 최종규칙(2028-01-01 시행)</strong>도 대형은행의 내부 신용모형 폐지와 자본 배분 재편을 예고했습니다.</li>
+                <li><strong>아시아 체크포인트 — 엔화·위안화·연말 휴장</strong> — 엔/달러는 <strong>162.3~162.5엔</strong>대로 163엔선 개입 경계가 이어지고 있고, 중국 인민은행(PBOC)은 위안화 기준환율을 <strong>6.6998</strong>(2022년 7월 이후 가장 강세)로 고시했습니다. 외국인 배당 송금 수요(약 53억 달러 추정, SK하이닉스 14.1조 원 배당 포함)와 강달러가 원화 약세 압력으로 작용한 가운데 <strong>12/31(목) 일본·홍콩 증시도 휴장</strong>이며 <strong>1/1(금)</strong>은 전 세계 신정 휴장입니다.</li>
+              </ul>
+            </div>
+          </details>
 
-          <p class="block-label">한국 금융 · 증권 <span class="date-tag">2026-12-30 정규장 마감</span></p>
-          <ul class="points">
-            <li>국내 금융·증권주는 <strong>대체로 약세</strong>로 마감했습니다. KB금융 <strong>-1.66%(142,400원)</strong> · 신한지주 <strong>-1.37%(86,500원)</strong> · 하나금융지주 <strong>-1.13%(113,800원)</strong> · 우리금융지주 <strong>-1.80%(30,000원)</strong> · NH투자증권 <strong>-0.39%(25,450원)</strong> · 삼성증권 <strong>-1.37%(79,200원)</strong> · 키움증권 <strong>-6.08%(224,000원)</strong>였고, 한국금융지주 <strong>+0.78%(154,100원)</strong> · 미래에셋증권 <strong>+1.11%(27,350원)</strong>만 올랐습니다(전일 12-29 종가 대비, KRX 정규장 종가). 증권 업종은 -1.02% 하락했습니다.</li>
-          </ul>
+
+          <p class="block-label">한국 금융 · 증권 <span class="date-tag">12/30 정규장 마감</span></p>
+          <p class="sec-summary">국내 금융·증권주는 대체로 약세로 마감했습니다. KB금융 142,400원(-1.66%) · 키움증권 224,000원(-6.08%) 등 대부분 하락했고, 한국금융지주 154,100원(+0.78%) · 미래에셋증권 27,350원(+1.11%)만 올랐습니다.</p>
           <ul class="tickers" aria-label="한국 금융·증권주 등락률">
             <li>신한지주<span class="tkr-val">86,500원</span><span class="chg down">-1.37%</span></li>
             <li>우리금융지주<span class="tkr-val">30,000원</span><span class="chg down">-1.80%</span></li>
@@ -682,23 +782,31 @@
             <li>한국금융지주<span class="tkr-val">154,100원</span><span class="chg up">+0.78%</span></li>
             <li>미래에셋증권<span class="tkr-val">27,350원</span><span class="chg up">+1.11%</span></li>
           </ul>
-          <ul class="points" style="margin-top:9px">
-            <li><strong>바젤Ⅲ RWA 산출하한 상향</strong> — 내년 1월부터 RWA 산출하한이 <strong>65%→70%</strong>(2028년 72.5%)로 올라갑니다. 대출 증가 없이도 4대 은행 RWA가 약 <strong>44조 원</strong> 늘고 CET1 비율이 최대 <strong>1.1%p</strong> 하락할 수 있어, 기존 비율 유지에만 약 <strong>7조 원</strong>의 추가 자본이 필요합니다.</li>
-            <li><strong>배당재원·주주환원 변수</strong> — 4대 금융지주 별도 배당수익의 <strong>83.9%</strong>가 주력 은행 배당에서 나오는 만큼, 은행의 이익 유보 확대와 중소기업 연체율(<strong>10월 0.94%</strong>) 추이가 내년 주주환원의 핵심 변수입니다.</li>
-            <li><strong>배당락일(12/29) 참고</strong> — 주요 금융지주 다수는 결산 배당기준일을 2~4월로 분산해 둬 오늘 배당락의 직접 영향은 제한적입니다.</li>
-            <li><strong>한국은행 2026-12-29 발표 — 11월 금융기관 가중평균금리</strong>(예금은행 신규취급액 기준) — 저축성수신 <strong>3.73%(+0.11%p)</strong> · 대출 <strong>4.83%(+0.19%p)</strong> · 주택담보대출 <strong>4.96%(-0.02%p, 7개월 만 하락)</strong> · 가계대출 <strong>5.11%(+0.09%p, 7개월 연속 상승)</strong> · 기업대출 <strong>4.75%(+0.20%p)</strong> · 예대금리차 <strong>1.10%p(+0.08%p)</strong>(잔액 기준 2.21%p). 시장의 관전 포인트였던 주담대 5%대 재진입은 없었고, 주담대는 고정형 5.01%(-0.12%p, 14개월 만 하락) · 변동형 4.91%(+0.01%p, 6개월 연속 상승)로 갈리며 고정형 비중이 45.1%(+7.0%p)로 확대됐습니다. 다만 전세대출(4.70%)·신용대출(6.45%)이 오르며 가계대출 금리는 7개월 연속 상승했고, 기업대출도 대기업 4.57% · 중소기업 4.94%로 함께 올랐습니다.</li>
-            <li><strong>연말 조직개편 — AI·자본시장·연금 강화</strong> — 12/28 금융권에 따르면 KB금융은 지주를 AI플랫폼·WM·SME·CIB·자본시장·글로벌·보험 <strong>7개 사업부문 총괄</strong>로 재편했고, 신한금융은 사업지원파트를 <strong>자본시장파트·원신한파트</strong>로 분리하고 정보보호부문·<strong>AI보안연구센터</strong>(양자내성암호·딥페이크 대응 연구)를 신설했습니다. 하나금융은 생산적 금융·미래사업·시너지의 3인 부회장 체제로, 우리금융은 디지털혁신부문을 <strong>AX혁신부문</strong>으로 확대했습니다. 증권가에서는 신한투자증권 미래사업지원실 신설, KB증권 연금 부서 5→8개 확대, 하나증권 연금RM실 신설 등 <strong>연금·WM</strong> 조직 강화가 공통 키워드였습니다.</li>
-          </ul>
+          <details class="more">
+            <summary><span class="when-closed">상세 배경 펼치기</span><span class="when-open">상세 배경 접기</span></summary>
+            <div class="details-body">
+              <ul class="points">
+                <li>국내 금융·증권주는 <strong>대체로 약세</strong>로 마감했습니다. KB금융 <strong>142,400원(-1.66%)</strong> · 신한지주 <strong>86,500원(-1.37%)</strong> · 하나금융지주 <strong>113,800원(-1.13%)</strong> · 우리금융지주 <strong>30,000원(-1.80%)</strong> · NH투자증권 <strong>25,450원(-0.39%)</strong> · 삼성증권 <strong>79,200원(-1.37%)</strong> · 키움증권 <strong>224,000원(-6.08%)</strong>였고, 한국금융지주 <strong>154,100원(+0.78%)</strong> · 미래에셋증권 <strong>27,350원(+1.11%)</strong>만 올랐습니다(전일 12-29 종가 대비, KRX 정규장 종가). 증권 업종은 -1.02% 하락했습니다.</li>
+                <li><strong>바젤Ⅲ RWA 산출하한 상향</strong> — 내년 1월부터 RWA 산출하한이 <strong>65%→70%</strong>(2028년 72.5%)로 올라갑니다. 대출 증가 없이도 4대 은행 RWA가 약 <strong>44조 원</strong> 늘고 CET1 비율이 최대 <strong>1.1%p</strong> 하락할 수 있어, 기존 비율 유지에만 약 <strong>7조 원</strong>의 추가 자본이 필요합니다.</li>
+                <li><strong>배당재원·주주환원 변수</strong> — 4대 금융지주 별도 배당수익의 <strong>83.9%</strong>가 주력 은행 배당에서 나오는 만큼, 은행의 이익 유보 확대와 중소기업 연체율(<strong>10월 0.94%</strong>) 추이가 내년 주주환원의 핵심 변수입니다.</li>
+                <li><strong>배당락일(12/29) 참고</strong> — 주요 금융지주 다수는 결산 배당기준일을 2~4월로 분산해 둬 오늘 배당락의 직접 영향은 제한적입니다.</li>
+                <li><strong>한국은행 2026-12-29 발표 — 11월 금융기관 가중평균금리</strong>(예금은행 신규취급액 기준) — 저축성수신 <strong>3.73%(+0.11%p)</strong> · 대출 <strong>4.83%(+0.19%p)</strong> · 주택담보대출 <strong>4.96%(-0.02%p, 7개월 만 하락)</strong> · 가계대출 <strong>5.11%(+0.09%p, 7개월 연속 상승)</strong> · 기업대출 <strong>4.75%(+0.20%p)</strong> · 예대금리차 <strong>1.10%p(+0.08%p)</strong>(잔액 기준 2.21%p). 시장의 관전 포인트였던 주담대 5%대 재진입은 없었고, 주담대는 고정형 5.01%(-0.12%p, 14개월 만 하락) · 변동형 4.91%(+0.01%p, 6개월 연속 상승)로 갈리며 고정형 비중이 45.1%(+7.0%p)로 확대됐습니다. 다만 전세대출(4.70%)·신용대출(6.45%)이 오르며 가계대출 금리는 7개월 연속 상승했고, 기업대출도 대기업 4.57% · 중소기업 4.94%로 함께 올랐습니다.</li>
+                <li><strong>연말 조직개편 — AI·자본시장·연금 강화</strong> — 12/28 금융권에 따르면 KB금융은 지주를 AI플랫폼·WM·SME·CIB·자본시장·글로벌·보험 <strong>7개 사업부문 총괄</strong>로 재편했고, 신한금융은 사업지원파트를 <strong>자본시장파트·원신한파트</strong>로 분리하고 정보보호부문·<strong>AI보안연구센터</strong>(양자내성암호·딥페이크 대응 연구)를 신설했습니다. 하나금융은 생산적 금융·미래사업·시너지의 3인 부회장 체제로, 우리금융은 디지털혁신부문을 <strong>AX혁신부문</strong>으로 확대했습니다. 증권가에서는 신한투자증권 미래사업지원실 신설, KB증권 연금 부서 5→8개 확대, 하나증권 연금RM실 신설 등 <strong>연금·WM</strong> 조직 강화가 공통 키워드였습니다.</li>
+              </ul>
+            </div>
+          </details>
+
         </article>
 
         <!-- Today's Key Sectors -->
         <article class="sector-card key" aria-labelledby="sec-key">
           <div class="sector-head">
             <h3 class="sector-title" id="sec-key"><span aria-hidden="true">⚡</span>오늘의 주요 섹터</h3>
-            <span class="market-date">2026-12-30 수 마감 기준 · 한국 정규장 + 미국</span>
+            <span class="market-date">한국 12/30 정규장 · 미국 12/30 마감</span>
           </div>
 
-          <p class="block-label">미국 AI · 반도체 <span class="date-tag">2026-12-30 미국 마감</span></p>
+          <p class="block-label">미국 AI · 반도체 <span class="date-tag">12/30 마감</span></p>
+          <p class="sec-summary">AI 투자 지속성에 대한 의구심과 금리 부담이 겹치며 GPU·메모리주가 지수 하락을 이끌었고, 사이버보안은 뚜렷한 강세를 보였습니다. 앤트로픽 153.37달러(+2.02%), 테슬라 387.54달러(+0.86%) 등이 올랐습니다.</p>
           <ul class="tickers" aria-label="미국 AI·반도체·빅테크 종목">
             <li>MSFT<span class="tkr-val">$462.17</span><span class="chg up">+0.07%</span></li>
             <li>GOOGL<span class="tkr-val">$282.05</span><span class="chg down">-1.23%</span></li>
@@ -715,14 +823,21 @@
             <li>ASML<span class="tkr-val">$1,367.67</span><span class="chg down">-0.55%</span></li>
             <li>PANW<span class="tkr-val">$522.92</span><span class="chg up">+3.00%</span></li>
           </ul>
-          <ul class="points" style="margin-top:9px">
-            <li><strong>AI 플랫폼 — 앤트로픽·테슬라 강세, 알파벳·메타 약세</strong> — 알파벳 <strong>-1.23%</strong>(282.05달러) · 마이크로소프트 <strong>+0.07%</strong>(462.17달러) · 애플 <strong>-1.00%</strong>(339.98달러) · 메타 <strong>-2.34%</strong>(705.19달러) · 앤트로픽 <strong>+2.02%</strong>(153.37달러) · 아마존 <strong>-0.78%</strong>(271.84달러) · 테슬라 <strong>+0.86%</strong>(387.54달러). 뉴욕타임스가 스페이스X 엔지니어들이 앤트로픽 AI 모델을 몰래 이용해 그록을 학습시켰고 앤트로픽 항의 뒤 직원 접근을 차단했다고 보도하며 스페이스X(<strong>-2.27%</strong>, 151.00달러)와 앤트로픽이 엇갈렸습니다. 머스크는 스페이스X·테슬라에서 앤트로픽 모델 접근을 잠시 끊었다고 밝혔습니다.</li>
-            <li><strong>메모리·GPU — 엔비디아 2.5% 하락, AI 투자 지속성 우려</strong> — 엔비디아 <strong>-2.46%</strong>(136.67달러) · 마이크론 <strong>-1.98%</strong>(698.22달러) · 브로드컴 <strong>-1.08%</strong>(393.69달러) · AMD <strong>-0.82%</strong>(473.05달러). AI 설비 투자 지속성에 대한 의구심과 매파적 FOMC 의사록에 따른 금리 부담이 겹치며 GPU·메모리주가 지수 하락을 이끌었습니다. 필라델피아 반도체지수(SOX)는 <strong>-1.49%</strong>(9,491.35)로 2거래일 연속 내렸습니다.</li>
-            <li><strong>장비·파운드리·네트워크 — 낙폭 제한</strong> — ASML <strong>-0.55%</strong>(1,367.67달러) · TSMC <strong>-0.35%</strong>(341.38달러) · 인텔 <strong>-1.62%</strong>(56.57달러) · 마벨 <strong>-1.04%</strong>(157.96달러). 대형 기술주 하락에도 장비·파운드리 낙폭은 1% 안팎에 그쳤습니다.</li>
-            <li><strong>보안·소프트웨어 — 사이버보안 뚜렷한 강세</strong> — 팔로알토 네트웍스 <strong>+3.00%</strong>(522.92달러) · 크라우드스트라이크 <strong>+3.41%</strong>(272.10달러) · 포티넷 <strong>+3.27%</strong>(214.82달러), 글로벌 X 사이버보안 ETF(BUG)는 4% 넘게 올라 신고가를 기록했습니다. 구글이 12-29 공격자가 제미나이 AI 모델 2개의 코드 사본을 탈취했다고 밝힌 데 이어, 로이터가 12-30 앤트로픽도 유사한 시스템 침입 시도를 탐지해 막았다고 보도했습니다. 오라클은 <strong>-1.6%</strong>(113.42달러)로 밀렸습니다.</li>
-          </ul>
+          <details class="more">
+            <summary><span class="when-closed">상세 배경 펼치기</span><span class="when-open">상세 배경 접기</span></summary>
+            <div class="details-body">
+              <ul class="points">
+                <li><strong>AI 플랫폼 — 앤트로픽·테슬라 강세, 알파벳·메타 약세</strong> — 알파벳 <strong>-1.23%</strong>(282.05달러) · 마이크로소프트 <strong>+0.07%</strong>(462.17달러) · 애플 <strong>-1.00%</strong>(339.98달러) · 메타 <strong>-2.34%</strong>(705.19달러) · 앤트로픽 <strong>+2.02%</strong>(153.37달러) · 아마존 <strong>-0.78%</strong>(271.84달러) · 테슬라 <strong>+0.86%</strong>(387.54달러). 뉴욕타임스가 스페이스X 엔지니어들이 앤트로픽 AI 모델을 몰래 이용해 그록을 학습시켰고 앤트로픽 항의 뒤 직원 접근을 차단했다고 보도하며 스페이스X(<strong>-2.27%</strong>, 151.00달러)와 앤트로픽이 엇갈렸습니다. 머스크는 스페이스X·테슬라에서 앤트로픽 모델 접근을 잠시 끊었다고 밝혔습니다.</li>
+                <li><strong>메모리·GPU — 엔비디아 2.5% 하락, AI 투자 지속성 우려</strong> — 엔비디아 <strong>-2.46%</strong>(136.67달러) · 마이크론 <strong>-1.98%</strong>(698.22달러) · 브로드컴 <strong>-1.08%</strong>(393.69달러) · AMD <strong>-0.82%</strong>(473.05달러). AI 설비 투자 지속성에 대한 의구심과 매파적 연준 의사록에 따른 금리 부담이 겹치며 GPU·메모리주가 지수 하락을 이끌었습니다. 필라델피아 반도체지수(SOX)는 <strong>-1.49%</strong>(9,491.35)로 2거래일 연속 내렸습니다.</li>
+                <li><strong>장비·파운드리·네트워크 — 낙폭 제한</strong> — ASML <strong>-0.55%</strong>(1,367.67달러) · TSMC <strong>-0.35%</strong>(341.38달러) · 인텔 <strong>-1.62%</strong>(56.57달러) · 마벨 <strong>-1.04%</strong>(157.96달러). 대형 기술주 하락에도 장비·파운드리 낙폭은 1% 안팎에 그쳤습니다.</li>
+                <li><strong>보안·소프트웨어 — 사이버보안 뚜렷한 강세</strong> — 팔로알토 네트웍스 <strong>+3.00%</strong>(522.92달러) · 크라우드스트라이크 <strong>+3.41%</strong>(272.10달러) · 포티넷 <strong>+3.27%</strong>(214.82달러), 글로벌 X 사이버보안 ETF(BUG)는 4% 넘게 올라 신고가를 기록했습니다. 구글이 12-29 공격자가 제미나이 AI 모델 2개의 코드 사본을 탈취했다고 밝힌 데 이어, 로이터가 12-30 앤트로픽도 유사한 시스템 침입 시도를 탐지해 막았다고 보도했습니다. 오라클은 <strong>-1.6%</strong>(113.42달러)로 밀렸습니다.</li>
+              </ul>
+            </div>
+          </details>
 
-          <p class="block-label">한국 주요 섹터 <span class="date-tag">2026-12-30 정규장 마감</span></p>
+
+          <p class="block-label">한국 주요 섹터 <span class="date-tag">12/30 정규장 마감</span></p>
+          <p class="sec-summary">반도체 대형주 약세에도 2차전지·바이오·유통·보안 소프트웨어로 순환매가 이어지며 코스닥이 3거래일 연속 상승했습니다. 에코프로머티 39,850원(+18.42%), 삼천당제약 261,000원(+12.02%) 등이 두드러졌습니다.</p>
           <ul class="tickers" aria-label="한국 주요 섹터 종목">
             <li>삼성전자<span class="tkr-val">176,100원</span><span class="chg down">-2.76%</span></li>
             <li>SK하이닉스<span class="tkr-val">1,124,000원</span><span class="chg down">-2.85%</span></li>
@@ -739,15 +854,21 @@
             <li>이마트<span class="tkr-val">77,200원</span><span class="chg up">+4.18%</span></li>
             <li>삼성SDI<span class="tkr-val">473,500원</span><span class="chg up">+0.64%</span></li>
           </ul>
-          <ul class="points" style="margin-top:9px">
-            <li><strong>반도체·대형주 — 반도체 약세에 코스피 하락</strong> — 삼성전자·SK하이닉스·현대차·기아(위 목록)와 함께 삼성전기 <strong>-3.58%</strong>(888,000원) · SK스퀘어 <strong>-3.25%</strong>(684,000원) · 삼성물산 <strong>-3.55%</strong>(299,000원) · 삼성생명 <strong>-1.64%</strong>(270,000원)이 약세였습니다. 12/29(화) 뉴욕증시 필라델피아 반도체지수(-1.94%) 하락과 트렌드포스의 2027년 1분기 범용 D램 계약가 상승률 둔화(3~8%) 전망이 압박했습니다. 전기·전자 업종은 -2.31%로 낙폭이 가장 컸고, 대형주 -1.4% vs 중형주 +0.7%·소형주 +0.9%로 차별화가 벌어졌습니다.</li>
-            <li><strong>2차전지 — 중국 공급과잉 완화 기대 이틀째</strong> — 에코프로머티·에코프로비엠·LG에너지솔루션·POSCO홀딩스·LG화학·삼성SDI(위 목록)와 함께 에코프로 <strong>+7.34%</strong>(79,000원) · 포스코퓨처엠 <strong>+3.45%</strong>(185,800원) · SK이노베이션 <strong>+2.78%</strong>(99,700원)가 올랐습니다. 중국 정부가 내년 리튬배터리 생산능력을 조절하고 수출 부가가치세 환급을 없애기로 한 방침이 공급과잉 완화 기대를 키웠습니다(에코프로머티는 코스피 거래대금 1위권·약 1,090억 원).</li>
-            <li><strong>바이오 — 삼성바이오로직스 8%대 급등, 제약 업종 +5.59%</strong> — 삼성바이오로직스·셀트리온·삼천당제약(위 목록)과 함께 알테오젠 <strong>+0.85%</strong>(190,200원)가 올랐습니다. 삼성바이오로직스는 유럽 제약사와의 의약품 위탁생산(CMO) 계약이 935억 원에서 2,738억 원으로 증액됐다고 공시했고 임금·단체협약 잠정합의안이 찬성 80.61%로 가결됐으며, 미국 바이오시밀러 교체 처방 규제 완화와 내년 1월 JP모건 헬스케어 콘퍼런스 기대가 더해졌습니다. 코스닥에서는 뷰노(10,380원, +29.91%)·바이넥스(11,490원, +29.98%) 등이 상한가를 기록했고, 오락·문화 업종(+5.80%)이 이날 최고 상승 업종이었습니다.</li>
-            <li><strong>유통·화장품·운송 — 내수 소비재 강세</strong> — 이마트(위 목록)와 함께 에이피알 <strong>+3.95%</strong>(303,000원) · GS리테일 <strong>+3.55%</strong>(21,850원) · BGF리테일 <strong>+3.45%</strong>(143,900원)가 올랐고 운송·창고 업종은 +2.34%를 기록했습니다. 반면 전기·가스(-1.27%) · 건설(-1.23%)은 약세였습니다.</li>
-            <li><strong>보안·AI 소프트웨어 — 제미나이 코드 유출 보도에 급등</strong> — 구글이 AI 모델 '제미나이' 코드 일부가 유출됐다고 밝힌 영향으로 한컴위드 <strong>+24.01%</strong>(8,470원) · 페스카로 <strong>+21.69%</strong>(15,710원) · 지니언스 <strong>+17.94%</strong>(91,400원) · 라온시큐어 <strong>+8.09%</strong>(28,050원)가 강세를 보였습니다. 연말 반도체에서 비반도체·중소형주로 수급이 옮겨 가는 흐름이 이어졌습니다.</li>
-            <li><strong>태양광 — 전일 급등분 소화, 종목별 혼조</strong> — HD현대에너지솔루션 <strong>+3.57%</strong>(113,100원) · 한화솔루션 <strong>+0.37%</strong>(27,300원)은 올랐고 OCI홀딩스 <strong>-0.21%</strong>(233,500원)는 소폭 내렸습니다. 전일 중국 감산 발표로 폭등했던 종목들이 차익 매물과 추가 매수 사이에서 갈렸습니다.</li>
-            <li><strong>방산·조선 — 종목별 차별화</strong> — 한화시스템 <strong>+2.52%</strong>(81,300원) · HD현대중공업 <strong>-0.71%</strong>(281,000원) · 한화오션 <strong>+0.57%</strong>(52,900원) · 한화에어로스페이스 <strong>-3.22%</strong>(752,000원) · 현대로템 <strong>-1.85%</strong>(74,100원)로 엇갈렸습니다. 코스피 거래대금은 10조 5,997억 원으로 전일 대비 17.6% 줄어든 가운데, 대신증권은 연말 관망 심리 속 비반도체 업종 순환매가 이어졌다고 평가했습니다.</li>
-          </ul>
+          <details class="more">
+            <summary><span class="when-closed">상세 배경 펼치기</span><span class="when-open">상세 배경 접기</span></summary>
+            <div class="details-body">
+              <ul class="points">
+                <li><strong>반도체·대형주 — 반도체 약세에 코스피 하락</strong> — 삼성전자·SK하이닉스·현대차·기아(위 목록)와 함께 삼성전기 <strong>-3.58%</strong>(888,000원) · SK스퀘어 <strong>-3.25%</strong>(684,000원) · 삼성물산 <strong>-3.55%</strong>(299,000원) · 삼성생명 <strong>-1.64%</strong>(270,000원)이 약세였습니다. 12/29(화) 뉴욕증시 필라델피아 반도체지수(-1.94%) 하락과 트렌드포스의 2027년 1분기 범용 D램 계약가 상승률 둔화(3~8%) 전망이 압박했습니다. 전기·전자 업종은 -2.31%로 낙폭이 가장 컸고, 대형주 -1.4% vs 중형주 +0.7%·소형주 +0.9%로 차별화가 벌어졌습니다.</li>
+                <li><strong>2차전지 — 중국 공급과잉 완화 기대 이틀째</strong> — 에코프로머티·에코프로비엠·LG에너지솔루션·POSCO홀딩스·LG화학·삼성SDI(위 목록)와 함께 에코프로 <strong>+7.34%</strong>(79,000원) · 포스코퓨처엠 <strong>+3.45%</strong>(185,800원) · SK이노베이션 <strong>+2.78%</strong>(99,700원)가 올랐습니다. 중국 정부가 내년 리튬배터리 생산능력을 조절하고 수출 부가가치세 환급을 없애기로 한 방침이 공급과잉 완화 기대를 키웠습니다(에코프로머티는 코스피 거래대금 1위권·약 1,090억 원).</li>
+                <li><strong>바이오 — 삼성바이오로직스 8%대 급등, 제약 업종 +5.59%</strong> — 셀트리온·삼천당제약(위 목록)과 함께 알테오젠 <strong>+0.85%</strong>(190,200원)가 올랐습니다. 삼성바이오로직스는 유럽 제약사와의 의약품 위탁생산(CMO) 계약이 935억 원에서 2,738억 원으로 증액됐다고 공시했고 임금·단체협약 잠정합의안이 찬성 80.61%로 가결됐으며, 미국 바이오시밀러 교체 처방 규제 완화와 내년 1월 JP모건 헬스케어 콘퍼런스 기대가 더해졌습니다. 코스닥에서는 뷰노(10,380원, +29.91%)·바이넥스(11,490원, +29.98%) 등이 상한가를 기록했고, 오락·문화 업종(+5.80%)이 이날 최고 상승 업종이었습니다.</li>
+                <li><strong>유통·화장품·운송 — 내수 소비재 강세</strong> — 이마트(위 목록)와 함께 에이피알 <strong>+3.95%</strong>(303,000원) · GS리테일 <strong>+3.55%</strong>(21,850원) · BGF리테일 <strong>+3.45%</strong>(143,900원)가 올랐고 운송·창고 업종은 +2.34%를 기록했습니다. 반면 전기·가스(-1.27%) · 건설(-1.23%)은 약세였습니다.</li>
+                <li><strong>보안·AI 소프트웨어 — 제미나이 코드 유출 보도에 급등</strong> — 구글이 AI 모델 '제미나이' 코드 일부가 유출됐다고 밝힌 영향으로 한컴위드 <strong>+24.01%</strong>(8,470원) · 페스카로 <strong>+21.69%</strong>(15,710원) · 지니언스 <strong>+17.94%</strong>(91,400원) · 라온시큐어 <strong>+8.09%</strong>(28,050원)가 강세를 보였습니다. 연말 반도체에서 비반도체·중소형주로 수급이 옮겨 가는 흐름이 이어졌습니다.</li>
+                <li><strong>태양광 — 전일 급등분 소화, 종목별 혼조</strong> — HD현대에너지솔루션 <strong>+3.57%</strong>(113,100원) · 한화솔루션 <strong>+0.37%</strong>(27,300원)은 올랐고 OCI홀딩스 <strong>-0.21%</strong>(233,500원)는 소폭 내렸습니다. 전일 중국 감산 발표로 폭등했던 종목들이 차익 매물과 추가 매수 사이에서 갈렸습니다.</li>
+                <li><strong>방산·조선 — 종목별 차별화</strong> — 한화시스템 <strong>+2.52%</strong>(81,300원) · HD현대중공업 <strong>-0.71%</strong>(281,000원) · 한화오션 <strong>+0.57%</strong>(52,900원) · 한화에어로스페이스 <strong>-3.22%</strong>(752,000원) · 현대로템 <strong>-1.85%</strong>(74,100원)로 엇갈렸습니다. 코스피 거래대금은 10조 5,997억 원으로 전일 대비 17.6% 줄어든 가운데, 대신증권은 연말 관망 심리 속 비반도체 업종 순환매가 이어졌다고 평가했습니다.</li>
+              </ul>
+            </div>
+          </details>
+
         </article>
 
       </div>
@@ -759,7 +880,7 @@
     <section class="section spot13f" id="spotlight-13f" aria-labelledby="spotlight-13f-title">
       <div class="sec-head spot-head">
         <div>
-          <p class="eyebrow">13F Spotlight · #4 / 20</p>
+          <p class="eyebrow"><span class="sec-no">04</span>13F Spotlight · #4 / 20</p>
           <h2 id="spotlight-13f-title">오늘의 13F 투자자</h2>
           <p class="sec-sub">미국 시황과 함께 매일 20명 중 1명씩 돌아가며 소개합니다.</p>
         </div>
