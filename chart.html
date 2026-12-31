@@ -336,7 +336,7 @@
   }
   .row {
     display: grid;
-    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
     align-items: center;
     gap: 8px;
     padding: 10px;
@@ -361,11 +361,11 @@
   .row-pct { font-size: 11px; font-weight: 600; margin-top: 2px; white-space: nowrap; color: var(--quiet); }
   .empty { padding: 28px 12px; text-align: center; color: var(--quiet); font-size: 13px; }
 
-  /* ── 10년 최저·최고 범위 게이지 (index.html 공포·탐욕 미터와 같은 색감) ── */
+  /* ── 10년 최저·최고 범위 게이지 (index.html CNN 공포·탐욕 미터와 비슷한 콤팩트 크기) ── */
   .r10-box {
-    margin-top: 12px;
-    padding: 11px 13px 11px;
-    border-radius: 14px;
+    margin-top: 9px;
+    padding: 8px 11px 8px;
+    border-radius: 12px;
     background: rgba(7, 12, 24, 0.55);
     border: 1px solid var(--line-soft);
   }
@@ -374,15 +374,16 @@
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
     color: var(--quiet);
+    line-height: 1.4;
   }
-  .r10-top .r10-zone { padding: 3px 9px; font-size: 11px; }
-  .r10-bar-wrap { position: relative; margin-top: 2px; padding-top: 27px; }
+  .r10-top .r10-zone { padding: 1px 7px; font-size: 10px; border-radius: 999px; }
+  .r10-bar-wrap { position: relative; margin-top: 0; padding-top: 18px; }
   .r10-track {
     position: relative;
-    height: 12px;
+    height: 7px;
     border-radius: 999px;
     background: var(--r10-grad);
     box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
@@ -390,93 +391,54 @@
   .r10-pin {
     position: absolute;
     top: 50%;
-    width: 18px;
-    height: 18px;
-    margin-left: -9px;
-    margin-top: -9px;
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    margin-top: -6px;
     border-radius: 50%;
     background: #0a1120;
-    border: 3.5px solid #f3d98b;
-    box-shadow: 0 0 0 2px rgba(10, 17, 32, 0.9), 0 2px 8px rgba(0, 0, 0, 0.5);
+    border: 2.5px solid #f3d98b;
+    box-shadow: 0 0 0 1.5px rgba(10, 17, 32, 0.9), 0 1px 4px rgba(0, 0, 0, 0.5);
   }
   .r10-bubble {
     position: absolute;
     top: 0;
     transform: translateX(-50%);
-    padding: 3px 8px;
-    border-radius: 8px;
+    padding: 1px 5px;
+    border-radius: 5px;
     background: #f3d98b;
     color: #0b1220;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 800;
     line-height: 1.3;
     white-space: nowrap;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
   }
   .r10-bubble::after {
     content: "";
     position: absolute;
     left: 50%;
-    bottom: -4px;
-    margin-left: -4px;
-    border: 4px solid transparent;
+    bottom: -3px;
+    margin-left: -3px;
+    border: 3px solid transparent;
     border-top-color: #f3d98b;
     border-bottom: 0;
   }
   .r10-ends {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
-    align-items: start;
-    gap: 6px;
-    margin-top: 9px;
+    align-items: baseline;
+    gap: 7px;
+    margin-top: 6px;
   }
-  .r10-ends > span { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
-  .r10-ends > span > i { font-style: normal; font-size: 10.5px; color: var(--quiet); font-weight: 600; }
-  .r10-ends > span > b { font-size: 12.5px; font-weight: 800; white-space: nowrap; color: #f4f6fb; }
-  .r10-ends .r10-hi { text-align: right; align-items: flex-end; }
-  .r10-ends .r10-mid { text-align: center; align-items: center; }
+  .r10-ends > span { display: flex; align-items: baseline; gap: 4px; min-width: 0; white-space: nowrap; }
+  .r10-ends > span > i { font-style: normal; font-size: 10px; color: var(--quiet); font-weight: 600; }
+  .r10-ends > span > b { font-size: 10.5px; font-weight: 800; white-space: nowrap; color: #f4f6fb; }
+  .r10-ends .r10-mid { justify-content: center; }
+  .r10-ends .r10-hi { justify-content: flex-end; }
   .r10-ends .r10-lo b { color: var(--down); }
   .r10-ends .r10-hi b { color: var(--up); }
-  .r10-cur-pct { display: inline; color: var(--quiet); font-weight: 600; font-size: 11.5px; }
-
-  .row-gauge {
-    grid-column: 1 / -1;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 2px 0 -1px;
-  }
-  .mg-track {
-    position: relative;
-    flex: 1 1 auto;
-    height: 5px;
-    border-radius: 999px;
-    background: var(--r10-grad);
-    opacity: 0.9;
-  }
-  .mg-pin {
-    position: absolute;
-    top: 50%;
-    width: 9px;
-    height: 9px;
-    margin-left: -4.5px;
-    margin-top: -4.5px;
-    border-radius: 50%;
-    background: #0a1120;
-    border: 2px solid #f3d98b;
-    box-shadow: 0 0 0 1px rgba(10, 17, 32, 0.8);
-  }
-  .mg-pct {
-    flex: 0 0 auto;
-    min-width: 30px;
-    text-align: right;
-    font-size: 10.5px;
-    font-weight: 700;
-    font-variant-numeric: tabular-nums;
-    color: var(--quiet);
-  }
-  .mg-pct.mg-low { color: var(--down); }
-  .mg-pct.mg-high { color: var(--up); }
+  .r10-cur-pct { display: inline; color: var(--quiet); font-weight: 600; font-size: 10px; }
 
   @media (max-width: 560px) {
     .wrap { padding: 16px 12px calc(30px + env(safe-area-inset-bottom)); }
@@ -484,11 +446,12 @@
     .list-card { padding: 12px; }
     .big-price { font-size: 28px; }
     .stock-title { font-size: 19px; }
-    .r10-ends b { font-size: 11.5px; }
-    .r10-cur-pct { font-size: 10.5px; }
+    .r10-ends > span > b { font-size: 10px; }
+    .r10-cur-pct { font-size: 9.5px; }
   }
   @media (max-width: 360px) {
-    .r10-ends b { font-size: 10.5px; }
+    .r10-ends > span > b { font-size: 9.5px; }
+    .r10-ends > span > i { font-size: 9.5px; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -634,9 +597,9 @@
             <div class="r10-track"><span class="r10-pin" id="r10Pin"></span></div>
           </div>
           <div class="r10-ends">
-            <span class="r10-lo"><i>10년 최저</i><b id="r10Min">-</b></span>
+            <span class="r10-lo"><i>최저</i><b id="r10Min">-</b></span>
             <span class="r10-mid"><i>현재가</i><b id="r10Cur">-</b></span>
-            <span class="r10-hi"><i>10년 최고</i><b id="r10Max">-</b></span>
+            <span class="r10-hi"><i>최고</i><b id="r10Max">-</b></span>
           </div>
         </div>
 
@@ -812,16 +775,6 @@ window.STOCK_DATA={"u":"2026-12-30","r":"2025-01-02 ~ 2026-12-30","st":[{"m":"KR
     if (p >= 75) return ['고점권', 'up'];
     return ['중립권', 'flat'];
   }
-  function r10RowGauge(s) {
-    if (s.r10Pct == null) return '';
-    const z = r10Zone(s.r10Pct);
-    const cls = z[1] === 'up' ? ' mg-high' : (z[1] === 'down' ? ' mg-low' : '');
-    return `<div class="row-gauge" aria-hidden="true">`
-      + `<div class="mg-track"><span class="mg-pin" style="left:${s.r10Pct.toFixed(1)}%"></span></div>`
-      + `<span class="mg-pct${cls}">${Math.round(s.r10Pct)}%</span>`
-      + `</div>`;
-  }
-
   function isoWeekKey(yymmdd) {
     const dt = new Date(Date.UTC(2000 + Number(yymmdd.slice(0,2)), Number(yymmdd.slice(2,4)) - 1, Number(yymmdd.slice(4,6))));
     const day = (dt.getUTCDay() + 6) % 7;
@@ -971,7 +924,6 @@ window.STOCK_DATA={"u":"2026-12-30","r":"2025-01-02 ~ 2026-12-30","st":[{"m":"KR
           <div class="row-price">${fmtPriceUnit(s.lastClose, s.cur)}</div>
           <div class="row-pct"><span class="${dirCls(s.dayPct)}">일 ${fmtPct(s.dayPct)}</span> · <span class="${dirCls(s.y1Pct)}">1Y ${fmtPct(s.y1Pct)}</span></div>
         </div>
-        ${r10RowGauge(s)}
       </button>`;
     }).join('');
     el.querySelectorAll('.row').forEach(btn => {
