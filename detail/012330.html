@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="현대모비스(012330) 사업분야 상세 리포트 — 모듈·핵심부품 · A/S용 부품 · 전동화·전장 · 로보틱스 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>현대모비스 (012330) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#012330">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">Hyundai Mobis · Business Detail</p>
+    <h1>현대모비스 사업분야 상세<span class="code">012330</span></h1>
+    <div class="sub">동일 발행기업(012330) · 보통주 단일 상장 · 모듈·A/S·전동화·로보틱스 4축 상세 리포트</div>
+    <div class="chips"><span class="tag">자동차 부품</span><span class="badge">현대차·기아 핵심 모듈 공급 · A/S 영업이익 3.5조</span><span class="tag">4대 사업 축 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#module"><b>01</b>모듈·핵심부품 (샤시·칵핏·FEM)</a><a href="#as"><b>02</b>A/S용 부품 (정비부품 유통)</a><a href="#elec"><b>03</b>전동화·전장 (EV 부품)</a><a href="#robot"><b>04</b>로보틱스·미래모빌리티</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">현대모비스 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">61조 1,181억 원</div><div class="s">영업이익 3조 3,575억 · 당기순이익 3조 6,647억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">47조 6,085억 원</div><div class="s">+4.1% YoY · 3Q 15조 7,233억(+4.6%)</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">2조 6,919억 원</div><div class="s">+10.9% YoY · 3Q 9,141억(+17.2%)</div></div><div class="kpi"><div class="k">2026 3Q A/S 영업이익</div><div class="v">8,807억 원</div><div class="s">+7.8% YoY · 전사 영업이익의 96.3%</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>모듈·핵심부품 · A/S용 부품 · 전동화·전장 · 로보틱스</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#module" aria-label="모듈·핵심부품 (샤시·칵핏·FEM) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">모듈·핵심부품<em>Module</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">78.2%</b><span class="cs">47조 8,001억 원</span></td><td class="cell" data-label="2026 3Q 기준"><b class="cv">78.1%</b><span class="cs">3Q 12조 2,739억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">비공개</b><span class="cs">2026 3Q 영업이익 335억 (흑자) · 2025 매출 47.8조 · 영업익 760억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">매출 12조 2,739억(+5.1%) · 영업이익 335억 원 흑자(2분기 연속) · 유럽 전기차·전장 믹스 개선</span></td></tr><tr><th scope="row" class="axis"><a href="#as" aria-label="A/S용 부품 (정비부품 유통) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">A/S용 부품<em>A/S</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">21.8%</b><span class="cs">13조 3,180억 원</span></td><td class="cell" data-label="2026 3Q 기준"><b class="cv">21.9%</b><span class="cs">3Q 3조 4,494억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">비공개</b><span class="cs">2026 3Q 영업이익 8,807억 (+7.8%) · 2025 매출 13.3조 · 영업익 3.5조</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2026 3Q 영업이익 8,807억(+7.8%) · 2025년 3조 5,035억(전사 이익의 104%) · 매출 3조 4,494억</span></td></tr><tr><th scope="row" class="axis"><a href="#elec" aria-label="전동화·전장 (EV 부품) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">전동화·전장<em>Elec</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">11.5억 달러</b><span class="cs">연간 목표 89.7억 달러의 13%</span></td><td class="cell" data-label="2026 3Q 기준"><b class="cv">28억 달러</b><span class="cs">2026년 · 핵심부품 수주 목표에 포함</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">11.5억 달러</b><span class="cs">3Q BEV 생산 +12.8% · xEV +7.3% · Non-captive 3Q 수주 11.5억 달러</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">BEV 생산 +12.8% · Non-captive 3Q 수주 11.5억 달러(연간 계획 13%) · 전동화 수주 목표 28억 달러</span></td></tr><tr><th scope="row" class="axis"><a href="#robot" aria-label="로보틱스·미래모빌리티 상세 섹션으로 이동"><span class="num">04</span><span class="nm">로보틱스<em>Robotics</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">비공개</b><span class="cs">별도 매출 미공시 · 2026 3Q IR에서 사업 준비 단계</span></td><td class="cell" data-label="2026 3Q 기준"><b class="cv">2조 1,631억</b><span class="cs">2026E · 2025년 1조 8,765억</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">2조 1,631억</b><span class="cs">아틀라스 액추에이터 11월 시제품 · R&amp;D 2026E 2조 1,631억 · 인력 6,158명</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">아틀라스 액추에이터 시제품 11월 생산(공급 2028년 예상) · 액추에이터 수주 완료 · R&amp;D 2조 1,631억</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 01·02는 회사의 공식 매출 보고부문이고, 03 전동화·전장과 04 로보틱스는 모듈·부품 부문 내 세부 축으로 별도 매출·영업이익이 공시되지 않습니다.</div></div>
+    <p class="intro">현대차그룹 계열의 자동차 부품 전문 기업으로 샤시·칵핏·FEM(전면모듈)을 조립해 현대차·기아에 공급하는 모듈·핵심부품 사업과 정비용 부품을 유통하는 A/S 사업을 함께 운영합니다. 2025년 연결 매출 61조 1,181억 원·영업이익 3조 3,575억 원·당기순이익 3조 6,647억 원, 2026년 1~3분기 매출 47조 6,085억 원(+4.1%)·영업이익 2조 6,919억 원(+10.9%)을 기록했습니다. 로보틱스 액추에이터 등 신사업 준비를 본격화하고 있습니다.</p>
+    <div class="segs"><span class="seg">모듈·핵심부품 (샤시·칵핏·FEM)</span><span class="seg">A/S용 부품 (정비부품)</span><span class="seg">전동화·전장 (전동화 부품·전장부품)</span><span class="seg">로보틱스·미래모빌리티</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 3분기 사업부문별 매출 비중 (연결)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (61조 1,181억)</span><b>모듈·핵심부품 78.2% · A/S용 부품 21.8%</b></div><div class="stack"><span style="width:78.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="모듈·핵심부품 78.2%">78.2%</span><span style="width:21.8%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="A/S용 부품 21.8%">21.8%</span></div></div><div class="row"><div class="lab"><span>2026년 3분기 (15조 7,233억)</span><b>모듈·핵심부품 78.1% · A/S용 부품 21.9%</b></div><div class="stack"><span style="width:78.1%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="모듈·핵심부품 78.1%">78.1%</span><span style="width:21.9%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="A/S용 부품 21.9%">21.9%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>모듈·핵심부품</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>A/S용 부품</span></div></div>
+    <div class="note">회사 공시 보고부문은 모듈 및 부품제조사업부문, A/S용 부품사업부문 2개입니다. 2025년 매출 61조 1,181억 원 가운데 외부고객 수익 기준 모듈·부품 47조 8,001억 원(78.2%), A/S 13조 3,180억 원(21.8%)이며, 2026년 3분기 단독 매출 15조 7,233억 원 중 모듈·핵심부품 12조 2,739억 원(78.1%), A/S 3조 4,494억 원(21.9%)입니다. 전동화·로보틱스는 모듈·부품 부문에 포함되어 별도 매출이 공시되지 않습니다.</div>
+  </section>
+
+  <section class="card sec psec" id="module"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>모듈·핵심부품 (샤시·칵핏·FEM)</h2><div class="kind">모듈 및 부품제조 · 샤시·칵핏·FEM·전장</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>78.2%</b><span>47조 8,001억 원</span></div><div class="ps"><i>2026 3Q 매출 비중</i><b>78.1%</b><span>3Q 12조 2,739억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">78.2%</div><div class="s">2025년 외부고객 수익 47조 8,001억 · 연결 매출 61조 1,181억 (2026 3Q 78.1%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">3.7%</div><div class="s">2026 3Q 모듈 영업이익 335억 · 전사 9,141억 (2025년 760억·2.3%)</div></div><div class="mc na"><div class="k">시장점유율</div><div class="v">비공개</div><div class="s">모듈·부품별 점유율 미공시 · 현대차·기아 직서열 공급 중심</div></div></div></div><div class="blk"><div class="blk-h">모듈·핵심부품 손익 <small>2025 · 2026 3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">47조 8,001억</div><div class="s">연결의 78.2% · 영업이익 760억(2.3%)</div></div><div class="tile"><div class="k">2026 3Q 매출</div><div class="v">12조 2,739억</div><div class="s">+5.1% YoY · 전사 매출 15조 7,233억</div></div><div class="tile"><div class="k">2026 3Q 영업이익</div><div class="v">335억</div><div class="s">2분기 연속 흑자 · 전사 영업이익의 3.7%</div></div><div class="tile"><div class="k">2025 모듈 영업이익</div><div class="v">760억</div><div class="s">2024년 -602억 적자에서 흑자전환</div></div></div><div class="trend"><div class="trend-cap">현대모비스 분기 매출 (조 원)</div><div class="tbars" role="img" aria-label="현대모비스 분기 매출 (조 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(34.3% + 1px)">15.03</b><i style="height:34.3%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(77.3% + 1px)">16.32</b><i style="height:77.3%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(57.3% + 1px)">15.72</b><i class="alt" style="height:57.3%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">현대모비스 연결 분기 매출(조 원). 3Q26 15조 7,233억(2Q26 16조 3,247억 대비 -3.7%). 모듈·핵심부품 매출은 3Q26 12조 2,739억(+5.1% YoY), A/S 3조 4,494억(+2.7%).</div></div></div></div><div class="blk"><div class="blk-h">모듈·핵심부품 주요 지표 (2026 3Q)</div><div class="tiles t4"><div class="tile"><div class="k">완성차 생산</div><div class="v">-2.3%</div><div class="s">전년 동기 대비 감소에도 매출 +5.1%</div></div><div class="tile"><div class="k">BEV·HEV 생산</div><div class="v">+12.8% / +5.4%</div><div class="s">xEV +7.3% · 유럽 중심 전기차 물량 증가</div></div><div class="tile"><div class="k">전장부품</div><div class="v">믹스 개선</div><div class="s">고부가 전장 적용 확대 · Non-captive 매출 증가</div></div><div class="tile"><div class="k">미국 관세</div><div class="v">25%→15%</div><div class="s">자동차 부품 관세 인하 효과 · 평균환율 USD +2.8%</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>모듈·핵심부품 부문은 샤시모듈·칵핏모듈·FEM(전면모듈) 조립과 제동·조향·에어백·램프·전장부품 등 핵심부품을 현대차·기아에 공급합니다.</li></ul><figure class="irq"><figcaption>현대모비스 2026 3Q 경영실적</figcaption><blockquote>“완성차 생산 감소(-2.3%)에도 불구하고, 전동화 매출 및 전장부품 중심의 부품제조 매출 확대에 힘입어 모듈·핵심부품 매출액은 전년 동기 대비 5.1% 증가한 12조 2,739억원”</blockquote></figure><figure class="irq"><figcaption>현대모비스 2026 3Q 경영실적</figcaption><blockquote>“모듈 및 핵심부품은 유럽 중심 전기차 생산 증가 및 전장 중심의 핵심부품 성장 등으로 335억원 흑자. 인도 화재 및 메모리 반도체 비용 부담에도 불구, 유럽 전기차 판매 증가 및 전장 중심의 제품 믹스 개선으로 영업이익 흑자 전환”</blockquote></figure><ul class="pts"><li><strong class="kw">모듈 영업이익 335억 원 흑자</strong> — 2024년 -602억 원 → 2025년 760억 원 → 2026년 3분기 흑자로, 전동화·전장 믹스 개선이 수익성을 끌어올렸습니다.</li><li>다만 <strong class="kw">완성차 생산이 -2.3%</strong> 줄고, 인도 화재·메모리 반도체 비용 부담이 남아 있어 모듈 마진은 낮은 수준(3.7%)입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">모듈·핵심부품 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:86px"><div class="crow"><span class="cn">2025 연간</span><div class="cbar"><i style="width:100.0%"></i></div><b>760억</b></div><div class="crow me"><span class="cn">2026 3Q</span><div class="cbar"><i style="width:44.1%"></i></div><b>335억 (흑자)</b></div><div class="crow"><span class="cn">2024 연간</span><div class="cbar"><i style="width:2.0%"></i></div><b>-602억 (적자)</b></div></div></div><div class="cmpcard"><div class="cmp-cap">현대차그룹 생산 증가율 (2026 3Q, YoY)</div><div class="cmpgrid" style="--nw:98px;--vw:45px"><div class="crow me"><span class="cn">BEV 생산</span><div class="cbar"><i style="width:100.0%"></i></div><b>+12.8%</b></div><div class="crow"><span class="cn">xEV 생산</span><div class="cbar"><i style="width:57.0%"></i></div><b>+7.3%</b></div><div class="crow"><span class="cn">HEV 생산</span><div class="cbar"><i style="width:42.2%"></i></div><b>+5.4%</b></div><div class="crow"><span class="cn">완성차 전체 생산</span><div class="cbar"><i style="width:2.0%"></i></div><b>-2.3%</b></div></div></div></div><div class="cmpnote">완성차 생산이 2.3% 줄었는데도 모듈 매출은 5.1% 늘었습니다. 유럽 전기차(BEV 생산 +12.8%)와 고부가 전장부품 덕분이며, 2026년에는 미국 부품 관세가 25%→15%로 낮아진 것도 우호적입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">현대차·기아 직서열 공급</strong> — 샤시·칵핏·FEM 모듈 통합 조립</li><li><strong class="kw">글로벌 생산 거점</strong> — 멕시코·중국 천진·인도 임대공장 등 현지 생산</li><li><strong class="kw">전장·전동화 부품 내재화</strong> — IVI·HUD·사운드시스템·구동모터</li><li><strong class="kw">Non-captive 확대</strong> — 북미 Major OE 샤시모듈 수주(약 7년)</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">유럽 전기차 물량 증가</strong> — BEV 생산 +12.8%</li><li><strong class="kw">전장부품 믹스 개선</strong> — 고부가 전장 적용 확대</li><li><strong class="kw">미국 관세 인하</strong> — 25%→15%</li><li><strong class="kw">Non-captive 샤시모듈 수주</strong> — 미국 Major OE, 약 7년 공급</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">완성차 생산 감소</strong> — -2.3% (2026 3Q)</li><li><strong class="kw">인도 화재·메모리 반도체 비용</strong> — 원가 부담</li><li><strong class="kw">미국 관세</strong> — 15% 관세 부담 지속</li><li><strong class="kw">고객사 전략 변경</strong> — BEV→HEV·ICE 전환으로 전동화 프로젝트 지연</li></ul></div></div></div></div><div class="pfoot">출처: 현대모비스 2025년 사업보고서(제49기) · 2026년 3분기 경영실적(2026.10.30)·공시 · 2026 3Q IR 자료</div></section><section class="card sec psec" id="as"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>A/S용 부품 (정비부품 유통)</h2><div class="kind">A/S용 부품 · 정비부품 유통·판매</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>21.8%</b><span>13조 3,180억 원</span></div><div class="ps"><i>2026 3Q 매출 비중</i><b>21.9%</b><span>3Q 3조 4,494억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">21.8%</div><div class="s">2025년 13조 3,180억 · 연결 매출 61조 1,181억 (2026 3Q 21.9%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">96.3%</div><div class="s">2026 3Q A/S 8,807억 · 전사 9,141억 (2025년 3조 5,035억·104.3%)</div></div><div class="mc na"><div class="k">시장점유율</div><div class="v">비공개</div><div class="s">A/S 부품 시장 점유율 미공시 · 모비스 브랜드 정비부품</div></div></div></div><div class="blk"><div class="blk-h">A/S 손익 <small>2025 · 2026 3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">13조 3,180억</div><div class="s">연결의 21.8% · 2024년 12조 852억</div></div><div class="tile"><div class="k">2025 영업이익</div><div class="v">3조 5,035억</div><div class="s">전사 영업이익 3조 3,575억의 104.3%</div></div><div class="tile"><div class="k">2026 3Q 매출</div><div class="v">3조 4,494억</div><div class="s">+2.7% YoY · 판가 인상·우호적 환율</div></div><div class="tile"><div class="k">2026 3Q 영업이익</div><div class="v">8,807억</div><div class="s">+7.8% YoY · 전사 영업이익의 96.3%</div></div></div><div class="trend"><div class="trend-cap">A/S 사업 매출 (조 원 · 2026은 3분기 연환산)</div><div class="tbars" role="img" aria-label="A/S 사업 매출 (조 원 · 2026은 3분기 연환산)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(80.6% + 1px)">12.09</b><i style="height:80.6%"></i></div><div class="tlab">2024 연간</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(88.8% + 1px)">13.32</b><i style="height:88.8%"></i></div><div class="tlab">2025 연간</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(92.0% + 1px)">13.80</b><i class="alt" style="height:92.0%"></i></div><div class="tlab">2026 연환산</div></div></div><div class="trend-note">A/S 사업 매출(조 원). 2024년 12조 852억 → 2025년 13조 3,180억(+10.2%) → 2026년 연환산 13조 8,000억 수준(3분기 단독 3조 4,494억의 연환산 도출값, 전년 3분기 3조 3,589억 대비 +2.7%).</div></div></div></div><div class="blk"><div class="blk-h">A/S 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">지역별 판매</div><div class="v">판가 인상</div><div class="s">지역별 판매가격 인상 · 글로벌 수요 강세</div></div><div class="tile"><div class="k">환율 효과</div><div class="v">USD +2.8%</div><div class="s">평균환율 상승 · EUR +1.2%</div></div><div class="tile"><div class="k">관세 부담 완화</div><div class="v">25%→15%</div><div class="s">자동차 부품 관세 인하</div></div><div class="tile"><div class="k">2024년 비교</div><div class="v">12조 852억</div><div class="s">2025년 13조 3,180억(+10.2%)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>A/S용 부품 부문은 정비용 순정부품(모비스 브랜드)을 글로벌 유통망을 통해 판매하며, 판가·환율에 따라 마진이 결정됩니다.</li></ul><figure class="irq"><figcaption>현대모비스 2026 3Q 경영실적</figcaption><blockquote>“A/S 사업 매출액은 지역별 판매가격 인상, 우호적 환율 영향에 힘입어 전년 동기 대비 2.7% 증가한 3조 4,494억원”</blockquote></figure><figure class="irq"><figcaption>현대모비스 2026 3Q 경영실적</figcaption><blockquote>“A/S 사업은 지역별 판매 가격 인상, 관세 부담 완화 등으로 전년 동기 대비 7.8% 증가한 8,807억원”</blockquote></figure><ul class="pts"><li><strong class="kw">A/S가 전사 영업이익의 96.3%</strong> 를 차지하는 사실상의 캐시카우 — 2025년 3조 5,035억 원, 2026년 3분기 8,807억 원(+7.8%)입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">A/S vs 모듈 영업이익 (2025 · 2026 3Q)</div><div class="cmpgrid" style="--nw:82px;--vw:76px"><div class="crow me"><span class="cn">A/S 2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>3조 5,035억</b></div><div class="crow me"><span class="cn">A/S 2026 3Q</span><div class="cbar"><i style="width:25.1%"></i></div><b>8,807억</b></div><div class="crow"><span class="cn">모듈 2025</span><div class="cbar"><i style="width:2.2%"></i></div><b>760억</b></div><div class="crow"><span class="cn">모듈 2026 3Q</span><div class="cbar"><i style="width:2.0%"></i></div><b>335억</b></div></div></div><div class="cmpcard"><div class="cmp-cap">A/S 영업이익 증가율 (2026 3Q, YoY)</div><div class="cmpgrid" style="--nw:80px;--vw:38px"><div class="crow me"><span class="cn">A/S 영업이익</span><div class="cbar"><i style="width:100.0%"></i></div><b>+7.8%</b></div><div class="crow"><span class="cn">A/S 매출</span><div class="cbar"><i style="width:34.6%"></i></div><b>+2.7%</b></div></div></div></div><div class="cmpnote">A/S 부문이 사실상 그룹 이익의 전부를 책임지는 구조입니다. 매출은 2.7% 늘고 영업이익은 7.8% 늘어 판가·환율·관세 완화가 마진을 밀어올렸습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">모비스 브랜드 순정부품</strong> — 글로벌 정비부품 유통망</li><li><strong class="kw">현대차·기아 글로벌 판매 대수 기반</strong> — 800만 대 이상 누적 차량</li><li><strong class="kw">높은 마진</strong> — 매출 21.8%로 영업이익의 96% 이상</li><li><strong class="kw">환율·판가 레버리지</strong> — 판가 인상이 그대로 마진으로 연결</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">A/S 영업이익 +7.8%</strong> — 8,807억 원</li><li><strong class="kw">글로벌 판매가격 인상</strong> — 지역별 인상</li><li><strong class="kw">관세 부담 완화</strong> — 25%→15%</li><li><strong class="kw">2025년 매출 +10.2%</strong> — 12조 852억 → 13조 3,180억</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">환율 변동</strong> — 원화 강세 시 외화 매출 감소</li><li><strong class="kw">신흥국 수요</strong> — 인도·기타 지역 소비 둔화</li><li><strong class="kw">판가 인상 지속성</strong> — 추가 인상 여력 제한</li></ul></div></div></div></div><div class="pfoot">출처: 현대모비스 2025년 사업보고서(제49기) A/S 부문 · 2026년 3분기 경영실적(2026.10.30)·IR 자료</div></section><section class="card sec psec" id="elec"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>전동화·전장 (EV 부품)</h2><div class="kind">전동화 부품 · 전장부품 · 구동모터·인버터·전장</div></div><div class="psec-share"><div class="ps"><i>2026 Non-captive 수주</i><b>11.5억 달러</b><span>연간 목표 89.7억 달러의 13%</span></div><div class="ps"><i>전동화 수주 목표</i><b>28억 달러</b><span>2026년 · 핵심부품 수주 목표에 포함</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">전동화·전장 별도 매출 미공시(모듈·부품 부문에 포함)</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">전동화·전장 별도 영업이익 미공시</div></div><div class="mc gold"><div class="k">Non-captive 수주</div><div class="v">11.5억 달러</div><div class="s">2026 1~3Q 누적 · 연간 목표 89.7억 달러(전동화 28억 포함)의 13%</div></div></div></div><div class="blk"><div class="blk-h">수주·생산 추이 <small>2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">Non-captive 수주</div><div class="v">11.5억 달러</div><div class="s">2026 1~3Q 누적 · 연간 목표 89.7억 달러</div></div><div class="tile"><div class="k">전동화 수주 목표</div><div class="v">28억 달러</div><div class="s">2026년 · 2025년 대비 -2.1% (전체 목표)</div></div><div class="tile"><div class="k">BEV·xEV 생산</div><div class="v">+12.8% / +7.3%</div><div class="s">2026 3Q · HEV +5.4% (전년 동기 대비)</div></div><div class="tile"><div class="k">모듈 영업이익</div><div class="v">335억</div><div class="s">전장·전동화 믹스 개선으로 흑자 (2026 3Q)</div></div></div><div class="trend"><div class="trend-cap">2026년 1~3Q 지역별 Non-captive 수주 (백만 달러)</div><div class="tbars" role="img" aria-label="2026년 1~3Q 지역별 Non-captive 수주 (백만 달러)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(91.0% + 1px)">546</b><i style="height:91.0%"></i></div><div class="tlab">북미</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(67.0% + 1px)">402</b><i style="height:67.0%"></i></div><div class="tlab">유럽</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(18.2% + 1px)">109</b><i style="height:18.2%"></i></div><div class="tlab">중국</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(12.7% + 1px)">76</b><i style="height:12.7%"></i></div><div class="tlab">일본</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(3.0% + 1px)">15</b><i style="height:3.0%"></i></div><div class="tlab">인도</div></div></div><div class="trend-note">2026년 1~3분기 지역별 Non-captive 수주(백만 달러) 합계 1,148백만 달러(연간 계획 89.7억 달러의 13%). 3분기 주요 수주: 북미 Major OE 전장(MMX 멕시코, 사운드시스템·IVI·HUD), 중국 Major OE IVI·디스플레이(MTJ 천진), 인도 IVI·디스플레이(임대공장).</div></div></div></div><div class="blk"><div class="blk-h">전동화·전장 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">3분기 수주 지역</div><div class="v">북미 47.6%</div><div class="s">북미 546·유럽 402·중국 109·일본 76·인도 15백만 달러</div></div><div class="tile"><div class="k">주요 전장 제품</div><div class="v">IVI·HUD·사운드</div><div class="s">인포테인먼트·헤드업디스플레이·사운드시스템</div></div><div class="tile"><div class="k">고객사 전략</div><div class="v">BEV→HEV·ICE</div><div class="s">전동화 프로젝트 지연 · 모듈조립 수주로 보완</div></div><div class="tile"><div class="k">샤시모듈 수주</div><div class="v">약 7년</div><div class="s">미국 Major OE · 모듈 포함 연간 118억 달러 계획 초과 예상</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>전동화·전장은 모듈·부품 부문 안의 세부 축으로, 별도 매출·영업이익은 공시되지 않습니다.</li><li>회사는 IR에서 전동화 매출 확대와 수주 실적을 제시합니다.</li></ul><figure class="irq"><figcaption>현대모비스 2026 3Q 경영실적</figcaption><blockquote>“전동화 매출 증가 — 유럽 중심 전기차 물량 증가, 전기차(BEV) 생산량 +12.8% 증가 (전년 동기 대비, HEV +5.4%, xEV +7.3%)”</blockquote></figure><figure class="irq"><figcaption>현대모비스 2026 3Q 경영실적</figcaption><blockquote>“Non-captive 수주 ’26년 3분기(누계) 수주 실적 USD 11.5억 (연간 계획 대비 13% 달성). 2026년 목표는 2025년 실적 대비 2.1% 감소한 USD 89.7억 (전동화 부품 수주 목표 USD 28억 포함)”</blockquote></figure><ul class="pts"><li><strong class="kw">Non-captive 수주는 연간 목표의 13%</strong> 에 그쳐 목표 달성 부담이 있습니다.</li><li>고객사 전략 변경(BEV→HEV·ICE)으로 프로젝트가 지연되고, 기존 사양 유지·신기술 적용 축소 기조가 이어지고 있습니다.</li><li>대신 <strong class="kw">북미 Major OE 샤시모듈 수주(약 7년)</strong> 로 모듈 포함 연간 118억 달러 계획은 초과 달성할 것으로 회사는 전망했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">2026년 1~3Q 지역별 Non-captive 수주 (백만 달러)</div><div class="cmpgrid" style="--nw:64px;--vw:29px"><div class="crow me"><span class="cn">북미</span><div class="cbar"><i style="width:100.0%"></i></div><b>546</b></div><div class="crow"><span class="cn">유럽</span><div class="cbar"><i style="width:73.6%"></i></div><b>402</b></div><div class="crow"><span class="cn">중국</span><div class="cbar"><i style="width:20.0%"></i></div><b>109</b></div><div class="crow"><span class="cn">일본</span><div class="cbar"><i style="width:13.9%"></i></div><b>76</b></div><div class="crow"><span class="cn">인도</span><div class="cbar"><i style="width:2.7%"></i></div><b>15</b></div></div></div><div class="cmpcard"><div class="cmp-cap">현대차그룹 생산 증가율 (2026 3Q, YoY)</div><div class="cmpgrid" style="--nw:64px;--vw:45px"><div class="crow me"><span class="cn">BEV</span><div class="cbar"><i style="width:100.0%"></i></div><b>+12.8%</b></div><div class="crow"><span class="cn">xEV</span><div class="cbar"><i style="width:57.0%"></i></div><b>+7.3%</b></div><div class="crow"><span class="cn">HEV</span><div class="cbar"><i style="width:42.2%"></i></div><b>+5.4%</b></div></div></div></div><div class="cmpnote">3분기 누적 수주 1,148백만 달러 가운데 북미가 47.6%, 유럽이 35.0%를 차지했습니다. 수주 파이프라인은 북미·유럽 전장부품에 집중돼 있습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">전장부품 내재화</strong> — IVI·HUD·사운드시스템·디스플레이</li><li><strong class="kw">전동화 부품 포트폴리오</strong> — 구동모터·인버터·배터리 시스템</li><li><strong class="kw">현대차·기아 전동화 물량</strong> — BEV 생산 +12.8%</li><li><strong class="kw">현지 생산 거점</strong> — 멕시코(MMX)·중국(MTJ)·인도 임대공장</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">BEV 생산 +12.8%</strong> — 유럽 중심 전기차 물량 증가</li><li><strong class="kw">전장 수주</strong> — 북미·중국 Major OE IVI·HUD·사운드</li><li><strong class="kw">샤시모듈 수주</strong> — 미국 Major OE, 약 7년</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">수주 목표 달성 부담</strong> — 3분기 누적 13%</li><li><strong class="kw">고객사 전략 변경</strong> — BEV→HEV·ICE로 프로젝트 지연</li><li><strong class="kw">신기술 적용 축소</strong> — 완성차 수익성 강화 기조</li><li><strong class="kw">관세·원가</strong> — 부품 관세 15%, 메모리 반도체 비용</li></ul></div></div></div></div><div class="pfoot">출처: 현대모비스 2026년 3분기 경영실적·IR 자료(2026.10.30) · 2025년 사업보고서 · 한국경제(2026.10.30)</div></section><section class="card sec psec" id="robot"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>로보틱스·미래모빌리티</h2><div class="kind">로보틱스 액추에이터 · 자율주행 · 미래모빌리티</div></div><div class="psec-share"><div class="ps"><i>로보틱스 매출</i><b>비공개</b><span>별도 매출 미공시 · 2026 3Q IR에서 사업 준비 단계</span></div><div class="ps"><i>R&amp;D 투자</i><b>2조 1,631억</b><span>2026E · 2025년 1조 8,765억</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">로보틱스·미래모빌리티 별도 매출 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">로보틱스 별도 영업이익 미공시</div></div><div class="mc gold"><div class="k">R&amp;D 투자</div><div class="v">2조 1,631억</div><div class="s">2026E · R&amp;D 인력 6,158명 (2026 3Q) · 매출 대비 R&amp;D 비중 약 9%</div></div></div></div><div class="blk"><div class="blk-h">R&amp;D 투자 추이 <small>2023 ~ 2026E</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">로보틱스 액추에이터</div><div class="v">2026.11 시제품</div><div class="s">보스턴다이나믹스 아틀라스용 · 공급 2028년 예상</div></div><div class="tile"><div class="k">수주</div><div class="v">액추에이터 수주 완료</div><div class="s">미국 생산 · 핸드그리퍼 공동개발 · 퍼셉션모듈 입찰 참여</div></div><div class="tile"><div class="k">R&amp;D 투자</div><div class="v">2조 1,631억</div><div class="s">2026E · 2025년 1조 8,765억</div></div><div class="tile"><div class="k">R&amp;D 인력</div><div class="v">6,158명</div><div class="s">2026 3Q · CAPEX 2조 2,084억(2026E)</div></div></div><div class="trend"><div class="trend-cap">현대모비스 R&amp;D 투자 (억 원)</div><div class="tbars" role="img" aria-label="현대모비스 R&amp;D 투자 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(63.7% + 1px)">1.59만</b><i style="height:63.7%"></i></div><div class="tlab">2023</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(69.9% + 1px)">1.75만</b><i style="height:69.9%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(75.1% + 1px)">1.88만</b><i style="height:75.1%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(86.5% + 1px)">2.16만</b><i class="alt" style="height:86.5%"></i></div><div class="tlab">2026 E</div></div></div><div class="trend-note">R&amp;D 투자(억 원). 2022년 1조 3,709억 → 2025년 1조 8,765억 → 2026년 계획 2조 1,631억(연결 자회사 제외 기준). CAPEX는 2026년 2조 2,084억 원(R&amp;D 시설투자 포함).</div></div></div></div><div class="blk"><div class="blk-h">로보틱스·미래모빌리티 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">R&amp;D Tech Day</div><div class="v">2026.9</div><div class="s">「모빌리티 핵심부품에서 미래 로보틱스로의 확장」 · 60여 종 공개</div></div><div class="tile"><div class="k">히어로 제품</div><div class="v">10종</div><div class="s">기술경쟁력 갖춘 주요 글로벌 수주 품목으로 육성</div></div><div class="tile"><div class="k">아틀라스 액추에이터</div><div class="v">2028년 공급</div><div class="s">의왕연구소 시제품 2026.11 생산 · 성능·신뢰성 검증</div></div><div class="tile"><div class="k">핵심부품 확장</div><div class="v">핸드그리퍼·제어기</div><div class="s">퍼셉션 모듈 입찰 참여 · 제어기 기술 확보</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>로보틱스·미래모빌리티는 아직 매출·이익이 공시되지 않는 초기 단계로, R&amp;D 투자와 수주·시제품 일정으로 진행 상황을 봅니다.</li></ul><figure class="irq"><figcaption>현대모비스 2026 3Q 컨퍼런스콜</figcaption><blockquote>“다음 달부터 경기 의왕연구소에서 현대차그룹 계열 로봇기업 보스턴다이나믹스의 휴머노이드 로봇 아틀라스에 들어갈 액추에이터 시제품을 생산한다. 공급 시점은 2028년으로 예상된다”</blockquote></figure><figure class="irq"><figcaption>현대모비스 2026 3Q IR 자료</figcaption><blockquote>“2026 R&amp;D Tech Day: 9월 「모빌리티 핵심부품에서 미래 로보틱스로의 확장」이라는 주제로 60여종의 R&amp;D 성과 공개. 기술경쟁력 갖춘 히어로 제품 10종 선정, 주요 글로벌 수주 품목으로 육성. 로보틱스 액추에이터 2종 최초 공개(9월) 및 시제품 생산(11월)”</blockquote></figure><ul class="pts"><li><strong class="kw">로보틱스는 이익이 아니라 투자 단계</strong>입니다.</li><li>액추에이터 수주는 완료됐고, 핸드그리퍼는 공동개발, 퍼셉션모듈은 입찰에 참여하고 있습니다.</li><li><strong class="kw">R&amp;D 투자 2조 1,631억 원(2026E)</strong> — 매출 대비 약 9% 수준으로, 미래 모빌리티·로보틱스 역량 확보에 집중하고 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">R&amp;D 투자 추이 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:76px"><div class="crow me"><span class="cn">2026 E</span><div class="cbar"><i style="width:100.0%"></i></div><b>2조 1,631억</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:86.8%"></i></div><b>1조 8,765억</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:80.8%"></i></div><b>1조 7,486억</b></div><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:73.6%"></i></div><b>1조 5,925억</b></div></div></div><div class="cmpcard"><div class="cmp-cap">R&amp;D 투자·인력 (2026)</div><div class="cmpgrid" style="--nw:105px;--vw:76px"><div class="crow"><span class="cn">CAPEX (2026E)</span><div class="cbar"><i style="width:100.0%"></i></div><b>2조 2,084억</b></div><div class="crow me"><span class="cn">R&amp;D 투자 (2026E)</span><div class="cbar"><i style="width:97.9%"></i></div><b>2조 1,631억</b></div></div></div></div><div class="cmpnote">R&amp;D 투자는 2023년 1조 5,925억 원에서 2026년 2조 1,631억 원으로 매년 늘고 있고, R&amp;D 인력도 6,158명(2026 3Q)으로 확대됐습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">액추에이터 수주 완료</strong> — 미국 생산 · 보스턴다이나믹스 아틀라스 공급(2028년 예상)</li><li><strong class="kw">현대차그룹 로봇 밸류체인</strong> — 보스턴다이나믹스·현대차 제조 로봇</li><li><strong class="kw">R&amp;D 역량</strong> — 2026년 2조 1,631억 원·인력 6,158명·특허 포트폴리오</li><li><strong class="kw">핵심부품 기술 내재화</strong> — 구동·제어·센서·퍼셉션</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">액추에이터 시제품 11월 생산</strong> — 2028년 공급 예상</li><li><strong class="kw">핸드그리퍼·퍼셉션모듈·제어기</strong> — 제품군 확장</li><li><strong class="kw">R&amp;D Tech Day</strong> — 히어로 제품 10종 육성</li><li><strong class="kw">R&amp;D +15.3%</strong> — 2025년 1조 8,765억 → 2026E 2조 1,631억</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">매출 발생 시점</strong> — 액추에이터 공급 2028년 예상</li><li><strong class="kw">초기 투자 부담</strong> — R&amp;D·CAPEX 증가로 비용 부담</li><li><strong class="kw">기술·양산 검증</strong> — 성능·신뢰성 검증 단계</li></ul></div></div></div></div><div class="pfoot">출처: 현대모비스 2026년 3분기 경영실적·IR 자료(2026.10.30) · 한국경제(2026.10.30) · 현대모비스 R&amp;D Tech Day(2026.9) 보도</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">현대모비스 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>현대모비스는 <strong class="kw">부채비율 42.5%</strong>(2026년 9월말)로 자동차 부품사 가운데서도 매우 낮은 편이며, 총차입금 2.41조 원 대비 현금성 자산이 많아 <strong class="kw">순현금 약 8.6조 원</strong> 구조입니다.</li><li>2025년 말 부채비율은 43.1%였고, 매년 안정적인 현금흐름(2025년 영업활동현금흐름 4.47조 원)을 바탕으로 배당·R&amp;D 투자를 이어가고 있습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">42.5%<small>부채 21.06조 원 ÷ 자본 49.54조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>21.06조 원</b></li><li><span>자본총계</span><b>49.54조 원</b></li><li><span>총차입금</span><b>2.41조 원</b></li><li><span>순현금</span><b>8.58조 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">43.1%<small>부채 21.19조 원 ÷ 자본 49.21조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>21.19조 원</b></li><li><span>자본총계</span><b>49.21조 원</b></li><li><span>총차입금</span><b>3.67조 원</b></li><li><span>순현금</span><b>8.15조 원</b></li></ul></div></div><div class="note">현대모비스 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준. 부채비율은 부채총계÷자본총계, 순현금은 현금성자산−총차입금.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>현대모비스 2025년 사업보고서(제49기)</b><span>부문별 매출·영업이익(모듈 47조 8,001억·760억, A/S 13조 3,180억·3조 5,035억), 당기순이익 3조 6,647억, 지분법이익 1조 4,000억</span></div></li><li><em>02</em><div><b>현대모비스 2026년 3분기 경영실적(2026.10.30)·공시</b><span>3Q 매출 15조 7,233억(+4.6%)·영업이익 9,141억(+17.2%), 1~3Q 매출 47조 6,085억·영업이익 2조 6,919억, 부문별 손익</span></div></li><li><em>03</em><div><b>현대모비스 2026 3Q IR 자료</b><span>모듈·핵심부품 12조 2,739억·335억 흑자, A/S 3조 4,494억·8,807억, BEV 생산 +12.8%, Non-captive 수주 11.5억 달러, R&amp;D 2조 1,631억</span></div></li><li><em>04</em><div><b>현대모비스 2026 3Q 컨퍼런스콜(한국경제 2026.10.30)</b><span>아틀라스 액추에이터 11월 시제품 생산·2028년 공급 예상, 핸드그리퍼·퍼셉션모듈·제어기 확장</span></div></li><li><em>05</em><div><b>현대모비스 IR(2026 3Q, 수주)</b><span>지역별 Non-captive 수주(북미 546·유럽 402·중국 109·일본 76·인도 15백만 달러), 샤시모듈 수주(미국 Major OE, 약 7년)</span></div></li><li><em>06</em><div><b>현대모비스 R&amp;D Tech Day(2026.9)</b><span>60여 종 R&amp;D 성과, 히어로 제품 10종, 로보틱스 액추에이터 2종 공개·시제품 생산</span></div></li><li><em>07</em><div><b>현대모비스 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 70.60조·부채 21.06조·자본 49.54조 (2026.9), 자산 70.40조·부채 21.19조·자본 49.21조 (2025.12)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>사업부문 매출 비중(2026 3Q), 모듈·A/S 영업이익 기여도, A/S 3Q25 매출 역산</span></div></li></ol><div class="note">회사 공시 보고부문은 모듈·부품제조와 A/S용 부품 2개이며, 전동화·전장·로보틱스는 모듈·부품 부문에 포함되어 별도 매출·영업이익이 공시되지 않아 &quot;비공개&quot;로 표기했습니다. 2026년 3분기 매출 비중은 3분기 단독 매출(15조 7,233억 원) 기준이고, 2025년은 연간 기준입니다. A/S 3분기 2025년 매출(3조 3,589억 원)은 2026년 3분기 증감률(+2.7%)에서 역산한 참고치입니다. 지분법이익(2025년 1조 4,000억 원)이 당기순이익(3조 6,647억 원)에 크게 기여해 영업이익(3조 3,575억 원)과 순이익의 차이가 큽니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#012330">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · 현대모비스(012330) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #012330 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

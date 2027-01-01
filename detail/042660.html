@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="한화오션(042660) 사업분야 상세 리포트 — 상선 · 특수선 · 에너지플랜트(EPU) 3축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>한화오션 (042660) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#042660">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">Hanwha Ocean · Business Detail</p>
+    <h1>한화오션 사업분야 상세<span class="code">042660</span></h1>
+    <div class="sub">동일 발행기업(042660) · 보통주 단일 상장 · 상선·특수선·에너지플랜트 3축 상세 리포트</div>
+    <div class="chips"><span class="tag">조선 · 해양플랜트</span><span class="badge">국내 1위 선박 수주 점유율(2025) · 수주잔고 362억 달러</span><span class="tag">3대 사업부문 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">3축 비교</a><a href="#ship"><b>01</b>상선 (LNG·LPG·원유·컨테이너)</a><a href="#naval"><b>02</b>특수선 (잠수함·수상함)</a><a href="#epu"><b>03</b>에너지플랜트 (EPU)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">한화오션 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">12조 7,835억 원</div><div class="s">영업이익 1조 1,676억 · 당기순이익 1조 2,459억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">12조 670억 원</div><div class="s">+28% YoY · 3Q 3조 4,139억(+13%)</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">1조 6,629억 원</div><div class="s">+81% YoY · 3Q 4,857억 · OPM 14.2%</div></div><div class="kpi"><div class="k">수주잔고 (9월말)</div><div class="v">362.2억 달러</div><div class="s">165척 · 상선 268.3억·EPU 39.1억·특수선 54.8억</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">3축 비교 요약 <small>상선 · 특수선 · 에너지플랜트(EPU)</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#ship" aria-label="상선 (LNG·LPG·원유·컨테이너) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">상선<em>Commercial</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">82.3%</b><span class="cs">10조 5,234억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">75.3%</b><span class="cs">3Q 2조 7,150억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">25.3%</b><span class="cs">수주량 점유율 25.3% 2위 (2026 3Q) · 3Q 영업이익 4,718억 · OPM 17.4%</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">1~3Q 영업이익 1조 7,079억(+86%) · 3Q OPM 17.4% · LNG 수주잔고 55척 140.5억 달러</span></td></tr><tr><th scope="row" class="axis"><a href="#naval" aria-label="특수선 (잠수함·수상함) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">특수선<em>Naval</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">10.1%</b><span class="cs">3Q 3,630억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">8.4%</b><span class="cs">1조 84억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">비공개</b><span class="cs">3Q 영업손실 706억 (적자확대) · 수주잔고 54.8억 달러 · 장보고-Ⅲ</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">1~3Q 매출 1조 84억(+10%) · 영업손익 -942억(적자전환) · 수주잔고 54.8억 달러</span></td></tr><tr><th scope="row" class="axis"><a href="#epu" aria-label="에너지플랜트 (EPU) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">에너지플랜트<em>EPU</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">14.6%</b><span class="cs">3Q 5,275억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">23.3%</b><span class="cs">2조 8,064억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">비공개</b><span class="cs">3Q 매출 5,275억 (+94%) · 영업이익 914억 · FPSO C/O · 수주잔고 39.1억 달러</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">1~3Q 매출 2조 8,064억(+351%) · 영업이익 402억(흑자전환) · FPSO C/O·드릴십 용선 수익</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~03 상세 섹션으로 이동합니다. 2026년 3분기부터 제품군 구분이 상선·특수선·EPU로 바뀌어 비중은 3분기 단독 기준으로 비교했습니다. 사업별 손익은 회사 내부 관리기준(제품군별 손익)입니다.</div></div>
+    <p class="intro">옛 대우조선해양으로 LNG선·LPG선·원유운반선·컨테이너선 등 상선과 잠수함·구축함(특수선), FPSO·해상풍력 설치선 등 에너지플랜트(EPU)를 건조합니다. 2025년 연결 매출 12조 7,835억 원·영업이익 1조 1,676억 원·당기순이익 1조 2,459억 원, 2026년 1~3분기 매출 12조 670억 원(+28%)·영업이익 1조 6,629억 원(+81%)을 기록했습니다. 9월말 인도기준 수주잔고 165척 362.2억 달러, 2025년 선박 수주량 점유율 30.9%로 국내 1위였습니다.</p>
+    <div class="segs"><span class="seg">상선 (LNG·LPG·원유·컨테이너)</span><span class="seg">특수선 (잠수함·수상함)</span><span class="seg">에너지플랜트 (EPU) · 해양</span><span class="seg">기타</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 3분기 매출 비중 (3분기 단독 · 부문 합계 정규화)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 3분기 (3조 2,234억)</span><b>상선 79.2% · 특수선 12.1% · EPU 8.7%</b></div><div class="stack"><span style="width:79.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="상선 79.2%">79.2%</span><span style="width:12.1%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="특수선 12.1%">12.1%</span><span style="width:8.7%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="EPU 8.7%">8.7%</span></div></div><div class="row"><div class="lab"><span>2026년 3분기 (3조 4,139억)</span><b>상선 75.3% · 특수선 10.1% · EPU 14.6%</b></div><div class="stack"><span style="width:75.3%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="상선 75.3%">75.3%</span><span style="width:10.1%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="특수선 10.1%">10.1%</span><span style="width:14.6%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="EPU 14.6%">14.6%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>상선</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>특수선</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>EPU</span></div></div>
+    <div class="note">2026년 3분기 실적발표의 제품군 분류(상선·특수선·EPU) 기준으로 3분기 단독 매출 비중을 계산했습니다. 연결조정 등 기타(-5.6% 수준)는 제외하고 정규화했습니다. 2025년 연간 공시 분류는 상선 82.3%·해양 및 특수선 15.9%·E&amp;I 6.4%로 2026년(특수선·EPU 분리)과 다르므로, 비교는 2025년 3분기와 2026년 3분기 단독으로 했습니다.</div>
+  </section>
+
+  <section class="card sec psec" id="ship"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>상선 (LNG·LPG·원유·컨테이너)</h2><div class="kind">상선 · LNG·LPG·암모니아·원유운반선·컨테이너선</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>82.3%</b><span>10조 5,234억 원</span></div><div class="ps"><i>2026 3Q 매출 비중</i><b>75.3%</b><span>3Q 2조 7,150억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">72.5%</div><div class="s">2026 1~3Q 상선 8조 7,474억 · 연결 매출 12조 670억</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">102.7%</div><div class="s">2026 1~3Q 상선 1조 7,079억 · 전사 1조 6,629억 (특수선·EPU 손익 상쇄)</div></div><div class="mc gold"><div class="k">국내 시장점유율</div><div class="v">25.3%</div><div class="s">선박 수주량 점유율 2위 (2026년 9월말, 천GT) · 2025년 30.9% 1위</div></div></div></div><div class="blk"><div class="blk-h">상선 매출·수주 <small>2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">10조 5,234억</div><div class="s">연결의 82.3% · 2024년 5조 8,180억</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">8조 7,474억</div><div class="s">+12% YoY · 3Q 2조 7,150억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">1조 7,079억</div><div class="s">+86% YoY · 3Q 4,718억(OPM 17.4%)</div></div><div class="tile"><div class="k">9월말 수주잔고</div><div class="v">136척 268.3억</div><div class="s">LNG 55척 140.5억·컨테이너 29척 61.2억·탱커 41척 53.4억</div></div></div><div class="trend"><div class="trend-cap">상선 분기 매출 (조 원)</div><div class="tbars" role="img" aria-label="상선 분기 매출 (조 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(30.9% + 1px)">24.6</b><i style="height:30.9%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(45.7% + 1px)">26.9</b><i style="height:45.7%"></i></div><div class="tlab">4Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.5% + 1px)">32.4</b><i style="height:82.5%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(47.7% + 1px)">27.2</b><i class="alt" style="height:47.7%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">상선 분기 매출(조 원). 3Q26 2조 7,150억(전년 2조 4,639억, +10%)으로 조업일수 감소·환율 영향으로 전분기(3조 2,382억) 대비 -16%. 1~3Q 누적 8조 7,474억(+12%).</div></div></div></div><div class="blk"><div class="blk-h">상선 주요 지표 (2026 9월말)</div><div class="tiles t4"><div class="tile"><div class="k">LNG선 수주잔고</div><div class="v">55척 140.5억</div><div class="s">인도기준 · 2026년 LNG 수주 8척 20.0억 달러</div></div><div class="tile"><div class="k">컨테이너선 잔고</div><div class="v">29척 61.2억</div><div class="s">2025년 17척 37.3억·2026년 6척 11.3억 수주</div></div><div class="tile"><div class="k">탱커 잔고</div><div class="v">41척 53.4억</div><div class="s">2026년 18척 23.5억 달러 수주 (VLCC 등)</div></div><div class="tile"><div class="k">국내 점유율</div><div class="v">25.3%</div><div class="s">2026년 9월말 4,868천GT · HD현대중공업 33.6%에 이어 2위</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>상선 부문은 LNG선·LPG/암모니아선·원유운반선(VLCC)·컨테이너선을 건조하며, 고선가 물량 비중과 원가 절감이 마진을 결정합니다.</li></ul><figure class="irq"><figcaption>한화오션 2026 3Q 실적발표</figcaption><blockquote>“매출 조업일수 감소 및 환율 영향으로 전분기 대비 매출 감소 · 손익 조업일수 감소 및 환율 영향에도 고선가 물량 기반으로 견조한 수익성 유지”</blockquote></figure><figure class="irq"><figcaption>한화오션 2026 3Q 실적발표</figcaption><blockquote>“3Q26 상선 매출 27,150억원, 영업이익 4,718억원(OPM 17.4%, YoY +54%). 2026년 누계 매출 87,474억원(+12%), 영업이익 17,079억원(+86%)”</blockquote></figure><ul class="pts"><li><strong class="kw">상선이 전사 영업이익 1조 6,629억 원을 모두 만들고도 남는 구조</strong> — 1~3분기 상선 영업이익 1조 7,079억 원(전사의 102.7%)으로 특수선·EPU 손익을 상쇄했습니다.</li><li><strong class="kw">LNG선 수주잔고 55척 140.5억 달러</strong> — 미국 중심 LNG 공급 확대와 노후선 교체 수요가 중장기 신조 수요를 뒷받침합니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">국내 조선사 선박 수주량 점유율 (2026년 9월말, 천GT)</div><div class="cmpgrid" style="--nw:81px;--vw:111px"><div class="crow"><span class="cn">HD현대중공업</span><div class="cbar"><i style="width:100.0%"></i></div><b>33.6%</b></div><div class="crow me"><span class="cn">한화오션</span><div class="cbar"><i style="width:75.3%"></i></div><b>25.3% (4,868천GT)</b></div><div class="crow"><span class="cn">삼성중공업</span><div class="cbar"><i style="width:69.0%"></i></div><b>23.2%</b></div><div class="crow"><span class="cn">HD현대삼호</span><div class="cbar"><i style="width:31.2%"></i></div><b>10.5%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">상선 부문 영업이익률 (%)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>22.7%</b></div><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:76.7%"></i></div><b>17.4%</b></div><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:55.1%"></i></div><b>12.5%</b></div></div></div></div><div class="cmpnote">2025년 선박 수주량 점유율 30.9%로 1위였지만, 2026년 9월말에는 HD현대중공업(33.6%)에 밀려 2위(25.3%)입니다. 상선 영업이익률은 3분기 조업일수·환율 영향으로 전분기 22.7%→17.4%로 낮아졌습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">LNG선 수주잔고 55척 140.5억 달러</strong> — 고가 가스선 중심</li><li><strong class="kw">2025년 선박 수주량 점유율 30.9% 1위</strong></li><li><strong class="kw">고선가 수주잔고</strong> — 2024년 이후 수주분 매출 인식 확대</li><li><strong class="kw">미국 필리핀십야드 인수</strong> — 미국 시장 진출 교두보</li><li><strong class="kw">암모니아·VLAC 등 친환경 선종</strong> — 11척 13.0억 달러 잔고</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">LNG선 수요</strong> — 미국 LNG 수출 프로젝트·노후선 교체 (선대 31%가 2038년까지 25년 이상)</li><li><strong class="kw">고선가 물량 매출 인식</strong> — 2024년 이후 수주 잔고 매출화</li><li><strong class="kw">2026년 수주 38척 61.8억 달러</strong> (9월말)</li><li><strong class="kw">원가 절감·생산성 향상</strong> — 상선 OPM 17%대 유지</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">조업일수·환율</strong> — 3분기 매출 QoQ -16%, 영업이익 QoQ -36%</li><li><strong class="kw">단기 선복 공급</strong> — 281척 대규모 인도 예정</li><li><strong class="kw">컨테이너선 발주 둔화</strong> — 선별적 발주 전망</li><li><strong class="kw">후판 등 원자재·인건비</strong> — 원가 상승 압력</li></ul></div></div></div></div><div class="pfoot">출처: 한화오션 2026년 3분기 실적발표(2026.10.27)·IR 자료 · 2026년 3분기 분기보고서(2026.11.11) · 2025년 사업보고서(제26기) · 한국조선해양플랜트협회</div></section><section class="card sec psec" id="naval"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>특수선 (잠수함·수상함)</h2><div class="kind">특수선 · 잠수함·수상함(구축함·호위함)</div></div><div class="psec-share"><div class="ps"><i>2026 3Q 매출 비중</i><b>10.1%</b><span>3Q 3,630억 원</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>8.4%</b><span>1조 84억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">8.4%</div><div class="s">2026 1~3Q 특수선 매출 1조 84억 · 연결 매출 12조 670억</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">-5.7%</div><div class="s">2026 1~3Q 특수선 -942억(적자전환) · 전사 1조 6,629억</div></div><div class="mc na"><div class="k">시장점유율</div><div class="v">비공개</div><div class="s">특수선 수주·시장 점유율 미공시 · 수주잔고 17건 54.8억 달러</div></div></div></div><div class="blk"><div class="blk-h">특수선 매출·손익 <small>2025 3Q · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">1조 84억</div><div class="s">+10% YoY · 3Q 3,630억(+11% QoQ)</div></div><div class="tile"><div class="k">2026 1~3Q 영업손익</div><div class="v">-942억</div><div class="s">적자전환 (2025년 3분기 288억 흑자)</div></div><div class="tile"><div class="k">2026 3Q 영업손익</div><div class="v">-706억</div><div class="s">영업이익률 -19.4% · 고정비·예정원가 상승</div></div><div class="tile"><div class="k">9월말 수주잔고</div><div class="v">54.8억 달러</div><div class="s">17건 (인도기준) · 2026년 수주 2건 6.2억 달러</div></div></div><div class="trend"><div class="trend-cap">특수선 분기 매출 (억 원)</div><div class="tbars" role="img" aria-label="특수선 분기 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.0% + 1px)">3,688</b><i style="height:82.0%"></i></div><div class="tlab">4Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(70.7% + 1px)">3,183</b><i style="height:70.7%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(72.7% + 1px)">3,272</b><i style="height:72.7%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(80.7% + 1px)">3,630</b><i class="alt" style="height:80.7%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">특수선 분기 매출(억 원). 3Q26 3,630억(3Q25 3,750억 대비 -3%). 잠수함·수상함 공정 진행으로 매출은 안정적이지만, 영업손익은 3Q26 -706억(영업이익률 -19.4%)으로 적자 확대.</div></div></div></div><div class="blk"><div class="blk-h">특수선 주요 지표 (2026)</div><div class="tiles t4"><div class="tile"><div class="k">주요 사업</div><div class="v">장보고-Ⅲ·울산급</div><div class="s">장보고-Ⅲ B2·울산급 Batch-Ⅲ 5·6번함 공정</div></div><div class="tile"><div class="k">2026년 전망</div><div class="v">매출 증가</div><div class="s">공정 조기화 노력으로 전년 대비 매출 증가 예상</div></div><div class="tile"><div class="k">수익성</div><div class="v">C/O 확보 추진</div><div class="s">일회성 요인 변동성 · 고정비 부담 · 원가 절감</div></div><div class="tile"><div class="k">수주잔고 구성</div><div class="v">특수선 및 기타</div><div class="s">17건 54.8억 달러 (인도기준, 9월말)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>특수선은 잠수함(장보고-Ⅲ)·수상함(울산급 Batch-Ⅲ 등)을 건조하며, 회사는 제품군별 손익(내부 관리기준)으로 실적을 공시합니다.</li></ul><figure class="irq"><figcaption>한화오션 2026 3Q 실적발표</figcaption><blockquote>“특수선 3Q26 매출 3,630억원, 영업이익 -706억원(영업이익률 -19.4%). 고정비 부담 및 일부 프로젝트의 예정원가 상승 영향. 잠수함 및 수상함 사업의 안정적인 공정 진행에 힘입어 견조한 매출 수준 유지”</blockquote></figure><figure class="irq"><figcaption>한화오션 2026 3Q 실적발표</figcaption><blockquote>“특수선 2026년 전망: 매출은 장보고-Ⅲ B2 #2번함, 울산급 Batch-III 5·6번함 공정 조기화 노력으로 전년 대비 매출액 증가 예상. 손익은 일회성 요인에 따른 변동성이 존재하는 가운데, 고정비 부담이 있으나 C/O 확보 및 원가 절감 지속 추진”</blockquote></figure><ul class="pts"><li><strong class="kw">특수선은 매출(1조 84억 원, +10%)은 늘었지만 942억 원 영업손실</strong>로 적자 전환했습니다.</li><li>3분기 단독 영업이익률은 -19.4%로, 고정비 부담과 일부 프로젝트 예정원가 상승이 원인입니다.</li><li>회사는 <strong class="kw">주문주 협상(Change Order 및 Incentive 확보)</strong> 으로 손익 개선을 추진하고 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">특수선 분기 영업손익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:66px"><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:100.0%"></i></div><b>288 (흑자)</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:2.0%"></i></div><b>-29</b></div><div class="crow"><span class="cn">1Q26</span><div class="cbar"><i style="width:2.0%"></i></div><b>-208</b></div><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:2.0%"></i></div><b>-706</b></div></div></div><div class="cmpcard"><div class="cmp-cap">특수선 분기 매출 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:41px"><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:100.0%"></i></div><b>3,750</b></div><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:96.8%"></i></div><b>3,630</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:87.3%"></i></div><b>3,272</b></div></div></div></div><div class="cmpnote">특수선 영업손익은 2025년 3분기 흑자(288억 원)에서 2026년 1분기부터 적자로 돌아서 3분기 -706억 원까지 적자 폭이 커졌습니다. 매출은 분기 3,200~3,750억 원대로 안정적입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 유일 잠수함·수상함 건조 능력</strong> — 장보고-Ⅲ 사업</li><li><strong class="kw">수주잔고 54.8억 달러</strong> — 장기 국방 사업 물량</li><li><strong class="kw">미국 필리핀십야드 인수</strong> — 미 해군 MRO 진출 기반</li><li><strong class="kw">HD현대·삼성중공업 대비 특수선 비중 높음</strong></li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">수상함·잠수함 공정 조기화</strong> — 2026년 매출 증가 예상</li><li><strong class="kw">Change Order·Incentive 확보 추진</strong></li><li><strong class="kw">2026년 수주 6.2억 달러</strong> (9월말)</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">적자 확대</strong> — 3Q26 -706억 원(OPM -19.4%)</li><li><strong class="kw">고정비 부담</strong> — 매출 대비 고정비 비중 높음</li><li><strong class="kw">예정원가 상승</strong> — 일부 프로젝트 원가 부담</li><li><strong class="kw">일회성 요인</strong> — 분기 손익 변동성 큼</li></ul></div></div></div></div><div class="pfoot">출처: 한화오션 2026년 3분기 실적발표(2026.10.27)·IR 자료 · 2026년 3분기 분기보고서 · 2025년 사업보고서</div></section><section class="card sec psec" id="epu"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>에너지플랜트 (EPU)</h2><div class="kind">에너지플랜트 · FPSO·해상풍력 설치선(WTIV)·플랜트</div></div><div class="psec-share"><div class="ps"><i>2026 3Q 매출 비중</i><b>14.6%</b><span>3Q 5,275억 원</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>23.3%</b><span>2조 8,064억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">23.3%</div><div class="s">2026 1~3Q EPU 2조 8,064억 · 연결 매출 12조 670억</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">2.4%</div><div class="s">2026 1~3Q EPU 402억 · 전사 1조 6,629억 (3Q 914억)</div></div><div class="mc na"><div class="k">시장점유율</div><div class="v">비공개</div><div class="s">에너지플랜트 점유율 미공시 · 수주잔고 12건 39.1억 달러</div></div></div></div><div class="blk"><div class="blk-h">EPU 매출·손익 <small>2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출 (E&amp;I)</div><div class="v">8,194억</div><div class="s">2025년 사업보고서 E&amp;I 부문 (6.4%)</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">2조 8,064억</div><div class="s">+351% YoY · 3Q 5,275억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">402억</div><div class="s">흑자전환 · 3Q 914억(OPM 17.3%)</div></div><div class="tile"><div class="k">9월말 수주잔고</div><div class="v">39.1억 달러</div><div class="s">12건 · WTIV 1척 5.3억·Wind 2건 15.9억·Plant 8건 13.2억</div></div></div><div class="trend"><div class="trend-cap">EPU 분기 매출 (억 원)</div><div class="tbars" role="img" aria-label="EPU 분기 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(18.8% + 1px)">4,143</b><i style="height:18.8%"></i></div><div class="tlab">4Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(10.0% + 1px)">2,209</b><i style="height:10.0%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(93.5% + 1px)">20,579</b><i style="height:93.5%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(24.0% + 1px)">5,275</b><i class="alt" style="height:24.0%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">EPU 분기 매출(억 원). 2Q26 2조 579억은 FPSO 매출 일괄 인식 효과, 3Q26 5,275억(3Q25 2,713억, +94%). 1~3Q 누적 2조 8,064억(+351%). 3Q26 영업이익 914억(OPM 17.3%, 흑자전환).</div></div></div></div><div class="blk"><div class="blk-h">EPU 주요 지표 (2026)</div><div class="tiles t4"><div class="tile"><div class="k">FPSO C/O</div><div class="v">3Q 914억</div><div class="s">계약 변경(Change Order) 인식 · Drillship 용선 수익</div></div><div class="tile"><div class="k">2026년 수주</div><div class="v">4건 9.2억</div><div class="s">WTIV 1척 5.3억·Plant 3건 3.9억 (9월말)</div></div><div class="tile"><div class="k">해상풍력</div><div class="v">2건 15.9억</div><div class="s">Wind Power 수주잔고 · 설치선 WTIV 1척 5.3억</div></div><div class="tile"><div class="k">2025년 수주</div><div class="v">5건 17.7억</div><div class="s">Wind 13.4억·Plant 1.9억·기타 0.6억</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>에너지플랜트(EPU)는 FPSO·해상풍력 설치선(WTIV)·발전·플랜트를 포함하며, 2026년 3분기부터 종전 &quot;해양 및 특수선·E&amp;I&quot;에서 특수선과 분리됐습니다.</li></ul><figure class="irq"><figcaption>한화오션 2026 3Q 실적발표</figcaption><blockquote>“EPU 3Q26 매출 5,275억원, 영업이익 914억원(OPM 17.3%, YoY +94%). 전 분기 일회성 요인 소멸에 따른 기저효과 및 FPSO 공사 Change Order 확보 영향 · FPSO Change Order 인식 및 Drillship 용선 수익에 따른 이익 증가”</blockquote></figure><figure class="irq"><figcaption>한화오션 2026 3Q 실적발표</figcaption><blockquote>“EPU 2026년 전망: FPSO 매출 일괄 인식 효과와 착공 지연 프로젝트의 공정 정상화, 신규 프로젝트 생산 공정 진입으로 매출 증가. 손익은 진행공사 인도, 신규 수주 순연에 따른 고정비 부담으로 손익 저조 예상되나, 주문주 협상(Change Order 및 Incentive 확보)을 통해 손익 개선 추진”</blockquote></figure><ul class="pts"><li><strong class="kw">EPU가 3분기 영업이익 914억 원(17.3%)</strong> 으로 흑자 전환하며 특수선 적자(-706억 원)를 상당 부분 상쇄했습니다.</li><li><strong class="kw">1~3분기 매출 2조 8,064억 원(+351%)</strong> 은 2분기 FPSO 매출 2조 579억 원 일괄 인식에 따른 기저효과가 큽니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">EPU 분기 매출 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:135px"><div class="crow me"><span class="cn">2Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>2조 579억 (FPSO 일괄)</b></div><div class="crow"><span class="cn">3Q26</span><div class="cbar"><i style="width:25.6%"></i></div><b>5,275</b></div><div class="crow"><span class="cn">4Q25</span><div class="cbar"><i style="width:20.1%"></i></div><b>4,143</b></div><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:13.2%"></i></div><b>2,713</b></div></div></div><div class="cmpcard"><div class="cmp-cap">EPU 분기 영업손익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:90px"><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>914 (흑자전환)</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:10.7%"></i></div><b>98</b></div><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:2.0%"></i></div><b>-526</b></div></div></div></div><div class="cmpnote">EPU 손익은 프로젝트 공정과 계약 변경(C/O)에 따라 분기 변동성이 매우 큽니다. 3분기는 C/O 인식과 드릴십 용선 수익으로 914억 원 흑자를 냈습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">FPSO·해양플랜트 시공 경험</strong> — 대우조선해양 시절부터 축적</li><li><strong class="kw">WTIV(해상풍력 설치선) 1척 5.3억 달러</strong> — 해상풍력 수요</li><li><strong class="kw">수주잔고 39.1억 달러</strong> — 12건</li><li><strong class="kw">Drillship 용선 사업</strong> — 시황에 따른 추가 수익</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">FPSO C/O 인식</strong> — 3Q 영업이익 914억 원</li><li><strong class="kw">매출 +351%</strong> — 2조 8,064억 원</li><li><strong class="kw">해상풍력 WTIV·Wind 프로젝트</strong> — 15.9억 달러 잔고</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">분기 변동성</strong> — 2Q 일괄 인식의 기저효과 소멸</li><li><strong class="kw">고정비 부담</strong> — 신규 수주 순연 시 적자 전환(2025년 3Q -526억)</li><li><strong class="kw">착공 지연 프로젝트</strong> — 공정 정상화 필요</li><li><strong class="kw">원가·일정 리스크</strong> — 해양 프로젝트 특성</li></ul></div></div></div></div><div class="pfoot">출처: 한화오션 2026년 3분기 실적발표(2026.10.27)·IR 자료 · 2026년 3분기 분기보고서 · 2025년 사업보고서(부문별 매출)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">한화오션 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>한화오션은 2025년 유상증자·이익 개선으로 <strong class="kw">부채비율이 226.2%(2025년 말)에서 174.1%(2026년 9월말)로 낮아졌습니다</strong>.</li><li>선수금(계약부채)이 큰 조선업 특성과 2024년 필리핀십야드 인수 등으로 총차입금 5.88조 원(단기 3.14조 원)을 보유하고 있어, 차입금 만기 구조 관리가 과제입니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">174.1%<small>부채 12.94조 원 ÷ 자본 7.43조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>12.94조 원</b></li><li><span>자본총계</span><b>7.43조 원</b></li><li><span>총차입금</span><b>5.88조 원</b></li><li><span>단기차입금</span><b>3.14조 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">226.2%<small>부채 13.97조 원 ÷ 자본 6.18조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>13.97조 원</b></li><li><span>자본총계</span><b>6.18조 원</b></li><li><span>총차입금</span><b>5.78조 원</b></li><li><span>단기차입금</span><b>3.06조 원</b></li></ul></div></div><div class="note">한화오션 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준. 부채비율은 부채총계÷자본총계로 계산.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>한화오션 2025년 사업보고서(제26기)</b><span>2025년 매출 12조 7,835억·영업이익 1조 1,676억·당기순이익 1조 2,459억, 부문별 매출(상선 82.3%·해양 및 특수선 15.9%·E&amp;I 6.4%), 시장점유율 30.9%(2025)</span></div></li><li><em>02</em><div><b>한화오션 2026년 3분기 실적발표(2026.10.27)·IR 자료</b><span>3Q 매출 3조 4,139억·영업이익 4,857억(OPM 14.2%), 1~3Q 매출 12조 670억(+28%)·영업이익 1조 6,629억(+81%), 부문별 손익, 수주잔고 165척 362.2억 달러</span></div></li><li><em>03</em><div><b>한화오션 2026년 3분기 분기보고서(2026.11.11)</b><span>사업부문별 매출(해양 수출 10조 6,380억·내수 1조 9,241억), 수주잔고 31조 7,066억 원, 계약잔액 추이</span></div></li><li><em>04</em><div><b>한화오션 수주잔고 자료(2026.9월말)</b><span>LNG 55척 140.5억·컨테이너 29척 61.2억·탱커 41척 53.4억·암모니아/LPG 11척 13.0억, EPU 12건 39.1억, 특수선 17건 54.8억</span></div></li><li><em>05</em><div><b>한화오션 2025 IR(시장 전망)</b><span>LNGC 선대 31%가 2038년까지 25년 이상, 281척 인도 예정, 미국 LNG 공급 확대</span></div></li><li><em>06</em><div><b>한국조선해양플랜트협회</b><span>2026년 9월말 선박 수주량 점유율 한화오션 25.3% (4,868천GT), HD현대중공업 33.6%</span></div></li><li><em>07</em><div><b>한화오션 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 20.37조·부채 12.94조·자본 7.43조 (2026.9), 자산 20.14조·부채 13.97조·자본 6.18조 (2025.12)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>3분기 매출 비중 정규화, 상선·특수선·EPU 영업이익 기여도, 2025년 3Q 부문 매출</span></div></li></ol><div class="note">한화오션은 2026년 3분기부터 제품군별 손익을 상선·특수선·EPU(에너지플랜트)로 구분해 공시합니다. 2025년 사업보고서의 부문 구분(상선·해양 및 특수선·E&amp;I)과 달라 비중은 2025년 3분기와 2026년 3분기 단독으로 비교했고, 연결조정(-5%대)은 제외하고 정규화했습니다. 사업별 손익은 K-IFRS 제1108호 영업부문 공시가 아닌 회사 내부 관리기준(제품군별 손익)입니다. 수주잔고는 인도기준이며, 분기보고서의 계약잔액(31조 7,066억 원)과는 기준이 다릅니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#042660">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · 한화오션(042660) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #042660 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
