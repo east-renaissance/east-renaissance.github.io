@@ -610,7 +610,7 @@
   .visit-pill #visit-total { color: #e6cf9c; }
   /* 모바일 헤더 2단: 1단 로고(전체 이름) / 2단 홈·종목분석·13F·스터디 */
   @media (max-width: 919px) {
-    :root { --header-h: 84px; }
+    :root { --header-h: 85px; }
     .site-header .wrap { flex-wrap: wrap; row-gap: 0; column-gap: 0; align-content: center; padding: 2px 12px 0; }
     .brand { flex: 1 1 100%; gap: 8px; padding: 6px 0 4px; }
     .brand-tag { display: none; }
@@ -796,6 +796,12 @@
   .kf-scroll-in { min-width: 620px; }
   .kf-chartbox { position: relative; background: linear-gradient(180deg, rgba(11, 18, 34, 0.72), rgba(7,12,24,0.5)); border: 1px solid var(--line-soft); border-radius: 12px; padding: 8px 0 4px; }
   .kf-chartbox svg { width: 100%; height: auto; display: block; touch-action: pan-y; }
+  /* 모바일: 그래프는 화면 폭에 맞춰 전체를 보여 주고, 재무 표만 가로 스크롤한다 */
+  @media (max-width: 720px) {
+    .kf-scroll { overflow-x: visible; }
+    .kf-scroll-in { min-width: 0; }
+    .kf-tblwrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  }
   .kf-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--fs-caption); color: var(--quiet); padding: 2px 12px 4px 133px; }
   .kf-legend span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
   .kf-legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; box-shadow: 0 0 6px rgba(255,255,255,0.12); }
@@ -1499,20 +1505,24 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     }
     document.getElementById('legend').innerHTML = leg.join('');
 
-    // Dynamic panel layout
-    const W = 640, padL = 6, padR = 62, padT = 16;
+    // Dynamic panel layout — 모바일(컨테이너 ≤519px)에서는 viewBox 폭을 실제 픽셀 폭으로 맞춰
+    // 가격축·날짜축·RSI 글자가 축소되지 않고 1:1 픽셀 크기로 또렷하게 보이게 한다.
+    const svg = document.getElementById('candleSvg');
+    const svgW = svg.getBoundingClientRect().width;
+    const mob = svgW > 0 && svgW < 520;
+    const W = mob ? Math.round(svgW) : 640;
+    const padL = 6, padR = mob ? 60 : 62, padT = mob ? 18 : 16;
     const plotW = W - padL - padR;
-    const priceH = 228;
+    const priceH = mob ? 196 : 228;
     let curY = padT + priceH + 10;
     const showVol = state.ind.vol;
     const showRsi = state.ind.rsi;
-    const volTop = curY, volH = showVol ? 48 : 0;
+    const volTop = curY, volH = showVol ? (mob ? 44 : 48) : 0;
     if (showVol) curY += volH + 12;
-    const rsiTop = curY, rsiH = showRsi ? 68 : 0;
+    const rsiTop = curY, rsiH = showRsi ? (mob ? 64 : 68) : 0;
     if (showRsi) curY += rsiH + 8;
     const H = curY + 18;
-
-    const svg = document.getElementById('candleSvg');
+    const fsPrice = mob ? 11 : 10, fsVol = mob ? 10.5 : 9.5, fsRsi = mob ? 10.5 : 8.5, fsRsiT = mob ? 11 : 9.5;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
 
     // Price Y bounds (candles + overlays visible)
@@ -1547,7 +1557,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     // 최신 봉이 오른쪽 Y축 끝에 바짝 붙지 않도록 플롯 오른쪽 약 25%(1/4 지점)를 빈 여백으로 둔다
     const step = plotW / Math.max(bars.length + rightSlots, 1);
     const xOf = i => padL + i * step + step / 2;
-    const bodyW = Math.max(1.8, Math.min(11, step * 0.62));
+    const bodyW = Math.max(mob ? 1.1 : 1.8, Math.min(11, step * 0.62));
 
     let out = '';
     // Grid lines
@@ -1555,7 +1565,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       const val = lo + ((hi - lo) * i) / 4;
       const y = yP(val).toFixed(1);
       out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--grid)" stroke-width="1"/>`;
-      out += `<text x="${W - padR + 5}" y="${Number(y)+3.5}" fill="var(--quiet)" font-size="10" font-family="inherit">${fmtPrice(val, s.cur)}</text>`;
+      out += `<text x="${W - padR + 5}" y="${Number(y)+3.5}" fill="var(--quiet)" font-size="${fsPrice}" font-family="inherit">${fmtPrice(val, s.cur)}</text>`;
     }
 
     // Ichimoku Cloud (segments colored bull/bear)
@@ -1643,17 +1653,17 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     // High / Low Callout Labels
     const hx = xOf(hiIdx), hy = yP(hiVal);
     const ha = hx > W * 0.62 ? 'end' : (hx < W * 0.25 ? 'start' : 'middle');
-    out += `<text x="${hx.toFixed(1)}" y="${Math.max(11, hy - 5).toFixed(1)}" text-anchor="${ha}" fill="var(--up)" font-size="10" font-weight="600" font-family="inherit">${fmtPrice(hiVal, s.cur)} (${shortDate(bars[hiIdx][0])})</text>`;
+    out += `<text x="${hx.toFixed(1)}" y="${Math.max(11, hy - 5).toFixed(1)}" text-anchor="${ha}" fill="var(--up)" font-size="${fsPrice}" font-weight="600" font-family="inherit">${fmtPrice(hiVal, s.cur)} (${shortDate(bars[hiIdx][0])})</text>`;
 
     const lx = xOf(loIdx), ly = yP(loVal);
     const la = lx > W * 0.62 ? 'end' : (lx < W * 0.25 ? 'start' : 'middle');
-    out += `<text x="${lx.toFixed(1)}" y="${Math.min(padT + priceH + 10, ly + 12).toFixed(1)}" text-anchor="${la}" fill="var(--down)" font-size="10" font-weight="600" font-family="inherit">${fmtPrice(loVal, s.cur)} (${shortDate(bars[loIdx][0])})</text>`;
+    out += `<text x="${lx.toFixed(1)}" y="${Math.min(padT + priceH + 10, ly + 12).toFixed(1)}" text-anchor="${la}" fill="var(--down)" font-size="${fsPrice}" font-weight="600" font-family="inherit">${fmtPrice(loVal, s.cur)} (${shortDate(bars[loIdx][0])})</text>`;
 
     // Volume Panel
     if (showVol) {
       const maxV = Math.max(...bars.map(b => b[6] || 0), 1);
       out += `<line x1="${padL}" y1="${volTop + volH}" x2="${W - padR}" y2="${volTop + volH}" stroke="var(--grid)" stroke-width="1"/>`;
-      out += `<text x="${W - padR + 5}" y="${volTop + 10}" fill="var(--quiet)" font-size="9.5" font-family="inherit">${fmtVol(maxV)}</text>`;
+      out += `<text x="${W - padR + 5}" y="${volTop + 10}" fill="var(--quiet)" font-size="${fsVol}" font-family="inherit">${fmtVol(maxV)}</text>`;
       for (let i = 0; i < bars.length; i++) {
         const v = bars[i][6] || 0;
         const vh = Math.max(0.8, (v / maxV) * volH);
@@ -1671,13 +1681,13 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       out += `<line x1="${padL}" y1="${yR(70).toFixed(1)}" x2="${W - padR}" y2="${yR(70).toFixed(1)}" stroke="rgba(232, 236, 244, 0.38)" stroke-width="1" stroke-dasharray="4 3"/>`;
       out += `<line x1="${padL}" y1="${yR(50).toFixed(1)}" x2="${W - padR}" y2="${yR(50).toFixed(1)}" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>`;
       out += `<line x1="${padL}" y1="${yR(30).toFixed(1)}" x2="${W - padR}" y2="${yR(30).toFixed(1)}" stroke="rgba(232, 236, 244, 0.38)" stroke-width="1" stroke-dasharray="4 3"/>`;
-      out += `<text x="${W - padR + 5}" y="${(yR(70) + 3).toFixed(1)}" fill="#e8ecf4" font-size="8.5" font-family="inherit">70</text>`;
-      out += `<text x="${W - padR + 5}" y="${(yR(50) + 3).toFixed(1)}" fill="var(--quiet)" font-size="8.5" font-family="inherit">50</text>`;
-      out += `<text x="${W - padR + 5}" y="${(yR(30) + 3).toFixed(1)}" fill="#e8ecf4" font-size="8.5" font-family="inherit">30</text>`;
-      out += `<text x="${W - padR + 5}" y="${rsiTop - 4}" fill="#d9be83" font-size="9.5" font-weight="600" font-family="inherit">RSI(14)</text>`;
+      out += `<text x="${W - padR + 5}" y="${(yR(70) + 3).toFixed(1)}" fill="#e8ecf4" font-size="${fsRsi}" font-family="inherit">70</text>`;
+      out += `<text x="${W - padR + 5}" y="${(yR(50) + 3).toFixed(1)}" fill="var(--quiet)" font-size="${fsRsi}" font-family="inherit">50</text>`;
+      out += `<text x="${W - padR + 5}" y="${(yR(30) + 3).toFixed(1)}" fill="#e8ecf4" font-size="${fsRsi}" font-family="inherit">30</text>`;
+      out += `<text x="${W - padR + 5}" y="${rsiTop - 4}" fill="#d9be83" font-size="${fsRsiT}" font-weight="600" font-family="inherit">RSI(14)</text>`;
       if (rsi[li] != null) {
         const rz = rsiZone(rsi[li]);
-        out += `<text x="${W - padR + 5}" y="${rsiTop + 10}" fill="${rz.color}" font-size="8.5" font-weight="700" font-family="inherit">${rsi[li].toFixed(1)} · ${rz.label}</text>`;
+        out += `<text x="${W - padR + 5}" y="${rsiTop + 10}" fill="${rz.color}" font-size="${fsRsi}" font-weight="700" font-family="inherit">${rsi[li].toFixed(1)} · ${rz.label}</text>`;
       }
       let rd = '', pen = false;
       for (let i = 0; i < bars.length; i++) {
@@ -1701,7 +1711,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     [0, Math.floor((bars.length - 1)/3), Math.floor(((bars.length - 1)*2)/3), bars.length - 1].forEach((ti, k) => {
       if (!bars[ti]) return;
       const anchor = k === 0 ? 'start' : (k === 3 ? 'end' : 'middle');
-      out += `<text x="${xOf(ti).toFixed(1)}" y="${H - 3}" fill="var(--quiet)" font-size="10" text-anchor="${anchor}" font-family="inherit">${shortDate(bars[ti][0])}</text>`;
+      out += `<text x="${xOf(ti).toFixed(1)}" y="${H - 3}" fill="var(--quiet)" font-size="${fsPrice}" text-anchor="${anchor}" font-family="inherit">${shortDate(bars[ti][0])}</text>`;
     });
 
     svg.innerHTML = out;
@@ -1987,16 +1997,22 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const ths = tbl.querySelectorAll('thead th');
     const tr = tbl.getBoundingClientRect();
     if (ths.length !== n + 1 || tr.width < 60) { svg.innerHTML = ''; leg.innerHTML = ''; kfChartGeom = null; return; }
-    // 표 기준 좌표계(폭 1000) — 각 연도 열의 중심과 열 폭
+    // 표 기준 좌표계 — 데스크톱은 논리 폭 1000, 모바일은 실제 픽셀 폭(글자 축소 방지)
+    const kfSvgW = svg.getBoundingClientRect().width;
+    const mob = kfSvgW > 0 && kfSvgW < 560;
+    const W = mob ? Math.round(kfSvgW) : 1000;
     const cx = [], cw = [];
     for (let i = 0; i < n; i++) {
       const r = ths[i + 1].getBoundingClientRect();
-      cx.push(((r.left - tr.left) + r.width / 2) / tr.width * 1000);
-      cw.push(r.width / tr.width * 1000);
+      cx.push(((r.left - tr.left) + r.width / 2) / tr.width * W);
+      cw.push(r.width / tr.width * W);
     }
     const fw = ths[0].getBoundingClientRect().width;
-    const W = 1000, H = 420, padT = 30, padB = 46;
+    const H = mob ? 276 : 420, padT = mob ? 24 : 30, padB = mob ? 30 : 46;
     const plotH = H - padT - padB;
+    const fsAx = mob ? 11 : 14, fsYr = mob ? 10.5 : 20, yrDy = mob ? 10 : 12;
+    const lwOuter = mob ? 4 : (5 * 1000 / tr.width), lwInner = mob ? 1.7 : (2 * 1000 / tr.width);
+    const dotR = mob ? 3.8 : 6, dotSw = mob ? 2 : 3, haloR = mob ? 8.5 : 13;
     const d = kfSeriesData(h, kfTab);
     const groups = d.groups || null;
     const bars = d.bars, bars2 = d.bars2, line = d.line;
@@ -2031,14 +2047,14 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const pushT = v => { if (!ticks.some(t => Math.abs(t - v) < 1e-9)) ticks.push(v); };
     pushT(bmax); pushT((bmax + bmin) / 2); pushT(bmin);
     const axFmt = v => (Math.abs(v) < 1e-9) ? '0' : (d.pct ? (Math.round(v) + '%') : kfEok(v));
-    const xLab = Math.max(10, ((fw - 12) / tr.width) * 1000);
+    const xLab = Math.max(10, ((fw - 12) / tr.width) * W);
     const xL = (cx[0] - cw[0] / 2).toFixed(1), xR = (cx[n - 1] + cw[n - 1] / 2).toFixed(1);
     ticks.forEach(v => {
       const yy = yB(v);
       if (Math.abs(yy - yZero) > 1.5) {
         out += `<line x1="${xL}" y1="${yy.toFixed(1)}" x2="${xR}" y2="${yy.toFixed(1)}" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3,4"/>`;
       }
-      out += `<text x="${xLab.toFixed(1)}" y="${(yy + 5).toFixed(1)}" fill="#7f8ba0" font-size="14" font-weight="600" text-anchor="end" font-family="inherit" style="font-variant-numeric:tabular-nums">${axFmt(v)}</text>`;
+      out += `<text x="${xLab.toFixed(1)}" y="${(yy + (mob ? 4 : 5)).toFixed(1)}" fill="#7f8ba0" font-size="${fsAx}" font-weight="600" text-anchor="end" font-family="inherit" style="font-variant-numeric:tabular-nums">${axFmt(v)}</text>`;
     });
     // 0 기준선
     out += `<line x1="${xL}" y1="${yZero.toFixed(1)}" x2="${xR}" y2="${yZero.toFixed(1)}" stroke="rgba(255,255,255,0.18)" stroke-width="1.4"/>`;
@@ -2051,7 +2067,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       const neg = v < 0;
       return `<path d="${kfBarPath(x, top, bw, hh, rad || 6, !neg)}" fill="${fill}"${est ? ' opacity="0.55" stroke="rgba(255,255,255,0.34)" stroke-width="1" stroke-dasharray="4,3"' : ''}/>`;
     };
-    const kfBarGap = 2 * (1000 / tr.width);  // 화면 기준 약 2px 막대 간격
+    const kfBarGap = mob ? 1.6 : 2 * (1000 / tr.width);  // 화면 기준 약 2px 막대 간격
     for (let i = 0; i < n; i++) {
       const est = i === n - 1;
       if (groups) {
@@ -2076,7 +2092,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         const bw = Math.min(60, cw[i] * 0.44);
         out += barRect(bars[i], cx[i] - bw / 2, bw, 'url(#kfGA)', est);
       }
-      out += `<text x="${cx[i].toFixed(1)}" y="${H - 12}" fill="#a7b3c7" font-size="20" font-weight="600" text-anchor="middle" font-family="inherit">${h.years[i] === '2026' ? '2026(E)' : h.years[i]}</text>`;
+      out += `<text x="${cx[i].toFixed(1)}" y="${H - yrDy}" fill="#a7b3c7" font-size="${fsYr}" font-weight="600" text-anchor="middle" font-family="inherit">${h.years[i] === '2026' ? '2026(E)' : h.years[i]}</text>`;
     }
 
     // 선 그래프: null 구간은 끊고, 연속 구간마다 매끈한 곡선 + 영역 채우기
@@ -2096,8 +2112,8 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         out += `<path d="${area}" fill="url(#kfGL)" stroke="none"/>`;
       }
       // 모든 탭의 선(영업이익·ROE·DPS)이 밝은 아이보리색이므로 어두운 외곽선을 깔아 막대 위에서도 또렷하게
-      out += `<path d="${lp}" fill="none" stroke="#0b1120" stroke-width="${(5 * 1000 / tr.width).toFixed(2)}" stroke-linejoin="round" stroke-linecap="round" opacity="0.72"/>`;
-      out += `<path d="${lp}" fill="none" stroke="${d.lineColor}" stroke-width="${(2 * 1000 / tr.width).toFixed(2)}" stroke-linejoin="round" stroke-linecap="round"/>`;
+      out += `<path d="${lp}" fill="none" stroke="#0b1120" stroke-width="${lwOuter.toFixed(2)}" stroke-linejoin="round" stroke-linecap="round" opacity="0.72"/>`;
+      out += `<path d="${lp}" fill="none" stroke="${d.lineColor}" stroke-width="${lwInner.toFixed(2)}" stroke-linejoin="round" stroke-linecap="round"/>`;
     });
     // 포인트 도트 + 마지막 유효점 할로 링
     let lastValid = -1;
@@ -2106,8 +2122,8 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       const v = line[i];
       if (v == null || isNaN(v)) continue;
       const yy = Math.max(padT, Math.min(padT + plotH, yL(v)));
-      if (i === lastValid) out += `<circle cx="${cx[i].toFixed(1)}" cy="${yy.toFixed(1)}" r="13" fill="none" stroke="${d.lineColor}" stroke-width="2" opacity="0.38"/>`;
-      out += `<circle cx="${cx[i].toFixed(1)}" cy="${yy.toFixed(1)}" r="6" fill="${d.lineColor}" stroke="#0b1120" stroke-width="3"/>`;
+      if (i === lastValid) out += `<circle cx="${cx[i].toFixed(1)}" cy="${yy.toFixed(1)}" r="${haloR}" fill="none" stroke="${d.lineColor}" stroke-width="${mob ? 1.6 : 2}" opacity="0.38"/>`;
+      out += `<circle cx="${cx[i].toFixed(1)}" cy="${yy.toFixed(1)}" r="${dotR}" fill="${d.lineColor}" stroke="#0b1120" stroke-width="${dotSw}"/>`;
     }
 
     // 호버 하이라이트 띠
@@ -2115,7 +2131,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
 
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     svg.innerHTML = out;
-    kfChartGeom = { cx: cx, cw: cw, n: n, padT: padT, plotH: plotH, H: H };
+    kfChartGeom = { cx: cx, cw: cw, n: n, padT: padT, plotH: plotH, H: H, W: W };
 
     // 범례: 각 시리즈의 마지막 유효값
     const lastIdx = arr => { let k = -1; for (let i = 0; i < arr.length; i++) if (arr[i] != null && !isNaN(arr[i])) k = i; return k; };
@@ -2147,7 +2163,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     if (!kfChartGeom || !svg || !svg.getBoundingClientRect) return -1;
     const r = svg.getBoundingClientRect();
     if (!r.width) return -1;
-    const px = (clientX - r.left) / r.width * 1000;
+    const px = (clientX - r.left) / r.width * kfChartGeom.W;
     let best = 0, bd = 1e9;
     for (let i = 0; i < kfChartGeom.cx.length; i++) {
       const dd = Math.abs(kfChartGeom.cx[i] - px);
@@ -2195,7 +2211,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       tip.innerHTML = kfTipHTML(i);
       tip.hidden = false;
       const bw = box.clientWidth || 600;
-      const xpx = g.cx[i] / 1000 * bw;
+      const xpx = g.cx[i] / g.W * bw;
       const half = Math.max(70, Math.min(110, bw * 0.16));
       tip.style.left = Math.min(Math.max(xpx, half), Math.max(half, bw - half)) + 'px';
       tip.style.top = '6px';
@@ -2267,10 +2283,13 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     kfSvgEl.addEventListener('pointerleave', () => kfHideTip());
   }
 
-  window.addEventListener('resize', () => {
-    const w = document.getElementById('kfWrap');
-    if (kfHist && w && w.style.display !== 'none') drawKfChart();
-  });
+  let hdrResizeT = null;
+  const redrawForWidth = () => {
+    clearTimeout(hdrResizeT);
+    hdrResizeT = setTimeout(() => { renderDetail(); }, 160);
+  };
+  window.addEventListener('resize', redrawForWidth);
+  window.addEventListener('orientationchange', redrawForWidth);
 
   renderControls();
   renderList();
