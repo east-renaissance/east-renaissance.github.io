@@ -1026,6 +1026,14 @@
       if (!byKey[key]) return;
       const card = b.closest('.ses-card');
       const sdate = card ? card.dataset.date : null;
+      // 지금 보고 있는 스터디 내용 히스토리 항목을 해당 회차 해시(#sessions/날짜)로 바꾼 뒤 종목으로 이동
+      // → '돌아가기' 클릭 시 history.back()이 그 회차(#sessions/{date})로 복귀해 카드로 스크롤한다
+      if (sdate) {
+        const sh = '#sessions/' + encodeURIComponent(sdate);
+        if (location.hash.indexOf('#sessions') === 0) {
+          try { history.replaceState({ h: sh }, '', sh); } catch (e) {}
+        }
+      }
       state.tab = 'stocks';
       state.mkt = mktGroup(byKey[key].market);
       state.q = '';
