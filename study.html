@@ -188,7 +188,7 @@
 
   /* ── KPI 스트립 ── */
   .kpi-strip {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px;
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; align-items: stretch; gap: 9px;
     margin-top: 22px;
   }
   @media (min-width: 820px) { .kpi-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
@@ -660,21 +660,24 @@
   /* ── 연도별 스터디 요약 표 (#19188 → #19301 6열: 회차·날짜·핵심 주제·결론·자료·주요 종목) ── */
   .ses-summary-wrap { margin: 10px 0 20px; border: 1px solid rgba(217, 190, 131, 0.30); border-radius: 14px; background: linear-gradient(180deg, rgba(16, 27, 49, 0.94), rgba(9, 16, 32, 0.94)); overflow: hidden; box-shadow: 0 10px 26px rgba(2, 6, 16, 0.22); }
   .ses-summary { width: 100%; border-collapse: collapse; table-layout: fixed; }
-  .ses-summary col.col-round { width: 56px; }
-  .ses-summary col.col-date { width: 98px; }
-  .ses-summary col.col-theme { width: 25%; }
-  .ses-summary col.col-conc { width: 36%; }
-  .ses-summary col.col-cnt { width: 48px; }
+  .ses-summary col.col-round { width: 64px; }
+  .ses-summary col.col-date { width: 104px; }
+  .ses-summary col.col-theme { width: 28%; }
+  .ses-summary col.col-conc { width: 34%; }
+  .ses-summary col.col-cnt { width: 56px; }
   .ses-summary col.col-stk { width: auto; }
-  .ses-summary th { padding: 7px 9px; font-size: var(--fs-caption); font-weight: 700; color: #d9be83; text-align: left; letter-spacing: 0.02em; white-space: nowrap; background: rgba(217, 190, 131, 0.07); border-bottom: 1px solid rgba(217, 190, 131, 0.30); }
-  .ses-summary td { padding: 7px 9px; font-size: var(--body-size); line-height: 1.4; color: #dfe6f2; border-bottom: 1px solid rgba(255, 255, 255, 0.06); vertical-align: top; word-break: keep-all; overflow-wrap: anywhere; }
+  .ses-summary th { padding: 12px 12px; font-size: var(--fs-caption); font-weight: 700; color: #d9be83; text-align: left; letter-spacing: 0.02em; white-space: nowrap; vertical-align: middle; background: rgba(217, 190, 131, 0.07); border-bottom: 1px solid rgba(217, 190, 131, 0.30); }
+  .ses-summary td { padding: 12px 12px; font-size: var(--body-size); line-height: 1.5; color: #dfe6f2; border-bottom: 1px solid rgba(255, 255, 255, 0.06); vertical-align: middle; word-break: keep-all; overflow-wrap: anywhere; }
+  .ses-summary th.col-round, .ses-summary td.ss-round,
+  .ses-summary th.col-date, .ses-summary td.ss-date,
+  .ses-summary th.col-cnt, .ses-summary td.ss-cnt { text-align: center; }
   .ses-summary tbody tr:last-child td { border-bottom: 0; }
   .ses-summary .ses-row { cursor: pointer; transition: background .15s; }
   .ses-summary .ses-row:hover, .ses-summary .ses-row:focus-visible { background: rgba(217, 190, 131, 0.09); outline: none; }
   .ses-summary .ses-row:focus-visible td:first-child { box-shadow: inset 2px 0 0 #d9be83; }
   .ses-summary .ss-round { color: #d9be83; font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .ses-summary .ss-round .round-pill {
-    display: inline-flex; align-items: center; justify-content: center; min-width: 36px; padding: 1px 8px;
+    display: inline-flex; align-items: center; justify-content: center; min-width: 48px; padding: 1px 8px; margin: 0 -4px;
     border-radius: 999px; border: 1px solid rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.10);
     color: var(--gold-light); font-size: var(--fs-caption); font-weight: 800; line-height: 1.5; white-space: nowrap;
   }
@@ -685,23 +688,24 @@
   .ses-summary .ss-conc strong { color: var(--gold-cream); font-weight: 800; }
   .ses-summary .ss-stk { color: var(--muted); font-size: var(--fs-caption); line-height: 1.55; }
   .ses-summary .ss-lbl { display: none; }
-  @media (max-width: 640px) {
+  @media (max-width: 919px) {
     .ses-summary-wrap { margin: 8px 0 16px; border-radius: 12px; }
     .ses-summary, .ses-summary tbody { display: block; width: 100%; }
     .ses-summary colgroup, .ses-summary thead { display: none; }
     .ses-summary tr.ses-row {
-      display: grid; grid-template-columns: auto 1fr auto;
+      display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
       grid-template-areas: "round date cnt" "theme theme theme" "conc conc conc" "stk stk stk";
-      gap: 4px 8px; padding: 11px 12px; border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      gap: 6px 8px; padding: 12px 12px; border-bottom: 1px solid rgba(255, 255, 255, 0.07);
     }
     .ses-summary tr.ses-row:last-child { border-bottom: 0; }
     .ses-summary td { display: block; padding: 0; border: 0; min-width: 0; }
     .ses-summary td.ss-round { grid-area: round; align-self: center; }
-    .ses-summary td.ss-date { grid-area: date; align-self: center; }
-    .ses-summary td.ss-cnt { grid-area: cnt; align-self: center; justify-self: end; }
-    .ses-summary td.ss-theme { grid-area: theme; font-size: var(--body-size); font-weight: 800; line-height: 1.45; }
-    .ses-summary td.ss-conc { grid-area: conc; font-size: var(--body-size); line-height: 1.55; }
-    .ses-summary td.ss-stk { grid-area: stk; }
+    .ses-summary td.ss-round .round-pill { margin: 0; }
+    .ses-summary td.ss-date { grid-area: date; align-self: center; text-align: left; }
+    .ses-summary td.ss-cnt { grid-area: cnt; align-self: center; justify-self: end; text-align: right; }
+    .ses-summary td.ss-theme { grid-area: theme; font-size: var(--body-size); font-weight: 800; line-height: 1.5; }
+    .ses-summary td.ss-conc { grid-area: conc; font-size: var(--body-size); line-height: 1.5; }
+    .ses-summary td.ss-stk { grid-area: stk; line-height: 1.5; }
     .ses-summary .ss-lbl { display: inline-block; margin-right: 5px; font-size: var(--fs-caption); font-weight: 800; color: var(--gold); letter-spacing: 0.03em; }
   }
   @media (max-width: 640px) { :root { --fs-h2: 20px; } }
