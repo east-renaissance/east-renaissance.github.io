@@ -33,9 +33,9 @@
     --flat-soft: rgba(195, 204, 219, 0.10);
     --grid: rgba(255, 255, 255, 0.07);
     --cross: rgba(217, 190, 131, 0.55);
-    --ma5: #e8ecf4;
+    --ma5: #94a3b8;
     --ma20: #d9be83;
-    --ma60: #ff8a80;
+    --ma60: #f4f6fb;
     --ma120: #c792ea;
     --bb: #d9be83;
     --cloud-bull: rgba(217, 190, 131, 0.22);
@@ -659,9 +659,14 @@
   .neg { color: #ff867a; }
   /* 현금흐름 섹션(요약 카드 4칸·표 FCF 행): 민트/초록·코랄 대신 샴페인 골드 계열만 사용 */
   .kf-c .v.cpos { color: #e6cf9c; }
-  .kf-c .v.cneg { color: #b89c72; }
+  .kf-c .v.cneg { color: #e8ecf4; }
   table.kf-tbl td.cpos { color: #e6cf9c; }
-  table.kf-tbl td.cneg { color: #b89c72; }
+  table.kf-tbl td.cneg { color: #e8ecf4; }
+  /* 현금흐름 항목별 부호 색: OCF 음수는 붉은색(#ff867a), ICF·CFF 양수는 흰색(#e8ecf4) */
+  .kf-c .v.cred { color: #ff867a; }
+  .kf-c .v.cneut { color: #e8ecf4; }
+  table.kf-tbl td.cred { color: #ff867a; }
+  table.kf-tbl td.cneut { color: #e8ecf4; }
   /* 상세 상단 종목명 색상 동기화(왼쪽 목록 val-gold와 동일) · RSI(14) 과매도·과매수 배지 */
   .stock-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; min-width: 0; }
   .stock-title.val-gold { color: #d9be83; }
@@ -1556,7 +1561,14 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
 
   // ── 한국 종목: 평가지표(현금흐름·재무 추이 통합) · 기업 개요 · 사업 분석 ──
   const FUND = window.KR_FUND || { metrics: {}, co: {}, hyundai: null };
-  const KF_POS = '#e6cf9c', KF_NEG = '#b89c72';
+  const KF_POS = '#e6cf9c', KF_NEG = '#e8ecf4';
+  // 현금흐름 항목별 부호 색상 구분: OCF(+골드/−빨강) · ICF·CFF(+흰색/−골드) · FCF(+골드/−흰색)
+  function cfCls(kind, v) {
+    if (v == null || v === 0) return 'cneut';
+    if (kind === 'ocf') return v > 0 ? 'cpos' : 'cred';
+    if (kind === 'icf' || kind === 'cff') return v < 0 ? 'cpos' : 'cneut';
+    return v > 0 ? 'cpos' : 'cneg';
+  }
   const KF_FIN = ['105560', '055550', '086790', '005940', '000810', '006800'];  // 금융업 6곳
   let kfHist = null, kfTab = 'pl', kfCommon = null, kfChartGeom = null, kfHoverIdx = -1;
 
@@ -1579,10 +1591,10 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     return ((cur - prev) / Math.abs(prev)) * 100;
   }
   function kfGrowthCell(txt) {
-    if (txt == null) return '<span class="dim">-</span>';
-    if (typeof txt === 'string') return `<span class="${txt === '흑자전환' ? 'pos' : 'neg'}">${txt}</span>`;
+    if (txt == null) return { cls: 'dim', html: '-' };
+    if (typeof txt === 'string') return { cls: txt === '흑자전환' ? 'cpos' : 'cneg', html: txt };
     const s = (txt > 0 ? '+' : '') + txt.toFixed(1) + '%';
-    return `<span class="${txt > 0 ? 'pos' : (txt < 0 ? 'neg' : 'dim')}">${s}</span>`;
+    return { cls: txt > 0 ? 'cpos' : (txt < 0 ? 'cneg' : 'dim'), html: s };
   }
 
   // 금색 하이라이트 2단계: 낮을수록 좋은 지표(PER·PBR) — 0 이하/결측은 기본 톤
@@ -1680,18 +1692,18 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     if (c && c.cf) {
       const cf = c.cf;
       document.getElementById('kfCfYear').textContent = '(' + cf.year + '년 연간 연결)';
-      const cell = (k, v, s2) => {
+      const cell = (k, v, s2, kind) => {
         if (v == null) return `<div class="kf-c"><div class="k">${k}</div><div class="v" style="color:var(--faint)">-</div><div class="s">${s2 || ''}</div></div>`;
-        const cls = v > 0 ? 'cpos' : (v < 0 ? 'cneg' : '');
+        const cls = cfCls(kind, v);
         const a = Math.abs(v);
         const val = a >= 10000 ? (v / 10000).toFixed(2) + '조' : kfNum(v, 0) + '억';
         return `<div class="kf-c"><div class="k">${k}</div><div class="v ${cls}">${val}</div><div class="s">${s2 || ''}</div></div>`;
       };
       document.getElementById('kfCf').innerHTML =
-        cell('영업활동 (OCF)', cf.ocf, '장사로 번 현금')
-        + cell('투자활동 (ICF)', cf.icf, '설비·투자 유출입')
-        + cell('재무활동 (CFF)', cf.fin, '차입·배당·자사주')
-        + cell('잉여현금 (FCF)', cf.fcf, 'OCF − CAPEX(설비투자)');
+        cell('영업활동 (OCF)', cf.ocf, '장사로 번 현금', 'ocf')
+        + cell('투자활동 (ICF)', cf.icf, '설비·투자 유출입', 'icf')
+        + cell('재무활동 (CFF)', cf.fin, '차입·배당·자사주', 'cff')
+        + cell('잉여현금 (FCF)', cf.fcf, 'OCF − CAPEX(설비투자)', 'fcf');
       const finNote = KF_FIN.includes(m.co);
       document.getElementById('kfCfNote').innerHTML = finNote
         ? `금융업 특성상 대출·예수금(보험부채) 증감이 현금흐름에 크게 반영되어 일반 제조업과 같은 방식으로 해석하기 어렵습니다. 부채비율 ${m.debt != null ? kfNum(m.debt, 1) + '%' : '-'}도 예금·보험부채·신용거래 같은 영업부채가 큰 금융업 구조에서 나온 수치입니다.`
@@ -1713,16 +1725,16 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const opm = h.rev.map((r, i) => (r && h.op[i] != null) ? h.op[i] / r * 100 : null);
     const revG = h.rev.map((v, i) => i === 0 ? null : kfYoy(v, h.rev[i - 1]));
     const opG = h.op.map((v, i) => i === 0 ? null : kfYoy(v, h.op[i - 1]));
-    const rowEok = (label, arr, signed) => `<tr><td>${label}</td>` + arr.map((v, i) => {
+    const rowEok = (label, arr, kind) => `<tr><td>${label}</td>` + arr.map((v, i) => {
       const isLast = i === arr.length - 1;
       let cls = isLast ? 'est' : (v == null ? 'dim' : '');
-      if (signed && v != null && !isLast) cls = v > 0 ? 'cpos' : (v < 0 ? 'cneg' : '');
+      if (kind && v != null && !isLast) cls = cfCls(kind, v);
       return `<td class="${cls}">${v == null ? '-' : kfEok(v)}</td>`;
     }).join('') + '</tr>';
     const rowPct = (label, arr, signed) => `<tr><td>${label}</td>` + arr.map((v, i) => {
       const isLast = i === arr.length - 1;
       if (v == null) return `<td class="dim">-</td>`;
-      if (signed) return `<td class="${isLast ? 'est' : ''}">${kfGrowthCell(v)}</td>`;
+      if (signed) { const g = kfGrowthCell(v); return `<td class="${g.cls}">${g.html}</td>`; }
       const cls = v < 0 ? (isLast ? 'est' : 'neg') : '';
       return `<td class="${cls}">${v.toFixed(1)}%</td>`;
     }).join('') + '</tr>';
@@ -1735,9 +1747,9 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       return `<td class="${isLast || v == null ? (v == null ? 'dim' : 'est') : ''}">${v == null ? '-' : v.toFixed(1) + '%'}</td>`;
     }).join('') + '</tr>';
     tbl.innerHTML = `<thead><tr><th>지표</th>${yrs.map((y, i) => `<th class="${i === yrs.length - 1 ? 'est' : ''}">${y}</th>`).join('')}</tr></thead><tbody>`
-      + rowEok('매출액', h.rev) + rowEok('영업이익', h.op) + rowEok('영업활동 (OCF)', h.ocf)
-      + rowEok('투자활동 (ICF)', h.icf) + rowEok('재무활동 (CFF)', h.cff)
-      + rowEok('잉여현금 (FCF)', h.fcf, true)
+      + rowEok('매출액', h.rev) + rowEok('영업이익', h.op) + rowEok('영업활동 (OCF)', h.ocf, 'ocf')
+      + rowEok('투자활동 (ICF)', h.icf, 'icf') + rowEok('재무활동 (CFF)', h.cff, 'cff')
+      + rowEok('잉여현금 (FCF)', h.fcf, 'fcf')
       + rowPct('영업이익률', opm, false) + rowPct('매출증가율', revG, true) + rowPct('영업이익 증가율', opG, true)
       + rowDps + rowRoe + rowDebt + '</tbody>';
     const fcfMissing = h.fcf.slice(0, -1).some(v => v == null);
@@ -1764,7 +1776,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         { name: '영업활동 (OCF)', arr: h.ocf, color: '#e6cf9c', neg: null },
         { name: '투자활동 (ICF)', arr: h.icf || [], color: '#9e8452', neg: null },
         { name: '재무활동 (CFF)', arr: h.cff || [], color: '#73654e', neg: null },
-        { name: '잉여현금 (FCF)', arr: h.fcf, color: '#c9ad6e', neg: '#8c764e' }
+        { name: '잉여현금 (FCF)', arr: h.fcf, color: '#c9ad6e', neg: '#e8ecf4' }
       ], line: h.dps, lineName: '주당배당금', lineFmt: v => kfNum(v, 0) + '원', barFmt: v => kfEok(v), lineColor: '#f4f1ea', pct: false };
   }
   // 위(roundTop) 또는 아래만 둥근 막대 경로
