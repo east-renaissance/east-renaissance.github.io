@@ -351,28 +351,74 @@
   .spot-cols { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .spot-label { margin: 0 0 7px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: var(--gold); }
   .spot-label span { font-weight: 600; letter-spacing: 0; color: var(--faint); margin-left: 4px; }
-  .spot-top3 { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
-  .spot-top3 li {
-    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 8px;
-    padding: 7px 10px; border-radius: 10px; background: rgba(7, 12, 24, 0.45); border: 1px solid var(--line-soft);
-    font-size: var(--body-size);
+  /* 상위 5개 종목 표 · 신규·추가·감소 표 (2027-01-02 개편) */
+  .spot-block .spot-chips { margin-bottom: 8px; }
+  .spot-tblbox {
+    border-radius: var(--radius-sm); border: 1px solid var(--line-soft);
+    background: rgba(7, 12, 24, 0.45); overflow: hidden;
   }
-  .spot-tkr { font-weight: 800; color: var(--gold-light); letter-spacing: 0.02em; }
-  .spot-hname { color: #dde4ef; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .spot-hname em { font-style: normal; font-size: 11px; color: var(--faint); margin-left: 4px; }
-  .spot-pct { font-weight: 800; color: #f4f6fb; }
-  .spot-bar { grid-column: 1 / -1; display: block; height: 4px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
-  .spot-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  .spot-tbl { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12.5px; line-height: 1.35; }
+  .spot-tbl th {
+    padding: 7px; text-align: left; font-size: 10.5px; font-weight: 700; letter-spacing: 0.03em;
+    color: var(--faint); background: rgba(217, 190, 131, 0.06);
+    border-bottom: 1px solid var(--line-soft); white-space: nowrap;
+  }
+  .spot-tbl td { padding: 8px 7px; vertical-align: middle; border-top: 1px solid var(--line-soft); }
+  .spot-tbl tbody tr:first-child td { border-top: 0; }
+  .spot-tbl tr.gstart td { border-top-color: rgba(217, 190, 131, 0.24); }
+  .spot-tbl .c-rank {
+    width: 34px; padding-left: 6px; padding-right: 2px; text-align: center;
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; color: var(--gold);
+  }
+  .spot-tbl th.c-rank { font-family: inherit; font-weight: 700; color: var(--gold); }
+  .spot-tbl .c-name { min-width: 0; }
+  .spot-tbl .spot-tkr {
+    display: block; font-size: 12.5px; font-weight: 800; color: var(--gold-light);
+    letter-spacing: 0.02em; line-height: 1.3;
+  }
+  .spot-tbl .spot-hname {
+    display: block; font-size: 10.5px; color: var(--muted); line-height: 1.3;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .spot-tbl .c-pct { text-align: right; white-space: nowrap; }
+  .spot-tbl .spot-pct { display: block; font-size: 12.5px; font-weight: 800; color: #f4f6fb; line-height: 1.3; }
+  .spot-tbl .spot-pct.zero { color: var(--faint); font-weight: 600; }
+  .spot-tbl .spot-bar {
+    display: block; height: 4px; margin-top: 4px; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07); overflow: hidden;
+  }
+  .spot-tbl .spot-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  .spot-tbl .c-chg { text-align: right; white-space: nowrap; }
+  .spot-tbl .c-type { white-space: nowrap; }
+  .spot-tbl .spot-delta { font-size: 11.5px; font-weight: 800; letter-spacing: -0.01em; color: var(--text-2); }
+  .spot-tbl .spot-delta.up { color: var(--up); }
+  .spot-tbl .spot-delta.down { color: var(--down); }
+  .spot-tbl .spot-delta.flat { color: var(--flat); font-weight: 600; font-size: 11px; }
+  .spot-tbl .spot-delta.new { color: var(--gold-light); font-weight: 700; font-size: 11px; }
+  .spot-tbl .spot-tag {
+    display: inline-block; font-size: 10.5px; font-weight: 800; line-height: 1.35;
+    padding: 1px 6px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap;
+  }
+  .spot-tbl .spot-tag.new { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); border-color: rgba(217, 190, 131, 0.3); }
+  .spot-tbl .spot-tag.add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 134, 122, 0.28); }
+  .spot-tbl .spot-tag.reduce { color: var(--down); background: var(--down-bg); border-color: rgba(116, 179, 255, 0.28); }
+  .spot-tbl .spot-tag.sold { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); }
+  .spot-tbl-top5 .w-pct { width: 78px; }
+  .spot-tbl-top5 .w-chg { width: 82px; }
+  .spot-tbl-moves .w-type { width: 52px; }
+  .spot-tbl-moves .w-pct { width: 66px; }
+  .spot-tbl-moves .w-chg { width: 78px; }
+  .spot-note { margin: 7px 2px 0; font-size: 11px; color: var(--faint); line-height: 1.55; }
   .spot-chips { display: flex; flex-wrap: wrap; gap: 5px; }
   .spot-chips b { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
   .spot-chips .new { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); border-color: rgba(217, 190, 131, 0.3); }
   .spot-chips .add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 134, 122, 0.28); }
   .spot-chips .reduce { color: var(--down); background: var(--down-bg); border-color: rgba(116, 179, 255, 0.28); }
   .spot-chips .sold { color: var(--flat); background: var(--flat-bg); border-color: rgba(195, 204, 219, 0.18); }
-  .spot-summary { margin: 8px 0 0; font-size: var(--body-size); line-height: var(--body-lh); color: var(--text-2); }
   .spot-stock { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
   .spot-stock-head { margin-bottom: 12px; }
   .spot-stock-head .spot-label { margin: 0 0 5px; }
+  .spot-stock-note { margin: 0 0 10px; font-size: 12px; color: var(--muted); line-height: 1.55; }
   .spot-stock-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0; }
   .spot-stock-title .stock-tkr {
     display: inline-flex; align-items: center; padding: 2px 10px; border-radius: 8px;
@@ -392,14 +438,127 @@
   .spot-stock .spot-stats { margin-top: 0; }
   .spot-stock .spot-stat .v em { font-style: normal; font-size: 11.5px; font-weight: 700; color: var(--up); margin-left: 3px; }
   .spot-stock .spot-stat .v.flat { font-size: 13.5px; color: var(--flat); }
-  .spot-points { margin-top: 10px; }
-  .spot-src { margin: 10px 0 0; font-size: 11px; color: var(--faint); line-height: 1.6; }
-  .spot-about {
-    margin-top: 12px; padding: 14px 15px 12px; border-radius: var(--radius-sm);
-    background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft);
-    border-left: 2px solid rgba(217, 190, 131, 0.45);
+  .spot-src { margin: 12px 0 0; font-size: 11px; color: var(--faint); line-height: 1.6; }
+
+  /* ── 회사 소개 · 실적 · 투자 포인트 · 리스크 (카드형 리디자인 2027-01-02) ── */
+  .spot-about { margin-top: 16px; }
+  .sp-sec { margin-top: 18px; }
+  .sp-h {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 3px 8px; margin: 0 0 9px;
+    font-size: 13px; font-weight: 800; letter-spacing: 0.01em; color: var(--gold-light);
   }
-  .spot-about .spot-label { margin-bottom: 8px; }
+  .sp-h::before {
+    content: ''; flex: none; width: 3px; height: 12px; border-radius: 2px;
+    background: linear-gradient(180deg, var(--gold-light), var(--gold));
+  }
+  .sp-h span { font-size: 11px; font-weight: 600; letter-spacing: 0; color: var(--faint); }
+  .sp-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  @media (min-width: 720px) {
+    .sp-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .sp-cards .sp-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .sp-card {
+    min-width: 0; padding: 12px 13px 11px; border-radius: var(--radius-sm);
+    background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft);
+    border-top-color: rgba(217, 190, 131, 0.32);
+  }
+  .sp-card h5 {
+    display: flex; align-items: center; gap: 6px; margin: 0 0 8px; padding-bottom: 7px;
+    font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; color: var(--gold-light);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
+  .sp-card h5::before {
+    content: ''; flex: none; width: 5px; height: 5px; border-radius: 50%;
+    background: #e6cf9c; box-shadow: 0 0 6px rgba(217, 190, 131, 0.6);
+  }
+  .sp-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 5px; }
+  .sp-list li {
+    position: relative; padding-left: 12px; font-size: var(--body-size); line-height: 1.6;
+    color: var(--text-2); word-break: keep-all;
+  }
+  .sp-list li::before {
+    content: ''; position: absolute; left: 1px; top: 9px; width: 4px; height: 4px;
+    border-radius: 50%; background: rgba(217, 190, 131, 0.8);
+  }
+  .sp-list li b, .sp-note b, .sp-13f b { color: #f6ecd3; font-weight: 800; }
+  .sp-kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  @media (min-width: 720px) { .sp-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; } }
+  .sp-kpi {
+    min-width: 0; padding: 10px 11px 9px; border-radius: var(--radius-sm);
+    background: rgba(7, 12, 24, 0.55); border: 1px solid rgba(217, 190, 131, 0.30);
+  }
+  .sp-kpi .k { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.02em; color: var(--muted); }
+  .sp-kpi .v {
+    display: block; margin-top: 3px; font-size: clamp(17px, 3.6vw, 21px); font-weight: 800;
+    letter-spacing: -0.02em; line-height: 1.2; color: var(--gold-light); white-space: nowrap;
+  }
+  .sp-kpi .s { display: block; margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); }
+  .sp-note {
+    margin: 8px 0 0; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42);
+    border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38);
+    font-size: 13px; line-height: 1.6; color: var(--text-2); word-break: keep-all;
+  }
+  .sp-vs { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  @media (min-width: 720px) { .sp-vs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
+  .sp-vs .col {
+    min-width: 0; padding: 12px 13px 13px; border-radius: var(--radius-sm);
+    background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft);
+  }
+  .sp-vs .col.up {
+    border-color: rgba(217, 190, 131, 0.42);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%);
+  }
+  .sp-vs .col.risk {
+    border-color: rgba(232, 236, 244, 0.26);
+    background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%);
+  }
+  .sp-vs .col h5 {
+    display: flex; align-items: center; gap: 6px; margin: 0 0 9px; padding-bottom: 8px;
+    font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
+  .sp-vs .col.up h5 { color: #e6cf9c; }
+  .sp-vs .col.risk h5 { color: #e8ecf4; }
+  .sp-vs .col h5::before { content: ''; flex: none; width: 6px; height: 6px; border-radius: 50%; }
+  .sp-vs .col.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .sp-vs .col.risk h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .sp-vs .col ol {
+    margin: 0; padding: 0; list-style: none; counter-reset: spn;
+    display: flex; flex-direction: column; gap: 7px;
+  }
+  .sp-vs .col ol li {
+    position: relative; padding-left: 25px; font-size: var(--body-size); line-height: 1.62;
+    color: var(--text-2); word-break: keep-all;
+  }
+  .sp-vs .col ol li::before {
+    counter-increment: spn; content: counter(spn);
+    position: absolute; left: 0; top: 3px; width: 17px; height: 17px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 10.5px; font-weight: 800; line-height: 1;
+  }
+  .sp-vs .col.up ol li::before {
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55); background: rgba(217, 190, 131, 0.12);
+  }
+  .sp-vs .col.risk ol li::before {
+    color: #e8ecf4; border: 1px solid rgba(232, 236, 244, 0.42); background: rgba(232, 236, 244, 0.08);
+  }
+  .sp-vs .col.up ol li b { color: #f6ecd3; font-weight: 800; }
+  .sp-vs .col.risk ol li b { color: #f4f7fb; font-weight: 800; }
+  .sp-13f {
+    margin-top: 12px; padding: 10px 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+    border-radius: var(--radius-sm); border: 1px solid rgba(217, 190, 131, 0.32);
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.12), rgba(7, 12, 24, 0.42) 55%);
+    font-size: 13.5px; line-height: 1.6; color: var(--text-2); word-break: keep-all;
+  }
+  .sp-13f .k {
+    flex: none; font-size: 11px; font-weight: 800; letter-spacing: 0.03em; line-height: 1.5;
+    padding: 2px 9px; border-radius: 999px; color: #0b1220;
+    background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap;
+  }
+  @media (max-width: 480px) {
+    .sp-card { padding: 11px 12px 10px; }
+    .sp-vs .col { padding: 11px 12px 12px; }
+    .sp-kpi { padding: 9px 10px 8px; }
+  }
 
   /* ── Footer ── */
   .site-footer {
@@ -495,10 +654,18 @@
     .spot-card { padding: 18px 15px 16px; }
     .mood-card { padding: 18px 16px 16px; }
     .mval { font-size: 15.5px; }
-    /* 모바일에서 14px 본문이 줄바꿈 대신 잘리지 않도록: 변동 메모는 한 덩어리로 다음 줄에 */
-    .spot-hname { white-space: normal; }
-    .spot-hname em { display: inline-block; white-space: nowrap; }
     .spot-stats { gap: 6px; }
+    .spot-tbl th, .spot-tbl td { padding-left: 5px; padding-right: 5px; }
+    .spot-tbl-top5 .c-rank { width: 30px; }
+    .spot-tbl-top5 .w-pct { width: 62px; }
+    .spot-tbl-top5 .w-chg { width: 66px; }
+    .spot-tbl-moves .w-type { width: 46px; }
+    .spot-tbl-moves .w-pct { width: 52px; }
+    .spot-tbl-moves .w-chg { width: 64px; }
+    .spot-tbl .spot-tkr { font-size: 12px; }
+    .spot-tbl .spot-pct { font-size: 12px; }
+    .spot-tbl .spot-delta { font-size: 11px; }
+    .spot-tbl .spot-tag { font-size: 10px; padding: 1px 5px; }
     .spot-stat { padding: 8px 9px; }
     .sec-details { padding: 12px 13px; }
   }
@@ -943,22 +1110,53 @@
         </div>
         <div class="spot-cols">
           <div class="spot-block">
-            <p class="spot-label">상위 3개 종목 <span>비중 막대 · 전 분기 대비</span></p>
-            <ol class="spot-top3">
-              <li><span class="spot-tkr">PS</span><span class="spot-hname">Pershing Square Inc. <em>변동 없음</em></span><span class="spot-pct">33.48%</span><span class="spot-bar"><i style="width:100.0%"></i></span></li>
-              <li><span class="spot-tkr">UBER</span><span class="spot-hname">Uber Technologies <em>Reduce 0.17%</em></span><span class="spot-pct">7.62%</span><span class="spot-bar"><i style="width:22.8%"></i></span></li>
-              <li><span class="spot-tkr">AMZN</span><span class="spot-hname">Amazon.com <em>Reduce 0.68%</em></span><span class="spot-pct">6.88%</span><span class="spot-bar"><i style="width:20.5%"></i></span></li>
-            </ol>
+            <p class="spot-label">상위 5개 종목 <span>비중 막대 · 전 분기 대비</span></p>
+            <div class="spot-tblbox">
+              <table class="spot-tbl spot-tbl-top5">
+                <thead>
+                  <tr><th scope="col" class="c-rank">순위</th><th scope="col">종목</th><th scope="col" class="c-pct w-pct">비중</th><th scope="col" class="c-chg w-chg">전 분기 대비</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="c-rank">1</td><td class="c-name"><span class="spot-tkr">PS</span><span class="spot-hname">Pershing Square Inc.</span></td><td class="c-pct"><span class="spot-pct">33.48%</span><span class="spot-bar"><i style="width:100.0%"></i></span></td><td class="c-chg"><span class="spot-delta flat">변동 없음</span></td></tr>
+                  <tr><td class="c-rank">2</td><td class="c-name"><span class="spot-tkr">UBER</span><span class="spot-hname">Uber Technologies Inc.</span></td><td class="c-pct"><span class="spot-pct">7.62%</span><span class="spot-bar"><i style="width:22.8%"></i></span></td><td class="c-chg"><span class="spot-delta down">-0.17%</span></td></tr>
+                  <tr><td class="c-rank">3</td><td class="c-name"><span class="spot-tkr">AMZN</span><span class="spot-hname">Amazon.com Inc.</span></td><td class="c-pct"><span class="spot-pct">6.88%</span><span class="spot-bar"><i style="width:20.5%"></i></span></td><td class="c-chg"><span class="spot-delta down">-0.68%</span></td></tr>
+                  <tr><td class="c-rank">4</td><td class="c-name"><span class="spot-tkr">MSFT</span><span class="spot-hname">Microsoft Corp.</span></td><td class="c-pct"><span class="spot-pct">6.77%</span><span class="spot-bar"><i style="width:20.2%"></i></span></td><td class="c-chg"><span class="spot-delta down">-34.51%</span></td></tr>
+                  <tr><td class="c-rank">5</td><td class="c-name"><span class="spot-tkr">META</span><span class="spot-hname">Meta Platforms Inc.</span></td><td class="c-pct"><span class="spot-pct">6.67%</span><span class="spot-bar"><i style="width:19.9%"></i></span></td><td class="c-chg"><span class="spot-delta down">-11.35%</span></td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
           <div class="spot-block">
-            <p class="spot-label">Q2 2026 → Q3 2026 주요 변화</p>
+            <p class="spot-label">신규 · 추가 · 감소 <span>Q2 2026 → Q3 2026 · 보유 주식 수 변동</span></p>
             <div class="spot-chips"><b class="new">NEW 2</b><b class="add">ADD 1</b><b class="reduce">REDUCE 8</b><b class="sold">SOLD OUT 1</b></div>
-            <p class="spot-summary">Intercontinental Exchange(3.28%)·Alcon(3.10%) 신규 매수, Netflix(+17.8%) 확대. Microsoft(-34.5%)·Restaurant Brands(-14.8%)·Visa(-12.2%)·Meta(-11.4%)·Mastercard(-11.1%)·Brookfield(-10.7%) 축소, Hertz 청산. Pershing Square Inc.(PS)가 33.5%로 최대 비중(변동 없음).</p>
+            <div class="spot-tblbox">
+              <table class="spot-tbl spot-tbl-moves">
+                <thead>
+                  <tr><th scope="col" class="w-type">구분</th><th scope="col">종목</th><th scope="col" class="c-pct w-pct">Q3 비중</th><th scope="col" class="c-chg w-chg">전 분기 대비</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="c-type"><span class="spot-tag new">신규</span></td><td class="c-name"><span class="spot-tkr">ICE</span><span class="spot-hname">Intercontinental Exchange Inc.</span></td><td class="c-pct"><span class="spot-pct">3.28%</span></td><td class="c-chg"><span class="spot-delta new">신규 매수</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag new">신규</span></td><td class="c-name"><span class="spot-tkr">ALC</span><span class="spot-hname">Alcon Inc.</span></td><td class="c-pct"><span class="spot-pct">3.10%</span></td><td class="c-chg"><span class="spot-delta new">신규 매수</span></td></tr>
+                  <tr class="gstart"><td class="c-type"><span class="spot-tag add">추가</span></td><td class="c-name"><span class="spot-tkr">NFLX</span><span class="spot-hname">Netflix Inc.</span></td><td class="c-pct"><span class="spot-pct">3.48%</span></td><td class="c-chg"><span class="spot-delta up">+17.82%</span></td></tr>
+                  <tr class="gstart"><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">UBER</span><span class="spot-hname">Uber Technologies Inc.</span></td><td class="c-pct"><span class="spot-pct">7.62%</span></td><td class="c-chg"><span class="spot-delta down">-0.17%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">AMZN</span><span class="spot-hname">Amazon.com Inc.</span></td><td class="c-pct"><span class="spot-pct">6.88%</span></td><td class="c-chg"><span class="spot-delta down">-0.68%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">MSFT</span><span class="spot-hname">Microsoft Corp.</span></td><td class="c-pct"><span class="spot-pct">6.77%</span></td><td class="c-chg"><span class="spot-delta down">-34.51%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">META</span><span class="spot-hname">Meta Platforms Inc.</span></td><td class="c-pct"><span class="spot-pct">6.67%</span></td><td class="c-chg"><span class="spot-delta down">-11.35%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">BN</span><span class="spot-hname">Brookfield Corp.</span></td><td class="c-pct"><span class="spot-pct">6.08%</span></td><td class="c-chg"><span class="spot-delta down">-10.70%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">QSR</span><span class="spot-hname">Restaurant Brands International</span></td><td class="c-pct"><span class="spot-pct">5.08%</span></td><td class="c-chg"><span class="spot-delta down">-14.77%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">MA</span><span class="spot-hname">Mastercard Inc.</span></td><td class="c-pct"><span class="spot-pct">3.38%</span></td><td class="c-chg"><span class="spot-delta down">-11.12%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">V</span><span class="spot-hname">Visa Inc.</span></td><td class="c-pct"><span class="spot-pct">3.35%</span></td><td class="c-chg"><span class="spot-delta down">-12.22%</span></td></tr>
+                  <tr class="gstart"><td class="c-type"><span class="spot-tag sold">청산</span></td><td class="c-name"><span class="spot-tkr">HTZ</span><span class="spot-hname">Hertz Global Hldgs Inc.</span></td><td class="c-pct"><span class="spot-pct zero">0%</span></td><td class="c-chg"><span class="spot-delta flat">전량 매도</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="spot-note">비중은 Q3 2026 13F 평가액 기준, 변동률은 직전 분기(Q2 2026) 대비 보유 주식 수 기준입니다.</p>
           </div>
         </div>
         <div class="spot-stock">
           <div class="spot-stock-head">
             <p class="spot-label">보유 1순위 종목 분석 <span>2026-12-31 종가 기준</span></p>
+            <p class="spot-stock-note">20명의 투자자를 매일 1명씩 순환하며, 같은 투자자 차례(약 20일 간격)가 돌아올 때마다 다음 순위 보유 종목을 분석합니다.</p>
             <p class="spot-stock-title"><span class="stock-tkr">PS</span><span class="stock-name">Pershing Square Inc.</span></p>
           </div>
           <div class="spot-stats">
@@ -970,21 +1168,84 @@
             <div class="spot-stat"><span class="k">Q2→Q3 변동</span><span class="v flat">변동 없음</span></div>
           </div>
           <div class="spot-about">
-            <p class="spot-label">회사 소개 <span>NYSE: PS · 상장 대체자산운용사(영구자본)</span></p>
-            <ul class="points spot-points">
-              <li><strong>어떤 회사인가</strong> — 2026년 4월 뉴욕증권거래소에 상장한(티커 PS) 대체자산운용사 Pershing Square Inc.입니다. 빌 애크먼이 2003년 세운 퍼싱스퀘어캐피털매니지먼트(PSCM)를 100% 자회사로 두고, 그 운용사가 관리하는 펀드에서 관리보수·성과보수를 받는 지주회사 구조입니다. 상장과 함께 델라웨어 인적회사(PS Holdco)에서 네바다 법인으로 전환해 법인세를 내는 회사가 됐습니다.</li>
-              <li><strong>상장 배경과 영구자본 구조</strong> — 2026년 4월 퍼싱스퀘어USA(PSUS, NYSE) 공모(주당 $50, 약 $50억 모집)와 동시에 상장했습니다. PSUS 청약자에게 PS 주식을 100주당 15~20주 보너스로 배정했고, 자산 대부분이 환매나 해지 요구가 없는 &lsquo;영구자본&rsquo;입니다. 2026년 9월 30일 기준 수수료부과 운용자산(FPAUM)은 약 $230억(+3% QoQ, +4% YoY)으로 98%가 영구자본입니다.</li>
-              <li><strong>운용 수단과 수익 구조</strong> — 수익원은 ① 런던 상장 폐쇄형 펀드 PSH(약 $160억), PSUS(NYSE, IPO로 $50억), 하워드휴즈(NYSE: HHH)와 사모펀드 PSLP·PSINTL에 대한 관리·서비스보수, ② PSH가 연 5%를 넘는 수익을 낼 때 발생하는 우선성과보수(PPF)입니다. 2026년 3분기 수수료이익(FRE)은 $6,370만(+13% YoY), FRE 마진은 84.2%, FRE 매출은 $7,560만(+10% YoY)이었고 9개월 누적 FRE는 $1억 6,740만(+16%)입니다.</li>
-              <li><strong>2026년 3분기 실적과 재무</strong> — GAAP 기준 3분기 총매출은 $5,660만(전년 동기 $6,620만), 순손실은 $1,840만(전년 동기 +$1억 6,100만)이고 9개월 누적 순손실은 $2억 1,740만입니다. 법인 전환 후 첫 법인세 반영으로 세후 분배가능이익(DE)은 $4,950만(주당 $0.12, -12% YoY)으로 줄었습니다. TTM 매출 $7억 5,910만(+61.5%), EPS -$0.41, 주당 배당은 $0.41(배당수익률 1.10%)입니다.</li>
-              <li><strong>포트폴리오와 경쟁 위치</strong> — 13F 기준 상위 보유는 Uber(7.6%)·Amazon(6.9%)·Microsoft(6.8%)·Meta(6.7%)·하워드휴즈(6.7%)·Brookfield(6.1%)·Restaurant Brands(5.1%)·Netflix(3.5%)이고, 2026년 3분기 새로 담은 Intercontinental Exchange(3.3%)·Alcon(3.1%)도 있습니다. 소수 대형주에 집중해 경영진·이사회에 개입하는 행동주의 운용사로, 영구자본을 앞세워 단기 자금 유출 없이 장기 보유하는 점이 다른 상장 운용사와 다릅니다.</li>
-            </ul>
+            <p class="sp-h">회사 소개 <span>NYSE: PS · 상장 대체자산운용사(영구자본)</span></p>
+            <div class="sp-cards">
+              <div class="sp-card">
+                <h5>어떤 회사인가</h5>
+                <ul class="sp-list">
+                  <li>2026년 4월 뉴욕증권거래소에 상장한(티커 PS) 대체자산운용사 <b>Pershing Square Inc.</b>입니다.</li>
+                  <li>빌 애크먼이 2003년 세운 퍼싱스퀘어캐피털매니지먼트(PSCM)를 100% 자회사로 두고, 그 운용사가 관리하는 펀드에서 관리보수·성과보수를 받는 지주회사 구조입니다.</li>
+                  <li>상장과 함께 델라웨어 인적회사(PS Holdco)에서 네바다 법인으로 전환해 법인세를 내는 회사가 됐습니다.</li>
+                </ul>
+              </div>
+              <div class="sp-card">
+                <h5>상장 배경 · 영구자본</h5>
+                <ul class="sp-list">
+                  <li>2026년 4월 퍼싱스퀘어USA(PSUS, NYSE) 공모(주당 $50, 약 $50억 모집)와 동시에 상장했습니다.</li>
+                  <li>PSUS 청약자에게 PS 주식을 100주당 15~20주 보너스로 배정했습니다.</li>
+                  <li>자산 대부분이 환매나 해지 요구가 없는 &lsquo;영구자본&rsquo;입니다. 2026년 9월 30일 기준 수수료부과 운용자산(FPAUM)은 약 <b>$230억</b>(+3% QoQ, +4% YoY)으로 <b>98%</b>가 영구자본입니다.</li>
+                </ul>
+              </div>
+              <div class="sp-card">
+                <h5>운용 수단 · 수익 구조</h5>
+                <ul class="sp-list">
+                  <li>수익원 ① 런던 상장 폐쇄형 펀드 PSH(약 $160억), PSUS(NYSE, IPO로 $50억), 하워드휴즈(NYSE: HHH)와 사모펀드 PSLP·PSINTL에 대한 관리·서비스보수</li>
+                  <li>수익원 ② PSH가 연 5%를 넘는 수익을 낼 때 발생하는 우선성과보수(PPF)입니다.</li>
+                  <li>2026년 3분기 수수료이익(FRE)은 <b>$6,370만</b>(+13% YoY), FRE 마진은 <b>84.2%</b>, FRE 매출은 $7,560만(+10% YoY)이었고 9개월 누적 FRE는 $1억 6,740만(+16%)입니다.</li>
+                </ul>
+              </div>
+              <div class="sp-card">
+                <h5>Q3 실적 · 재무</h5>
+                <ul class="sp-list">
+                  <li>GAAP 기준 3분기 총매출은 $5,660만(전년 동기 $6,620만), 순손실은 $1,840만(전년 동기 +$1억 6,100만)이고 9개월 누적 순손실은 $2억 1,740만입니다.</li>
+                  <li>법인 전환 후 첫 법인세 반영으로 세후 분배가능이익(DE)은 $4,950만(주당 $0.12, -12% YoY)으로 줄었습니다.</li>
+                  <li>TTM 매출 $7억 5,910만(+61.5%), EPS -$0.41, 주당 배당은 $0.41(배당수익률 1.10%)입니다.</li>
+                </ul>
+              </div>
+              <div class="sp-card">
+                <h5>포트폴리오 · 경쟁 위치</h5>
+                <ul class="sp-list">
+                  <li>13F 기준 상위 보유는 Uber(7.6%)·Amazon(6.9%)·Microsoft(6.8%)·Meta(6.7%)·하워드휴즈(6.7%)·Brookfield(6.1%)·Restaurant Brands(5.1%)·Netflix(3.5%)이고, 2026년 3분기 새로 담은 Intercontinental Exchange(3.3%)·Alcon(3.1%)도 있습니다.</li>
+                  <li>소수 대형주에 집중해 경영진·이사회에 개입하는 행동주의 운용사로, 영구자본을 앞세워 단기 자금 유출 없이 장기 보유하는 점이 다른 상장 운용사와 다릅니다.</li>
+                </ul>
+              </div>
+            </div>
           </div>
-          <ul class="points spot-points">
-            <li><strong>Q3 2026 실적</strong> — FRE <strong>$6,370만</strong>(+13% YoY, 마진 84.2%) · FRE 매출 $7,560만(+10% YoY) · 세전 DE $6,100만(+8%) · 세후 DE $4,950만(주당 $0.12, -12% YoY) · GAAP 총매출 $5,660만·순손실 $1,840만 · FPAUM 약 <strong>$230억</strong>(+3% QoQ, +4% YoY, 영구자본 98%). 4월 PSUS IPO로 $50억을 유치했고, 분기 중 PSV(Pershing Square Ventures)에 $8,000만을 투자했습니다.</li>
-            <li><strong>투자 포인트</strong> — ① FRE 마진 84%의 수수료 기반 이익이 시장 방향과 무관하게 꾸준히 늘어나는 구조, ② PSUS IPO와 하워드휴즈 시가총액 상승으로 FPAUM이 다시 성장하고 있고, 3분기 포트폴리오 기업의 EPS 성장률도 평균 약 5%로 견조했습니다. ③ 자체 보유 지분(하워드휴즈 900만 주, PSUS 우선주 $5,000만·보통주 400만 주)과 PSV·신규 펀드가 추가 수수료 성장의 옵션입니다.</li>
-            <li><strong>리스크</strong> — ① GAAP 순손실(EPS -$0.41)로 P/E가 산정되지 않고, 법인세 도입으로 주당 DE가 -12% 줄었습니다. ② 선행 P/E 64배로 이익 대비 밸류에이션이 높고, 이익이 운용 성과·시장가치에 직결됩니다. ③ 52주 고점($60.40) 대비 37.5% 낮은 주가로 상장 이후 변동성이 컸고, 상위 종목·PSUS 등에 대한 집중도가 높습니다.</li>
-            <li><strong>퍼싱 13F</strong> — 1위 보유 종목(상장 지주사 PS 지분), 비중 <strong>33.48%</strong>($10.31B · 184,289,699주). Q2→Q3 <strong>변동 없음</strong>(HOLD).</li>
-          </ul>
+          <div class="sp-sec">
+            <p class="sp-h">Q3 2026 실적 <span>FRE · DE · FPAUM</span></p>
+            <div class="sp-kpis">
+              <div class="sp-kpi"><span class="k">FRE (수수료이익)</span><span class="v">$6,370만</span><span class="s">+13% YoY</span></div>
+              <div class="sp-kpi"><span class="k">FRE 마진</span><span class="v">84.2%</span><span class="s">FRE 매출 $7,560만(+10% YoY)</span></div>
+              <div class="sp-kpi"><span class="k">세후 DE</span><span class="v">$4,950만</span><span class="s">주당 $0.12 · -12% YoY</span></div>
+              <div class="sp-kpi"><span class="k">FPAUM</span><span class="v">약 $230억</span><span class="s">+3% QoQ · +4% YoY · 영구자본 98%</span></div>
+            </div>
+            <p class="sp-note">세전 DE <b>$6,100만</b>(+8%) · GAAP 총매출 $5,660만·순손실 $1,840만. 4월 PSUS IPO로 <b>$50억</b>을 유치했고, 분기 중 PSV(Pershing Square Ventures)에 <b>$8,000만</b>을 투자했습니다.</p>
+          </div>
+          <div class="sp-sec">
+            <p class="sp-h">투자 포인트 · 리스크</p>
+            <div class="sp-vs">
+              <div class="col up">
+                <h5>투자 포인트</h5>
+                <ol>
+                  <li>FRE 마진 84%의 <b>수수료 기반 이익</b>이 시장 방향과 무관하게 꾸준히 늘어나는 구조입니다.</li>
+                  <li>PSUS IPO와 하워드휴즈 시가총액 상승으로 FPAUM이 다시 성장하고 있고, 3분기 포트폴리오 기업의 EPS 성장률도 평균 약 5%로 견조했습니다.</li>
+                  <li>자체 보유 지분(하워드휴즈 900만 주, PSUS 우선주 $5,000만·보통주 400만 주)과 PSV·신규 펀드가 추가 수수료 성장의 옵션입니다.</li>
+                </ol>
+              </div>
+              <div class="col risk">
+                <h5>리스크</h5>
+                <ol>
+                  <li>GAAP 순손실(EPS -$0.41)로 P/E가 산정되지 않고, 법인세 도입으로 주당 DE가 -12% 줄었습니다.</li>
+                  <li>선행 P/E 64배로 이익 대비 밸류에이션이 높고, 이익이 운용 성과·시장가치에 직결됩니다.</li>
+                  <li>52주 고점($60.40) 대비 37.5% 낮은 주가로 상장 이후 변동성이 컸고, 상위 종목·PSUS 등에 대한 집중도가 높습니다.</li>
+                </ol>
+              </div>
+            </div>
+            <div class="sp-13f">
+              <span class="k">퍼싱 13F</span>
+              <span>1위 보유 종목(상장 지주사 PS 지분), 비중 <b>33.48%</b>($10.31B · 184,289,699주). Q2→Q3 <b>변동 없음</b>(HOLD).</span>
+            </div>
+          </div>
           <p class="spot-src">출처: Yahoo Finance 종가(2026-12-31) · Pershing Square Inc. Q3 2026 주주서한·실적발표(2026-11-02) · Form 10-Q(2026-11-05) · StockAnalysis 밸류에이션(2026-12-31) · SEC 13F-HR(2026-11-16)</p>
         </div>
       </article>
