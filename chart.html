@@ -1838,7 +1838,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const m = FUND.metrics && FUND.metrics[s.code];
     if (s.market !== 'KR' || !m) { wrap.style.display = 'none'; kfShown = null; return; }
     wrap.style.display = '';
-    if (kfShown === s.code) return;
+    if (kfShown === s.code) { drawKfChart(); return; }
     kfShown = s.code;
     const c = FUND.co[m.co] || null;
     kfHist = c ? c.hist : null;
