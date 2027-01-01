@@ -488,7 +488,7 @@
     flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
     display: grid; place-items: center;
     border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
-    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 14.5px; line-height: 1; letter-spacing: -0.02em;
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
     background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
   }
   .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
@@ -546,7 +546,7 @@
   .visit-pill #visit-total { color: #e6cf9c; }
   @media (max-width: 560px) {
     .brand-tag { display: none; }
-    .brand-mark { width: 28px; height: 28px; font-size: 12.5px; border-radius: 8px; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
     .brand { flex: 0 1 auto; min-width: 0; }
     .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
     .site-header .wrap { gap: 8px; }
@@ -755,7 +755,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="East Renaissance Technology 홈">
-      <span class="brand-mark" aria-hidden="true">ER</span>
+      <span class="brand-mark" aria-hidden="true">R</span>
       <span class="brand-text">
         <span class="brand-name">East Renaissance Technology</span>
         <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
@@ -999,13 +999,15 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     };
   });
 
-  // 뒤로가기·앞으로가기로 돌아온 경우 해시(#종목코드)의 종목을 우선 선택한다
+  // 초기 종목 우선순위: ① location.hash(#종목코드) ② history.state.sw_code ③ sessionStorage ④ 005930(삼성전자)
   const swHashCode = (() => { try { return decodeURIComponent((location.hash || '').replace(/^#/, '')); } catch (e) { return ''; } })();
   const swHashOk = !!(swHashCode && STOCKS.some(s => s.code === swHashCode));
+  const swStateCode = (() => { try { const c = history.state && history.state.sw_code; return (c && STOCKS.some(s => s.code === c)) ? c : ''; } catch (e) { return ''; } })();
+  const swStateMkt = (() => { try { const m = history.state && history.state.sw_mkt; return (m === 'KR' || m === 'US') ? m : ''; } catch (e) { return ''; } })();
   const state = {
-    market: (sessionStorage.getItem('sw_mkt') === 'US' ? 'US' : 'KR'),
+    market: swStateMkt || (sessionStorage.getItem('sw_mkt') === 'US' ? 'US' : 'KR'),
     q: '',
-    code: swHashOk ? swHashCode : (sessionStorage.getItem('sw_code') || '005930'),
+    code: swHashOk ? swHashCode : (swStateCode || sessionStorage.getItem('sw_code') || '005930'),
     tf: sessionStorage.getItem('sw_tf') || 'W',
     rng: Number(sessionStorage.getItem('sw_rng') || 9999),
     ind: { ma: true, bb: true, ichi: true, rsi: true, vol: true },
@@ -1031,6 +1033,19 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     try { history.pushState(swHistState(), '', swHistUrl()); } catch (e) {}
   }
   try { history.replaceState(swHistState(), '', swHistUrl()); } catch (e) {}
+  try { sessionStorage.setItem('sw_code', state.code); sessionStorage.setItem('sw_mkt', state.market); } catch (e) {}
+
+  // '상세 분석 보기 →' 클릭 직전: 현재 종목·시장을 sessionStorage와 history.state·URL(#종목코드)에 확정 기록
+  const swDetailLink = document.getElementById('kfDetailLink');
+  if (swDetailLink) swDetailLink.addEventListener('click', () => {
+    const curCode = state.code, curMkt = state.market;
+    try {
+      sessionStorage.setItem('sw_code', curCode); sessionStorage.setItem('sw_mkt', curMkt);
+      sessionStorage.setItem('sw_detail_nav', '1');
+    } catch (e) {}
+    try { history.replaceState({ sw_code: curCode, sw_mkt: curMkt }, '', location.pathname + location.search + '#' + encodeURIComponent(curCode)); } catch (e) {}
+  });
+
   window.addEventListener('popstate', (e) => {
     swHistLock = true;
     const st = e.state;
