@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0b1220">
-<meta name="description" content="Renaissance Investor — 경제적 자유를 향한 시장 기록. 매일의 미국·한국 증시 마감과 시장 분위기 지표, 관심종목 캔들차트를 한곳에.">
-<title>Renaissance Investor — 경제적 자유를 향한 시장 기록</title>
+<meta name="description" content="East Renaissance Technology — 경제적 자유를 향한 시장 기록. 매일의 미국·한국 증시 마감과 시장 분위기 지표, 종목분석 캔들차트를 한곳에.">
+<title>East Renaissance Technology — 경제적 자유를 향한 시장 기록</title>
 <style>
   :root {
     --navy: #0a1120;
@@ -82,7 +82,7 @@
     flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
     display: grid; place-items: center;
     border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
-    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 14.5px; line-height: 1; letter-spacing: -0.02em;
     background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
   }
   .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
@@ -443,8 +443,9 @@
   @media (max-width: 560px) {
     .wrap { padding: 0 16px; }
     .brand-tag { display: none; }
-    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
-    .brand-name { font-size: 13.5px; }
+    .brand-mark { width: 28px; height: 28px; font-size: 12.5px; border-radius: 8px; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
     .site-header .wrap { gap: 8px; }
     .site-nav a { padding: 0 9px; font-size: 12.5px; }
     .site-nav .nav-sep { margin: 0 3px; }
@@ -488,10 +489,10 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Renaissance Investor 홈">
-      <span class="brand-mark" aria-hidden="true">R</span>
+    <a class="brand" href="index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">ER</span>
       <span class="brand-text">
-        <span class="brand-name">Renaissance Investor</span>
+        <span class="brand-name">East Renaissance Technology</span>
         <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
       </span>
     </a>
@@ -501,7 +502,7 @@
       <a href="#sectors">섹터</a>
       <a href="#spotlight-13f">13F</a>
       <span class="nav-sep" aria-hidden="true"></span>
-      <a class="nav-page" href="chart.html">관심종목</a>
+      <a class="nav-page" href="chart.html">종목분석</a>
       <a class="nav-page" href="13f.html">13F</a>
     </nav>
   </div>
@@ -514,7 +515,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <p class="eyebrow">Daily Market Record · 2026-12-31</p>
       <h1 id="hero-title">경제적 자유를 향한<br><span class="accent">시장 기록</span></h1>
-      <p class="lead">매일 업데이트되는 시장 기록입니다. 미국·한국 증시 마감부터 글로벌 금융주, 관심종목 차트, 13F 투자자 분석까지 한눈에 살펴봅니다.</p>
+      <p class="lead">매일 업데이트되는 시장 기록입니다. 미국·한국 증시 마감부터 글로벌 금융주, 종목분석 차트, 13F 투자자 분석까지 한눈에 살펴봅니다.</p>
       <div class="hero-meta">
         <span class="pill"><span class="pill-k">미국 마감</span>2026-12-31 (목)</span>
         <span class="pill muted"><span class="pill-k">한국 마감</span>2026-12-30 (수) · 폐장일 · 12-31 휴장</span>
@@ -962,7 +963,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <span class="foot-line"><span class="foot-mark">© Renaissance Investor (@east-renaissance)</span> · 투자 참고용 공개 기록</span>
+    <span class="foot-line"><span class="foot-mark">© East Renaissance Technology (@east-renaissance)</span> · 투자 참고용 공개 기록</span>
     <div class="visit-pill" role="group" aria-label="방문자 통계">
       <span class="vp-cell">
         <svg class="vp-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/></svg>

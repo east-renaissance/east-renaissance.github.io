@@ -1,4 +1,4 @@
-/* Renaissance Investor — lightweight visit counter (Abacus, no signup / no cookies / no PII)
+/* East Renaissance Technology — lightweight visit counter (Abacus, no signup / no cookies / no PII)
  *
  * Namespace : east-renaissance-gh-stats   (public stats only — never put personal data here)
  * Keys      : total · d_YYYYMMDD (KST) · p_home | p_chart | p_13f
