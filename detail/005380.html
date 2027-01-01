@@ -508,5 +508,19 @@
   <div class="footnav"><a class="back-link" href="../chart.html?v=20270101">← 종목분석으로 돌아가기</a></div>
   <div class="foot-note"><b>East Renaissance Technology</b> · 현대차(005380) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
 </div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
 </body>
 </html>

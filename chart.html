@@ -888,7 +888,7 @@
             </div>
             <div class="kf-sub">사업분야</div>
             <div class="kf-segs" id="kfSegs"></div>
-            <div class="kf-sub kf-sub-row"><span class="kf-sub-l">대표상품 상세<span class="kf-sub-note" id="kfProdNote"></span></span><a class="kf-detail-link" id="kfDetailLink" href="detail/005380.html" target="_blank" rel="noopener" style="display:none">상세 분석 보기 →</a></div>
+            <div class="kf-sub kf-sub-row"><span class="kf-sub-l">대표상품 상세<span class="kf-sub-note" id="kfProdNote"></span></span><a class="kf-detail-link" id="kfDetailLink" href="detail/005380.html" style="display:none">상세 분석 보기 →</a></div>
             <div class="kf-prods" id="kfProds"></div>
             <div class="kf-src" id="kfSrc"></div>
           </section>
@@ -999,10 +999,13 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     };
   });
 
+  // 뒤로가기·앞으로가기로 돌아온 경우 해시(#종목코드)의 종목을 우선 선택한다
+  const swHashCode = (() => { try { return decodeURIComponent((location.hash || '').replace(/^#/, '')); } catch (e) { return ''; } })();
+  const swHashOk = !!(swHashCode && STOCKS.some(s => s.code === swHashCode));
   const state = {
     market: (sessionStorage.getItem('sw_mkt') === 'US' ? 'US' : 'KR'),
     q: '',
-    code: sessionStorage.getItem('sw_code') || '005930',
+    code: swHashOk ? swHashCode : (sessionStorage.getItem('sw_code') || '005930'),
     tf: sessionStorage.getItem('sw_tf') || 'W',
     rng: Number(sessionStorage.getItem('sw_rng') || 9999),
     ind: { ma: true, bb: true, ichi: true, rsi: true, vol: true },
@@ -1018,6 +1021,29 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     }
   } catch (e) {}
   if (!STOCKS.some(s => s.code === state.code)) state.code = STOCKS[0].code;
+
+  // ── 브라우저 뒤로가기·앞으로가기: 종목 선택과 시장 탭을 히스토리에 기록 ──
+  let swHistLock = false;   // popstate 복원 중에는 다시 push하지 않는다(무한 push 방지)
+  function swHistState() { return { sw_code: state.code, sw_mkt: state.market }; }
+  function swHistUrl() { return location.pathname + location.search + '#' + encodeURIComponent(state.code); }
+  function swPushHist() {
+    if (swHistLock) return;
+    try { history.pushState(swHistState(), '', swHistUrl()); } catch (e) {}
+  }
+  try { history.replaceState(swHistState(), '', swHistUrl()); } catch (e) {}
+  window.addEventListener('popstate', (e) => {
+    swHistLock = true;
+    const st = e.state;
+    let hCode = st && st.sw_code, hMkt = st && st.sw_mkt;
+    if (!hCode) {
+      try { hCode = decodeURIComponent((location.hash || '').replace(/^#/, '')); } catch (err) { hCode = ''; }
+    }
+    if (hMkt === 'KR' || hMkt === 'US') { state.market = hMkt; sessionStorage.setItem('sw_mkt', state.market); }
+    if (hCode && STOCKS.some(s => s.code === hCode)) { state.code = hCode; sessionStorage.setItem('sw_code', state.code); }
+    state.hoverIdx = -1;
+    renderControls(); renderList(); renderDetail();
+    swHistLock = false;
+  });
 
   document.getElementById('hdrSub').textContent =
     `${DATA.r} · 한국 ${STOCKS.filter(s=>s.market==='KR').length} · 미국·해외 ${STOCKS.filter(s=>s.market==='US').length}종목`;
@@ -1214,6 +1240,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         state.code = btn.dataset.code;
         state.hoverIdx = -1;
         sessionStorage.setItem('sw_code', state.code);
+        swPushHist();
         renderList();
         renderDetail();
         if (window.innerWidth < 920) document.getElementById('detailCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -2055,6 +2082,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
 
   document.querySelectorAll('#mktSeg button').forEach(b => b.addEventListener('click', () => {
     state.market = b.dataset.mkt; sessionStorage.setItem('sw_mkt', state.market);
+    swPushHist();
     renderControls(); renderList();
   }));
   document.querySelectorAll('#tfGroup button').forEach(b => b.addEventListener('click', () => {
