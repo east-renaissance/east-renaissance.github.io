@@ -614,44 +614,45 @@
   @media (max-width: 960px) {
     .metric-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  /* 모바일 헤더 2단: 1단 로고+종목분석·13F / 2단 분위기·마감·섹터·13F */
-  @media (max-width: 760px) {
-    :root { --header-h: 88px; }
+  /* 모바일 헤더 3단: 1단 로고 / 2단 페이지 탭(종목분석·13F·스터디) / 3단 섹션 탭(분위기·마감·섹터·13F) */
+  @media (max-width: 919px) {
+    :root { --header-h: 121px; }
     .site-header .wrap {
-      grid-template-columns: minmax(0, 1fr) auto;
-      grid-template-areas: "brand actions" "nav nav";
-      column-gap: 8px; row-gap: 0;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas: "brand" "actions" "nav";
+      column-gap: 0; row-gap: 0;
       min-height: 0;
-      padding: 0 14px;
+      padding: 0 12px;
     }
-    .brand { grid-area: brand; }
-    .hd-actions { grid-area: actions; border-left: 0; padding-left: 0; gap: 0; }
-    .hd-actions a { min-height: 40px; padding: 0 9px; font-size: var(--fs-caption); }
+    .brand { grid-area: brand; padding: 8px 0 4px; gap: 8px; }
+    .brand-tag { display: none; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: var(--fs-h3); letter-spacing: 0.01em; }
+    .hd-actions {
+      grid-area: actions; justify-content: space-between;
+      border-left: 0; padding-left: 0; gap: 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .hd-actions a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: var(--fs-caption); }
     .site-nav {
       grid-area: nav; justify-content: space-between;
       overflow: visible;
       border-top: 1px solid rgba(255, 255, 255, 0.07);
-      padding: 1px 0 2px;
+      padding: 0 0 2px;
     }
-    .site-nav a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 6px; font-size: var(--fs-caption); }
+    .site-nav a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: var(--fs-caption); }
   }
   @media (max-width: 560px) {
     .wrap { padding: 0 16px; }
-    .brand-tag { display: none; }
-    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
     .brand { min-width: 0; }
-    .brand-name { font-size: var(--fs-caption); letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
-    .site-header .wrap { padding: 0 12px; }
     .hero { padding: 40px 0 4px; }
     .section, .spot13f { padding-top: 46px; }
     .pill { font-size: var(--fs-caption); }
   }
   @media (max-width: 430px) {
-    .site-header .wrap { column-gap: 6px; padding: 0 10px; }
+    .site-header .wrap { padding: 0 10px; }
     .brand { gap: 7px; }
     .brand-mark { width: 26px; height: 26px; font-size: 14px; }
-    .brand-name { font-size: 11.5px; }
-    .hd-actions a { padding: 0 6px; font-size: var(--fs-caption); }
   }
   @media (max-width: 480px) {
     .metric-groups { gap: 13px; }
@@ -1115,7 +1116,6 @@
           <h2 id="spotlight-13f-title">오늘의 13F 투자자</h2>
           <p class="sec-sub">미국 시황과 함께 매일 20명 중 1명씩 돌아가며 소개합니다.</p>
         </div>
-        <a class="spot-more" href="13f.html">20명 전체 보기 →</a>
       </div>
       <article class="spot-card">
         <div class="spot-top">

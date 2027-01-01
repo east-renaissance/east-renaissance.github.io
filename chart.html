@@ -608,19 +608,17 @@
   .visit-pill .vp-sep { width: 1px; margin: 2px 0; background: linear-gradient(180deg, rgba(217, 190, 131, 0), rgba(217, 190, 131, 0.38) 18%, rgba(217, 190, 131, 0.38) 82%, rgba(217, 190, 131, 0)); }
   .visit-pill b { font-size: 15px; font-weight: 700; letter-spacing: 0.01em; color: #ffffff; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .visit-pill #visit-total { color: #e6cf9c; }
-  @media (max-width: 620px) {
-    :root { --header-h: 92px; }
-    .site-header .wrap { flex-wrap: wrap; row-gap: 0; column-gap: 8px; align-content: center; padding: 2px 12px; }
-    .brand { flex: 1 1 100%; gap: 8px; }
+  /* 모바일 헤더 2단: 1단 로고(전체 이름) / 2단 홈·종목분석·13F·스터디 */
+  @media (max-width: 919px) {
+    :root { --header-h: 84px; }
+    .site-header .wrap { flex-wrap: wrap; row-gap: 0; column-gap: 0; align-content: center; padding: 2px 12px 0; }
+    .brand { flex: 1 1 100%; gap: 8px; padding: 6px 0 4px; }
     .brand-tag { display: none; }
     .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
-    .brand-name { font-size: var(--body-size); letter-spacing: 0.01em; overflow: hidden; text-overflow: ellipsis; }
+    .brand-name { font-size: var(--fs-h3); letter-spacing: 0.01em; }
     .site-nav { flex: 1 1 100%; margin-left: 0; justify-content: space-between; overflow: visible; padding: 0 0 2px; border-top: 1px solid rgba(255, 255, 255, 0.07); }
     .site-nav a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: var(--fs-caption); }
     .site-nav .nav-sep { display: none; }
-  }
-  @media (max-width: 400px) {
-    .site-nav a { font-size: var(--fs-caption); padding: 0 2px; }
   }
 
 
@@ -839,7 +837,7 @@
       </span>
     </a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="index.html">← 메인으로</a>
+      <a href="index.html">홈</a>
       <a href="chart.html" class="active" aria-current="page">종목분석</a>
       <a href="13f.html">13F</a>
       <a href="study.html">스터디</a>

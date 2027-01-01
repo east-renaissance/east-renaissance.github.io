@@ -60,16 +60,14 @@
   .site-nav a { text-decoration: none; font-size: var(--fs-caption); font-weight: 600; color: var(--muted); padding: 8px 10px; border-radius: 999px; transition: color .15s, background .15s; white-space: nowrap; }
   .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
   .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); }
-  @media (max-width: 620px) {
-    .site-header .wrap { flex-wrap: wrap; row-gap: 0; column-gap: 8px; padding: 4px 16px 2px; }
-    .brand-tag { display: none; } .brand { flex: 1 1 100%; min-width: 0; gap: 8px; } .brand-text { min-width: 0; overflow: hidden; }
+  /* 모바일 헤더 2단: 1단 로고(전체 이름) / 2단 홈·종목분석·13F·스터디 */
+  @media (max-width: 919px) {
+    .site-header .wrap { flex-wrap: wrap; row-gap: 0; column-gap: 0; padding: 2px 12px 0; }
+    .brand-tag { display: none; } .brand { flex: 1 1 100%; min-width: 0; gap: 8px; padding: 6px 0 4px; } .brand-text { min-width: 0; overflow: visible; }
     .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
-    .brand-name { font-size: var(--body-size); letter-spacing: 0.01em; overflow: hidden; text-overflow: ellipsis; }
+    .brand-name { font-size: var(--fs-h3); letter-spacing: 0.01em; }
     .site-nav { flex: 1 1 100%; width: 100%; justify-content: space-between; gap: 0; border-top: 1px solid rgba(255,255,255,0.07); }
     .site-nav a { flex: 1 1 0; text-align: center; padding: 8px 4px; font-size: var(--fs-caption); }
-  }
-  @media (max-width: 400px) {
-    .site-nav a { font-size: var(--fs-caption); padding: 8px 2px; }
   }
 
   /* ── Hero ── */

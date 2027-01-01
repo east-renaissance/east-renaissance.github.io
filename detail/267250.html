@@ -115,14 +115,17 @@
   }
   .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
   .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
-  @media (max-width: 560px) {
+  /* 모바일 헤더 2단: 1단 로고(전체 이름) / 2단 홈·종목분석·13F·스터디 */
+  @media (max-width: 919px) {
+    :root { --header-h: 84px; }
+    .site-header .wrap { flex-wrap: wrap; row-gap: 0; column-gap: 0; padding: 2px 12px 0; }
     .brand-tag { display: none; }
-    .brand { flex: 0 1 auto; min-width: 0; }
-    .brand-text { min-width: 0; overflow: hidden; }
+    .brand { flex: 1 1 100%; min-width: 0; gap: 8px; padding: 6px 0 4px; }
+    .brand-text { min-width: 0; }
     .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
-    .brand-name { font-size: var(--fs-caption); letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
-    .site-header .wrap { gap: 8px; }
-    .site-nav a { padding: 0 8px; font-size: var(--fs-caption); }
+    .brand-name { font-size: var(--fs-h3); letter-spacing: 0.01em; }
+    .site-nav { flex: 1 1 100%; margin-left: 0; justify-content: space-between; overflow: visible; padding: 0 0 2px; border-top: 1px solid rgba(255, 255, 255, 0.07); }
+    .site-nav a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: var(--fs-caption); }
   }
 
   /* ── 상단 뒤로가기 · 헤더 ── */
@@ -477,7 +480,7 @@
       </span>
     </a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="../index.html">← 메인으로</a>
+      <a href="../index.html">홈</a>
       <a href="../chart.html" class="active" aria-current="page">종목분석</a>
       <a href="../13f.html">13F</a>
       <a href="../study.html">스터디</a>
