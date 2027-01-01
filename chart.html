@@ -1693,7 +1693,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       document.getElementById('kfGrowth').innerHTML = kfListHTML(c.growth);
       document.getElementById('kfRisk').innerHTML = kfListHTML(c.risk);
       document.getElementById('kfSegs').innerHTML = (c.segments || []).map(x => `<span class="kf-seg">${x}</span>`).join('');
-      document.getElementById('kfProdNote').textContent = c.mixNote ? (' — ' + c.mixNote) : '';
+      document.getElementById('kfProdNote').textContent = '';
       const pdEl = document.getElementById('kfProds');
       pdEl.className = 'kf-prods' + ((c.products || []).some(p => p.rows && p.rows.length) ? ' wide' : '') + ((c.products || []).some(p => p.sum3) ? ' hy-cmp' : '');
       pdEl.innerHTML = kfProductsHTML(c);
