@@ -362,35 +362,32 @@
   .row-pct { font-size: 11px; font-weight: 600; margin-top: 2px; white-space: nowrap; color: var(--quiet); }
   .empty { padding: 28px 12px; text-align: center; color: var(--quiet); font-size: 13px; }
 
-  /* ── 10년 최저·최고 미니 카드 (index.html CNN 공포·탐욕 미터와 같은 아담한 크기) ── */
-  .ind-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 8px;
-    margin-top: 9px;
-  }
+  /* ── 10년 최저·최고 미니 게이지 (평가지표 카드 안 1줄 바) ── */
   .r10-box {
-    width: 100%;
-    max-width: 250px;
-    margin: 0;
-    padding: 9px 11px 9px;
-    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px 12px;
+    margin: 0 0 8px;
+    padding: 7px 10px 6px;
+    border-radius: 11px;
     background: rgba(7, 12, 24, 0.55);
     border: 1px solid var(--line-soft);
+    min-width: 0;
   }
   .r10-top {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 6px;
-    font-size: 10.5px;
-    font-weight: 600;
+    flex: 0 0 auto;
+    min-width: 0;
+    font-size: 11px;
+    font-weight: 700;
     color: var(--quiet);
     line-height: 1.35;
   }
   .r10-top .r10-title { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .r10-top .r10-zone { flex: 0 0 auto; padding: 1px 7px; font-size: 10px; border-radius: 999px; }
-  .r10-bar-wrap { position: relative; margin-top: 2px; padding-top: 18px; }
+  .r10-bar-wrap { position: relative; flex: 1 1 auto; min-width: 70px; margin-top: 0; padding-top: 18px; }
   .r10-track {
     position: relative;
     height: 7px;
@@ -436,17 +433,22 @@
   }
   .r10-ends {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
-    gap: 6px;
-    margin-top: 5px;
+    gap: 8px;
+    flex: 1 1 auto;
+    min-width: 0;
   }
-  .r10-ends > span { display: flex; align-items: baseline; gap: 4px; min-width: 0; white-space: nowrap; }
+  .r10-ends > span { display: flex; align-items: baseline; gap: 4px; flex: 0 0 auto; white-space: nowrap; }
   .r10-ends > span > i { font-style: normal; font-size: 9.5px; color: var(--quiet); font-weight: 600; }
-  .r10-ends > span > b { font-size: 10px; font-weight: 800; white-space: nowrap; color: #f4f6fb; }
+  .r10-ends > span > b { font-size: 10.5px; font-weight: 800; white-space: nowrap; color: #f4f6fb; font-variant-numeric: tabular-nums; }
   .r10-ends .r10-hi { justify-content: flex-end; }
   .r10-ends .r10-lo b { color: var(--down); }
   .r10-ends .r10-hi b { color: var(--up); }
+  @media (max-width: 640px) {
+    .r10-box { flex-direction: column; align-items: stretch; gap: 3px; }
+    .r10-top { justify-content: space-between; }
+  }
 
   @media (max-width: 560px) {
     .wrap { padding: 16px 12px calc(30px + env(safe-area-inset-bottom)); }
@@ -775,23 +777,6 @@
           <span class="badge flat" id="dPeriodPct">기간 -</span>
         </div>
 
-        <div class="ind-grid" id="indGrid">
-          <div class="r10-box" id="r10Box">
-            <div class="r10-top">
-              <span class="r10-title">10년 최저·최고 대비 현재 위치</span>
-              <span class="badge flat r10-zone" id="r10Zone">-</span>
-            </div>
-            <div class="r10-bar-wrap">
-              <div class="r10-bubble" id="r10Bubble">-</div>
-              <div class="r10-track"><span class="r10-pin" id="r10Pin"></span></div>
-            </div>
-            <div class="r10-ends">
-              <span class="r10-lo"><i>최저</i><b id="r10Min">-</b></span>
-              <span class="r10-hi"><i>최고</i><b id="r10Max">-</b></span>
-            </div>
-          </div>
-        </div>
-
         <div class="toolbar">
           <div class="pill-group" id="tfGroup">
             <button type="button" data-tf="D">일봉</button>
@@ -835,6 +820,20 @@
         <div class="kf-wrap" id="kfWrap" style="display:none">
           <section class="kf-sec">
             <div class="kf-h"><span class="t"><i></i>평가지표</span><span class="x" id="kfMcap"></span></div>
+            <div class="r10-box" id="r10Box">
+              <div class="r10-top">
+                <span class="r10-title">10년 최저·최고 대비 현재 위치</span>
+                <span class="badge flat r10-zone" id="r10Zone">-</span>
+              </div>
+              <div class="r10-ends">
+                <span class="r10-lo"><i>최저</i><b id="r10Min">-</b></span>
+                <div class="r10-bar-wrap">
+                  <div class="r10-bubble" id="r10Bubble">-</div>
+                  <div class="r10-track"><span class="r10-pin" id="r10Pin"></span></div>
+                </div>
+                <span class="r10-hi"><i>최고</i><b id="r10Max">-</b></span>
+              </div>
+            </div>
             <div class="kf-metrics" id="kfMetrics"></div>
             <div class="kf-note" id="kfMetricNote"></div>
 
@@ -1286,12 +1285,12 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     perEl.className = 'badge ' + dirCls(periodPct);
     perEl.textContent = `구간 ${fmtPct(periodPct)}`;
 
-    // 10년 최저·최고 범위 게이지 (한국 50종목만 값이 있다)
-    const indGrid = document.getElementById('indGrid');
+    // 10년 최저·최고 범위 게이지 (한국 50종목만 값이 있다 · 평가지표 카드 안)
+    const r10Box = document.getElementById('r10Box');
     if (s.r10Pct == null) {
-      indGrid.style.display = 'none';
+      r10Box.style.display = 'none';
     } else {
-      indGrid.style.display = '';
+      r10Box.style.display = '';
       const z = r10Zone(s.r10Pct);
       const zEl = document.getElementById('r10Zone');
       zEl.className = 'badge ' + z[1] + ' r10-zone';
