@@ -249,6 +249,11 @@
     .hbarwrap { flex-wrap: nowrap; }
     .hpct { min-width: 46px; }
   }
+  /* 2027-01-02 모바일 감사: 카드 하단 출처 링크(Dataroma·SEC EDGAR) 터치 높이 확보(18px → 32px) */
+  @media (max-width: 560px) {
+    .src { line-height: 2.62; }
+    .src a { display: inline-block; padding: 7px 1px; line-height: 1.4; }
+  }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
   @media (max-width: 640px) { :root { --fs-h2: 20px; } }
 
