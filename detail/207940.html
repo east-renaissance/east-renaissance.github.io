@@ -16,15 +16,15 @@
     --body: #cfd8e6;
     --quiet: #93a1b8;
     --faint: #6b7a92;
-    --gold: #d9be83;
+    --gold: #e6cf9c;
     --gold-light: #e6cf9c;
     --gold-warm: #f6ecd3;
     --silver: #e8ecf4;
     --silver-dim: #b9c4d5;
-    --line: rgba(217, 190, 131, 0.20);
+    --line: rgba(230, 207, 156, 0.20);
     --line-soft: rgba(255, 255, 255, 0.075);
-    --line-strong: rgba(217, 190, 131, 0.44);
-    --hair: rgba(217, 190, 131, 0.16);
+    --line-strong: rgba(230, 207, 156, 0.44);
+    --hair: rgba(230, 207, 156, 0.16);
     --ink: rgba(7, 12, 24, 0.55);
     --radius: 20px;
     --radius-md: 14px;
@@ -45,7 +45,7 @@
   html, body {
     margin: 0; padding: 0;
     background:
-      radial-gradient(1100px 520px at 85% -10%, rgba(217, 190, 131, 0.13), transparent 60%),
+      radial-gradient(1100px 520px at 85% -10%, rgba(230, 207, 156, 0.13), transparent 60%),
       radial-gradient(900px 600px at -10% 30%, rgba(38, 72, 140, 0.28), transparent 60%),
       var(--navy);
     color: var(--text);
@@ -59,7 +59,7 @@
     text-rendering: optimizeLegibility;
     -webkit-tap-highlight-color: transparent;
   }
-  ::selection { background: rgba(217, 190, 131, 0.28); }
+  ::selection { background: rgba(230, 207, 156, 0.28); }
   /* 본문 강조: Bold + 연한 크림 골드 (--gold-cream #f6ecd3) — 사이트 전면 통일 (2027-01-02) */
   strong, b { color: var(--gold-cream); font-weight: 800; }
   .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
@@ -72,7 +72,7 @@
     -webkit-backdrop-filter: saturate(160%) blur(18px);
     backdrop-filter: saturate(160%) blur(18px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+    box-shadow: 0 1px 0 rgba(230, 207, 156, 0.07);
   }
   .site-header .wrap {
     display: flex; align-items: center; gap: 12px;
@@ -84,9 +84,9 @@
   .brand-mark {
     flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
     display: grid; place-items: center;
-    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    border: 1px solid rgba(230, 207, 156, 0.75); color: var(--gold-light);
     font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
-    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    background: linear-gradient(145deg, rgba(230, 207, 156, 0.22), rgba(230, 207, 156, 0.03));
   }
   .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
   .brand-name {
@@ -112,8 +112,8 @@
     color: var(--quiet); white-space: nowrap;
     transition: color .15s, background .15s;
   }
-  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
-  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(230, 207, 156, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(230, 207, 156, 0.14); box-shadow: inset 0 0 0 1px rgba(230, 207, 156, 0.30); }
   /* 모바일 헤더 2단: 1단 로고(전체 이름) / 2단 홈·종목분석·13F·스터디 */
   @media (max-width: 919px) {
     :root { --header-h: 85px; }
@@ -132,11 +132,11 @@
   .back-link {
     display: inline-flex; align-items: center; gap: 4px;
     padding: 6px 12px; border-radius: 999px;
-    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    border: 1px solid rgba(230, 207, 156, 0.36); background: rgba(230, 207, 156, 0.08);
     color: var(--gold-light); text-decoration: none; font-size: var(--fs-caption); font-weight: 700;
     transition: background .15s, border-color .15s;
   }
-  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-link:hover, .back-link:focus-visible { background: rgba(230, 207, 156, 0.18); border-color: #e6cf9c; outline: none; }
   .back-asof { font-size: var(--fs-caption); color: var(--faint); font-weight: 600; }
 
   .page-head { margin: 4px 0 12px; padding: 0 2px; }
@@ -147,7 +147,7 @@
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
   .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: var(--fs-caption); font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
-  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+  .badge.navy { color: var(--gold-light); background: rgba(230, 207, 156, 0.12); border: 1px solid rgba(230, 207, 156, 0.42); }
 
   /* ── 카드 공통 ── */
   .card {
@@ -181,7 +181,7 @@
     background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
     transition: color .15s, background .15s, border-color .15s;
   }
-  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(230, 207, 156, 0.42); background: rgba(230, 207, 156, 0.12); outline: none; }
   .toc a b { font-weight: 800; color: var(--gold-cream); font-size: var(--fs-caption); letter-spacing: 0.02em; }
   section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
 
@@ -194,7 +194,7 @@
     border: 1px solid var(--line-soft); border-radius: var(--radius-md);
     padding: 13px 13px 12px 16px; min-width: 0;
   }
-  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(230, 207, 156, 0.12)); }
   .kpi .k { font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .kpi .s { margin-top: 4px; font-size: var(--fs-caption); line-height: 1.45; color: var(--faint); word-break: keep-all; }
@@ -212,7 +212,7 @@
   .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: var(--fs-caption); font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
   .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
   .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
-  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(230, 207, 156, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
   .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
   .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: var(--fs-caption); color: var(--quiet); }
   .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
@@ -228,7 +228,7 @@
   .ctable thead th {
     padding: 7px 12px 8px; text-align: left; white-space: nowrap;
     font-size: var(--fs-caption); font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
-    background: rgba(217, 190, 131, 0.055);
+    background: rgba(230, 207, 156, 0.055);
     border-bottom: 1px solid var(--line);
   }
   .ctable thead th:first-child { border-radius: 10px 0 0 0; }
@@ -236,15 +236,15 @@
   .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
   .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
   .ctable tbody tr { transition: background .15s; }
-  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .ctable tbody tr:hover { background: rgba(230, 207, 156, 0.045); }
   .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
   .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
-  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis a:focus-visible { outline: 2px solid rgba(230, 207, 156, 0.5); outline-offset: 3px; }
   .axis .num {
     flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
     font-family: Georgia, "Times New Roman", serif; font-size: var(--fs-caption); font-weight: 700; color: var(--gold-light);
-    border: 1px solid rgba(217, 190, 131, 0.48);
-    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+    border: 1px solid rgba(230, 207, 156, 0.48);
+    background: linear-gradient(145deg, rgba(230, 207, 156, 0.20), rgba(230, 207, 156, 0.03));
   }
   .axis .nm { display: block; font-size: var(--body-size); font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
   .axis .nm em { display: block; font-style: normal; font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
@@ -279,17 +279,17 @@
     display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
     padding: 18px 16px 16px;
     background:
-      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
-      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+      radial-gradient(560px 180px at 0% 0%, rgba(230, 207, 156, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(230, 207, 156, 0.075), rgba(230, 207, 156, 0.01));
     border-bottom: 1px solid var(--line);
   }
   @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
   .psec-idx {
     flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
     font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
-    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
-    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
-    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+    color: var(--gold-light); border: 1px solid rgba(230, 207, 156, 0.55);
+    background: linear-gradient(145deg, rgba(230, 207, 156, 0.22), rgba(230, 207, 156, 0.03));
+    box-shadow: 0 0 18px rgba(230, 207, 156, 0.10);
   }
   .psec-tt { min-width: 0; flex: 1 1 auto; }
   .psec-tt h2 { margin: 0; font-size: var(--fs-h2); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
@@ -325,8 +325,8 @@
   .mc.na { background: rgba(7, 12, 24, 0.30); }
   .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
   .mc.gold {
-    border-color: rgba(217, 190, 131, 0.50);
-    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+    border-color: rgba(230, 207, 156, 0.50);
+    background: linear-gradient(180deg, rgba(230, 207, 156, 0.100), rgba(7, 12, 24, 0.42) 70%);
   }
   .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
   .mc.gold .v { color: var(--gold-light); font-size: 22px; }
@@ -345,7 +345,7 @@
   .tile .k { font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); }
   .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
   .tile .s { margin-top: 3px; font-size: var(--fs-caption); line-height: 1.5; color: var(--faint); word-break: keep-all; }
-  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold { border-color: rgba(230, 207, 156, 0.42); }
   .tile.gold .k { color: var(--gold-light); }
   .tile.gold .v { color: var(--gold-warm); }
 
@@ -360,8 +360,8 @@
   .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
   .ttrack { position: relative; flex: 1 1 auto; }
   .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
-  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
-  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(230, 207, 156, 0.42) 100%); box-shadow: 0 0 18px rgba(230, 207, 156, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(230, 207, 156, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
   .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: var(--fs-caption); font-weight: 800; color: var(--gold-cream); white-space: nowrap; }
   .tlab { margin-top: 6px; text-align: center; font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); white-space: nowrap; }
   .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: var(--fs-caption); line-height: 1.55; color: var(--faint); word-break: keep-all; }
@@ -374,13 +374,13 @@
   .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
   .irq {
     margin: 8px 0 0; padding: 11px 14px 12px 15px;
-    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border: 1px solid rgba(230, 207, 156, 0.22); border-left: 3px solid var(--gold);
     border-radius: 4px 12px 12px 4px;
-    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+    background: linear-gradient(90deg, rgba(230, 207, 156, 0.11), rgba(230, 207, 156, 0.03) 62%, rgba(7, 12, 24, 0.20));
   }
   .irq figcaption {
     display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
-    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    border-radius: 999px; background: rgba(230, 207, 156, 0.16); border: 1px solid rgba(230, 207, 156, 0.30);
     color: var(--gold-light); font-size: var(--fs-caption); font-weight: 800; letter-spacing: 0.02em;
   }
   .irq blockquote { margin: 0; font-size: var(--body-size); line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
@@ -398,11 +398,11 @@
   .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
   .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
   .crow b { font-weight: 800; color: var(--gold-cream); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: var(--body-size); }
-  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me { background: linear-gradient(90deg, rgba(230, 207, 156, 0.14), rgba(230, 207, 156, 0.035)); box-shadow: inset 0 0 0 1px rgba(230, 207, 156, 0.24); }
   .crow.me .cn { color: var(--gold-light); }
-  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(230, 207, 156, 0.60), #efdcae); box-shadow: 0 0 12px rgba(230, 207, 156, 0.35); }
   .crow.me b { color: var(--gold-cream); }
-  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: var(--fs-caption); line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(230, 207, 156, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: var(--fs-caption); line-height: 1.6; color: var(--quiet); word-break: keep-all; }
 
   /* ── 해자 · 성장 · 리스크 ── */
   .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
@@ -416,18 +416,18 @@
   .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
   @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
   .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
-  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.up { border-color: rgba(230, 207, 156, 0.42); background: linear-gradient(180deg, rgba(230, 207, 156, 0.10), rgba(7, 12, 24, 0.42) 46%); }
   .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
   .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: var(--fs-h3); font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
   .swcol.up h5 { color: #e6cf9c; }
   .swcol.silver h5 { color: var(--silver); }
   .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
-  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(230, 207, 156, 0.65); }
   .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
   .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
   .swcol li { position: relative; padding-left: 12px; font-size: var(--body-size); line-height: 1.62; color: var(--body); word-break: keep-all; }
   .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
-  .swcol.up li::before { background: #d9be83; }
+  .swcol.up li::before { background: #e6cf9c; }
   .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
   .swcol.silver .kw { color: var(--gold-cream); }
 
@@ -438,7 +438,7 @@
   .debt-pts { margin-bottom: 14px; }
   .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
   @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
-  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(230, 207, 156, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
   .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
   .debt-card h4 { margin: 0; font-size: var(--fs-h3); font-weight: 800; color: #f2f5fa; line-height: 1.35; }
   .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
@@ -457,12 +457,12 @@
     .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
   .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
-  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: var(--fs-caption); font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: var(--fs-caption); font-weight: 800; color: var(--gold-light); border: 1px solid rgba(230, 207, 156, 0.38); background: rgba(230, 207, 156, 0.08); }
   .srclist li b { display: block; font-size: var(--body-size); font-weight: 800; color: var(--gold-cream); line-height: 1.45; word-break: keep-all; }
   .srclist li span { display: block; margin-top: 2px; font-size: var(--fs-caption); line-height: 1.55; color: var(--quiet); word-break: keep-all; }
 
   .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
-  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: var(--fs-caption); line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(230, 207, 156, 0.30); font-size: var(--fs-caption); line-height: 1.6; color: var(--faint); text-align: center; }
   .foot-note b { color: var(--gold-cream); font-weight: 800; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   @media (max-width: 640px) { :root { --fs-h2: 20px; } }
@@ -524,7 +524,7 @@
     <p class="intro">바이오의약품 위탁개발생산(CDMO) 기업으로, 인천 송도 78.5만 L와 2026년 3월 인수 완료한 미국 록빌 6만 L 등 총 84.5만 L의 생산능력을 보유합니다. 2025년 11월 삼성바이오에피스 등 자회사를 인적분할해 순수 CDMO 기업으로 전환했고, 2026년 1~3분기 매출 4.07조(+24.4%)·영업이익 1.81조(+17.3%)를 기록했습니다.</p>
     <div class="segs"><span class="seg">CDMO (1~5공장 · 미국 록빌)</span><span class="seg">CDO (세포주·공정·제형 개발)</span><span class="seg">ADC · mRNA · 삼성 오가노이드</span><span class="seg">삼성바이오에피스 (2025.11 분할)</span></div>
     <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 매출 구성 (제품 vs 서비스)</div>
-    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (4.56조 원 · 계속영업)</span><b>제품 (항체의약품 등) 95.6% · 서비스 (CDO 등) 4.4%</b></div><div class="stack"><span style="width:95.6%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="제품 (항체의약품 등) 95.6%">95.6%</span><span style="width:4.4%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="서비스 (CDO 등) 4.4%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3Q (4.07조 원 · 계속영업)</span><b>제품 (항체의약품 등) 97.3% · 서비스 (CDO 등) 2.7%</b></div><div class="stack"><span style="width:97.3%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="제품 (항체의약품 등) 97.3%">97.3%</span><span style="width:2.7%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="서비스 (CDO 등) 2.7%"></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>제품 (항체의약품 등)</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>서비스 (CDO 등)</span></div></div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (4.56조 원 · 계속영업)</span><b>제품 (항체의약품 등) 95.6% · 서비스 (CDO 등) 4.4%</b></div><div class="stack"><span style="width:95.6%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="제품 (항체의약품 등) 95.6%">95.6%</span><span style="width:4.4%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="서비스 (CDO 등) 4.4%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3Q (4.07조 원 · 계속영업)</span><b>제품 (항체의약품 등) 97.3% · 서비스 (CDO 등) 2.7%</b></div><div class="stack"><span style="width:97.3%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="제품 (항체의약품 등) 97.3%">97.3%</span><span style="width:2.7%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="서비스 (CDO 등) 2.7%"></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>제품 (항체의약품 등)</span><span><i style="background:rgba(230, 207, 156, 0.72)"></i>서비스 (CDO 등)</span></div></div>
     <div class="note">2025년 제품 매출 4조 3,583억(95.6%)·서비스 매출 1,987억(4.4%), 2026년 1~3분기 제품 3조 9,579억(97.3%)·서비스 1,105억(2.7%). 2025년 11월 삼성바이오에피스 인적분할 이후 손익은 계속영업(CDMO) 기준으로 재작성되어 2025년 비교 수치도 계속영업 기준입니다. 제품·서비스별 영업이익은 공시되지 않음.</div>
   </section>
 
