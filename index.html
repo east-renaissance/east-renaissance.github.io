@@ -352,7 +352,11 @@
   .spot-label { margin: 0 0 7px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: var(--gold); }
   .spot-label span { font-weight: 600; letter-spacing: 0; color: var(--faint); margin-left: 4px; }
   /* 상위 5개 종목 표 · 신규·추가·감소 표 (2027-01-02 개편) */
-  .spot-block .spot-chips { margin-bottom: 8px; }
+  .spot-block { display: flex; flex-direction: column; min-width: 0; }
+  .spot-block-head { margin-bottom: 7px; }
+  .spot-block-head .spot-label { margin: 0 0 6px; }
+  .spot-subline { display: flex; align-items: center; min-height: 23px; font-size: 11px; font-weight: 600; line-height: 1.45; color: var(--faint); }
+  .spot-block .spot-chips { margin-bottom: 0; min-height: 23px; align-items: center; }
   .spot-tblbox {
     border-radius: var(--radius-sm); border: 1px solid var(--line-soft);
     background: rgba(7, 12, 24, 0.45); overflow: hidden;
@@ -410,7 +414,7 @@
   .spot-tbl-moves .w-chg { width: 78px; }
   .spot-note { margin: 7px 2px 0; font-size: 11px; color: var(--faint); line-height: 1.55; }
   .spot-chips { display: flex; flex-wrap: wrap; gap: 5px; }
-  .spot-chips b { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+  .spot-chips b { font-size: 11.5px; font-weight: 800; line-height: 1.4; padding: 2px 9px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
   .spot-chips .new { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); border-color: rgba(217, 190, 131, 0.3); }
   .spot-chips .add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 134, 122, 0.28); }
   .spot-chips .reduce { color: var(--down); background: var(--down-bg); border-color: rgba(116, 179, 255, 0.28); }
@@ -1110,7 +1114,10 @@
         </div>
         <div class="spot-cols">
           <div class="spot-block">
-            <p class="spot-label">상위 5개 종목 <span>비중 막대 · 전 분기 대비</span></p>
+            <div class="spot-block-head">
+              <p class="spot-label">상위 5개 종목 <span>Q3 2026 평가액 기준</span></p>
+              <div class="spot-subline">비중 막대 · 전 분기 대비 보유 주식 수 변동</div>
+            </div>
             <div class="spot-tblbox">
               <table class="spot-tbl spot-tbl-top5">
                 <thead>
@@ -1125,32 +1132,28 @@
                 </tbody>
               </table>
             </div>
+            <p class="spot-note">비중은 Q3 2026 13F 평가액 기준, 변동률은 직전 분기(Q2 2026) 대비 보유 주식 수 기준입니다.</p>
           </div>
           <div class="spot-block">
-            <p class="spot-label">신규 · 추가 · 감소 <span>Q2 2026 → Q3 2026 · 보유 주식 수 변동</span></p>
-            <div class="spot-chips"><b class="new">NEW 2</b><b class="add">ADD 1</b><b class="reduce">REDUCE 8</b><b class="sold">SOLD OUT 1</b></div>
+            <div class="spot-block-head">
+              <p class="spot-label">신규 · 추가 · 감소 <span>금액(비중) 기준 상위 5건 · Q2 2026 → Q3 2026</span></p>
+              <div class="spot-chips"><b class="new">NEW 2</b><b class="add">ADD 1</b><b class="reduce">REDUCE 8</b><b class="sold">SOLD OUT 1</b></div>
+            </div>
             <div class="spot-tblbox">
               <table class="spot-tbl spot-tbl-moves">
                 <thead>
                   <tr><th scope="col" class="w-type">구분</th><th scope="col">종목</th><th scope="col" class="c-pct w-pct">Q3 비중</th><th scope="col" class="c-chg w-chg">전 분기 대비</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td class="c-type"><span class="spot-tag new">신규</span></td><td class="c-name"><span class="spot-tkr">ICE</span><span class="spot-hname">Intercontinental Exchange Inc.</span></td><td class="c-pct"><span class="spot-pct">3.28%</span></td><td class="c-chg"><span class="spot-delta new">신규 매수</span></td></tr>
-                  <tr><td class="c-type"><span class="spot-tag new">신규</span></td><td class="c-name"><span class="spot-tkr">ALC</span><span class="spot-hname">Alcon Inc.</span></td><td class="c-pct"><span class="spot-pct">3.10%</span></td><td class="c-chg"><span class="spot-delta new">신규 매수</span></td></tr>
-                  <tr class="gstart"><td class="c-type"><span class="spot-tag add">추가</span></td><td class="c-name"><span class="spot-tkr">NFLX</span><span class="spot-hname">Netflix Inc.</span></td><td class="c-pct"><span class="spot-pct">3.48%</span></td><td class="c-chg"><span class="spot-delta up">+17.82%</span></td></tr>
-                  <tr class="gstart"><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">UBER</span><span class="spot-hname">Uber Technologies Inc.</span></td><td class="c-pct"><span class="spot-pct">7.62%</span></td><td class="c-chg"><span class="spot-delta down">-0.17%</span></td></tr>
+                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">UBER</span><span class="spot-hname">Uber Technologies Inc.</span></td><td class="c-pct"><span class="spot-pct">7.62%</span></td><td class="c-chg"><span class="spot-delta down">-0.17%</span></td></tr>
                   <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">AMZN</span><span class="spot-hname">Amazon.com Inc.</span></td><td class="c-pct"><span class="spot-pct">6.88%</span></td><td class="c-chg"><span class="spot-delta down">-0.68%</span></td></tr>
                   <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">MSFT</span><span class="spot-hname">Microsoft Corp.</span></td><td class="c-pct"><span class="spot-pct">6.77%</span></td><td class="c-chg"><span class="spot-delta down">-34.51%</span></td></tr>
                   <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">META</span><span class="spot-hname">Meta Platforms Inc.</span></td><td class="c-pct"><span class="spot-pct">6.67%</span></td><td class="c-chg"><span class="spot-delta down">-11.35%</span></td></tr>
                   <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">BN</span><span class="spot-hname">Brookfield Corp.</span></td><td class="c-pct"><span class="spot-pct">6.08%</span></td><td class="c-chg"><span class="spot-delta down">-10.70%</span></td></tr>
-                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">QSR</span><span class="spot-hname">Restaurant Brands International</span></td><td class="c-pct"><span class="spot-pct">5.08%</span></td><td class="c-chg"><span class="spot-delta down">-14.77%</span></td></tr>
-                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">MA</span><span class="spot-hname">Mastercard Inc.</span></td><td class="c-pct"><span class="spot-pct">3.38%</span></td><td class="c-chg"><span class="spot-delta down">-11.12%</span></td></tr>
-                  <tr><td class="c-type"><span class="spot-tag reduce">감소</span></td><td class="c-name"><span class="spot-tkr">V</span><span class="spot-hname">Visa Inc.</span></td><td class="c-pct"><span class="spot-pct">3.35%</span></td><td class="c-chg"><span class="spot-delta down">-12.22%</span></td></tr>
-                  <tr class="gstart"><td class="c-type"><span class="spot-tag sold">청산</span></td><td class="c-name"><span class="spot-tkr">HTZ</span><span class="spot-hname">Hertz Global Hldgs Inc.</span></td><td class="c-pct"><span class="spot-pct zero">0%</span></td><td class="c-chg"><span class="spot-delta flat">전량 매도</span></td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="spot-note">비중은 Q3 2026 13F 평가액 기준, 변동률은 직전 분기(Q2 2026) 대비 보유 주식 수 기준입니다.</p>
+            <p class="spot-note">그 외: 감소 QSR 5.08%(-14.77%) · MA 3.38%(-11.12%) · V 3.35%(-12.22%) · 추가 NFLX 3.48%(+17.82%) · 신규 ICE 3.28% · ALC 3.10% · 청산 HTZ 0%(전량 매도)</p>
           </div>
         </div>
         <div class="spot-stock">

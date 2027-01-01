@@ -671,21 +671,31 @@
   .kf-segs { display: flex; flex-wrap: wrap; gap: 5px; }
   .kf-seg { display: inline-flex; align-items: center; padding: 4px 9px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
 
-  .kf-swot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-top: 10px; }
-  .kf-swot-col { background: rgba(7, 12, 24, 0.55); border: 1px solid var(--line-soft); border-radius: 11px; padding: 8px 10px 8px; min-width: 0; }
-  .kf-swot-col.up { border-color: rgba(217, 190, 131, 0.45); box-shadow: 0 0 14px rgba(217, 190, 131, 0.08); }
-  .kf-swot-col.risk { border-color: rgba(232, 236, 244, 0.24); }
-  .kf-swot-col h5 { margin: 0 0 5px; display: flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 800; letter-spacing: 0.01em; }
+  /* 미래 기대 | 리스크 — index.html '투자 포인트 | 리스크' 원형 번호 카드 양식 통일 (2027-01-02) */
+  .kf-swot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; margin-top: 10px; align-items: stretch; }
+  .kf-swot-col { min-width: 0; border-radius: 11px; padding: 9px 11px 10px; border: 1px solid var(--line-soft); background: rgba(7, 12, 24, 0.50); }
+  .kf-swot-col.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .kf-swot-col.risk { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .kf-swot-col h5 {
+    display: flex; align-items: center; gap: 6px; margin: 0 0 8px; padding-bottom: 7px;
+    font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
   .kf-swot-col.up h5 { color: #e6cf9c; }
   .kf-swot-col.risk h5 { color: #e8ecf4; }
-  .kf-swot-col h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .kf-swot-col h5::before { content: ''; flex: none; width: 6px; height: 6px; border-radius: 50%; }
   .kf-swot-col.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
   .kf-swot-col.risk h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
-  .kf-swot-col ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; }
-  .kf-swot-col li { position: relative; padding-left: 10px; font-size: 12.5px; line-height: 1.55; color: #dbe3f0; word-break: keep-all; }
-  .kf-swot-col li::before { content: ''; position: absolute; left: 1px; top: 7px; width: 4px; height: 4px; border-radius: 50%; }
-  .kf-swot-col.up li::before { background: #d9be83; }
-  .kf-swot-col.risk li::before { background: rgba(232, 236, 244, 0.85); }
+  .kf-swot-col ol { margin: 0; padding: 0; list-style: none; counter-reset: kfsw; display: flex; flex-direction: column; gap: 6px; }
+  .kf-swot-col ol li { position: relative; padding-left: 24px; font-size: 12.5px; line-height: 1.58; color: #dbe3f0; word-break: keep-all; }
+  .kf-swot-col ol li::before {
+    counter-increment: kfsw; content: counter(kfsw);
+    position: absolute; left: 0; top: 2px; width: 17px; height: 17px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 10.5px; font-weight: 800; line-height: 1;
+  }
+  .kf-swot-col.up ol li::before { color: #e6cf9c; border: 1px solid rgba(217, 190, 131, 0.55); background: rgba(217, 190, 131, 0.12); }
+  .kf-swot-col.risk ol li::before { color: #e8ecf4; border: 1px solid rgba(232, 236, 244, 0.42); background: rgba(232, 236, 244, 0.08); }
+  .kf-swot-col.up ol li b { color: #f6ecd3; font-weight: 800; }
+  .kf-swot-col.risk ol li b { color: #f4f7fb; font-weight: 800; }
 
   .kf-prods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
   .kf-prods.wide { grid-template-columns: 1fr; }
@@ -953,8 +963,8 @@
             <div class="kf-sub">현재 사업</div>
             <p class="kf-intro" id="kfIntro"></p>
             <div class="kf-swot">
-              <div class="kf-swot-col up"><h5>미래 기대</h5><ul id="kfGrowth"></ul></div>
-              <div class="kf-swot-col risk"><h5>리스크</h5><ul id="kfRisk"></ul></div>
+              <div class="kf-swot-col up"><h5>미래 기대</h5><ol id="kfGrowth"></ol></div>
+              <div class="kf-swot-col risk"><h5>리스크</h5><ol id="kfRisk"></ol></div>
             </div>
             <div class="kf-sub">사업분야</div>
             <div class="kf-segs" id="kfSegs"></div>
