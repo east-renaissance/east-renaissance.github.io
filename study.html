@@ -873,13 +873,20 @@
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
   }
+  function focusSession(el) {
+    if (!el) return;
+    scrollToEl(el, 8);
+    flash(el);
+    // 브라우저 히스토리 스크롤 복원이 늦게 덮어쓰는 경우까지 잡아 한 번 더 맞춘다
+    setTimeout(() => { if (document.body.contains(el)) scrollToEl(el, 8); }, 140);
+  }
   function goSessionDate(date, opts) {
     opts = opts || {};
     if (opts.push) pushHash('#sessions/' + encodeURIComponent(date));
     renderAll();
     let el = $('ses-' + date);
     if (!el) { resetSessionFilters(); renderSessions(); el = $('ses-' + date); }
-    if (el) { scrollToEl(el, 8); flash(el); }
+    focusSession(el);
   }
   /* 스터디 내용 → 종목 점프 후 '← 스터디 내용(#N · 날짜)으로 돌아가기' */
   function returnToSession() {
@@ -952,7 +959,7 @@
       if (val) {
         let el = $('ses-' + val);
         if (!el) { resetSessionFilters(); renderSessions(); el = $('ses-' + val); }
-        if (el) { scrollToEl(el, 8); flash(el); }
+        focusSession(el);
       }
       return;
     }
