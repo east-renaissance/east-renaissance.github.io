@@ -519,6 +519,59 @@
   .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
   .site-nav .nav-sep { flex: 0 0 auto; width: 1px; height: 18px; margin: 0 6px; background: var(--line-soft); }
 
+  /* ── 모바일 전용 상단 종목 선택 바 (≤919px: 사이드바가 아래로 내려가는 폭에서만 표시) ── */
+  .mstock-bar { display: none; }
+  @media (max-width: 919px) {
+    .mstock-bar {
+      display: block;
+      position: sticky; top: var(--header-h); z-index: 45;
+      background: rgba(9, 15, 28, 0.90);
+      -webkit-backdrop-filter: saturate(160%) blur(16px);
+      backdrop-filter: saturate(160%) blur(16px);
+      border-bottom: 1px solid rgba(217, 190, 131, 0.22);
+      box-shadow: 0 6px 18px rgba(2, 6, 16, 0.28);
+    }
+    .mstock-in {
+      display: flex; align-items: center; gap: 8px;
+      max-width: 1260px; margin: 0 auto; padding: 5px 12px;
+    }
+    .mstock-seg {
+      display: flex; flex: 0 0 auto; padding: 2px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(217, 190, 131, 0.22);
+    }
+    .mstock-seg button {
+      border: 0; background: transparent; color: var(--quiet);
+      font: inherit; font-size: 12px; font-weight: 700; letter-spacing: -0.01em;
+      min-height: 38px; padding: 0 8px; border-radius: 999px;
+      white-space: nowrap; cursor: pointer;
+      transition: color .15s, background .15s;
+    }
+    .mstock-seg button.active {
+      color: #131a2b;
+      background: linear-gradient(180deg, var(--gold-light), #d9be83);
+    }
+    .mstock-sel-wrap { position: relative; flex: 1 1 auto; min-width: 0; }
+    .mstock-sel {
+      -webkit-appearance: none; appearance: none;
+      display: block; width: 100%; height: 42px; padding: 0 32px 0 12px;
+      font: inherit; font-size: 14px; font-weight: 650; letter-spacing: -0.01em;
+      color: #f5ecd8; background-color: #101b30;
+      border: 1px solid rgba(217, 190, 131, 0.5); border-radius: 10px;
+      text-overflow: ellipsis; white-space: nowrap; overflow: hidden;
+      cursor: pointer;
+    }
+    .mstock-sel:focus { outline: none; border-color: var(--gold-light); box-shadow: 0 0 0 2px rgba(217, 190, 131, 0.30); }
+    .mstock-sel option { background: #101b30; color: #f5ecd8; }
+    .mstock-sel-wrap::after {
+      content: ""; position: absolute; right: 13px; top: 50%;
+      width: 8px; height: 8px; margin-top: -6px;
+      border-right: 2px solid var(--gold-light); border-bottom: 2px solid var(--gold-light);
+      transform: rotate(45deg); pointer-events: none;
+    }
+    #detailCard { scroll-margin-top: calc(var(--header-h) + 62px); }
+  }
+
   /* ── Footer visitor pill (index.html 공용) ── */
   .ri-foot { display: flex; justify-content: center; margin: 24px 0 0; padding: 16px 0 0; border-top: 1px solid rgba(217, 190, 131, 0.30); }
   .visit-pill {
@@ -768,6 +821,17 @@
     </nav>
   </div>
 </header>
+<div class="mstock-bar" id="mStockBar" aria-label="종목 빠른 선택">
+  <div class="mstock-in">
+    <div class="mstock-seg" id="mMktSeg" role="group" aria-label="시장 선택">
+      <button type="button" data-mkt="KR">한국 50</button>
+      <button type="button" data-mkt="US">미국·해외 56</button>
+    </div>
+    <div class="mstock-sel-wrap">
+      <select class="mstock-sel" id="mStockSel" aria-label="종목 선택"></select>
+    </div>
+  </div>
+</div>
 <div class="wrap">
   <header class="page-head">
     <div>
@@ -1235,6 +1299,32 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     document.querySelectorAll('#tfGroup button').forEach(b => b.classList.toggle('active', b.dataset.tf === state.tf));
     document.querySelectorAll('#rngGroup button').forEach(b => b.classList.toggle('active', Number(b.dataset.rng) === state.rng));
     document.querySelectorAll('#indChips button').forEach(b => b.classList.toggle('active', !!state.ind[b.dataset.ind]));
+    mStockBarSync();
+  }
+
+  // ── 모바일 전용 상단 종목 선택 바 (≤919px 표시 · state와 항상 동기화) ──
+  function mStockBarSync() {
+    const sel = document.getElementById('mStockSel');
+    const seg = document.getElementById('mMktSeg');
+    if (!sel || !seg) return;
+    const krCnt = STOCKS.filter(s => s.market === 'KR').length;
+    const usCnt = STOCKS.filter(s => s.market === 'US').length;
+    seg.querySelectorAll('button').forEach(b => {
+      const m = b.dataset.mkt;
+      b.classList.toggle('active', m === state.market);
+      b.setAttribute('aria-pressed', m === state.market ? 'true' : 'false');
+      b.textContent = m === 'KR' ? `한국 ${krCnt}` : `미국·해외 ${usCnt}`;
+    });
+    const cur = STOCKS.find(s => s.code === state.code) || STOCKS[0];
+    const arr = STOCKS.filter(s => s.market === state.market).sort((a, b) => a.idx - b.idx);
+    // 검색으로 다른 시장 종목을 고른 경우에도 현재 종목이 드롭다운에 보이도록 맨 앞에 넣는다
+    if (cur.market !== state.market) arr.unshift(cur);
+    const sig = arr.map(s => s.code).join(',');
+    if (sel.dataset.sig !== sig) {
+      sel.innerHTML = arr.map(s => `<option value="${s.code}">${s.name} (${s.code})</option>`).join('');
+      sel.dataset.sig = sig;
+    }
+    if (sel.value !== state.code) sel.value = state.code;
   }
 
   function renderList() {
@@ -1258,6 +1348,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         swPushHist();
         renderList();
         renderDetail();
+        mStockBarSync();
         if (window.innerWidth < 920) document.getElementById('detailCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     });
@@ -2100,6 +2191,24 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     swPushHist();
     renderControls(); renderList();
   }));
+  // 모바일 상단 바: 시장 미니 토글 · 종목 드롭다운(선택 시 기존 종목 클릭과 동일하게 히스토리·해시 기록)
+  const mMktSegEl = document.getElementById('mMktSeg');
+  if (mMktSegEl) mMktSegEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    if (state.market === b.dataset.mkt) return;
+    state.market = b.dataset.mkt; sessionStorage.setItem('sw_mkt', state.market);
+    swPushHist();
+    renderControls(); renderList();
+  }));
+  const mStockSelEl = document.getElementById('mStockSel');
+  if (mStockSelEl) mStockSelEl.addEventListener('change', () => {
+    const code = mStockSelEl.value;
+    if (!code || !STOCKS.some(s => s.code === code)) return;
+    if (code === state.code) { mStockBarSync(); return; }
+    state.code = code; state.hoverIdx = -1;
+    sessionStorage.setItem('sw_code', state.code);
+    swPushHist();
+    renderControls(); renderList(); renderDetail();
+  });
   document.querySelectorAll('#tfGroup button').forEach(b => b.addEventListener('click', () => {
     state.tf = b.dataset.tf; state.hoverIdx = -1; sessionStorage.setItem('sw_tf', state.tf);
     renderControls(); renderDetail();
