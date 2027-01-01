@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="SK스퀘어(402340) 사업분야 상세 리포트 — SK하이닉스 지분 · 모빌리티 · 커머스 · 플랫폼 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>SK스퀘어 (402340) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#402340">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">SK Square · Business Detail</p>
+    <h1>SK스퀘어 사업분야 상세<span class="code">402340</span></h1>
+    <div class="sub">동일 발행기업(402340) 기준 · 보통주 단일 상장 · 투자·자회사 4축(SK하이닉스 지분 · 모빌리티 · 커머스 · 플랫폼) 상세 리포트</div>
+    <div class="chips"><span class="tag">지주회사 · 반도체 투자</span><span class="badge">SK하이닉스 20% 지분 · 지분법이익 35.54조</span><span class="tag">투자·자회사 4축 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#hynix"><b>01</b>SK하이닉스 지분 (투자사업)</a><a href="#mobility"><b>02</b>모빌리티 (티맵모빌리티·FSK L&amp;S)</a><a href="#commerce"><b>03</b>커머스 (11번가)</a><a href="#platform"><b>04</b>플랫폼 (SK플래닛)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">SK스퀘어 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 영업이익</div><div class="v">8.80조 원</div><div class="s">SK하이닉스 지분법이익 8.93조</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">35.45조 원</div><div class="s">지분법이익 35.54조 (+511.7%)</div></div><div class="kpi"><div class="k">SK하이닉스 지분</div><div class="v">20.0%</div><div class="s">2026 3Q 말 · 장부가액 68.45조</div></div><div class="kpi"><div class="k">SK하이닉스 지분 시가</div><div class="v">259.5조 원</div><div class="s">2026 3Q 말 · 1억 4,610만 주</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>SK하이닉스 지분 · 모빌리티 · 커머스 · 플랫폼</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#hynix" aria-label="SK하이닉스 지분 (투자사업) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">SK하이닉스 지분<em>SK하이닉스</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">8조 9,304억</b><span class="cs">연간 · 연결 영업이익 8조 7,974억의 대부분</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">35조 5,373억</b><span class="cs">+511.7% YoY (2025 1~3Q 5조 8,094억)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">SK하이닉스 지분 20.0%</b><span class="cs">지분법이익 35.54조 (1~3Q26) · SK하이닉스 지분 20.0%</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">지분 20.0% · 장부가 68.45조 · 시가 259.47조</span></td></tr><tr><th scope="row" class="axis"><a href="#mobility" aria-label="모빌리티 (티맵모빌리티·FSK L&amp;S) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">모빌리티<em>모빌리티</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">39.2%</b><span class="cs">5,534억 · 티맵+FSK L&amp;S</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">45.3%</b><span class="cs">4,234억 · 최대 부문</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">비공개</b><span class="cs">매출 비중 45.3% · 데이터&amp;솔루션 +17% (3Q26 누적)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">데이터&amp;솔루션 +17% · FSK L&amp;S 3Q +109억 · 티맵 3Q -72억</span></td></tr><tr><th scope="row" class="axis"><a href="#commerce" aria-label="커머스 (11번가) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">커머스 (11번가)<em>커머스</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">31.0%</b><span class="cs">4,373억 · 영업손실 396억</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">29.9%</b><span class="cs">2,791억</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">비공개</b><span class="cs">매출 비중 29.9% · 11번가 3Q26 영업손실 -292억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025 영업손실 -396억 (350억+ 개선) · 오픈마켓 흑자</span></td></tr><tr><th scope="row" class="axis"><a href="#platform" aria-label="플랫폼 (SK플래닛) 상세 섹션으로 이동"><span class="num">04</span><span class="nm">플랫폼 (SK플래닛)<em>플랫폼</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">25.5%</b><span class="cs">3,594억 · 영업손실 137억</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">24.7%</b><span class="cs">2,304억 · SK플래닛 단독</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">비공개</b><span class="cs">매출 비중 24.7% · SK플래닛 3Q26 -20억 · 원스토어 지배력 상실</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">OK캐쉬백·시럽 · 2026년 원스토어 지배력 상실</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. SK하이닉스 지분은 지분법이익, 나머지 세 축은 연결 매출 비중 기준입니다. 2026년 1월 인크로스 매각·원스토어 지배력 상실로 2026년 연결 매출은 전년 대비 감소했습니다.</div></div>
+    <p class="intro">2021년 SK텔레콤에서 인적분할로 설립된 투자형 지주회사로, SK하이닉스(지분 20.0%)를 중심으로 티맵모빌리티·FSK L&amp;S(모빌리티), 11번가(커머스), SK플래닛(플랫폼) 등을 보유합니다. 2025년 영업이익 8.80조, 2026년 1~3분기 영업이익 35.45조로 SK하이닉스 지분법이익이 실적을 견인했습니다.</p>
+    <div class="segs"><span class="seg">SK하이닉스 (지분 20.0%)</span><span class="seg">모빌리티 (티맵모빌리티·FSK L&amp;S)</span><span class="seg">커머스 (11번가)</span><span class="seg">플랫폼 (SK플래닛)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 사업부문별 매출 비중</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (1.41조 원 · 연결)</span><b>모빌리티 39.2% · 커머스 31% · 플랫폼 25.5% · 기타(인크로스) 4.3% · 지주 0.1%</b></div><div class="stack"><span style="width:39.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="모빌리티 39.2%">39.2%</span><span style="width:31%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="커머스 31%">31%</span><span style="width:25.5%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="플랫폼 25.5%">25.5%</span><span style="width:4.3%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="기타(인크로스) 4.3%"></span><span style="width:0.1%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="지주 0.1%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3Q (0.93조 원 · 연결)</span><b>모빌리티 45.3% · 커머스 29.9% · 플랫폼 24.7% · 지주 0.1%</b></div><div class="stack"><span style="width:45.3%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="모빌리티 45.3%">45.3%</span><span style="width:29.9%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="커머스 29.9%">29.9%</span><span style="width:24.7%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="플랫폼 24.7%">24.7%</span><span style="width:0.1%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="지주 0.1%"></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>모빌리티</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>커머스</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>플랫폼</span><span><i style="background:#8c764e"></i>기타(인크로스)</span><span><i style="background:rgba(185, 196, 213, 0.55)"></i>지주</span></div></div>
+    <div class="note">2025년 연결 매출 1조 4,115억(지주 11억·커머스 4,373억·플랫폼 3,594억·모빌리티 5,534억·기타(인크로스) 604억), 2026년 1~3분기 매출 9,337억(지주 8억·커머스 2,791억·플랫폼 2,304억·모빌리티 4,234억) 기준. 2026년 1월 인크로스 지분을 SK네트웍스에 양도하고 원스토어에 대한 지배력을 상실해 연결 매출이 줄었습니다.</div>
+  </section>
+
+  <section class="card sec psec" id="hynix"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>SK하이닉스 지분 (투자사업)</h2><div class="kind">투자사업 · 관계기업투자 (SK하이닉스 20.0%)</div></div><div class="psec-share"><div class="ps"><i>2025 지분법이익</i><b>8조 9,304억</b><span>연간 · 연결 영업이익 8조 7,974억의 대부분</span></div><div class="ps"><i>2026 1~3Q 지분법이익</i><b>35조 5,373억</b><span>+511.7% YoY (2025 1~3Q 5조 8,094억)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">0.1%</div><div class="s">지주 자체 매출 8.4억 (2026 1~3Q) · SK하이닉스는 관계기업으로 별도 매출 미포함</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">사실상 100%</div><div class="s">2026 1~3Q 연결 영업이익 35.45조 중 지분법이익 35.54조</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">SK하이닉스 지분 20.0%</div><div class="s">2026 3Q 말 · 유효지분율 20.55% · 장부가 68.45조·시가 259.47조</div></div></div></div><div class="blk"><div class="blk-h">지분법이익 추이 &amp; 지분 가치 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 지분법이익</div><div class="v">8조 9,304억</div><div class="s">연결 영업이익 8조 7,974억</div></div><div class="tile"><div class="k">2026 1~3Q 지분법이익</div><div class="v">35조 5,373억</div><div class="s">+511.7% YoY · +522.1% 영업이익</div></div><div class="tile"><div class="k">2026 3Q 지분법이익</div><div class="v">7조 9,575억</div><div class="s">3Q25 2조 6,601억 → 3배</div></div><div class="tile"><div class="k">SK하이닉스 지분 시가</div><div class="v">259.47조 원</div><div class="s">2026 3Q 말 · 1억 4,610만 주 × 1,776,000원</div></div></div><div class="trend"><div class="trend-cap">SK하이닉스 지분법이익 (조 원)</div><div class="tbars" role="img" aria-label="SK하이닉스 지분법이익 (조 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(14.5% + 1px)">5.81조</b><i style="height:14.5%"></i></div><div class="tlab">2025 1~3Q</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(22.3% + 1px)">8.93조</b><i style="height:22.3%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(88.8% + 1px)">35.54조</b><i style="height:88.8%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">지분법이익: 2025 1~3Q 5조 8,094억 → 2025 연간 8조 9,304억 → 2026 1~3Q 35조 5,373억 · 2026 3Q 7조 9,575억 (3Q25 2조 6,601억의 3배)</div></div></div></div><div class="blk"><div class="blk-h">SK하이닉스 지분 핵심 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">지분율</div><div class="v">20.0%</div><div class="s">2026 3Q 말 · 유효지분율 20.55% (2025년 말 20.1%)</div></div><div class="tile"><div class="k">장부금액</div><div class="v">68.45조</div><div class="s">2025년 말 26.18조 → 2026 3Q 68.45조</div></div><div class="tile"><div class="k">시장가치</div><div class="v">259.47조</div><div class="s">1억 4,610만 주 × 1,776,000원</div></div><div class="tile"><div class="k">관계기업투자</div><div class="v">69.39조</div><div class="s">2025년 말 27.24조 → 2026 3Q 69.39조</div></div><div class="tile wide"><div class="k">지분율 변동</div><div class="v">20.1% → 20.0%</div><div class="s">SK하이닉스 자기주식 취득·소각·ADR 발행</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>SK하이닉스는 관계기업으로 지분법 손익이 연결 영업이익의 대부분을 차지합니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“SK하이닉스 실적 증가에 따른 지분법손익이 7조 9,575억 원을 기록하며 분기 영업이익이 전년 동기 대비 200.2% 증가했다”</blockquote></figure><ul class="pts"><li><strong class="kw">지분법이익 35.54조</strong> (2026 1~3Q) — 연결 영업이익 35.45조를 사실상 전부 설명.</li><li><strong class="kw">지분율 20.0%</strong> — 2026 3Q SK하이닉스 자기주식 취득·소각·ADR 발행으로 20.1%→20.0%로 소폭 하락.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">SK하이닉스 지분 가치 (2026 3Q 말, 조 원)</div><div class="cmpgrid" style="--nw:64px;--vw:60px"><div class="crow me"><span class="cn">시장가치</span><div class="cbar"><i style="width:100.0%"></i></div><b>259.47조</b></div><div class="crow"><span class="cn">장부금액</span><div class="cbar"><i style="width:26.4%"></i></div><b>68.45조</b></div></div></div><div class="cmpcard"><div class="cmp-cap">지분법이익 추이 (조 원)</div><div class="cmpgrid" style="--nw:69px;--vw:53px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>35.54조</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:25.1%"></i></div><b>8.93조</b></div><div class="crow"><span class="cn">2025 1~3Q</span><div class="cbar"><i style="width:16.3%"></i></div><b>5.81조</b></div></div></div></div><div class="cmpnote">SK하이닉스 지분의 장부금액은 68.45조 원이지만 2026년 3분기 말 시장가치는 259.47조 원으로 차이가 큽니다. 지분법이익은 2026년 1~3분기에만 35.54조 원으로 전년 연간(8.93조)의 4배에 달합니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">SK하이닉스 20.0% 지분</strong> — HBM 1위 메모리 기업의 최대주주</li><li><strong class="kw">장부가액 68.45조</strong> — 지분법이익 누적으로 증가</li><li><strong class="kw">시장가치 259.47조</strong> — 장부가 대비 3.8배</li><li><strong class="kw">지분법이익 35.54조</strong> (2026 1~3Q)</li><li><strong class="kw">ICT 포트폴리오</strong> — SK하이닉스 중심 반도체 투자 지주회사</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">HBM·AI 메모리 수퍼사이클</strong> — SK하이닉스 실적 급증</li><li><strong class="kw">지분법이익 증가</strong> — 2026 3Q 7.96조</li><li><strong class="kw">NAV 할인 해소 잠재력</strong> — 시가 259조 vs 시가총액</li><li><strong class="kw">자회사 가치 재평가</strong> — 티맵·FSK L&amp;S·11번가</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">SK하이닉스 주가 변동</strong> — 시가 259조 원으로 변동성 확대</li><li><strong class="kw">지주회사 디스카운트</strong> — NAV 대비 할인 지속</li><li><strong class="kw">메모리 사이클</strong> — DRAM·HBM 가격 하락 시 지분법이익 감소</li><li><strong class="kw">지배구조·규제</strong> — 지주회사 규제·공정거래</li></ul></div></div></div></div><div class="pfoot">출처: SK스퀘어 2025년 사업보고서(제5기)·2026년 3분기 분기보고서·2026 3Q 실적발표(2026.11.04) · SK하이닉스 공시(자기주식 취득·소각·ADR)</div></section><section class="card sec psec" id="mobility"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>모빌리티 (티맵모빌리티·FSK L&amp;S)</h2><div class="kind">사업부문 · 티맵모빌리티 · FSK L&amp;S</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>39.2%</b><span>5,534억 · 티맵+FSK L&amp;S</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>45.3%</b><span>4,234억 · 최대 부문</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">45.3%</div><div class="s">2026 1~3Q · 4,234억 원 (2025 39.2%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">3Q26 +37억</div><div class="s">FSK L&amp;S +109억·티맵 -72억 (2026 3Q 각사별) · 2025 합산 -56억</div></div><div class="mc na gold"><div class="k">세계 시장점유율</div><div class="v">비공개</div><div class="s">국내 내비게이션 1위 TMAP · 점유율 % 비공개 · 데이터&amp;솔루션 매출 +17%(3Q26 누적)</div></div></div></div><div class="blk"><div class="blk-h">매출 추이 &amp; 자회사 손익 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">5,534억</div><div class="s">매출 비중 39.2% (티맵+FSK L&amp;S)</div></div><div class="tile"><div class="k">2025 티맵 영업손익</div><div class="v">-141억</div><div class="s">티맵모빌리티 각사별</div></div><div class="tile"><div class="k">2025 FSK L&amp;S 영업이익</div><div class="v">+85억</div><div class="s">물류 BPO·ICT</div></div><div class="tile"><div class="k">2026 3Q</div><div class="v">FSK +109억 · 티맵 -72억</div><div class="s">티맵 EBITDA 90억 · 데이터&amp;솔루션 +17%</div></div></div><div class="trend"><div class="trend-cap">모빌리티 부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="모빌리티 부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(92.2% + 1px)">5,534억</b><i style="height:92.2%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(70.6% + 1px)">4,234억</b><i style="height:70.6%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">모빌리티 매출: 2025년 5,534억 → 2026년 1~3Q 4,234억 (연 환산 약 5,645억) · 2026년부터 FSK L&amp;S 포함 기준</div></div></div></div><div class="blk"><div class="blk-h">모빌리티 핵심 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">티맵모빌리티</div><div class="v">TMAP</div><div class="s">데이터&amp;솔루션 매출 +17% (3Q26 누적)</div></div><div class="tile"><div class="k">티맵 3Q EBITDA</div><div class="v">90억</div><div class="s">2026 3Q</div></div><div class="tile"><div class="k">FSK L&amp;S</div><div class="v">물류 BPO·ICT</div><div class="s">2026 3Q 영업이익 109억</div></div><div class="tile"><div class="k">SK쉴더스</div><div class="v">보안</div><div class="s">2026 3Q EBITDA 1,236억</div></div><div class="tile wide"><div class="k">모빌리티 매출 비중</div><div class="v">45.3%</div><div class="s">2026 1~3Q · 4,234억 (최대 부문)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>티맵모빌리티·FSK L&amp;S는 각사별 영업이익이 공시됩니다(SK스퀘어 연결에는 지분·내부거래 조정 반영).</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“티맵모빌리티는 데이터·솔루션 매출 증가에도 신사업 투자로 영업손실을 기록했고, FSK L&amp;S는 물류 BPO 호조로 흑자를 냈다”</blockquote></figure><ul class="pts"><li><strong class="kw">티맵 3Q EBITDA 90억</strong> (2026 3Q) — 데이터&amp;솔루션 누적 매출 +17% YoY.</li><li><strong class="kw">FSK L&amp;S 3Q 영업이익 109억</strong> — 물류 BPO·ICT 솔루션 안정적 수익원.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">2026 3Q 각사별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:78px;--vw:49px"><div class="crow me"><span class="cn">FSK L&amp;S</span><div class="cbar"><i style="width:100.0%"></i></div><b>+109억</b></div><div class="crow"><span class="cn">티맵모빌리티</span><div class="cbar"><i style="width:2.0%"></i></div><b>-72억</b></div></div></div><div class="cmpcard"><div class="cmp-cap">2025 각사별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:78px;--vw:49px"><div class="crow me"><span class="cn">FSK L&amp;S</span><div class="cbar"><i style="width:100.0%"></i></div><b>+85억</b></div><div class="crow"><span class="cn">티맵모빌리티</span><div class="cbar"><i style="width:2.0%"></i></div><b>-141억</b></div></div></div></div><div class="cmpnote">모빌리티는 2026년 1~3분기 매출 비중 45.3%로 최대 부문이지만, 티맵모빌리티는 2025년 -141억·2026 3Q -72억으로 적자가 이어지고 있습니다. FSK L&amp;S는 2025년 +85억·2026 3Q +109억으로 안정적인 흑자 기여도입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">티맵 TMAP</strong> — 국내 내비게이션 1위 플랫폼</li><li><strong class="kw">데이터&amp;솔루션 +17%</strong> — 2026 3Q 누적 매출 성장</li><li><strong class="kw">FSK L&amp;S 물류 BPO</strong> — 안정적 수익원</li><li><strong class="kw">SK쉴더스 보안</strong> — 3Q26 EBITDA 1,236억</li><li><strong class="kw">모빌리티 데이터·배차·자율주행</strong> — SDV 시대 인프라</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">데이터·솔루션 매출 +17%</strong> — 2026 3Q 누적</li><li><strong class="kw">자율주행·SDV</strong> — TMAP 데이터·맵 솔루션</li><li><strong class="kw">FSK L&amp;S 물류</strong> — BPO·ICT 확대</li><li><strong class="kw">SK쉴더스 보안</strong> — AI 보안·안심 서비스</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">티맵 적자 지속</strong> — 2025 -141억 · 2026 3Q -72억</li><li><strong class="kw">신사업 투자 부담</strong> — 자율주행·로봇</li><li><strong class="kw">플랫폼 경쟁</strong> — 카카오모빌리티·네이버지도</li><li><strong class="kw">경기 둔화</strong> — 광고·모빌리티 수요</li></ul></div></div></div></div><div class="pfoot">출처: SK스퀘어 2025년 사업보고서(제5기)·2026년 3분기 분기보고서·2026 3Q 실적발표 · 티맵모빌리티·FSK L&amp;S 각사 공시</div></section><section class="card sec psec" id="commerce"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>커머스 (11번가)</h2><div class="kind">사업부문 · 11번가 전자상거래</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>31.0%</b><span>4,373억 · 영업손실 396억</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>29.9%</b><span>2,791억</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">29.9%</div><div class="s">2026 1~3Q · 2,791억 원 (2025 31.0%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">3Q26 -292억</div><div class="s">2026 3Q 11번가 각사별 · 2025 -396억</div></div><div class="mc na gold"><div class="k">세계 시장점유율</div><div class="v">비공개</div><div class="s">국내 e커머스 정량 점유율 미공시 · 2025 온라인쇼핑 거래액 272조 시장</div></div></div></div><div class="blk"><div class="blk-h">매출 추이 &amp; 손익 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출·영업손익</div><div class="v">4,373억 · -396억</div><div class="s">전년 대비 350억+ 개선</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">2,791억</div><div class="s">매출 비중 29.9%</div></div><div class="tile"><div class="k">오픈마켓</div><div class="v">2024.3 이후 흑자</div><div class="s">검색 고도화·광고 비즈니스</div></div><div class="tile"><div class="k">2026 3Q 영업손익</div><div class="v">-292억</div><div class="s">무료 멤버십·마케팅 투자 확대</div></div></div><div class="trend"><div class="trend-cap">11번가 매출 (억 원)</div><div class="tbars" role="img" aria-label="11번가 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(87.5% + 1px)">4,373억</b><i style="height:87.5%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(55.8% + 1px)">2,791억</b><i style="height:55.8%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">11번가 매출: 2025년 4,373억 → 2026년 1~3Q 2,791억 (연 환산 약 3,721억) · 2026 3Q 영업손실 292억</div></div></div></div><div class="blk"><div class="blk-h">11번가 핵심 지표</div><div class="tiles t5"><div class="tile"><div class="k">11번가</div><div class="v">전자상거래</div><div class="s">판매수수료 10~12%</div></div><div class="tile"><div class="k">2025 영업손실</div><div class="v">-396억</div><div class="s">전년 대비 350억+ 개선</div></div><div class="tile"><div class="k">오픈마켓</div><div class="v">2024.3 이후 흑자</div><div class="s">검색 고도화·광고 비즈니스</div></div><div class="tile"><div class="k">2026 3Q 영업손익</div><div class="v">-292억</div><div class="s">멤버십·마케팅 투자</div></div><div class="tile wide"><div class="k">2025 온라인쇼핑 시장</div><div class="v">272조</div><div class="s">+4.9% YoY (KOSIS)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>11번가 매출·영업이익은 각사별 공시(연결 내부거래 조정 반영).</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“11번가는 오픈마켓 흑자 기조를 이어갔으나 무료 멤버십·마케팅 투자 확대로 분기 영업손실 292억 원을 기록했다”</blockquote></figure><ul class="pts"><li><strong class="kw">2025 영업손실 396억</strong> — 2024년 대비 350억+ 개선.</li><li>오픈마켓 부문은 2024년 3월 이후 흑자.</li><li><strong class="kw">2025 온라인쇼핑 거래액 272조(+4.9%)</strong> — 11번가 시장점유율은 공개되지 않음.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">2026 3Q 각사별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:78px;--vw:49px"><div class="crow"><span class="cn">FSK L&amp;S</span><div class="cbar"><i style="width:100.0%"></i></div><b>+109억</b></div><div class="crow"><span class="cn">SK플래닛</span><div class="cbar"><i style="width:2.0%"></i></div><b>-20억</b></div><div class="crow"><span class="cn">티맵모빌리티</span><div class="cbar"><i style="width:2.0%"></i></div><b>-72억</b></div><div class="crow me"><span class="cn">11번가</span><div class="cbar"><i style="width:2.0%"></i></div><b>-292억</b></div></div></div><div class="cmpcard"><div class="cmp-cap">2025 각사별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:78px;--vw:49px"><div class="crow"><span class="cn">SK플래닛</span><div class="cbar"><i style="width:100.0%"></i></div><b>-40억</b></div><div class="crow"><span class="cn">티맵모빌리티</span><div class="cbar"><i style="width:355.3%"></i></div><b>-141억</b></div><div class="crow me"><span class="cn">11번가</span><div class="cbar"><i style="width:995.5%"></i></div><b>-396억</b></div></div></div></div><div class="cmpnote">11번가는 2025년 영업손실을 350억+ 줄이며 오픈마켓 흑자 기조를 이어갔으나, 2026년에는 무료 멤버십·마케팅 투자 확대로 3Q -292억의 손실을 냈습니다. 쿠팡·네이버쇼핑·알리/TEMU 등과의 경쟁이 심화되고 있습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">11번가</strong> — 국내 대표 오픈마켓 플랫폼</li><li><strong class="kw">오픈마켓 흑자</strong> — 2024.3 이후 흑자 기조</li><li><strong class="kw">광고·검색 고도화</strong> — 수익 구조 개선</li><li><strong class="kw">11플러스 멤버십</strong> — 고객 락인 강화</li><li><strong class="kw">AI 쇼핑 인터페이스</strong> — 단계적 AI 기반 사업 구조 개편</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">11플러스 멤버십</strong> — 활동성·거래 빈도 확대</li><li><strong class="kw">AI 기반 사업 구조 개편</strong> — AI 쇼핑</li><li><strong class="kw">카탈로그·최저가 자동 연동</strong> — 가격 경쟁력</li><li><strong class="kw">셀러 활동성 강화</strong> — 무료 멤버십·수수료 혜택</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">영업손실 지속</strong> — 2025 -396억 · 3Q26 -292억</li><li><strong class="kw">쿠팡·네이버·중국 e커머스 경쟁</strong> — 알리·TEMU·쉬인</li><li><strong class="kw">마케팅 투자 부담</strong></li><li><strong class="kw">소비 양극화</strong> — 초저가·균일가 경쟁 심화</li></ul></div></div></div></div><div class="pfoot">출처: SK스퀘어 2025년 사업보고서(제5기)·2026년 3분기 분기보고서·2026 3Q 실적발표 · KOSIS 온라인쇼핑동향조사</div></section><section class="card sec psec" id="platform"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>플랫폼 (SK플래닛)</h2><div class="kind">사업부문 · SK플래닛 · OK캐쉬백·시럽 (원스토어 지배력 상실)</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>25.5%</b><span>3,594억 · 영업손실 137억</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>24.7%</b><span>2,304억 · SK플래닛 단독</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">24.7%</div><div class="s">2026 1~3Q · 2,304억 원 (2025 25.5%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">3Q26 -20억</div><div class="s">2026 3Q SK플래닛 각사별 · 2025 SK플래닛 -40억·원스토어 -97억</div></div><div class="mc na gold"><div class="k">세계 시장점유율</div><div class="v">비공개</div><div class="s">OK캐쉬백·시럽·원스토어 정량 점유율 미공시 · 원스토어는 2026년 지배력 상실</div></div></div></div><div class="blk"><div class="blk-h">매출 추이 &amp; 손익 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출·영업손익</div><div class="v">3,594억 · -137억</div><div class="s">SK플래닛 -39.8억 + 원스토어 -96.9억</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">2,304억</div><div class="s">매출 비중 24.7% · SK플래닛 단독</div></div><div class="tile"><div class="k">2026 3Q SK플래닛</div><div class="v">영업손익 -20억</div><div class="s">2026 3Q 각사별 공시</div></div><div class="tile"><div class="k">원스토어</div><div class="v">2026년 지배력 상실</div><div class="s">국내 앱마켓 · 통신3사·네이버 합작</div></div></div><div class="trend"><div class="trend-cap">플랫폼 부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="플랫폼 부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(89.8% + 1px)">3,594억</b><i style="height:89.8%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(57.6% + 1px)">2,304억</b><i style="height:57.6%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">플랫폼 매출: 2025년 3,594억(SK플래닛+원스토어) → 2026년 1~3Q 2,304억(SK플래닛 단독) · 2026년 원스토어 지배력 상실</div></div></div></div><div class="blk"><div class="blk-h">플랫폼 핵심 지표</div><div class="tiles t5"><div class="tile"><div class="k">SK플래닛</div><div class="v">OK캐쉬백·시럽</div><div class="s">모바일 마케팅 플랫폼</div></div><div class="tile"><div class="k">원스토어</div><div class="v">2026년 지배력 상실</div><div class="s">국내 대표 앱마켓</div></div><div class="tile"><div class="k">2025 플랫폼 영업손익</div><div class="v">-137억</div><div class="s">SK플래닛 -40 + 원스토어 -97</div></div><div class="tile"><div class="k">2026 3Q SK플래닛</div><div class="v">-20억</div><div class="s">2026 3Q 각사별 공시</div></div><div class="tile wide"><div class="k">인크로스 매각</div><div class="v">2026.1.2</div><div class="s">SK네트웍스에 지분 전량 양도</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>플랫폼 매출·영업이익은 각사별 공시(SK플래닛·원스토어).</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“SK플래닛은 OK캐쉬백·시럽 등 모바일 마케팅 플랫폼과 MNO 향 솔루션 사업을 운영하며 분기 영업손실 20억 원을 기록했다”</blockquote></figure><ul class="pts"><li><strong class="kw">2025 플랫폼 영업손실 137억</strong> — SK플래닛 -39.8억·원스토어 -96.9억.</li><li><strong class="kw">2026년 원스토어 지배력 상실</strong> — 플랫폼 부문은 SK플래닛 중심으로 재편.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">2026 3Q 각사별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:78px;--vw:49px"><div class="crow"><span class="cn">FSK L&amp;S</span><div class="cbar"><i style="width:100.0%"></i></div><b>+109억</b></div><div class="crow me"><span class="cn">SK플래닛</span><div class="cbar"><i style="width:2.0%"></i></div><b>-20억</b></div><div class="crow"><span class="cn">티맵모빌리티</span><div class="cbar"><i style="width:2.0%"></i></div><b>-72억</b></div><div class="crow"><span class="cn">11번가</span><div class="cbar"><i style="width:2.0%"></i></div><b>-292억</b></div></div></div><div class="cmpcard"><div class="cmp-cap">2025 각사별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:49px"><div class="crow"><span class="cn">인크로스</span><div class="cbar"><i style="width:100.0%"></i></div><b>+115억</b></div><div class="crow"><span class="cn">FSK L&amp;S</span><div class="cbar"><i style="width:74.0%"></i></div><b>+85억</b></div><div class="crow me"><span class="cn">SK플래닛</span><div class="cbar"><i style="width:2.0%"></i></div><b>-40억</b></div><div class="crow"><span class="cn">원스토어</span><div class="cbar"><i style="width:2.0%"></i></div><b>-97억</b></div></div></div></div><div class="cmpnote">플랫폼 부문은 SK플래닛(OK캐쉬백·시럽)과 원스토어로 구성됐으나 2026년 원스토어의 지배력을 상실해 연결에서 제외됐습니다. SK플래닛은 2026 3Q 영업손실 20억 원으로 적자 폭이 작습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">OK캐쉬백·시럽</strong> — 모바일 마케팅 포인트 플랫폼</li><li><strong class="kw">MNO 향 솔루션</strong> — 이동통신 부가서비스 개발·운영</li><li><strong class="kw">원스토어</strong> — 국내 앱마켓 (2026년 지배력 상실)</li><li><strong class="kw">데이터·광고</strong> — SK ICT 시너지</li><li><strong class="kw">SK플래닛</strong> — 오랜 플랫폼 운영 노하우</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">AI·데이터 기반 마케팅</strong> — OK캐쉬백 제휴 확대</li><li><strong class="kw">MNO 솔루션</strong> — 안정적 캐시카우</li><li><strong class="kw">원스토어 재편</strong> — 지배구조 변화</li><li><strong class="kw">광고 디지털 전환</strong> — 오프라인 광고 디지털화</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">플랫폼 적자 지속</strong> — 2025 -137억 · 2026 3Q -20억</li><li><strong class="kw">원스토어 지배력 상실</strong> — 연결 매출 감소</li><li><strong class="kw">앱마켓 경쟁</strong> — 구글 플레이·애플 앱스토어</li><li><strong class="kw">광고 시장 둔화</strong></li></ul></div></div></div></div><div class="pfoot">출처: SK스퀘어 2025년 사업보고서(제5기)·2026년 3분기 분기보고서·2026 3Q 실적발표 · SK플래닛·원스토어 각사 공시</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">SK스퀘어 연결 · 2026 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>지주회사로 차입이 거의 없어 <strong class="kw">부채비율이 2026년 3Q 말 7.9%</strong>에 불과합니다.</li><li>자산 대부분이 SK하이닉스 지분(장부가액 68.45조 원, 시가 259.47조 원)이며, 연결 부채총계는 5.27조 원입니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">7.9%<small>부채 5.27조 원 ÷ 자본 66.65조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>5.27조 원</b></li><li><span>자본총계</span><b>66.65조 원</b></li><li><span>총차입금</span><b>0.09조 원</b></li><li><span>현금·단기금융자산</span><b>1.26조 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">9.0%<small>부채 2.52조 원 ÷ 자본 27.98조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>2.52조 원</b></li><li><span>자본총계</span><b>27.98조 원</b></li><li><span>총차입금</span><b>0.11조 원</b></li><li><span>현금·단기금융자산</span><b>1.63조 원</b></li></ul></div></div><div class="note">SK스퀘어 2025년 사업보고서·2026년 3분기 분기보고서(요약재무제표) 기준. 총차입금·현금은 StockAnalysis(DART 공시 집계) 기준.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>SK스퀘어 2025년 사업보고서(제5기)</b><span>연결 매출 1조 4,115억·영업이익 8조 7,974억·순이익 8조 8,186억, 지분법이익 8조 9,304억, 부문별 매출·각사별 영업이익, SK하이닉스 지분율 20.1%</span></div></li><li><em>02</em><div><b>SK스퀘어 2026년 3분기 분기보고서·실적발표(2026.11.04)</b><span>2026 1~3Q 매출 9,337억(-11.1%)·영업이익 35조 4,543억(+522.1%)·순이익 39조 5,841억, 3Q 매출 3,048억·영업이익 7조 9,406억, 지분법이익 35조 5,373억, 부문별 매출</span></div></li><li><em>03</em><div><b>SK스퀘어 2026 3Q 실적발표</b><span>3Q26 각사별 영업이익(SK스퀘어 자체 3,338억·FSK L&amp;S 109억·11번가 -292억·티맵 -72억·SK플래닛 -20억), 티맵 EBITDA 90억·데이터&amp;솔루션 +17%, SK쉴더스 EBITDA 1,236억</span></div></li><li><em>04</em><div><b>SK하이닉스 공시(2026 3Q)</b><span>SK하이닉스 자기주식 취득·소각·ADR 발행으로 SK스퀘어 지분율 20.1%→20.0%, 유효지분율 20.55%</span></div></li><li><em>05</em><div><b>SK스퀘어 2026 3Q 분기보고서</b><span>SK하이닉스 지분 장부금액 68조 4,474억(2025년 말 26조 1,815억), 시장가치 259조 4,736억(1억 4,610만 주 × 1,776,000원), 관계기업투자 69조 3,896억, 2026년 1월 인크로스 매각·원스토어 지배력 상실</span></div></li><li><em>06</em><div><b>KOSIS 온라인쇼핑동향조사</b><span>2025년 온라인쇼핑 거래액 272조 원(+4.9%), 모바일 비중 78.2%</span></div></li><li><em>07</em><div><b>SK스퀘어 2026 3Q 요약재무제표 · StockAnalysis(DART 공시 집계)</b><span>부채·자본·차입금·현금 (2026-09-30 / 2025-12-31)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>부문별 매출 비중, 지분법이익 증감률, 2025 각사별 영업이익 합산</span></div></li></ol><div class="note">SK하이닉스는 관계기업으로 별도 매출·영업이익이 SK스퀘어 연결에 포함되지 않고 지분법이익으로만 반영됩니다. 지분율은 2026 3Q 말 20.0%(유효지분율 20.55%), 장부금액 68조 4,474억 원·시장가치 259조 4,736억 원입니다. 2026년 1월 인크로스 지분 전량을 SK네트웍스에 양도하고 원스토어에 대한 지배력을 상실해 2026년 연결 매출이 전년 대비 감소했습니다. 11번가·티맵 등 자회사 점유율은 공개 수치가 없어 “비공개”로 표기했습니다. 2026 3Q 말 부채비율은 분기보고서 기준입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#402340">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · SK스퀘어(402340) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #402340 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

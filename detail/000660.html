@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="SK하이닉스(000660) 사업분야 상세 리포트 — HBM · 일반 DRAM · NAND·eSSD 3축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>SK하이닉스 (000660) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#000660">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">SK hynix · Business Detail</p>
+    <h1>SK하이닉스 사업분야 상세<span class="code">000660</span></h1>
+    <div class="sub">동일 발행기업(000660) 기준 · 보통주 단일 상장 · 제품 3축(HBM · 일반 DRAM · NAND·eSSD) 상세 리포트</div>
+    <div class="chips"><span class="tag">반도체 (메모리)</span><span class="badge">HBM 1위 · AI 메모리 수퍼사이클 최대 수혜</span><span class="tag">메모리 제품 3축 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">3축 비교</a><a href="#hbm"><b>01</b>HBM (고대역폭메모리)</a><a href="#dram"><b>02</b>일반 DRAM</a><a href="#nand"><b>03</b>NAND·eSSD</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">SK하이닉스 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">97.1조 원</div><div class="s">영업이익 47.2조 원 (48.6%)</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">236.5조 원</div><div class="s">영업이익 181.5조 원 (76.7%)</div></div><div class="kpi"><div class="k">2026 3Q 영업이익</div><div class="v">83.3조 원</div><div class="s">매출 104.6조 첫 100조 돌파 · 이익률 79.7%</div></div><div class="kpi"><div class="k">HBM 점유율</div><div class="v">44%</div><div class="s">2026 3Q 1위 · DRAM 29%·NAND 19.3%(2Q)</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">3축 비교 요약 <small>HBM · 일반 DRAM · NAND·eSSD</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025·최근</th><th scope="col">2026 최신</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#hbm" aria-label="HBM (고대역폭메모리) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">HBM<em>HBM</em></span></a></th><td class="cell" data-label="2025·최근"><b class="cv">57%</b><span class="cs">Counterpoint 매출 · 2025 2Q 64%</span></td><td class="cell" data-label="2026 최신"><b class="cv">44%</b><span class="cs">Counterpoint · 1위</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">44% (1위)</b><span class="cs">HBM 44% (2026 3Q) · 1위 · Counterpoint 매출</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">HBM4 출하 본격화 · 4Q HBM3E 추월 · 2027년 협의 완료</span></td></tr><tr><th scope="row" class="axis"><a href="#dram" aria-label="일반 DRAM 상세 섹션으로 이동"><span class="num">02</span><span class="nm">일반 DRAM<em>DRAM</em></span></a></th><td class="cell" data-label="2025·최근"><b class="cv">34.8%</b><span class="cs">IDC 매출 기준</span></td><td class="cell" data-label="2026 최신"><b class="cv">29%</b><span class="cs">Counterpoint · 2위</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">34.8%</b><span class="cs">DRAM 34.8% (2025, IDC) · 29% (2026 3Q, Counterpoint)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">서버 DDR5 +40% QoQ · ASP +20%대 후반 · 1c 공정</span></td></tr><tr><th scope="row" class="axis"><a href="#nand" aria-label="NAND·eSSD 상세 섹션으로 이동"><span class="num">03</span><span class="nm">NAND·eSSD<em>NAND</em></span></a></th><td class="cell" data-label="2025·최근"><b class="cv">20.9%</b><span class="cs">IDC 매출 기준</span></td><td class="cell" data-label="2026 최신"><b class="cv">19.3%</b><span class="cs">IDC 2026.09</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">20.9%</b><span class="cs">NAND 20.9% (2025, IDC) · 19.3% (2026 2Q, IDC)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">321단 TLC eSSD 확대 · SSD 매출 비중 77% (3Q26 추정)</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~03 상세 섹션으로 이동합니다. 제품별 매출·영업이익은 미공시로, 점유율은 Counterpoint(매출 기준)·IDC(매출 기준) 최신 자료를 사용했습니다. 2025년 HBM은 분기 점유율(2Q 64%→4Q 57%) 기준입니다.</div></div>
+    <p class="intro">DRAM과 NAND Flash를 주력으로 생산하는 글로벌 메모리 반도체 기업입니다. AI 데이터센터용 HBM·고용량 eSSD 수요를 앞세워 2025년 매출 97.1조·영업이익 47.2조를 기록했고, 2026년에는 1~3분기에만 매출 236.5조·영업이익 181.5조를 올렸습니다(3분기 매출 104.6조로 첫 100조 돌파, 영업이익률 79.7%).</p>
+    <div class="segs"><span class="seg">DRAM (HBM·DDR5·서버용)</span><span class="seg">NAND Flash (321단 TLC eSSD)</span><span class="seg">MCP 등 복합제품</span><span class="seg">파운드리 (시스템반도체 위탁생산)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 매출 구성</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (97.1조 원 · 연결)</span><b>반도체 (DRAM·NAND 등) 100%</b></div><div class="stack"><span style="width:100%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="반도체 (DRAM·NAND 등) 100%">100%</span></div></div><div class="row"><div class="lab"><span>2026년 1~3Q (236.5조 원 · 연결)</span><b>반도체 (DRAM·NAND 등) 100%</b></div><div class="stack"><span style="width:100%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="반도체 (DRAM·NAND 등) 100%">100%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>반도체 (DRAM·NAND 등)</span></div></div>
+    <div class="note">SK하이닉스는 반도체 단일 사업부문으로 연결 매출의 100%가 반도체입니다. DRAM·NAND·HBM 등 제품별 매출 비중은 공시되지 않습니다(사업보고서·분기보고서 품목별 매출은 ‘DRAM, NAND Flash 등 100%’로만 기재).</div>
+  </section>
+
+  <section class="card sec psec" id="hbm"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>HBM (고대역폭메모리)</h2><div class="kind">제품 구분 · AI 서버·GPU용 고대역폭 메모리</div></div><div class="psec-share"><div class="ps"><i>2025 4Q 점유율</i><b>57%</b><span>Counterpoint 매출 · 2025 2Q 64%</span></div><div class="ps"><i>2026 3Q 점유율</i><b>44%</b><span>Counterpoint · 1위</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">제품별 매출 미공시 (전사 100% 반도체)</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">44% (1위)</div><div class="s">2026 3Q · Counterpoint 매출 기준 · 삼성 35%·마이크론 21%</div></div></div></div><div class="blk"><div class="blk-h">점유율 추이 &amp; 시장 지표 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2026 3Q 점유율</div><div class="v">44%</div><div class="s">1위 · 전년 동기 56% → -12%p</div></div><div class="tile"><div class="k">2026 2Q 점유율</div><div class="v">52%</div><div class="s">Counterpoint 최신 보정치</div></div><div class="tile"><div class="k">2025 4Q 점유율</div><div class="v">57%</div><div class="s">2025년 2Q 정점 64%</div></div><div class="tile"><div class="k">HBM4 전환</div><div class="v">4Q26</div><div class="s">출하량·매출 모두 HBM3E 추월 전망</div></div></div><div class="trend"><div class="trend-cap">HBM 매출 점유율 (Counterpoint, 분기)</div><div class="tbars" role="img" aria-label="HBM 매출 점유율 (Counterpoint, 분기)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(91.4% + 1px)">64%</b><i style="height:91.4%"></i></div><div class="tlab">2Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(80.0% + 1px)">56%</b><i style="height:80.0%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(81.4% + 1px)">57%</b><i style="height:81.4%"></i></div><div class="tlab">4Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.9% + 1px)">58%</b><i style="height:82.9%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(74.3% + 1px)">52%</b><i style="height:74.3%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(62.9% + 1px)">44%</b><i style="height:62.9%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">SK하이닉스 HBM 점유율: 2025 2Q 64% → 3Q 56% → 4Q 57% → 2026 1Q 58% → 2Q 52% → 3Q 44% · 3Q26 삼성 35%·마이크론 21%</div></div></div></div><div class="blk"><div class="blk-h">HBM 핵심 지표 (2025 · 2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">HBM4 출하</div><div class="v">3Q26 본격화</div><div class="s">4Q HBM3E를 출하량·매출 모두 앞설 전망</div></div><div class="tile"><div class="k">M15X</div><div class="v">연말 최대 가동</div><div class="s">HBM4 생산능력 확대</div></div><div class="tile"><div class="k">2027~28 LTA</div><div class="v">생산능력 50%+</div><div class="s">14개 주요 고객 · 일부 계약 5년 초과 논의</div></div><div class="tile"><div class="k">HBM 시장 구도</div><div class="v">SK 44% · 삼성 35%</div><div class="s">마이크론 21% (2026 3Q, Counterpoint)</div></div><div class="tile wide"><div class="k">2025 2Q 정점</div><div class="v">64%</div><div class="s">Counterpoint HBM 점유율</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>HBM을 포함한 제품별 매출·영업이익은 공시되지 않습니다(전사 단일 반도체 부문 100%).</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“HBM4 출하가 본격화된 가운데 서버용 DDR5 판매가 크게 증가하며 D램 실적 성장을 견인했다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“4분기에는 HBM4가 출하량과 매출 모두에서 HBM3E를 앞지르며 주력 제품으로 자리 잡을 것으로 회사는 예상했다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“2027년 HBM 거래 물량과 가격에 대한 고객사 협의를 마쳤으며, HBM4의 높아진 제품 가치를 계약 조건에 반영했다”</blockquote></figure><ul class="pts"><li><strong class="kw">HBM 점유율</strong>은 2025년 2분기 64%에서 2026년 3분기 44%로 하락했으나 여전히 1위 — 삼성 35%·마이크론 21%.</li><li><strong class="kw">HBM4</strong>가 실적의 핵심 — 2026년 3분기 3사 모두 HBM4 매출이 발생하기 시작했고, 2027년부터 HBM4가 각 사 매출에서 두 자릿수 비중을 차지할 전망입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">HBM 매출 점유율 (2026 3Q, Counterpoint)</div><div class="cmpgrid" style="--nw:68px;--vw:61px"><div class="crow me"><span class="cn">SK하이닉스</span><div class="cbar"><i style="width:100.0%"></i></div><b>44% · 1위</b></div><div class="crow"><span class="cn">삼성전자</span><div class="cbar"><i style="width:79.5%"></i></div><b>35%</b></div><div class="crow"><span class="cn">마이크론</span><div class="cbar"><i style="width:47.7%"></i></div><b>21%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">SK하이닉스 HBM 점유율 추이 (Counterpoint)</div><div class="cmpgrid" style="--nw:64px;--vw:26px"><div class="crow"><span class="cn">2Q25</span><div class="cbar"><i style="width:100.0%"></i></div><b>64%</b></div><div class="crow"><span class="cn">4Q25</span><div class="cbar"><i style="width:89.1%"></i></div><b>57%</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:81.2%"></i></div><b>52%</b></div><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:68.8%"></i></div><b>44%</b></div></div></div></div><div class="cmpnote">SK하이닉스는 HBM 시장 1위를 유지했지만 2025년 2분기 64%에서 2026년 3분기 44%로 점유율이 하락했습니다. 삼성은 23%→35%로 추격했고, 2026 3분기 3사 모두 HBM4 매출이 발생하기 시작했습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">HBM 1위</strong> — 2026 3Q 점유율 44% (Counterpoint 매출 기준)</li><li><strong class="kw">HBM4</strong> — 3Q26 본격 출하, 4Q26 HBM3E 추월 전망</li><li><strong class="kw">M15X·1c 공정</strong> — 10나노급 6세대 비중 확대·HBM4 생산능력 최대화</li><li><strong class="kw">LTA(장기공급계약)</strong> — 14개 주요 고객, 2027~28년 생산능력 50% 이상 확보</li><li><strong class="kw">SOCAMM·DDR5</strong> — AI 서버용 LPDDR5 SOCAMM 판매 확대</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">HBM4 판매 본격화</strong> — 2027년 HBM 물량·가격 협의 완료</li><li><strong class="kw">AI 메모리 공급 부족</strong> — 2030년까지 수요가 공급을 웃도는 구조 지속 (회사 전망)</li><li><strong class="kw">2027년 LTA</strong> — 생산능력의 50% 이상 장기계약, 가격 조정 조항 반영</li><li><strong class="kw">HBM4E</strong> — 2027년 상반기 양산·하반기 생산 확대(삼성과 경쟁)</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">HBM 점유율 하락</strong> — 64%(2Q25) → 44%(3Q26), 삼성 35% 추격</li><li><strong class="kw">메모리 가격 사이클</strong> — 2027년 HBM·일반 DRAM 수익성 격차 축소 전망</li><li><strong class="kw">대규모 설비투자 부담</strong> — 2025년 CAPEX 30.17조(+68% YoY)·2026년 40조대 후반 전망</li><li><strong class="kw">고객 집중·지정학</strong> — 글로벌 CSP·GPU 고객 의존, 수출통제 리스크</li></ul></div></div></div></div><div class="pfoot">출처: SK하이닉스 2026년 3분기 경영실적 발표(2026.10.28)·2026년 3분기 분기보고서(제79기)·2025년 사업보고서(제78기) · Counterpoint Research(2026.09·2026.12) · 데이터뉴스(2026.10.30)</div></section><section class="card sec psec" id="dram"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>일반 DRAM</h2><div class="kind">제품 구분 · DDR5 · LPDDR5 · GDDR7 · 서버용</div></div><div class="psec-share"><div class="ps"><i>2025 연간 점유율</i><b>34.8%</b><span>IDC 매출 기준</span></div><div class="ps"><i>2026 3Q 점유율</i><b>29%</b><span>Counterpoint · 2위</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">제품별 매출 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">34.8%</div><div class="s">2025 · IDC 매출 기준 · 2026 3Q 29%(Counterpoint) · 2Q 25.6%(IDC)</div></div></div></div><div class="blk"><div class="blk-h">점유율 추이 &amp; 시장 지표 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 연간 점유율</div><div class="v">34.8%</div><div class="s">IDC 매출 기준 (2024 33.4%)</div></div><div class="tile"><div class="k">2026 2Q 점유율</div><div class="v">25.6%</div><div class="s">IDC 2026.08 (분기 저점)</div></div><div class="tile"><div class="k">2026 3Q 점유율</div><div class="v">29%</div><div class="s">Counterpoint · 전분기 대비 +4%p</div></div><div class="tile"><div class="k">2026 3Q 출하·ASP</div><div class="v">+10% · +20%대 후반</div><div class="s">전분기 대비 (QoQ)</div></div></div><div class="trend"><div class="trend-cap">SK하이닉스 DRAM 매출 점유율 (Counterpoint)</div><div class="tbars" role="img" aria-label="SK하이닉스 DRAM 매출 점유율 (Counterpoint)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.5% + 1px)">33%</b><i style="height:82.5%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(80.0% + 1px)">32%</b><i style="height:80.0%"></i></div><div class="tlab">4Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(72.5% + 1px)">29%</b><i style="height:72.5%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(62.5% + 1px)">25%</b><i style="height:62.5%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(72.5% + 1px)">29%</b><i style="height:72.5%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">Counterpoint DRAM 매출 점유율: 3Q25 33% → 4Q25 32% → 1Q26 29% → 2Q26 25% → 3Q26 29% · 3Q26 삼성 38%·마이크론 21%·CXMT 9%</div></div></div></div><div class="blk"><div class="blk-h">DRAM 핵심 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">서버용 DDR5</div><div class="v">판매 +40% QoQ</div><div class="s">AI 서버 수요 · 3Q D램 매출 중 서버 비중 56% 추정</div></div><div class="tile"><div class="k">DRAM 출하·ASP</div><div class="v">+10% · +20%대 후반</div><div class="s">3Q26 QoQ · ASP 상승 주도</div></div><div class="tile"><div class="k">1c 공정</div><div class="v">비중 확대</div><div class="s">10나노급 6세대 · DDR5·LPDDR5 SOCAMM</div></div><div class="tile"><div class="k">SOCAMM</div><div class="v">AI 서버용 LPDDR5</div><div class="s">판매 확대</div></div><div class="tile wide"><div class="k">DDR5 64GB RDIMM</div><div class="v">HBM보다 수익성 높음</div><div class="s">TrendForce 추정 (2026 1Q)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>일반 DRAM 등 제품별 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“HBM4 출하가 본격화된 가운데 서버용 DDR5 판매가 크게 증가하며 D램 실적 성장을 견인했다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“일반 D램의 가격 강세가 실적 개선에 기여했다”</blockquote></figure><ul class="pts"><li><strong class="kw">서버용 DDR5</strong> 판매가 전분기 대비 40% 이상 증가 — 2026 3Q D램 매출에서 서버 비중 56%로 추정(데이터뉴스).</li><li><strong class="kw">DRAM 산업 매출</strong>은 2026 3Q 전년 동기 대비 +369% (Counterpoint) — ASP 상승이 주도했고, HBM 집중 생산으로 일반 DRAM 공급이 타이트해졌습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">DRAM 매출 점유율 (2026 3Q, Counterpoint)</div><div class="cmpgrid" style="--nw:68px;--vw:61px"><div class="crow"><span class="cn">삼성전자</span><div class="cbar"><i style="width:100.0%"></i></div><b>38% · 1위</b></div><div class="crow me"><span class="cn">SK하이닉스</span><div class="cbar"><i style="width:76.3%"></i></div><b>29%</b></div><div class="crow"><span class="cn">마이크론</span><div class="cbar"><i style="width:55.3%"></i></div><b>21%</b></div><div class="crow"><span class="cn">CXMT</span><div class="cbar"><i style="width:23.7%"></i></div><b>9%</b></div><div class="crow"><span class="cn">난야</span><div class="cbar"><i style="width:5.3%"></i></div><b>2%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">SK하이닉스 DRAM 점유율 추이 (Counterpoint)</div><div class="cmpgrid" style="--nw:64px;--vw:26px"><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:100.0%"></i></div><b>33%</b></div><div class="crow"><span class="cn">1Q26</span><div class="cbar"><i style="width:87.9%"></i></div><b>29%</b></div><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:87.9%"></i></div><b>29%</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:75.8%"></i></div><b>25%</b></div></div></div></div><div class="cmpnote">DRAM은 2026 3Q 삼성 38%·SK하이닉스 29%·마이크론 21% 구도로, SK하이닉스는 2분기 25% 저점에서 반등했습니다. CXMT가 9%까지 성장하며 중국 저가 공세를 이어가고 있습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">서버 DRAM 56%</strong> — 2026 3Q D램 매출 중 서버 비중 추정(데이터뉴스)</li><li><strong class="kw">DDR5·LPDDR5x·GDDR7</strong> — AI 서버·고성능 고부가 제품</li><li><strong class="kw">1c(10나노급 6세대) 공정</strong> — 비중 확대·원가 경쟁력</li><li><strong class="kw">SOCAMM</strong> — AI 서버용 LPDDR5 모듈</li><li><strong class="kw">HBM 집중 생산</strong> — 일반 DRAM 공급 타이트 수혜</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">서버용 DDR5 판매 +40% QoQ</strong> — AI 서버 수요</li><li><strong class="kw">고용량 DDR5·SOCAMM2</strong> — 2027년 판매 확대 계획</li><li><strong class="kw">1c 공정 전환</strong> — DDR5·AI 서버용 고부가 포트폴리오</li><li><strong class="kw">HBM·일반 DRAM 수익성 격차 축소</strong> — 2027년 전망</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">삼성 38% 1위</strong> — DRAM 점유율 경쟁</li><li><strong class="kw">CXMT 9%</strong> — 중국 저가 DRAM 공세</li><li><strong class="kw">가격 사이클</strong> — 2027년 공급 확대 시 ASP 하락 리스크</li><li><strong class="kw">HBM 증산에 따른 일반 DRAM 공급 조절</strong></li></ul></div></div></div></div><div class="pfoot">출처: SK하이닉스 2026년 3분기 경영실적 발표·분기보고서(제79기)·2025년 사업보고서(제78기) · Counterpoint Research · IDC(2025·2026.08) · 데이터뉴스(2026.10.30)</div></section><section class="card sec psec" id="nand"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>NAND·eSSD</h2><div class="kind">제품 구분 · 321단 TLC eSSD · 모바일 낸드 · HBF</div></div><div class="psec-share"><div class="ps"><i>2025 연간 점유율</i><b>20.9%</b><span>IDC 매출 기준</span></div><div class="ps"><i>2026 2Q 점유율</i><b>19.3%</b><span>IDC 2026.09</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">제품별 매출 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">20.9%</div><div class="s">2025 · IDC 매출 기준 · 2026 2Q 19.3% · 2026 3Q 산업 매출 +400%(Counterpoint)</div></div></div></div><div class="blk"><div class="blk-h">점유율 추이 &amp; 시장 지표 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 연간 점유율</div><div class="v">20.9%</div><div class="s">IDC 매출 기준</div></div><div class="tile"><div class="k">2026 2Q 점유율</div><div class="v">19.3%</div><div class="s">IDC 2026.09</div></div><div class="tile"><div class="k">2026 3Q NAND ASP</div><div class="v">+20% 중반</div><div class="s">QoQ · 출하량은 소폭 감소</div></div><div class="tile"><div class="k">2026 3Q SSD 비중</div><div class="v">77%</div><div class="s">달러 기준 추정(데이터뉴스)</div></div></div><div class="trend"><div class="trend-cap">SK하이닉스 NAND Flash 점유율 (IDC)</div><div class="tbars" role="img" aria-label="SK하이닉스 NAND Flash 점유율 (IDC)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(78.4% + 1px)">19.6%</b><i style="height:78.4%"></i></div><div class="tlab">2023</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(85.6% + 1px)">21.4%</b><i style="height:85.6%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(83.6% + 1px)">20.9%</b><i style="height:83.6%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(77.2% + 1px)">19.3%</b><i style="height:77.2%"></i></div><div class="tlab">2Q26</div></div></div><div class="trend-note">IDC NAND Flash 매출 점유율: 2023 19.6% → 2024 21.4% → 2025 20.9% → 2026 2Q 19.3% · 2026 3Q 산업 NAND 매출은 전년 동기 대비 약 +400% (Counterpoint)</div></div></div></div><div class="blk"><div class="blk-h">NAND·eSSD 핵심 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">321단 TLC eSSD</div><div class="v">판매 확대</div><div class="s">4Q 국내 생산능력 절반 이상으로 확대</div></div><div class="tile"><div class="k">NAND ASP</div><div class="v">+20% 중반</div><div class="s">3Q26 QoQ · 출하량은 소폭 감소</div></div><div class="tile"><div class="k">SSD 매출 비중</div><div class="v">77%</div><div class="s">3Q26 달러 기준 추정 (데이터뉴스)</div></div><div class="tile"><div class="k">고용량 eSSD</div><div class="v">AI 데이터센터</div><div class="s">KV SSD·PCIe Gen6 대응</div></div><div class="tile wide"><div class="k">HBF</div><div class="v">중장기 성장축</div><div class="s">NAND를 AI 서비스 핵심 솔루션으로 육성</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>NAND·eSSD 등 제품별 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“낸드에서도 321단 TLC eSSD 판매가 확대되며 데이터센터향 고부가가치 제품 전반이 성장세를 이어갔다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“4분기에는 주력인 321단 공정 비중을 국내 생산능력의 절반 이상으로 높이고 고성능·고용량 eSSD 공급을 늘려갈 예정이다”</blockquote></figure><ul class="pts"><li><strong class="kw">SSD 매출 비중 77%</strong>(2026 3Q, 달러 기준 추정) — NAND 포트폴리오가 eSSD 중심으로 재편됐습니다.</li><li><strong class="kw">NAND ASP +20% 중반</strong>(3Q26 QoQ) — 출하량은 소폭 감소했지만 가격·믹스 개선으로 매출 성장을 견인했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">NAND Flash 점유율 (IDC, 매출 기준)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:100.0%"></i></div><b>21.4%</b></div><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:97.7%"></i></div><b>20.9%</b></div><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:91.6%"></i></div><b>19.6%</b></div><div class="crow me"><span class="cn">2026 2Q</span><div class="cbar"><i style="width:90.2%"></i></div><b>19.3%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">2026 3Q NAND 비트 점유율 (Counterpoint)</div><div class="cmpgrid" style="--nw:68px;--vw:61px"><div class="crow"><span class="cn">삼성전자</span><div class="cbar"><i style="width:100.0%"></i></div><b>24% · 1위</b></div><div class="crow me"><span class="cn">SK하이닉스</span><div class="cbar"><i style="width:87.5%"></i></div><b>21% · 2위</b></div><div class="crow"><span class="cn">YMTC</span><div class="cbar"><i style="width:66.7%"></i></div><b>16% · 3위</b></div></div></div></div><div class="cmpnote">NAND 점유율은 2025년 20.9%에서 2026년 2분기 19.3%로 소폭 하락했습니다. 2026 3분기 NAND 산업 매출은 가격 상승(+16% QoQ)으로 전분기 대비 +23%, 전년 대비 +400% 급증했고, 삼성 1위(비트 24%·매출 28%)·SK하이닉스 2위(비트 21%) 구도입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">321단 TLC eSSD</strong> — 4Q26 국내 생산능력 절반 이상으로 확대</li><li><strong class="kw">SSD 매출 비중 77%</strong> — eSSD·데이터센터 고부가 중심</li><li><strong class="kw">AI 데이터센터향 고용량 eSSD</strong> — KV SSD·PCIe Gen6 수요 대응</li><li><strong class="kw">HBF·시스템 최적화</strong> — NAND를 AI 서비스 처리량·경제성 핵심 솔루션으로</li><li><strong class="kw">SK하이닉스 NAND 2위</strong> — 2025년 IDC 20.9%</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">AI 데이터센터 eSSD 수요</strong> — 321단 TLC eSSD 판매 확대</li><li><strong class="kw">Personal AI Agent QLC 수요</strong> — 클라우드 스토리지 수요 급증</li><li><strong class="kw">4Q26 321단 전환</strong> — 국내 생산능력 절반 이상</li><li><strong class="kw">HBF</strong> — 중장기 신성장 동력</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">NAND 점유율 하락</strong> — 2024년 21.4% → 2026 2Q 19.3%</li><li><strong class="kw">중국 YMTC·키옥시아 추격</strong> — YMTC 비트 16%(3위), 키옥시아 매출 15%</li><li><strong class="kw">가격 사이클</strong> — NAND 가격 변동성</li><li><strong class="kw">출하량 감소</strong> — 3Q26 비트 출하 소폭 감소</li></ul></div></div></div></div><div class="pfoot">출처: SK하이닉스 2026년 3분기 경영실적 발표·분기보고서(제79기)·2025년 사업보고서(제78기) · IDC(2025.12·2026.09) · Counterpoint Research(2026.12.03 낸드) · 데이터뉴스(2026.10.30)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">SK하이닉스 연결 · 2026 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li><strong class="kw">2025년 말 45.9% → 2026년 3Q 말 26.8%</strong>로 급락 — 대규모 영업이익으로 자본이 309.1조 원까지 늘고 차입금 부담이 줄어 <strong class="kw">순현금 98.7조 원</strong>(2026 3Q 말, 회사 발표)을 기록했습니다.</li><li>2026 3Q 말 현금성 자산 114.5조 원, 차입금 15.8조 원(회사 기준).</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">26.8%<small>부채 82.71조 원 ÷ 자본 309.09조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>82.71조 원</b></li><li><span>자본총계</span><b>309.09조 원</b></li><li><span>총차입금</span><b>18.13조 원</b></li><li><span>현금·단기금융자산</span><b>114.46조 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">45.9%<small>부채 55.44조 원 ÷ 자본 120.67조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>55.44조 원</b></li><li><span>자본총계</span><b>120.67조 원</b></li><li><span>총차입금</span><b>24.76조 원</b></li><li><span>현금·단기금융자산</span><b>35.14조 원</b></li></ul></div></div><div class="note">SK하이닉스 2025년 결산공고·2026년 3분기 분기보고서(요약재무제표) 기준. 총차입금·현금은 StockAnalysis(DART 공시 집계) 기준이며, 회사 발표 순현금 98.7조 원은 현금성 자산 114.5조·차입금 15.8조 기준.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">11건</span></div><ol class="srclist"><li><em>01</em><div><b>SK하이닉스 2025년 사업보고서(제78기)</b><span>연결 매출 97.15조·영업이익 47.21조, 반도체 단일 부문 100%, DRAM 34.3%(3Q25)·34.8%(2025)·NAND 19.7%(3Q25)·20.9%(2025) 점유율, 시설투자 30.17조(전년 17.96조 대비 +68%)</span></div></li><li><em>02</em><div><b>SK하이닉스 2026년 3분기 분기보고서(제79기)</b><span>2026 1~3Q 매출 236.51조·영업이익 181.49조, 3Q26 매출 104.62조·영업이익 83.33조, DRAM 25.6%(2Q26)·NAND 19.3%(2Q26) IDC 점유율</span></div></li><li><em>03</em><div><b>SK하이닉스 2026년 3분기 경영실적 발표(2026.10.28)</b><span>3Q26 매출 104.6조·영업이익 83.3조(이익률 80%), HBM4 본격 출하·4Q HBM3E 추월, M15X, 321단 eSSD, 2027~28 LTA 50%+, 순현금 98.7조</span></div></li><li><em>04</em><div><b>SK하이닉스 2025년 1~3분기 실적발표</b><span>2025 1Q 매출 17.64조·영업이익 7.44조, 2Q 22.23조·9.21조, 3Q 24.45조·11.38조 (4Q는 연간−1~3Q로 도출)</span></div></li><li><em>05</em><div><b>Counterpoint Research</b><span>HBM 매출 점유율(2025 2Q 64%→2026 3Q 44%, 삼성 35%·마이크론 21%), DRAM 매출 점유율(2026 3Q 삼성 38%·SK 29%·마이크론 21%·CXMT 9%), 2026 3Q NAND 산업 매출 +400%</span></div></li><li><em>06</em><div><b>IDC</b><span>DRAM 시장점유율(2025 34.8%, 2026 2Q 25.6%), NAND Flash 시장점유율(2023 19.6%·2024 21.4%·2025 20.9%·2026 2Q 19.3%)</span></div></li><li><em>07</em><div><b>데이터뉴스(2026.10.30)</b><span>3Q26 서버용 D램 매출 비중 56% 추정, SSD 매출 비중 77% 추정, DRAM 출하 +10%·ASP +20%대 후반, NAND ASP +20% 중반</span></div></li><li><em>08</em><div><b>TrendForce</b><span>2026 1분기 서버용 DDR5 64GB RDIMM 수익성이 HBM을 앞선 것으로 추정</span></div></li><li><em>09</em><div><b>SK하이닉스 2026 3Q 요약재무제표 · StockAnalysis(DART 공시 집계)</b><span>부채·자본·차입금·현금 (2026-09-30 / 2025-12-31)</span></div></li><li><em>10</em><div><b>ZDNet 코리아(2026.3.17) · 현대경제신문(2026.9.17)</b><span>2025년 설비투자 30조 1,730억(전년 대비 +68%), 2026년 상반기 18조 3,288억·연간 40조대 후반 전망</span></div></li><li><em>11</em><div><b>회사 공시 수치로 계산</b><span>2026 1Q·4Q25 매출·영업이익 도출, 2026 1~3Q 영업이익률 76.7%, 2025 4Q 영업이익 19.17조</span></div></li></ol><div class="note">HBM·DRAM·NAND 제품별 매출·영업이익은 SK하이닉스가 공시하지 않아 “비공개”로 표기했습니다(전사 반도체 단일 부문 100%). HBM·DRAM 2026년 수치는 Counterpoint 매출 기준 분기 점유율, 2025년 DRAM·NAND 연간 점유율은 IDC 매출 기준입니다. HBM 2025년 연간 단일 점유율은 공식 집계가 없어 분기 값(2Q 64%→4Q 57%)으로 표기했습니다. 2025 4Q와 2026 1Q 매출·영업이익은 연간·누적 공시치에서 차감해 도출했습니다. 2026 3Q 말 부채비율은 분기보고서 기준입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#000660">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · SK하이닉스(000660) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #000660 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

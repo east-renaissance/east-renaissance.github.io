@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="삼성전자(005930) 사업분야 상세 리포트 — DS · DX · SDC · Harman 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>삼성전자 (005930) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#005930">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">Samsung Electronics · Business Detail</p>
+    <h1>삼성전자 사업분야 상세<span class="code">005930</span></h1>
+    <div class="sub">삼성전자우(005935) 공통 — 동일 발행기업(005930) 기준 · 사업부문 4축(DS · DX · SDC · Harman) 상세 리포트</div>
+    <div class="chips"><span class="tag">반도체 · IT 하드웨어</span><span class="badge">세계 1위 메모리·TV · AI 메모리 슈퍼사이클</span><span class="tag">사업부문 4축 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#ds"><b>01</b>DS (메모리·파운드리)</a><a href="#dx"><b>02</b>DX (스마트폰·TV·가전)</a><a href="#sdc"><b>03</b>SDC (OLED 패널)</a><a href="#harman"><b>04</b>하만 (전장·오디오)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">삼성전자 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">333.6조 원</div><div class="s">영업이익 43.6조 원 (13.1%)</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">500.6조 원</div><div class="s">영업이익 254.2조 원 (50.8%)</div></div><div class="kpi"><div class="k">2026 3Q 영업이익</div><div class="v">107.4조 원</div><div class="s">매출 195.3조 · 영업이익률 55.0%</div></div><div class="kpi"><div class="k">DRAM 세계 점유율</div><div class="v">38.3%</div><div class="s">2026 3Q · TV 29.5% 20년 연속 1위</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>DS · DX · SDC · Harman</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 매출 비중</th><th scope="col">2026 1~3Q 매출 비중</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#ds" aria-label="DS (메모리·파운드리) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">DS 반도체<em>DS</em></span></a></th><td class="cell" data-label="2025 매출 비중"><b class="cv">39.0%</b><span class="cs">130.1조 원 · 영업이익 24.9조</span></td><td class="cell" data-label="2026 1~3Q 매출 비중"><b class="cv">71.2%</b><span class="cs">356.3조 원 · 영업이익 249.4조</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">DRAM 38.3%</b><span class="cs">DRAM 38.3% · HBM 35% · NAND 28% · Foundry 6.4% (3Q26)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">HBM4 판매 3배·메모리 3Q 140.7조 · DRAM 38.3% 1위</span></td></tr><tr><th scope="row" class="axis"><a href="#dx" aria-label="DX (스마트폰·TV·가전) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">DX 완제품<em>DX</em></span></a></th><td class="cell" data-label="2025 매출 비중"><b class="cv">56.3%</b><span class="cs">188.0조 원 · 영업이익 12.85조</span></td><td class="cell" data-label="2026 1~3Q 매출 비중"><b class="cv">30.5%</b><span class="cs">152.7조 원 · 영업이익 1.32조</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">TV 29.5%</b><span class="cs">TV 29.5% (20년 연속 1위) · 스마트폰 22.1% (3Q26)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">TV 29.5% 20년 연속 1위 · 스마트폰 22.1% (3Q26)</span></td></tr><tr><th scope="row" class="axis"><a href="#sdc" aria-label="SDC (OLED 패널) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">SDC 디스플레이<em>SDC</em></span></a></th><td class="cell" data-label="2025 매출 비중"><b class="cv">8.9%</b><span class="cs">29.8조 원 · 영업이익 4.12조</span></td><td class="cell" data-label="2026 1~3Q 매출 비중"><b class="cv">4.4%</b><span class="cs">22.2조 원 · 영업이익 2.15조</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">스마트폰 패널 42.8%</b><span class="cs">스마트폰 패널 42.8% · 2025 · Omdia 금액(당사 추정)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">스마트폰 패널 42.8% · 3Q 영업익 1.1조 (이익률 13.8%)</span></td></tr><tr><th scope="row" class="axis"><a href="#harman" aria-label="하만 (전장·오디오) 상세 섹션으로 이동"><span class="num">04</span><span class="nm">하만<em>Harman</em></span></a></th><td class="cell" data-label="2025 매출 비중"><b class="cv">4.7%</b><span class="cs">15.8조 원 · 영업이익 1.53조</span></td><td class="cell" data-label="2026 1~3Q 매출 비중"><b class="cv">2.5%</b><span class="cs">12.7조 원 · 영업이익 1.24조</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">디지털 콕핏 12.8%</b><span class="cs">디지털 콕핏 12.8% · 2025 · TechInsights 금액(당사 추정)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">디지털 콕핏 12.8% · 3Q 영업익 0.6조 (관세 환급)</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 비중은 회사 공시 부문 매출 비중(내부거래 포함 기준)이며 2026 1~3Q는 3분기 누적입니다. 부문 매출·영업이익은 모두 공시되나 제품별 세부 손익은 일부 비공개입니다.</div></div>
+    <p class="intro">TV·스마트폰·생활가전(DX)과 DRAM·NAND·HBM·파운드리(DS), 디스플레이 패널(SDC), 전장·오디오(Harman)를 아우르는 세계 최대 전자기업입니다. 2026년 AI 서버용 HBM4·고용량 메모리 초호황으로 DS가 전사 영업이익의 98.1%를 차지하며 2026년 1~3분기 매출 500.6조·영업이익 254.2조를 기록했습니다.</p>
+    <div class="segs"><span class="seg">DS (DRAM·NAND·HBM·파운드리)</span><span class="seg">DX (스마트폰 갤럭시·TV·생활가전)</span><span class="seg">SDC (OLED 패널)</span><span class="seg">Harman (전장·오디오)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 사업부문별 매출 비중(부문 합계 정규화)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (333.6조 원 · 연결)</span><b>DX 51.7% · DS 35.8% · SDC 8.2% · Harman 4.3%</b></div><div class="stack"><span style="width:51.7%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="DX 51.7%">51.7%</span><span style="width:35.8%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="DS 35.8%">35.8%</span><span style="width:8.2%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="SDC 8.2%">8.2%</span><span style="width:4.3%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="Harman 4.3%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3Q (500.6조 원 · 연결)</span><b>DX 28.1% · DS 65.5% · SDC 4.1% · Harman 2.3%</b></div><div class="stack"><span style="width:28.1%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="DX 28.1%">28.1%</span><span style="width:65.5%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="DS 65.5%">65.5%</span><span style="width:4.1%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="SDC 4.1%"></span><span style="width:2.3%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="Harman 2.3%"></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>DX</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>DS</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>SDC</span><span><i style="background:#8c764e"></i>Harman</span></div></div>
+    <div class="note">부문 매출은 내부거래를 포함하므로 회사 공시 비중(2025 DX 56.3%·DS 39.0%·SDC 8.9%·Harman 4.7%, 2026 1~3Q DX 30.5%·DS 71.2%·SDC 4.4%·Harman 2.5%)은 합계가 100%를 넘습니다. 막대는 내부거래 제거 전 부문 매출 합계로 정규화(2025: DX 51.7·DS 35.8·SDC 8.2·Harman 4.3 / 2026 1~3Q: DX 28.1·DS 65.5·SDC 4.1·Harman 2.3)했습니다.</div>
+  </section>
+
+  <section class="card sec psec" id="ds"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>DS (메모리·파운드리)</h2><div class="kind">사업부문 · DRAM · NAND · HBM · Foundry</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>39.0%</b><span>130.1조 원 · 영업이익 24.9조</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>71.2%</b><span>356.3조 원 · 영업이익 249.4조</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">71.2%</div><div class="s">2026 1~3Q · 356.3조 원 (2025 39.0%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">98.1%</div><div class="s">2026 1~3Q · 249.4조 원 (2025 57.0%)</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">DRAM 38.3%</div><div class="s">2026 3Q · DRAMeXchange · HBM 35%·NAND 28%·Foundry 6.4%(Counterpoint)</div></div></div></div><div class="blk"><div class="blk-h">매출 추이 &amp; 비중 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">130.1조 원</div><div class="s">비중 39.0% · 영업이익 24.9조</div></div><div class="tile"><div class="k">2025 영업이익률</div><div class="v">19.1%</div><div class="s">24.86조 ÷ 130.13조</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">356.3조 원</div><div class="s">비중 71.2% · 영업이익 249.4조</div></div><div class="tile"><div class="k">2026 3Q 매출·이익</div><div class="v">147.1조 · 106.5조</div><div class="s">영업이익률 72.4%</div></div></div><div class="trend"><div class="trend-cap">DS 부문 매출 (조 원)</div><div class="tbars" role="img" aria-label="DS 부문 매출 (조 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(27.8% + 1px)">111.1조</b><i style="height:27.8%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(32.5% + 1px)">130.1조</b><i style="height:32.5%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(89.1% + 1px)">356.3조</b><i style="height:89.1%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">DS 매출: 2024년 111.07조 → 2025년 130.13조 → 2026년 1~3Q 356.34조 · 2026 3Q 147.1조(영업이익 106.5조, 이익률 72.4%)</div></div></div></div><div class="blk"><div class="blk-h">제품별 핵심 지표 (2025 · 2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">2025 메모리 매출</div><div class="v">104.1조 원</div><div class="s">전사 매출의 31.2% (제품별 매출실적)</div></div><div class="tile"><div class="k">2026 3Q 메모리 매출</div><div class="v">140.7조 원</div><div class="s">2Q 120.8조 → +16% · 전년 26.7조 → +427%</div></div><div class="tile"><div class="k">HBM 점유율</div><div class="v">35%</div><div class="s">2026 3Q · Counterpoint (SK하이닉스 44%)</div></div><div class="tile"><div class="k">DRAM 점유율</div><div class="v">38.3%</div><div class="s">2026 3Q · DRAMeXchange (2025 34.0%)</div></div><div class="tile wide"><div class="k">파운드리 점유율</div><div class="v">6.4%</div><div class="s">2026 3Q · Counterpoint (TSMC 75%)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>DS 부문 매출·영업이익은 공시되지만 메모리·파운드리 등 제품별 세부 영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 실적발표</figcaption><blockquote>“메모리는 제품 경쟁력 기반의 HBM4 판매 대폭 확대 및 서버 SSD 수요 증가에 적극 대응을 통해 역대 최대 실적 경신”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 실적발표</figcaption><blockquote>“시스템반도체는 Foundry 전반적인 가동률 상승 및 선단 공정 수요 증가 등으로 실적 개선세 지속”</blockquote></figure><ul class="pts"><li><strong class="kw">DS 영업이익률 2026 1~3Q 70.0%</strong> (249.4조 ÷ 356.3조) — 전사 영업이익의 98.1%.</li><li>3Q26 DS 영업이익률은 72.4%입니다.</li><li><strong class="kw">HBM4</strong> 매출이 전분기 대비 3배 이상 늘며 HBM 매출의 약 60%를 차지(한국경제 보도) — 2026년 HBM 공급 물량은 완판됐고 대형 고객사 10곳과 LTA를 체결, 10곳과 추가 협상 중입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">DRAM 매출 점유율 (2026 3Q, Counterpoint)</div><div class="cmpgrid" style="--nw:68px;--vw:26px"><div class="crow me"><span class="cn">삼성전자</span><div class="cbar"><i style="width:100.0%"></i></div><b>38%</b></div><div class="crow"><span class="cn">SK하이닉스</span><div class="cbar"><i style="width:76.3%"></i></div><b>29%</b></div><div class="crow"><span class="cn">마이크론</span><div class="cbar"><i style="width:55.3%"></i></div><b>21%</b></div><div class="crow"><span class="cn">CXMT</span><div class="cbar"><i style="width:23.7%"></i></div><b>9%</b></div><div class="crow"><span class="cn">난야</span><div class="cbar"><i style="width:5.3%"></i></div><b>2%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">HBM 매출 점유율 (2026 3Q, Counterpoint)</div><div class="cmpgrid" style="--nw:68px;--vw:26px"><div class="crow"><span class="cn">SK하이닉스</span><div class="cbar"><i style="width:100.0%"></i></div><b>44%</b></div><div class="crow me"><span class="cn">삼성전자</span><div class="cbar"><i style="width:79.5%"></i></div><b>35%</b></div><div class="crow"><span class="cn">마이크론</span><div class="cbar"><i style="width:47.7%"></i></div><b>21%</b></div></div></div></div><div class="cmpnote">DRAM은 2026 3Q 38%로 1위(2025년 34.0%)를 지켰고, HBM은 35%로 2위(SK하이닉스 44%)로 1년 전 23%에서 12%p 상승했습니다. 3사 모두 HBM4 매출이 발생하기 시작했으며, Foundry는 TSMC 75% 대비 6.4%로 2위입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">HBM4 세계 최초 양산</strong> — 엔비디아 납품·HBM4E 샘플 선공급, 2026년 물량 완판</li><li><strong class="kw">DRAM 38.3% 1위</strong> (2026 3Q) · <strong class="kw">NAND 매출 28% 1위</strong> (Counterpoint, 3Q26)</li><li><strong class="kw">장기공급계약(LTA)</strong> — 대형 고객사 10곳 계약+10곳 협상, 2030년 CAPA 대비 60~70% LTA 가능성</li><li><strong class="kw">파운드리 2나노</strong> — 모바일 2nm 양산·SF2 수율 개선, 4나노 HBM4 Base-Die 양산</li><li><strong class="kw">2025년 시설투자 52.7조 원</strong> — DS 47.48조 원 중심의 선단 CAPA 확보</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">AI 메모리 수퍼사이클</strong> — 2026 3Q DRAM 산업 매출 전년 대비 +369% (Counterpoint)</li><li><strong class="kw">HBM4 판매 3배 급증</strong> — HBM 매출 중 약 60%, 2027년 HBM4 비중 두 자릿수 전망</li><li><strong class="kw">서버 SSD·QLC 수요</strong> — Personal AI Agent 확산으로 스토리지 수요 급증</li><li><strong class="kw">Foundry 가동률 상승</strong> — 선단 공정 수요 증가, 2026년 두 자릿수 성장 전망</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">메모리 가격 사이클 변동</strong> — 공급 확대 시 ASP 하락 리스크</li><li><strong class="kw">HBM 경쟁 심화</strong> — SK하이닉스 44%·삼성 35%·마이크론 21%, 2027년 삼성 추격 전망</li><li><strong class="kw">파운드리 경쟁</strong> — TSMC 75% 대비 6.4%, SF2 수율 개선이 관건</li><li><strong class="kw">대규모 CAPEX·감가상각 부담</strong> — 2025년 52.7조 원 투자</li><li><strong class="kw">수출통제·지정학 리스크</strong> — 미·중 반도체 규제 변화</li></ul></div></div></div></div><div class="pfoot">출처: 삼성전자 2025년 사업보고서(제57기)·2026년 3분기 분기보고서(제58기)·2026 3Q 실적발표 · Counterpoint Research(DRAM·HBM·NAND·Foundry) · DRAMeXchange · 한국경제(2026.10.29)</div></section><section class="card sec psec" id="dx"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>DX (스마트폰·TV·가전)</h2><div class="kind">사업부문 · MX(스마트폰) · VD(-TV) · DA(생활가전)</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>56.3%</b><span>188.0조 원 · 영업이익 12.85조</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>30.5%</b><span>152.7조 원 · 영업이익 1.32조</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">30.5%</div><div class="s">2026 1~3Q · 152.7조 원 (2025 56.3%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">0.5%</div><div class="s">2026 1~3Q · 1.32조 원 (2025 29.5%)</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">TV 29.5%</div><div class="s">2026 3Q · Omdia 금액 · 스마트폰 22.1%(TechInsights 수량)</div></div></div></div><div class="blk"><div class="blk-h">매출 추이 &amp; 비중 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">188.0조 원</div><div class="s">비중 56.3% · 영업이익 12.85조</div></div><div class="tile"><div class="k">2025 영업이익률</div><div class="v">6.8%</div><div class="s">12.85조 ÷ 187.97조</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">152.7조 원</div><div class="s">비중 30.5% · 영업이익 1.32조</div></div><div class="tile"><div class="k">2026 3Q 매출·영업손익</div><div class="v">52.1조 · -0.8조</div><div class="s">MX/네트워크 -0.6조 · VD/DA -0.2조</div></div></div><div class="trend"><div class="trend-cap">DX 부문 매출 (조 원)</div><div class="tbars" role="img" aria-label="DX 부문 매출 (조 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(87.4% + 1px)">174.9조</b><i style="height:87.4%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(94.0% + 1px)">188.0조</b><i style="height:94.0%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(76.4% + 1px)">152.7조</b><i style="height:76.4%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">DX 매출: 2024년 174.89조 → 2025년 187.97조 → 2026년 1~3Q 152.73조 · 2026 3Q 52.1조(영업손실 0.8조)</div></div></div></div><div class="blk"><div class="blk-h">제품·시장 지표 (2025 · 2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">TV 점유율</div><div class="v">29.5%</div><div class="s">2026 3Q · 20년 연속 1위 (Omdia 금액, 당사 추정)</div></div><div class="tile"><div class="k">스마트폰 점유율</div><div class="v">22.1%</div><div class="s">2026 3Q · TechInsights 수량 · 2025 19.2%</div></div><div class="tile"><div class="k">2025 TV·모니터 매출</div><div class="v">30.9조 원</div><div class="s">제품별 매출실적 (부문 내부거래 포함)</div></div><div class="tile"><div class="k">2025 스마트폰 등 매출</div><div class="v">126.5조 원</div><div class="s">제품별 매출실적 (부문 내부거래 포함)</div></div><div class="tile wide"><div class="k">2026 3Q MX 매출</div><div class="v">37.3조 원</div><div class="s">갤럭시 Z Fold8·Fold8 Ultra·Flip8 · +15% QoQ</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>DX 매출·영업이익은 공시되며, 2026 3Q 세부 사업별로 MX/네트워크 -0.6조·VD/DA -0.2조가 공개됐습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 실적발표</figcaption><blockquote>“갤럭시 Z Fold8 등 신제품 출시 효과 및 ASP 상승으로 전분기 및 전년 대비 매출 성장 달성”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 실적발표</figcaption><blockquote>“프리미엄 비중 확대와 원가 절감 및 비용 효율화 등 수익성 중심 사업 운영으로 이익 감소 최소화”</blockquote></figure><ul class="pts"><li><strong class="kw">2026년 메모리 가격 급등</strong>이 스마트폰·TV·가전 원가 부담으로 작용해 DX는 2분기 연속 영업손실(3Q26 -0.8조) — 2025년 영업이익 12.85조와 대조됩니다.</li><li><strong class="kw">갤럭시 Z Fold8</strong> 등 폴더블 신제품과 <strong class="kw">TV 29.5%</strong> 점유율로 매출은 성장했지만, 부품 원가 상승을 상쇄하지 못했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">TV 세계 시장점유율 추이 (Omdia 금액 기준)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:100.0%"></i></div><b>30.1%</b></div><div class="crow me"><span class="cn">2026 3Q</span><div class="cbar"><i style="width:98.0%"></i></div><b>29.5%</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:96.7%"></i></div><b>29.1%</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:94.0%"></i></div><b>28.3%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">스마트폰 세계 시장점유율 추이 (TechInsights 수량 기준)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow me"><span class="cn">2026 3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>22.1%</b></div><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:89.1%"></i></div><b>19.7%</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:86.9%"></i></div><b>19.2%</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:82.8%"></i></div><b>18.3%</b></div></div></div></div><div class="cmpnote">TV는 2006년 이후 20년 연속 1위로 2026 3Q 29.5%(2025년 29.1%)를 기록했습니다. 스마트폰은 2026 3Q 22.1%로 2025년 19.2%에서 상승했으나, 2026년 스마트폰 시장은 11.0억 대(2025년 12.5억 대)로 감소 전망입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">TV 20년 연속 1위</strong> — 2026 3Q 점유율 29.5% (Omdia 금액)</li><li><strong class="kw">스마트폰 22.1%</strong> (2026 3Q) — 갤럭시 Z Fold8·Fold8 Ultra·Flip8, Galaxy AI</li><li><strong class="kw">프리미엄 TV 라인업</strong> — Neo QLED·OLED·Micro RGB·The Frame</li><li><strong class="kw">AI 홈·가전 구독</strong> — 스마트홈·구독·B2B 확대</li><li><strong class="kw">Galaxy 생태계</strong> — 태블릿·웨어러블·스마트링·Samsung Wallet/Health</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">폴더블 신제품</strong> — Galaxy Z Fold8 시리즈(2026.8) 출시 효과·ASP 상승</li><li><strong class="kw">TV 점유율 확대</strong> — 2025년 29.1% → 2026 3Q 29.5%, 초대형·AI TV 라인업 확대</li><li><strong class="kw">2027년 스포츠 이벤트</strong> — 2026년 TV 수요 2.1억 대 전망(전년과 동등)</li><li><strong class="kw">B2B·구독</strong> — 스마트홈·구독형 가전·의료기기(DA) 확대</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">부품 원가 급등</strong> — 메모리 가격 상승으로 스마트폰·TV·가전 수익성 압박(3Q26 영업손실 0.8조)</li><li><strong class="kw">스마트폰 시장 축소</strong> — 2026년 11.0억 대(-12% 전망, TechInsights)</li><li><strong class="kw">TV 수요 정체</strong> — 2026년 2.1억 대(전년과 동등)</li><li><strong class="kw">중국 업체 경쟁</strong> — TV·스마트폰·가전 전 분야 저가 공세</li></ul></div></div></div></div><div class="pfoot">출처: 삼성전자 2025년 사업보고서·2026년 3분기 분기보고서·2026 3Q 실적발표 · Omdia(2025.12·2026.09) · TechInsights(2026.02)</div></section><section class="card sec psec" id="sdc"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>SDC (OLED 패널)</h2><div class="kind">사업부문 · 중소형 OLED · QD-OLED 대형</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>8.9%</b><span>29.8조 원 · 영업이익 4.12조</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>4.4%</b><span>22.2조 원 · 영업이익 2.15조</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">4.4%</div><div class="s">2026 1~3Q · 22.2조 원 (2025 8.9%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">0.8%</div><div class="s">2026 1~3Q · 2.15조 원 (2025 9.4%)</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">스마트폰 패널 42.8%</div><div class="s">2025 · Omdia 금액 · 당사 추정 (2024 41.0%)</div></div></div></div><div class="blk"><div class="blk-h">매출 추이 &amp; 비중 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">29.8조 원</div><div class="s">비중 8.9% · 영업이익 4.12조</div></div><div class="tile"><div class="k">2025 영업이익률</div><div class="v">13.8%</div><div class="s">4.12조 ÷ 29.84조</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">22.2조 원</div><div class="s">비중 4.4% · 영업이익 2.15조</div></div><div class="tile"><div class="k">2026 3Q 매출·이익</div><div class="v">8.0조 · 1.1조</div><div class="s">영업이익률 13.8%</div></div></div><div class="trend"><div class="trend-cap">SDC 매출 (조 원)</div><div class="tbars" role="img" aria-label="SDC 매출 (조 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(83.3% + 1px)">29.2조</b><i style="height:83.3%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(85.3% + 1px)">29.8조</b><i style="height:85.3%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(63.4% + 1px)">22.2조</b><i style="height:63.4%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">SDC 매출: 2024년 29.16조 → 2025년 29.84조 → 2026년 1~3Q 22.18조 · 2026 3Q 8.0조(영업이익 1.1조)</div></div></div></div><div class="blk"><div class="blk-h">핵심 지표 (2025 · 2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">스마트폰 패널 점유율</div><div class="v">42.8%</div><div class="s">2025 · Omdia 금액 · 당사 추정 (2024 41.0%)</div></div><div class="tile"><div class="k">2025 매출</div><div class="v">29.8조 원</div><div class="s">2024년 29.2조 원 대비 +2.3%</div></div><div class="tile"><div class="k">8.6G IT OLED 라인</div><div class="v">양산 준비</div><div class="s">태블릿·노트북용 IT OLED 선점</div></div><div class="tile"><div class="k">QD-OLED</div><div class="v">프리미엄 TV·모니터</div><div class="s">고해상도·초고주사율 차별화</div></div><div class="tile wide"><div class="k">2026 3Q 영업이익률</div><div class="v">13.8%</div><div class="s">1.1조 ÷ 8.0조 (전분기 대비 개선)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>SDC 매출·영업이익은 공시됩니다.</li><li>2026 3Q 영업이익률 13.8%로 전분기 대비 개선됐습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 실적발표</figcaption><blockquote>“중소형, 고객사 신제품 출시로 전분기 대비 실적 개선”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 실적발표</figcaption><blockquote>“대형, 하이엔드 중심 판매 및 원가 절감으로 손익 개선”</blockquote></figure><ul class="pts"><li><strong class="kw">스마트폰 OLED</strong> 중심 중소형과 QD-OLED 프리미엄 대형의 투트랙 — 스마트폰 패널 점유율 42.8%(2025, Omdia).</li><li><strong class="kw">스마트폰용 OLED 침투율</strong>은 2025년 51.0%(2024년 50.7%)로 확대되며 OLED 채용이 성숙기에 진입했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">스마트폰 패널 세계 시장점유율 (Omdia, 금액 기준)</div><div class="cmpgrid" style="--nw:64px;--vw:106px"><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:100.0%"></i></div><b>50.1%</b></div><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:85.4%"></i></div><b>42.8% · 당사 추정</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:81.8%"></i></div><b>41.0%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">스마트폰용 디스플레이 중 OLED 비중 (Omdia)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>51.0%</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:99.4%"></i></div><b>50.7%</b></div></div></div></div><div class="cmpnote">스마트폰 패널 점유율은 2023년 50.1%에서 2024년 41.0%로 하락 후 2025년 42.8%로 반등했습니다. 스마트폰용 디스플레이 시장은 2025년 16.1억 대, 이 중 OLED가 8.2억 대·51.0%로 확대 전망입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">스마트폰 OLED 42.8%</strong> — 2007년 세계 최초 OLED 상용화 이후 중소형 독보적 점유율</li><li><strong class="kw">8.6G IT OLED 라인</strong> — 태블릿·노트북용 IT OLED 시장 선점</li><li><strong class="kw">QD-OLED</strong> — 프리미엄 TV·모니터 자발광 디스플레이</li><li><strong class="kw">다변화 포트폴리오</strong> — 폴더블·IT·Auto·워치로 매출 구조 다각화</li><li><strong class="kw">고객사 협력</strong> — 갤럭시 폴더블·플래그십 OLED 패널 공급</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">고객사 신제품</strong> — 갤럭시 Z Fold8 시리즈 등 중소형 OLED 수요</li><li><strong class="kw">IT OLED 시장 확대</strong> — 태블릿·노트북 OLED 채용 증가</li><li><strong class="kw">Auto·워치 OLED</strong> — 응용처 확대</li><li><strong class="kw">대형 하이엔드</strong> — QD-OLED 프리미엄 TV·모니터 판매 확대</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">스마트폰 시장 축소</strong> — 2026년 11.0억 대(-12% 전망)</li><li><strong class="kw">중국 패널업체 공세</strong> — OLED·LCD 저가 경쟁 심화</li><li><strong class="kw">패널 가격·가동률 변동</strong> — 고정비 부담</li><li><strong class="kw">대형 TV 수요 정체</strong> — 프리미엄 수요 의존</li></ul></div></div></div></div><div class="pfoot">출처: 삼성전자 2025년 사업보고서·2026년 3분기 분기보고서·2026 3Q 실적발표 · Omdia(2025.12·2026.01)</div></section><section class="card sec psec" id="harman"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>하만 (전장·오디오)</h2><div class="kind">사업부문 · 전장(Automotive) · 라이프스타일 오디오</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>4.7%</b><span>15.8조 원 · 영업이익 1.53조</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>2.5%</b><span>12.7조 원 · 영업이익 1.24조</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">2.5%</div><div class="s">2026 1~3Q · 12.7조 원 (2025 4.7%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">0.5%</div><div class="s">2026 1~3Q · 1.24조 원 (2025 3.5%)</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">디지털 콕핏 12.8%</div><div class="s">2025 · TechInsights 금액 · 당사 추정 (2024 12.5%)</div></div></div></div><div class="blk"><div class="blk-h">매출 추이 &amp; 비중 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">15.8조 원</div><div class="s">비중 4.7% · 영업이익 1.53조</div></div><div class="tile"><div class="k">2025 영업이익률</div><div class="v">9.7%</div><div class="s">1.53조 ÷ 15.78조</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">12.7조 원</div><div class="s">비중 2.5% · 영업이익 1.24조</div></div><div class="tile"><div class="k">2026 3Q 매출·이익</div><div class="v">4.3조 · 0.6조</div><div class="s">영업이익률 14.0%</div></div></div><div class="trend"><div class="trend-cap">Harman 매출 (조 원)</div><div class="tbars" role="img" aria-label="Harman 매출 (조 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.3% + 1px)">14.3조</b><i style="height:79.3%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(87.7% + 1px)">15.8조</b><i style="height:87.7%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(70.7% + 1px)">12.7조</b><i style="height:70.7%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">Harman 매출: 2024년 14.27조 → 2025년 15.78조 → 2026년 1~3Q 12.72조 · 2026 3Q 4.3조(영업이익 0.6조)</div></div></div></div><div class="blk"><div class="blk-h">핵심 지표 (2025 · 2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">디지털 콕핏 점유율</div><div class="v">12.8%</div><div class="s">2025 · TechInsights 금액 · 당사 추정 (2024 12.5%)</div></div><div class="tile"><div class="k">2025 생산능력</div><div class="v">7,815천 개</div><div class="s">생산 5,897천 개 · 가동률 75.4%</div></div><div class="tile"><div class="k">Sound United 인수</div><div class="v">2025 3Q</div><div class="s">B&amp;W·Denon·Marantz 브랜드 확보</div></div><div class="tile"><div class="k">컨슈머 오디오</div><div class="v">글로벌 1위 지향</div><div class="s">멀티 브랜드 전략</div></div><div class="tile wide"><div class="k">2025 영업이익률</div><div class="v">9.7%</div><div class="s">2026 1~3Q 9.8%</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>Harman 매출·영업이익은 공시되지만 전장·라이프스타일 오디오 등 세부 사업부문별 영업이익은 공개되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 실적발표</figcaption><blockquote>“견조한 전장 및 오디오 제품 판매 지속, 미국 관세 환급 등 비경상 요인으로 실적 개선폭 확대”</blockquote></figure><ul class="pts"><li><strong class="kw">디지털 콕핏 12.8%</strong> 세계 점유율(2025) — SDV 전환에 맞춰 중앙집중형 컨트롤러·ADAS 통합 제품으로 확장 중입니다.</li><li><strong class="kw">Sound United 인수</strong>(2025 3Q)로 B&amp;W·Denon·Marantz 브랜드를 확보하며 컨슈머 오디오 글로벌 1위 입지를 강화합니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">디지털 콕핏 세계 시장점유율 (TechInsights, 금액 기준)</div><div class="cmpgrid" style="--nw:64px;--vw:106px"><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:100.0%"></i></div><b>16.5%</b></div><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:77.6%"></i></div><b>12.8% · 당사 추정</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:75.8%"></i></div><b>12.5%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">세계 자동차 생산 증가율 (S&amp;P Global)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>+3.7%</b></div><div class="crow me"><span class="cn">2026 전망</span><div class="cbar"><i style="width:2.0%"></i></div><b>-0.4%</b></div></div></div></div><div class="cmpnote">디지털 콕핏 점유율은 2023년 16.5%에서 2024년 12.5%로 하락 후 2025년 12.8%로 소폭 반등했습니다. 2026년 세계 자동차 생산은 북미 관세·중국 보조금 축소로 -0.4% 감소가 전망됩니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">디지털 콕핏 12.8%</strong> — 전장부문이 Harman 매출의 최대 비중</li><li><strong class="kw">SDV·중앙집중형 컨트롤러</strong> — ADAS 통합·OTA 업데이트 대응</li><li><strong class="kw">Sound United 브랜드</strong> — B&amp;W·Denon·Marantz, 멀티 브랜드 오디오</li><li><strong class="kw">생산 거점</strong> — 멕시코·헝가리·중국 디지털 콕핏 생산(가동률 75.4%)</li><li><strong class="kw">AR HUD·디스플레이·운전자 모니터링</strong> 신제품 육성</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">SDV 전환 수혜</strong> — 차량 내 경험(In-Cabin Experience) 고도화</li><li><strong class="kw">AR HUD·디스플레이</strong> 등 신제품 확대</li><li><strong class="kw">컨슈머 오디오 성장</strong> — TWS·게이밍 헤드폰·프리미엄 오디오</li><li><strong class="kw">미국 관세 환급</strong> — 2026 3Q 실적 개선(비경상)</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">글로벌 자동차 생산 -0.4%</strong> — 2026년 전망(S&amp;P Global)</li><li><strong class="kw">전장 경쟁 심화</strong> — SDV·디스플레이·ADAS 신규 진입자</li><li><strong class="kw">관세·원가 부담</strong> — 미국 관세 정책 변동</li><li><strong class="kw">소비자 오디오 경쟁</strong> — IT 업체의 TWS·헤드폰 시장 진입</li></ul></div></div></div></div><div class="pfoot">출처: 삼성전자 2025년 사업보고서·2026년 3분기 분기보고서·2026 3Q 실적발표 · TechInsights · S&amp;P Global Light Vehicle Production Forecast(2026.01)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">삼성전자 연결 · 2026 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>삼성전자는 <strong class="kw">2026년 3Q 말 부채비율 28.9%</strong>로 매우 낮고, 현금·단기금융자산 214.82조 원이 총차입금 17.19조 원을 크게 웃돌는 <strong class="kw">순현금 구조</strong>입니다.</li><li>2026년 메모리 호황으로 자산과 이익이 급증하며 2025년 말 29.9%에서 28.9%로 하락했습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">28.9%<small>부채 177.73조 원 ÷ 자본 614.11조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>177.73조 원</b></li><li><span>자본총계</span><b>614.11조 원</b></li><li><span>총차입금</span><b>17.19조 원</b></li><li><span>현금·단기금융자산</span><b>214.82조 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">29.9%<small>부채 130.62조 원 ÷ 자본 436.32조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>130.62조 원</b></li><li><span>자본총계</span><b>436.32조 원</b></li><li><span>총차입금</span><b>25.24조 원</b></li><li><span>현금·단기금융자산</span><b>125.85조 원</b></li></ul></div></div><div class="note">삼성전자 2025년 결산공고·2026년 3분기 분기보고서(요약재무제표) 기준. 총차입금·현금은 StockAnalysis(DART 공시 집계) 기준.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">11건</span></div><ol class="srclist"><li><em>01</em><div><b>삼성전자 2025년 사업보고서(제57기)</b><span>부문별 매출·영업이익, 제품별 매출(메모리 104.1조 등), 시장점유율(TV·스마트폰·DRAM·패널·디지털 콕핏), 생산능력·가동률, 시설투자 52.7조</span></div></li><li><em>02</em><div><b>삼성전자 2026년 3분기 분기보고서(제58기)</b><span>2026 1~3Q 매출 500.6조·영업이익 254.2조, 부문별 누적 실적, 3Q26 부문별 매출·영업이익, 시장점유율(2026 3Q TV 29.5%·스마트폰 22.1%·DRAM 38.3%)</span></div></li><li><em>03</em><div><b>삼성전자 2026년 3분기 실적발표 · 컨퍼런스콜 자료</b><span>3Q26 매출 195.3조·영업이익 107.4조, DS 147.1조/106.5조, 메모리 140.7조, DX 52.1조/-0.8조, HBM4 판매 확대, 2026년 HBM 완판·LTA 10곳</span></div></li><li><em>04</em><div><b>Counterpoint Research</b><span>2026 3Q DRAM·HBM·NAND·Foundry 매출 점유율 — DRAM 삼성 38%·SK하이닉스 29%, HBM SK하이닉스 44%·삼성 35%, NAND 삼성 28%, Foundry TSMC 75%·삼성 6.4%</span></div></li><li><em>05</em><div><b>DRAMeXchange</b><span>삼성전자 DRAM 시장점유율 — 2025년 34.0%, 2026 3Q 38.3%(회사 추정치)</span></div></li><li><em>06</em><div><b>Omdia</b><span>TV 시장점유율(2025 29.1%·2026 3Q 29.5%), 스마트폰 패널 점유율(2025 42.8%), TV·스마트폰 시장 전망</span></div></li><li><em>07</em><div><b>TechInsights</b><span>스마트폰 시장점유율(2025 19.2%·2026 3Q 22.1%), 디지털 콕핏 점유율(2025 12.8%), 스마트폰 시장 규모 전망</span></div></li><li><em>08</em><div><b>S&amp;P Global</b><span>2026년 전 세계 자동차 생산 전망 -0.4%</span></div></li><li><em>09</em><div><b>한국경제(2026.10.29)</b><span>HBM4 3분기 매출 전분기 대비 3배·HBM 매출 약 60%, 2026년 HBM 공급 완판, LTA 10곳+협상 10곳</span></div></li><li><em>10</em><div><b>삼성전자 2026 3Q 요약재무제표 · StockAnalysis(DART 공시 집계)</b><span>부채·자본·차입금·현금 (2026-09-30 / 2025-12-31)</span></div></li><li><em>11</em><div><b>회사 공시 수치로 계산</b><span>부문 매출 비중 정규화, 2026 1~3Q DS 영업이익률 70.0%, Harman 3Q26 영업이익률 14.0%</span></div></li></ol><div class="note">부문 매출·영업이익은 삼성전자가 공시하므로 실제 수치를 표기했고, 메모리·파운드리·MX·VD 등 제품별 세부 영업이익은 공개되지 않아 “비공개” 또는 부문 합산 값으로 표기했습니다. 2025년 부문 매출 비중(56.3%·39.0%·8.9%·4.7%)과 2026 1~3Q 비중(30.5%·71.2%·4.4%·2.5%)은 내부거래 포함 기준이라 합계가 100%를 넘으며, 매출 구성 막대는 부문 매출 합계로 정규화했습니다. HBM 점유율은 Counterpoint 매출 기준(3Q26 삼성 35%), DRAM 3Q26 38.3%는 회사 추정치(DRAMeXchange)입니다. 2026 3Q 말 부채비율은 분기보고서 기준입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#005930">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · 삼성전자(005930) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #005930 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

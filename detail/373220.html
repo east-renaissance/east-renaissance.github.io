@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="LG에너지솔루션(373220) 사업분야 상세 리포트 — EV 파우치 · EV 원통형 · ESS · 소형전지 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>LG에너지솔루션 (373220) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#373220">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">LG Energy Solution · Business Detail</p>
+    <h1>LG에너지솔루션 사업분야 상세<span class="code">373220</span></h1>
+    <div class="sub">동일 발행기업(373220) 기준 · 보통주 단일 상장 · 제품 4축(EV 파우치 · EV 원통형 · ESS · 소형전지) 상세 리포트</div>
+    <div class="chips"><span class="tag">2차전지</span><span class="badge">세계 3위 EV 배터리 · ESS·46시리즈 전환</span><span class="tag">배터리 제품 4축 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#pouch"><b>01</b>EV 파우치형 배터리</a><a href="#cyl"><b>02</b>EV 원통형 배터리 (21·46시리즈)</a><a href="#ess"><b>03</b>ESS (에너지저장장치)</a><a href="#small"><b>04</b>소형전지 (IT·전동공구)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">LG에너지솔루션 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">23.67조 원</div><div class="s">영업이익 1.35조 원 (5.7%)</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">23.76조 원</div><div class="s">영업이익 0.66조 원 (2.8%)</div></div><div class="kpi"><div class="k">2026 3Q 영업이익</div><div class="v">7,560억 원</div><div class="s">영업이익률 7.8% · AMPC 4,169억</div></div><div class="kpi"><div class="k">EV 배터리 점유율</div><div class="v">9.8%</div><div class="s">2026 1~8월 · 세계 3위 (SNE)</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>EV 파우치 · EV 원통형 · ESS · 소형전지</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 최신</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#pouch" aria-label="EV 파우치형 배터리 상세 섹션으로 이동"><span class="num">01</span><span class="nm">EV 파우치형<em>EV 파우치</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">9.2%</b><span class="cs">108.8GWh · 3위 (SNE)</span></td><td class="cell" data-label="2026 최신"><b class="cv">9.8%</b><span class="cs">86.7GWh · +14.8%</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">9.8% (3위)</b><span class="cs">EV 배터리 점유율 9.8% · 2026 1~8월 · 세계 3위 (SNE)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">86.7GWh (+14.8%) · 북미·유럽 현지 생산 · GM JV 재가동</span></td></tr><tr><th scope="row" class="axis"><a href="#cyl" aria-label="EV 원통형 배터리 (21·46시리즈) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">EV 원통형<em>EV 원통형</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">비공개</b><span class="cs">제품별 매출 미공시</span></td><td class="cell" data-label="2026 최신"><b class="cv">생산 개시</b><span class="cs">미국 2026년 말 · 폴란드 2029년</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">북미 20GWh+</b><span class="cs">46시리즈 미국 생산 2026 말 · 북미 캐파 20GWh+ (2027 말)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">46시리즈 미국 생산 2026 말 · 북미 캐파 20GWh+ (2027 말)</span></td></tr><tr><th scope="row" class="axis"><a href="#ess" aria-label="ESS (에너지저장장치) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">ESS<em>ESS</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">50GWh+</b><span class="cs">2025년 말 확보</span></td><td class="cell" data-label="2026 최신"><b class="cv">4,169억</b><span class="cs">전분기 2,410억 → +73%</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">70GWh+ (2027 말)</b><span class="cs">3Q26 AMPC 4,169억 · 북미 캐파 70GWh+ (2027 말)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">빅테크 BTM 첫 공급 · NVIDIA DSX Ready · 북미 70GWh+</span></td></tr><tr><th scope="row" class="axis"><a href="#small" aria-label="소형전지 (IT·전동공구) 상세 섹션으로 이동"><span class="num">04</span><span class="nm">소형전지<em>소형전지</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">$0.98</b><span class="cs">2024 $1.51 → -35%</span></td><td class="cell" data-label="2026 최신"><b class="cv">비공개</b><span class="cs">제품별 매출 비중 미공시</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">$0.98</b><span class="cs">소형 단가 $0.98 (2025) · 2023 $1.89 → -48%</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">IT·전동공구·LEV·웨어러블 · 양극재 $17.89/kg으로 하락</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 제품별 매출·영업이익 비중은 미공시이므로 EV는 SNE리서치 글로벌 사용량 점유율, 원통형은 생산 계획, ESS는 AMPC·캐파, 소형전지는 단가를 기준으로 정리했습니다.</div></div>
+    <p class="intro">EV·ESS·소형 Application용 2차전지를 생산하는 배터리 전문기업으로, 한국 오창·중국 남경·미국 미시간·폴란드 브로츠와프 등에 생산 거점을 두고 있습니다. 2026년 3분기 매출 9.64조(+59% YoY)·영업이익 7,560억으로 흑자 폭을 크게 늘렸고, ESS·46시리즈 원통형으로 포트폴리오를 전환 중입니다.</p>
+    <div class="segs"><span class="seg">EV용 파우치형 배터리</span><span class="seg">EV용 원통형 배터리 (21·46시리즈)</span><span class="seg">ESS용 배터리 (BESS·BTM)</span><span class="seg">소형 Application 배터리 (IT·전동공구)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 매출 구성</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (23.67조 원 · 연결)</span><b>에너지솔루션 (2차전지) 100%</b></div><div class="stack"><span style="width:100%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="에너지솔루션 (2차전지) 100%">100%</span></div></div><div class="row"><div class="lab"><span>2026년 1~3Q (23.76조 원 · 연결)</span><b>에너지솔루션 (2차전지) 100%</b></div><div class="stack"><span style="width:100%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="에너지솔루션 (2차전지) 100%">100%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>에너지솔루션 (2차전지)</span></div></div>
+    <div class="note">LG에너지솔루션은 에너지솔루션 단일 사업부문으로 연결 매출의 100%가 2차전지입니다. EV·ESS·소형 등 제품별 매출 비중은 공시되지 않습니다(사업보고서 주요 제품은 ‘EV용·ESS용·소형 Application용 배터리 등’으로만 기재). 2026년부터 IRA AMPC를 매출에 합산해 표시하며 과거 실적도 재작성했고, 2025년 사업보고서 기준 매출은 23.67조입니다.</div>
+  </section>
+
+  <section class="card sec psec" id="pouch"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>EV 파우치형 배터리</h2><div class="kind">제품 구분 · EV용 파우치형 배터리</div></div><div class="psec-share"><div class="ps"><i>2025 EV 점유율</i><b>9.2%</b><span>108.8GWh · 3위 (SNE)</span></div><div class="ps"><i>2026 1~8월 EV 점유율</i><b>9.8%</b><span>86.7GWh · +14.8%</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">제품별 매출 비중 미공시 (에너지솔루션 단일 부문 100%)</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">9.8% (3위)</div><div class="s">2026 1~8월 EV 배터리 사용량 · SNE리서치 · CATL 1위·BYD 2위</div></div></div></div><div class="blk"><div class="blk-h">점유율 추이 &amp; 실적 지표 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 EV 사용량</div><div class="v">108.8GWh</div><div class="s">+11.3% YoY · 점유율 9.2% · 3위</div></div><div class="tile"><div class="k">2026 1~8월 사용량</div><div class="v">86.7GWh</div><div class="s">+14.8% YoY · 점유율 9.8% · 3위</div></div><div class="tile"><div class="k">2025 비중국 사용량</div><div class="v">95.1GWh</div><div class="s">비중국 시장 2위 (463.3GWh 중)</div></div><div class="tile"><div class="k">2026 상반기 비중국</div><div class="v">46.7GWh</div><div class="s">점유율 19.8% · 2위</div></div></div><div class="trend"><div class="trend-cap">글로벌 EV 배터리 사용량 점유율 (SNE리서치)</div><div class="tbars" role="img" aria-label="글로벌 EV 배터리 사용량 점유율 (SNE리서치)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(90.7% + 1px)">13.6%</b><i style="height:90.7%"></i></div><div class="tlab">2023</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(72.0% + 1px)">10.8%</b><i style="height:72.0%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(61.3% + 1px)">9.2%</b><i style="height:61.3%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(65.3% + 1px)">9.8%</b><i style="height:65.3%"></i></div><div class="tlab">2026 1~8월</div></div></div><div class="trend-note">SNE리서치 글로벌 EV 배터리 사용량 점유율: 2023 13.6% → 2024 10.8% → 2025 9.2%(108.8GWh, 3위) → 2026 1~8월 9.8%(86.7GWh, 3위)</div></div></div></div><div class="blk"><div class="blk-h">EV 사업 주요 지표 (2025 · 2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">2025 가동률</div><div class="v">47.6%</div><div class="s">생산능력 51.47조·생산 24.50조 (2024 57.8%)</div></div><div class="tile"><div class="k">글로벌 생산 거점</div><div class="v">미국·폴란드·중국·한국</div><div class="s">미시간·오하이오·테네시·애리조나·브로츠와프·남경·오창</div></div><div class="tile"><div class="k">상위 5대 고객</div><div class="v">약 63%</div><div class="s">GM·현대차·테슬라 등 자동차 OEM (2025)</div></div><div class="tile"><div class="k">폴란드 EV→ESS</div><div class="v">2025년 말부터</div><div class="s">EV 라인 일부를 ESS로 전환</div></div><div class="tile wide"><div class="k">GM JV 재가동</div><div class="v">가동률 회복</div><div class="s">2026 3Q · 북미 EV 수요 회복 대응</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>파우치·원통형·ESS·소형전지별 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“EV용 배터리 판매 확대와 ESS 중심의 견조한 수요, 원가 혁신 노력 등으로 전분기 대비 큰 폭의 실적 개선을 달성했다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“2026년 3분기 AMPC를 제외한 영업이익은 3,391억원, 영업이익률은 3.7%다”</blockquote></figure><ul class="pts"><li><strong class="kw">2025년 EV 배터리 사용량 108.8GWh(+11.3%)·점유율 9.2%</strong>로 3위 — 2026년 1~8월에는 86.7GWh(+14.8%)·점유율 9.8%로 반등했습니다.</li><li><strong class="kw">가동률 47.6%</strong> (2025) — 2023년 69.3%·2024년 57.8%에서 하락해 EV 수요 둔화에 따른 고정비 부담이 컸습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">글로벌 EV 배터리 사용량 점유율 (2026 상반기, SNE리서치)</div><div class="cmpgrid" style="--nw:93px;--vw:110px"><div class="crow"><span class="cn">CATL</span><div class="cbar"><i style="width:100.0%"></i></div><b>39.9% · 242.7GWh</b></div><div class="crow"><span class="cn">BYD</span><div class="cbar"><i style="width:36.1%"></i></div><b>14.4% · 87.7GWh</b></div><div class="crow me"><span class="cn">LG에너지솔루션</span><div class="cbar"><i style="width:21.6%"></i></div><b>8.6% · 52.6GWh</b></div><div class="crow"><span class="cn">CALB</span><div class="cbar"><i style="width:12.8%"></i></div><b>5.1%</b></div><div class="crow"><span class="cn">Gotion</span><div class="cbar"><i style="width:11.5%"></i></div><b>4.6%</b></div><div class="crow"><span class="cn">SK온</span><div class="cbar"><i style="width:7.8%"></i></div><b>3.1%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">LG에너지솔루션 EV 배터리 점유율 추이 (SNE리서치)</div><div class="cmpgrid" style="--nw:75px;--vw:38px"><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:100.0%"></i></div><b>13.6%</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:79.4%"></i></div><b>10.8%</b></div><div class="crow me"><span class="cn">2026 1~8월</span><div class="cbar"><i style="width:72.1%"></i></div><b>9.8%</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:67.6%"></i></div><b>9.2%</b></div><div class="crow"><span class="cn">2026 상반기</span><div class="cbar"><i style="width:63.2%"></i></div><b>8.6%</b></div></div></div></div><div class="cmpnote">2026 상반기 세계 EV 배터리 사용량은 608.5GWh(+20%)로 CATL 39.9%·BYD 14.4%·LG에너지솔루션 8.6% 구도입니다. LG에너지솔루션은 2026년 1~8월 86.7GWh(+14.8%)로 점유율 9.8%까지 회복하며 3위를 지켰습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">EV 배터리 세계 3위</strong> — 2026 1~8월 점유율 9.8% (SNE리서치)</li><li><strong class="kw">파우치형 기술력</strong> — 고에너지밀도·장수명·고안전성</li><li><strong class="kw">글로벌 고객</strong> — GM·현대차·테슬라 등 상위 5개 고객 비중 약 63%</li><li><strong class="kw">현지 생산</strong> — 미시간·오하이오·테네시·애리조나·폴란드·중국·한국</li><li><strong class="kw">R&amp;D 1.33조 원</strong> (2025, 매출의 5.6%) · 특허 해외 38,464건</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">EV 판매 회복</strong> — 2026 3Q 매출 9.64조(+59% YoY)·영업이익 7,560억</li><li><strong class="kw">북미 GM JV 재가동</strong> — Ultium Cells 가동률 회복</li><li><strong class="kw">고Ni·LFP·LMR 양극재</strong> — 원가·에너지밀도 개선</li><li><strong class="kw">2026년 EV 판매 확대</strong> — 현대차·GM 전기차 판매 증가 수혜</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">EV 수요 둔화·점유율 하락</strong> — 2023년 13.6% → 2025년 9.2%</li><li><strong class="kw">CATL·BYD 등 중국 경쟁</strong> — 2026 상반기 CATL 39.9%·BYD 14.4%</li><li><strong class="kw">AMPC 정책 의존</strong> — 3Q26 영업이익 7,560억 중 AMPC 4,169억</li><li><strong class="kw">가동률 저하</strong> — 2025년 47.6%로 고정비 부담</li><li><strong class="kw">IRA·미국 관세 정책 변동</strong> — 세액공제·FEOC 규제</li></ul></div></div></div></div><div class="pfoot">출처: LG에너지솔루션 2025년 사업보고서(제6기)·2026년 3분기 분기보고서·2026 3Q 실적발표(2026.10.29) · SNE리서치(2026.02·2026.08·2026.11) · Electrek(2026.11.06)</div></section><section class="card sec psec" id="cyl"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>EV 원통형 배터리 (21·46시리즈)</h2><div class="kind">제품 구분 · 2170 · 46시리즈 원통형</div></div><div class="psec-share"><div class="ps"><i>2025 원통형 비중</i><b>비공개</b><span>제품별 매출 미공시</span></div><div class="ps"><i>2026 46시리즈</i><b>생산 개시</b><span>미국 2026년 말 · 폴란드 2029년</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">제품별 매출 비중 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시</div></div><div class="mc gold"><div class="k">생산 계획</div><div class="v">북미 20GWh+</div><div class="s">2027년 말 목표 · 46시리즈 미국 2026년 말 생산 개시</div></div></div></div><div class="blk"><div class="blk-h">분기 실적 추이 &amp; 증설 계획 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2026 3Q 전사 매출</div><div class="v">9.64조 원</div><div class="s">+59% YoY · +27.6% QoQ</div></div><div class="tile"><div class="k">2026 3Q 전사 영업이익</div><div class="v">7,560억</div><div class="s">AMPC 제외 3,391억 (3.7%)</div></div><div class="tile"><div class="k">46시리즈 미국 생산</div><div class="v">2026년 말</div><div class="s">북미 원통형 캐파 2027년 말 20GWh+</div></div><div class="tile"><div class="k">46시리즈 폴란드</div><div class="v">2029년</div><div class="s">유럽 원통형 생산 거점</div></div></div><div class="trend"><div class="trend-cap">전사 분기 매출 (조 원) — 원통형 단일 매출 미공시</div><div class="tbars" role="img" aria-label="전사 분기 매출 (조 원) — 원통형 단일 매출 미공시"><div class="tbar"><div class="ttrack"><b style="bottom:calc(58.9% + 1px)">6.47조</b><i style="height:58.9%"></i></div><div class="tlab">4Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(59.6% + 1px)">6.56조</b><i style="height:59.6%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(68.7% + 1px)">7.56조</b><i style="height:68.7%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(87.7% + 1px)">9.64조</b><i style="height:87.7%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">전사 분기 매출: 4Q25 6.47조 → 1Q26 6.56조 → 2Q26 7.56조 → 3Q26 9.64조 (+27.6% QoQ, +59% YoY) · 원통형 단일 매출은 공시되지 않음</div></div></div></div><div class="blk"><div class="blk-h">46시리즈·차세대 원통형 로드맵</div><div class="tiles t5"><div class="tile"><div class="k">46시리즈</div><div class="v">미국 생산 2026년 말</div><div class="s">지름 46mm — 에너지밀도·원가 개선</div></div><div class="tile"><div class="k">LFP Tabless 2170</div><div class="v">2027년 상반기 양산</div><div class="s">원가 경쟁력·안전성</div></div><div class="tile"><div class="k">소듐이온</div><div class="v">2027년 테스트 출하</div><div class="s">차세대 저가 전지</div></div><div class="tile"><div class="k">폴란드 46시리즈</div><div class="v">2029년 생산</div><div class="s">유럽 원통형 거점</div></div><div class="tile wide"><div class="k">북미 원통형 캐파</div><div class="v">20GWh+</div><div class="s">2027년 말 목표</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>원통형 등 제품별 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“원통형과 ESS 신규 수주가 3분기 실적 개선을 이끌었다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“46시리즈 양산과 미국 생산 확대를 차질없이 준비 중이다”</blockquote></figure><ul class="pts"><li><strong class="kw">46시리즈</strong>가 원통형 성장의 핵심 — 미국 생산 2026년 말 개시, 북미 원통형 캐파 2027년 말 20GWh+ 목표.</li><li><strong class="kw">LFP Tabless 2170</strong> 2027년 상반기 양산·<strong class="kw">소듐이온</strong> 2027년 테스트 출하 — 원가·안전성 차별화.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps one"><div class="cmpcard"><div class="cmp-cap">전사 분기 매출 추이 (원통형 단일 매출 미공시)</div><div class="cmpgrid" style="--nw:64px;--vw:46px"><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>9.64조</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:78.4%"></i></div><b>7.56조</b></div><div class="crow"><span class="cn">1Q26</span><div class="cbar"><i style="width:68.0%"></i></div><b>6.56조</b></div><div class="crow"><span class="cn">4Q25</span><div class="cbar"><i style="width:67.1%"></i></div><b>6.47조</b></div></div></div></div><div class="cmpnote">원통형 단일 매출·점유율은 공개되지 않아 전사 분기 매출로 추이를 대신했습니다. 2026 3Q 매출 9.64조(+27.6% QoQ)의 성장은 원통형·ESS 신규 수주 확대에 따른 것입니다. 46시리즈는 미국에서 2026년 말 생산을 시작하고 폴란드(2029년)로 확대합니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">46시리즈</strong> — 미국 2026년 말 생산 개시·북미 캐파 20GWh+(2027년 말)</li><li><strong class="kw">2170 원형 전지</strong> — 검증된 성능과 안전성, 신규 Application 확대</li><li><strong class="kw">LFP Tabless 2170</strong> — 2027년 상반기 양산</li><li><strong class="kw">소듐이온</strong> — 2027년 테스트 출하</li><li><strong class="kw">폴란드 46시리즈 2029년</strong> — 유럽 원통형 거점</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">46시리즈 양산</strong> — 미국 2026년 말·폴란드 2029년</li><li><strong class="kw">LFP Tabless 2170</strong> — 2027년 상반기 양산</li><li><strong class="kw">북미 원통형 캐파 20GWh+</strong> — 2027년 말 목표</li><li><strong class="kw">소듐이온</strong> — 2027년 테스트 출하</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">원통형 경쟁</strong> — 파나소닉·삼성SDI·CATL 등</li><li><strong class="kw">46시리즈 수율·램프업</strong> — 신규 폼팩터 양산 리스크</li><li><strong class="kw">미국 관세·IRA 정책</strong> — 현지 생산·보조금 변동</li><li><strong class="kw">고객 집중</strong> — 대형 완성차 고객 의존</li></ul></div></div></div></div><div class="pfoot">출처: LG에너지솔루션 2026 3Q 실적발표·2026년 3분기 분기보고서·2025년 사업보고서(제6기) · SNE리서치 · Electrek(2026.11.06)</div></section><section class="card sec psec" id="ess"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>ESS (에너지저장장치)</h2><div class="kind">제품 구분 · 전력망·상업용 ESS · BTM(BESS)</div></div><div class="psec-share"><div class="ps"><i>2025 북미 ESS 캐파</i><b>50GWh+</b><span>2025년 말 확보</span></div><div class="ps"><i>2026 3Q AMPC</i><b>4,169억</b><span>전분기 2,410억 → +73%</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">ESS 별도 매출 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">ESS 별도 영업이익 미공시 · AMPC는 분기 공시</div></div><div class="mc gold"><div class="k">북미 ESS 캐파</div><div class="v">70GWh+ (2027 말)</div><div class="s">2025년 말 50GWh+ → 2027년 말 70GWh+ 목표</div></div></div></div><div class="blk"><div class="blk-h">AMPC 추이 &amp; ESS 지표 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2026 3Q AMPC</div><div class="v">4,169억</div><div class="s">전분기 대비 +73% · 영업이익의 55%</div></div><div class="tile"><div class="k">2026 1~3Q AMPC</div><div class="v">8,480억</div><div class="s">1Q 1,900 + 2Q 2,410 + 3Q 4,169</div></div><div class="tile"><div class="k">북미 ESS 캐파</div><div class="v">70GWh+</div><div class="s">2027년 말 목표 (2025년 말 50GWh+)</div></div><div class="tile"><div class="k">빅테크 BTM</div><div class="v">첫 직접 공급</div><div class="s">2026 3Q · NVIDIA DSX Ready BESS 파트너</div></div></div><div class="trend"><div class="trend-cap">IRA AMPC (북미 생산 보조금, 십억 원)</div><div class="tbars" role="img" aria-label="IRA AMPC (북미 생산 보조금, 십억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(38.0% + 1px)">190</b><i style="height:38.0%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(48.2% + 1px)">241</b><i style="height:48.2%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(83.4% + 1px)">417</b><i style="height:83.4%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">2026년 분기 AMPC: 1Q 1,900억 → 2Q 2,410억 → 3Q 4,169억 · 3Q26 영업이익 7,560억 중 AMPC 4,169억(55%)</div></div></div></div><div class="blk"><div class="blk-h">ESS 성장 동력 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">NVIDIA DSX Ready</div><div class="v">BESS 파트너 선정</div><div class="s">AI 데이터센터 전력 인프라</div></div><div class="tile"><div class="k">빅테크향 BTM</div><div class="v">첫 직접 공급</div><div class="s">2026 3Q · ESS 사업모델 전환</div></div><div class="tile"><div class="k">북미 ESS 캐파</div><div class="v">70GWh+</div><div class="s">2027년 말 목표</div></div><div class="tile"><div class="k">폴란드 EV→ESS</div><div class="v">2025년 말부터</div><div class="s">유럽 ESS 대응</div></div><div class="tile wide"><div class="k">2026 3Q AMPC</div><div class="v">4,169억 원</div><div class="s">영업이익 7,560억의 55%</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>ESS 별도 매출·영업이익은 공시되지 않지만, 북미 생산 보조금(AMPC)은 분기 실적으로 공개됩니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“ESS 중심의 견조한 수요와 원가 혁신으로 전분기 대비 큰 폭의 실적 개선을 달성했다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“빅테크 고객에게 BTM(BESS)을 직접 공급하는 첫 계약을 체결했고, NVIDIA DSX Ready BESS 파트너로 선정됐다”</blockquote></figure><ul class="pts"><li><strong class="kw">2026 3Q AMPC 4,169억</strong> — 영업이익 7,560억의 55%.</li><li>AMPC 제외 시 영업이익 3,391억·이익률 3.7%.</li><li><strong class="kw">북미 ESS 캐파 2027년 말 70GWh+</strong> — AI 데이터센터 전력 수요에 대응한 ESS 중심 전환.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">IRA AMPC 분기 추이 (십억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:29px"><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>417</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:57.8%"></i></div><b>241</b></div><div class="crow"><span class="cn">1Q26</span><div class="cbar"><i style="width:45.6%"></i></div><b>190</b></div></div></div><div class="cmpcard"><div class="cmp-cap">2027년 말 북미 생산능력 목표 (GWh+)</div><div class="cmpgrid" style="--nw:64px;--vw:52px"><div class="crow me"><span class="cn">ESS</span><div class="cbar"><i style="width:100.0%"></i></div><b>70GWh+</b></div><div class="crow"><span class="cn">원통형</span><div class="cbar"><i style="width:28.6%"></i></div><b>20GWh+</b></div></div></div></div><div class="cmpnote">ESS는 AI 데이터센터 전력 수요와 북미 현지화 정책으로 가장 빠르게 성장하는 축입니다. 2026 3Q AMPC가 전분기 대비 +73% 늘며 영업이익의 55%를 차지했고, 빅테크에 BTM(BESS)을 직접 공급하는 첫 계약과 NVIDIA DSX Ready BESS 파트너 선정이 이어졌습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">북미 ESS 캐파 70GWh+</strong> — 2027년 말 목표 (2025년 말 50GWh+)</li><li><strong class="kw">NVIDIA DSX Ready BESS 파트너</strong> — AI 데이터센터 전력 인프라</li><li><strong class="kw">빅테크향 BTM 첫 직접 공급</strong> — 2026 3Q</li><li><strong class="kw">LFP ESS 파우치셀·미국 현지 생산</strong> — IRA AMPC 수혜</li><li><strong class="kw">폴란드 EV 라인 ESS 전환</strong> — 2025년 말부터</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">AI 데이터센터 ESS 수요</strong> — 전력 인프라 병목 해소</li><li><strong class="kw">빅테크 직접 공급(BTM)</strong> — 2026 3Q 첫 계약</li><li><strong class="kw">AMPC 4,169억</strong> (3Q26) — 분기 +73%</li><li><strong class="kw">북미 ESS 캐파 70GWh+</strong> — 2027년 말</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">AMPC 정책 의존</strong> — IRA·FEOC 규제 변경 리스크</li><li><strong class="kw">중국 LFP ESS 저가 공세</strong> — CATL·BYD·EVE 등</li><li><strong class="kw">ESS 프로젝트 지연</strong> — 전력망 인허가·계통 연결</li><li><strong class="kw">수익성</strong> — AMPC 제외 시 3Q26 영업이익률 3.7%</li></ul></div></div></div></div><div class="pfoot">출처: LG에너지솔루션 2026 3Q 실적발표(2026.10.29)·2026년 3분기 분기보고서 · 배터리인사이드·디일렉(2026.10.30) · 회사 보도자료(NVIDIA DSX Ready)</div></section><section class="card sec psec" id="small"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>소형전지 (IT·전동공구)</h2><div class="kind">제품 구분 · IT·웨어러블·전동공구·LEV</div></div><div class="psec-share"><div class="ps"><i>2025 소형 단가</i><b>$0.98</b><span>2024 $1.51 → -35%</span></div><div class="ps"><i>2026 1~3Q 비중</i><b>비공개</b><span>제품별 매출 비중 미공시</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">제품별 매출 비중 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시</div></div><div class="mc gold"><div class="k">소형 단가</div><div class="v">$0.98</div><div class="s">2025 단일 거래선 공급가 · 2023 $1.89 → 2025 $0.98</div></div></div></div><div class="blk"><div class="blk-h">소형전지 단가 &amp; 원재료 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 소형 단가</div><div class="v">$0.98</div><div class="s">2024 $1.51 → -35.1%</div></div><div class="tile"><div class="k">2024 소형 단가</div><div class="v">$1.51</div><div class="s">2023 $1.89 → -20.1%</div></div><div class="tile"><div class="k">2025 소형 양극재</div><div class="v">$17.89/kg</div><div class="s">2024 $19.08 · 2023 $33.47</div></div><div class="tile"><div class="k">응용 분야</div><div class="v">IT·전동공구·LEV</div><div class="s">스마트폰·웨어러블·e-mobility</div></div></div><div class="trend"><div class="trend-cap">소형 Application 배터리 공급 단가 (USD)</div><div class="tbars" role="img" aria-label="소형 Application 배터리 공급 단가 (USD)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(94.5% + 1px)">$1.89</b><i style="height:94.5%"></i></div><div class="tlab">2023</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(75.5% + 1px)">$1.51</b><i style="height:75.5%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(49.0% + 1px)">$0.98</b><i style="height:49.0%"></i></div><div class="tlab">2025</div></div></div><div class="trend-note">소형 Application 배터리 단가: 2023년 $1.89 → 2024년 $1.51 → 2025년 $0.98 · 소형 양극재 구매가 $33.47/kg(2023) → $17.89/kg(2025)</div></div></div></div><div class="blk"><div class="blk-h">소형전지 포트폴리오</div><div class="tiles t5"><div class="tile"><div class="k">파우치형 소형</div><div class="v">기기 맞춤 규격</div><div class="s">급속충전·고용량 · 스마트폰·IT Device</div></div><div class="tile"><div class="k">원통형 소형</div><div class="v">검증된 성능·안전성</div><div class="s">전동공구·LEV·신규 Application</div></div><div class="tile"><div class="k">스마트폰·웨어러블</div><div class="v">IT 기기용</div><div class="s">다양한 형태·사이즈 리튬이온 전지</div></div><div class="tile"><div class="k">2025 소형 단가</div><div class="v">$0.98</div><div class="s">2024 $1.51 → -35%</div></div><div class="tile wide"><div class="k">소형 양극재 가격</div><div class="v">$17.89/kg</div><div class="s">2024 $19.08 → 원가 부담 완화</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>소형전지 별도 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“소형 Application 배터리 판매는 견조한 흐름을 유지했다”</blockquote></figure><ul class="pts"><li><strong class="kw">소형 Application 단가 $0.98</strong>(2025) — 2023년 $1.89에서 2년 새 절반 가까이 하락했지만, 양극재 가격도 $33.47→$17.89/kg로 내려 원가 부담이 완화됐습니다.</li><li><strong class="kw">원통형·파우치형 소형전지</strong>는 IT·전동공구·LEV·웨어러블 등 응용처를 넓히며 신규 Application을 확대 중입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">소형 Application 배터리 단가 (USD)</div><div class="cmpgrid" style="--nw:64px;--vw:41px"><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:100.0%"></i></div><b>$1.89</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:79.9%"></i></div><b>$1.51</b></div><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:51.9%"></i></div><b>$0.98</b></div></div></div><div class="cmpcard"><div class="cmp-cap">소형 양극재 구매가 (USD/kg)</div><div class="cmpgrid" style="--nw:64px;--vw:48px"><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:100.0%"></i></div><b>$33.47</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:57.0%"></i></div><b>$19.08</b></div><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:53.5%"></i></div><b>$17.89</b></div></div></div></div><div class="cmpnote">소형전지는 단가 하락이 지속됐지만(2023년 $1.89 → 2025년 $0.98) 소형 양극재 가격이 $33.47 → $17.89/kg로 더 크게 내려 원가 부담이 완화됐습니다. 매출·영업이익 비중은 미공시입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">소형 파우치·원통형 포트폴리오</strong> — IT·전동공구·LEV</li><li><strong class="kw">원통형 소형</strong> — 검증된 성능·안전성, 신규 Application 확대</li><li><strong class="kw">급속충전 파우치</strong> — 기기 맞춤 규격·스마트폰/웨어러블</li><li><strong class="kw">원재료 원가 하락</strong> — 소형 양극재 $33.47→$17.89/kg</li><li><strong class="kw">다양한 응용처</strong> — IT·e-mobility·전동공구</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">신규 IT Device·웨어러블</strong> — 폼팩터 다변화</li><li><strong class="kw">전동공구·LEV</strong> — 원통형 소형 수요 확대</li><li><strong class="kw">원가 안정</strong> — 양극재 가격 하락</li><li><strong class="kw">소형 원통형 신제품</strong> — 고출력·고용량</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">단가 하락</strong> — $1.89(2023) → $0.98(2025)</li><li><strong class="kw">IT 수요 둔화</strong> — 스마트폰·PC 시장 정체</li><li><strong class="kw">중국 소형전지 경쟁</strong> — 저가 물량 공세</li><li><strong class="kw">원재료 가격 변동</strong> — 양극재·니켈 가격</li></ul></div></div></div></div><div class="pfoot">출처: LG에너지솔루션 2025년 사업보고서(제6기)·2026년 3분기 분기보고서·2026 3Q 실적발표 · 회사 IR 자료(소형 Application 단가·양극재 구매가)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">LG에너지솔루션 연결 · 2026 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>대규모 선투자로 <strong class="kw">부채비율이 2025년 말 129.0% → 2026년 3Q 말 170.8%</strong>로 상승했습니다.</li><li>총차입금 25.60조 원·현금 4.26조 원으로 차입 부담이 크지만, 2026년 3Q 영업이익 7,560억 원(+567% QoQ)과 AMPC·미국 ESS 물량이 현금창출을 뒷받침합니다.</li></ul><div class="debt-grid"><div class="debt-card silver"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">170.8%<small>부채 44.35조 원 ÷ 자본 25.97조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>44.35조 원</b></li><li><span>자본총계</span><b>25.97조 원</b></li><li><span>총차입금</span><b>25.60조 원</b></li><li><span>현금·단기금융자산</span><b>4.26조 원</b></li></ul></div><div class="debt-card silver"><h4>2025년 말<span>연결</span></h4><div class="debt-big">129.0%<small>부채 37.83조 원 ÷ 자본 29.32조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>37.83조 원</b></li><li><span>자본총계</span><b>29.32조 원</b></li><li><span>총차입금</span><b>22.51조 원</b></li><li><span>현금·단기금융자산</span><b>3.78조 원</b></li></ul></div></div><div class="note">LG에너지솔루션 2025년 결산공고·2026년 3분기 분기보고서(요약재무제표) 기준. 총차입금·현금은 StockAnalysis(DART 공시 집계) 기준.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">9건</span></div><ol class="srclist"><li><em>01</em><div><b>LG에너지솔루션 2025년 사업보고서(제6기)</b><span>매출 23.67조·영업이익 1.35조, EV 배터리 점유율 9.2%(SNE), 생산능력 51.47조·생산 24.50조·가동률 47.6%, 상위 5대 고객 약 63%, 소형 단가 $0.98, R&amp;D 1.33조</span></div></li><li><em>02</em><div><b>LG에너지솔루션 2026년 3분기 분기보고서·실적발표(2026.10.29)</b><span>2026 1~3Q 매출 23.76조·영업이익 6,616억, 3Q 매출 9.64조·영업이익 7,560억(AMPC 4,169억·제외 시 3,391억), 분기별 AMPC(1Q 1,900·2Q 2,410·3Q 4,169억)</span></div></li><li><em>03</em><div><b>LG에너지솔루션 2026 2Q 실적발표</b><span>2026 2Q 매출 7.56조·영업이익 1,130억, 1Q 영업손실 2,080억</span></div></li><li><em>04</em><div><b>SNE리서치</b><span>2025 글로벌 EV 배터리 1,187GWh(+31.7%) 중 LGES 108.8GWh(9.2%, 3위), 비중국 463.3GWh 중 95.1GWh(2위), 2026 상반기 608.5GWh 중 52.6GWh(8.6%, 3위), 비중국 46.7GWh(19.8%, 2위)</span></div></li><li><em>05</em><div><b>SNE리서치 · Electrek(2026.11.06)</b><span>2026년 1~8월 세계 EV 배터리 사용량 884.9GWh — CATL 34.1%·BYD 15.8%·LG에너지솔루션 86.7GWh(9.8%, 3위)</span></div></li><li><em>06</em><div><b>배터리인사이드 · 디일렉(2026.10.30)</b><span>3Q26 어닝 콜 — 북미 ESS 캐파 50→70GWh+, 46시리즈 미국 2026년 말·폴란드 2029년, LFP Tabless 2170 2027년 상반기, 소듐이온 2027년 테스트, NVIDIA DSX Ready 파트너</span></div></li><li><em>07</em><div><b>LG에너지솔루션 2025년 4분기 실적발표</b><span>2025 분기 매출·영업이익(재작성 기준 1Q 6.723조·2Q 6.056조·3Q 6.065조·4Q 6.474조)</span></div></li><li><em>08</em><div><b>LG에너지솔루션 2026 3Q 요약재무제표 · StockAnalysis(DART 공시 집계)</b><span>부채·자본·차입금·현금 (2026-09-30 / 2025-12-31)</span></div></li><li><em>09</em><div><b>회사 공시 수치로 계산</b><span>2026 1~3Q 증감률(+26.1%·-54.9%), 3Q 영업이익률 7.8%·AMPC 제외 3.7%, 3Q AMPC 비중 55%</span></div></li></ol><div class="note">EV·ESS·소형 등 제품별 매출·영업이익 비중은 LG에너지솔루션이 공시하지 않아 “비공개”로 표기했습니다. EV 배터리 점유율은 SNE리서치 글로벌 EV 배터리 사용량 기준이며, LG에너지솔루션은 볼륨 기준 세계 3위입니다. 2026년부터 IRA AMPC를 매출에 포함해 과거 실적을 재작성했으므로 2025년 사업보고서 매출(23.67조)과 2025년 분기 합산(재작성 25.32조) 기준이 다릅니다. 2026 3Q 말 부채비율은 분기보고서 기준입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#373220">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · LG에너지솔루션(373220) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #373220 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

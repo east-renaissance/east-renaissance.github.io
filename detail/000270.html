@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="기아(000270) 사업분야 상세 리포트 — 하이브리드 · 전기차 · 가솔린·내연기관 · RV·PBV 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>기아 (000270) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#000270">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">Kia · Business Detail</p>
+    <h1>기아 사업분야 상세<span class="code">000270</span></h1>
+    <div class="sub">동일 발행기업(000270) 기준 · 보통주 단일 상장 · 파워트레인·차종 4축(HEV · BEV · ICE · RV·PBV) 상세 리포트</div>
+    <div class="chips"><span class="tag">자동차</span><span class="badge">국내 2위 완성차 · 글로벌 EV·HEV 성장</span><span class="tag">파워트레인·차종 4축 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#hev"><b>01</b>하이브리드 (HEV)</a><a href="#bev"><b>02</b>전기차 (BEV)</a><a href="#ice"><b>03</b>가솔린·내연기관 (ICE)</a><a href="#rvp"><b>04</b>RV·PBV (목적기반차량)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">기아 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 글로벌 판매</div><div class="v">313.6만 대</div><div class="s">+1.5% · 친환경차 74.9만 대(24.2%)</div></div><div class="kpi"><div class="k">2025 매출</div><div class="v">114.1조 원</div><div class="s">영업이익 9.08조 원 (8.0%)</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">94.1조 원</div><div class="s">영업이익 6.65조 원 (7.1%)</div></div><div class="kpi"><div class="k">2026 1~3Q 세계 점유율</div><div class="v">4.0%</div><div class="s">역대 최고 · 중국 제외 5.0%</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>하이브리드 · 전기차 · 가솔린·내연기관 · RV·PBV</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#hev" aria-label="하이브리드 (HEV) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">하이브리드<em>HEV</em></span></a></th><td class="cell" data-label="2025 기준"><span class="cl">소매</span><b class="cv">14.5%</b><span class="cs">45.4만 대</span></td><td class="cell" data-label="2026 1~3Q 기준"><span class="cl">소매</span><b class="cv">19.9%</b><span class="cs">48.7만 대</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">미국 HEV 10.6%</b><span class="cs">미국 HEV 10.6% (2026 3Q) · 세계 단일 집계 없음</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">미국 HEV +118%·점유율 10.6% 첫 두 자릿수 · 국내 37.4% 1위</span></td></tr><tr><th scope="row" class="axis"><a href="#bev" aria-label="전기차 (BEV) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">전기차<em>BEV</em></span></a></th><td class="cell" data-label="2025 기준"><span class="cl">소매</span><b class="cv">7.6%</b><span class="cs">23.8만 대</span></td><td class="cell" data-label="2026 1~3Q 기준"><span class="cl">소매</span><b class="cv">13.0%</b><span class="cs">31.9만 대</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">서유럽 43.2%</b><span class="cs">서유럽 EV 비중 43.2% · 기아 EV +75.4% (3Q26)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">3Q EV +75.4% · 서유럽 EV 비중 43.2% · 2026 EV +79% 목표</span></td></tr><tr><th scope="row" class="axis"><a href="#ice" aria-label="가솔린·내연기관 (ICE) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">가솔린·내연기관<em>ICE</em></span></a></th><td class="cell" data-label="2025 기준"><span class="cl">소매</span><b class="cv">76.1%</b><span class="cs">238.7만 대 도출</span></td><td class="cell" data-label="2026 1~3Q 기준"><span class="cl">소매</span><b class="cv">66.2%</b><span class="cs">162.0만 대 도출</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">글로벌 4.0%</b><span class="cs">글로벌 M/S 4.0% (1~3Q26) · 미국 5.8% · 국내 36.8% (3Q26)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">글로벌 M/S 4.0% 역대 최고 · 미국 5.8%·국내 36.8% (3Q26)</span></td></tr><tr><th scope="row" class="axis"><a href="#rvp" aria-label="RV·PBV (목적기반차량) 상세 섹션으로 이동"><span class="num">04</span><span class="nm">RV·PBV<em>RV·PBV</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">65.3%</b><span class="cs">-0.4%p YoY</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">약 3.9만 대</b><span class="cs">연간 목표 5.4만 대</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">30.4% 1위</b><span class="cs">유럽 C-세그 전기밴 30.4% · 2026 상반기 1위 (PV5)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">유럽 C-세그 전기밴 30.4% 1위 · 2026 PV5 목표 5.4만 대</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 비중은 글로벌 소매 판매 기준이며 ICE·PHEV는 전체 − xEV 등 공시 수치로 도출했습니다. 파워트레인별 매출·영업이익은 미공시입니다.</div></div>
+    <p class="intro">1944년 설립된 완성차 기업으로, 승용(K5·K8 등)·RV(쏘렌토·스포티지·카니발·셀토스)·상용·PBV(PV5)를 국내(광명·화성·광주·서산)와 미국·슬로바키아·멕시코·인도 공장에서 생산합니다. 2025년 글로벌 소매 313.6만 대 가운데 친환경차(HEV·EV·PHEV)가 24.2%를 차지했고, 2026년 1~3분기에는 33.8%까지 확대됐습니다.</p>
+    <div class="segs"><span class="seg">승용 (K5·K8·K9)</span><span class="seg">RV (쏘렌토·스포티지·카니발·셀토스)</span><span class="seg">전동화 (EV3·EV4·EV5·EV6·EV9)</span><span class="seg">상용·PBV (PV5·봉고)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 파워트레인별 소매 판매 비중</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 소매 (313.6만 대)</span><b>HEV 14.5% · BEV 7.6% · PHEV 1.8% · ICE 76.1%</b></div><div class="stack"><span style="width:14.5%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="HEV 14.5%">14.5%</span><span style="width:7.6%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="BEV 7.6%">7.6%</span><span style="width:1.8%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="PHEV 1.8%"></span><span style="width:76.1%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="ICE 76.1%">76.1%</span></div></div><div class="row"><div class="lab"><span>2026년 1~3Q 소매 (244.8만 대)</span><b>HEV 19.9% · BEV 13% · PHEV 0.9% · ICE 66.2%</b></div><div class="stack"><span style="width:19.9%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="HEV 19.9%">19.9%</span><span style="width:13%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="BEV 13%">13%</span><span style="width:0.9%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="PHEV 0.9%"></span><span style="width:66.2%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="ICE 66.2%">66.2%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>HEV</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>BEV</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>PHEV</span><span><i style="background:#8c764e"></i>ICE</span></div></div>
+    <div class="note">2025년 글로벌 소매 3,135,873대(친환경차 749천 대: HEV 454천·BEV 238천·PHEV 약 57천)와 2026년 1~3Q 글로벌 소매 2,448천 대(HEV 487천·BEV 319천·PHEV 22천) 기준. ICE는 전체 − xEV로 도출. 소매 기준이며 도매 기준과 다를 수 있음. 파워트레인·차종별 매출·영업이익은 공시되지 않음(회사 전체 매출·영업이익만 공시).</div>
+  </section>
+
+  <section class="card sec psec" id="hev"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>하이브리드 (HEV)</h2><div class="kind">차종 구분 · SUV · 승용차</div></div><div class="psec-share"><div class="ps"><i>2025 소매 비중</i><b>14.5%</b><span>45.4만 대</span></div><div class="ps"><i>2026 1~3Q 소매</i><b>19.9%</b><span>48.7만 대</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">파워트레인별 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">파워트레인별 미공시</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">미국 HEV 10.6%</div><div class="s">2026 3Q · 오토데이터 · 기아 단독(세계 HEV 단일 집계 없음)</div></div></div></div><div class="blk"><div class="blk-h">판매 비중 추이 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 소매</div><div class="v">45.4만 대</div><div class="s">+23.7% YoY · 비중 14.5%</div></div><div class="tile"><div class="k">2026 1~3Q 소매</div><div class="v">48.7만 대</div><div class="s">약 +46% YoY · 비중 19.9%</div></div><div class="tile"><div class="k">2026 3Q 소매</div><div class="v">17.2만 대</div><div class="s">+46% · 비중 20.7%</div></div><div class="tile"><div class="k">미국 HEV 판매 (3Q26)</div><div class="v">6.9만 대</div><div class="s">+118% · 시장 성장률 27%</div></div></div><div class="trend"><div class="trend-cap">글로벌 소매 판매 중 HEV 비중</div><div class="tbars" role="img" aria-label="글로벌 소매 판매 중 HEV 비중"><div class="tbar"><div class="ttrack"><b style="bottom:calc(58.0% + 1px)">14.5%</b><i style="height:58.0%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(60.8% + 1px)">15.2%</b><i style="height:60.8%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.6% + 1px)">19.9%</b><i style="height:79.6%"></i></div><div class="tlab">2026 1~3Q</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.8% + 1px)">20.7%</b><i style="height:82.8%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">2025년 45.4만 대(+23.7%) → 2026 1~3Q 48.7만 대(약 +46%) · 2026 3Q 비중 20.7%(=xEV 36.2% 중 HEV)</div></div></div></div><div class="blk"><div class="blk-h">주요 HEV 지표 (2026 3Q)</div><div class="tiles t4"><div class="tile"><div class="k">미국 HEV 점유율</div><div class="v">10.6%</div><div class="s">전년 동기 6.2% → +4.4%p · 2011년 진출 후 첫 두 자릿수</div></div><div class="tile"><div class="k">국내 HEV 점유율</div><div class="v">37.4%</div><div class="s">+7.1%p YoY · 국내 HEV 판매 1위</div></div><div class="tile"><div class="k">미국 HEV 판매</div><div class="v">6.9만 대</div><div class="s">전년 동기 대비 +118% (시장 +27%)</div></div><div class="tile"><div class="k">신형 셀토스 HEV</div><div class="v">2026년 투입</div><div class="s">미국 4Q 출시 · 텔루라이드 HEV 생산능력 확충</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>파워트레인별 매출·영업이익은 공시되지 않습니다.</li><li>기아는 연결 매출·영업이익만 공시합니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“미국, 유럽 등 선진 시장에서 HEV와 EV 판매가 늘어나면서 평균판매단가(ASP)가 개선됐고, 이로 인해 매출도 늘었다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“4분기 국내에선 신차인 셀토스 하이브리드뿐 아니라 쏘렌토·카니발 등 주력 차종의 HEV 판매에 주력할 계획이다”</blockquote></figure><ul class="pts"><li><strong class="kw">HEV 판매 증가</strong>가 ASP 개선과 수익성 방어의 중심 — 2026 3Q xEV 비중 36.2% 중 HEV가 20.7%를 차지합니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">미국 HEV 브랜드 점유율 (2025년 7월 누적, SNE리서치·하나증권)</div><div class="cmpgrid" style="--nw:73px;--vw:38px"><div class="crow"><span class="cn">토요타</span><div class="cbar"><i style="width:100.0%"></i></div><b>52.1%</b></div><div class="crow"><span class="cn">혼다</span><div class="cbar"><i style="width:34.7%"></i></div><b>18.1%</b></div><div class="crow me"><span class="cn">현대차+기아</span><div class="cbar"><i style="width:22.8%"></i></div><b>11.9%</b></div><div class="crow"><span class="cn">포드</span><div class="cbar"><i style="width:19.2%"></i></div><b>10.0%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">기아 미국 HEV — 점유율·시장 성장률 (2026 3Q)</div><div class="cmpgrid" style="--nw:124px;--vw:67px"><div class="crow me"><span class="cn">기아 미국 HEV 판매 성장률</span><div class="cbar"><i style="width:100.0%"></i></div><b>+118% YoY</b></div><div class="crow"><span class="cn">미국 HEV 시장 성장률</span><div class="cbar"><i style="width:22.9%"></i></div><b>+27% YoY</b></div><div class="crow me"><span class="cn">기아 HEV 점유율 (3Q26)</span><div class="cbar"><i style="width:9.0%"></i></div><b>10.6%</b></div><div class="crow"><span class="cn">기아 HEV 점유율 (3Q25)</span><div class="cbar"><i style="width:5.3%"></i></div><b>6.2%</b></div></div></div></div><div class="cmpnote">토요타 과점 구도에서 현대차·기아 합산 11.9%로 3위권(2025년 7월 누적). 기아 단독 미국 HEV 점유율은 2026 3Q 10.6%로 사상 첫 두 자릿수이며, 미국 HEV 판매는 시장 성장률(+27%)의 4배 이상(+118%) 늘었습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">HEV 풀라인업</strong> — 쏘렌토·스포티지·카니발·셀토스·니로·텔루라이드 HEV</li><li><strong class="kw">미국 현지 생산</strong> — 스포티지 HEV 현지 생산, 텔루라이드 HEV 신차 효과</li><li><strong class="kw">신형 셀토스 HEV</strong> — 2026년 국내 투입·미국 4Q 출시, 소형 SUV HEV 라인 확대</li><li><strong class="kw">국내 HEV 1위</strong> — 2026 3Q 국내 HEV 점유율 37.4%(+7.1%p)</li><li><strong class="kw">고유가 수혜</strong> — 미국은 HEV, 국내·서유럽은 EV 수요에 맞춘 권역별 PT 최적화</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">미국 HEV 판매 +118%</strong> (2026 3Q 6.9만 대) vs 시장 +27%</li><li><strong class="kw">국내 HEV 점유율 37.4%</strong> (2026 3Q) — 셀토스 HEV 신차·RV 중심 HEV 확대</li><li><strong class="kw">HEV 믹스 상승</strong> — 2026 3Q HEV 비중 20.7% (2025 3Q 15.2%)</li><li><strong class="kw">4분기 HEV 확대</strong> — 국내 셀토스·쏘렌토·카니발, 미국 셀토스 HEV 신규 출시·텔루라이드 HEV 증산</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">미국 자동차 관세 15%</strong> — 2026 3Q 관세 비용 7,010억 원</li><li><strong class="kw">원자재 가격 상승</strong> — 2026 3Q 비철금속 등 재료비 부담 3,680억 원</li><li><strong class="kw">HEV 경쟁 심화</strong> — 토요타·혼다·현대차의 HEV 신모델 공세</li><li><strong class="kw">중동 분쟁 장기화</strong> — 아중동 판매 감소(2026 3Q -23%)</li></ul></div></div></div></div><div class="pfoot">출처: 기아 2025년 경영실적 발표·2026년 3분기 경영실적 발표·2026 3Q IR 자료 · 오토데이터(미국 HEV) · 현대차그룹 뉴스룸 · SNE리서치·하나증권(미국 HEV 경쟁 구도)</div></section><section class="card sec psec" id="bev"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>전기차 (BEV)</h2><div class="kind">차종 구분 · SUV · 승용차 · PBV</div></div><div class="psec-share"><div class="ps"><i>2025 소매 비중</i><b>7.6%</b><span>23.8만 대</span></div><div class="ps"><i>2026 1~3Q 소매</i><b>13.0%</b><span>31.9만 대</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">파워트레인별 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">파워트레인별 미공시</div></div><div class="mc gold"><div class="k">주요 시장 EV 비중</div><div class="v">서유럽 43.2%</div><div class="s">2026 3Q · 국내 23.0% · 세계 BEV 비중 14.8%(3Q26)</div></div></div></div><div class="blk"><div class="blk-h">판매 비중 추이 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 소매</div><div class="v">23.8만 대</div><div class="s">+18.9% YoY · 역대 최대 · 비중 7.6%</div></div><div class="tile"><div class="k">2026 1~3Q 소매</div><div class="v">31.9만 대</div><div class="s">약 +73% YoY · 비중 13.0%</div></div><div class="tile"><div class="k">2026 3Q 소매</div><div class="v">12.3만 대</div><div class="s">+75.4% YoY · 비중 14.8%</div></div><div class="tile"><div class="k">2026 3Q 서유럽 EV</div><div class="v">6.3만 대</div><div class="s">판매 비중 43.2% (전년 19.2%)</div></div></div><div class="trend"><div class="trend-cap">글로벌 소매 판매 중 BEV 비중</div><div class="tbars" role="img" aria-label="글로벌 소매 판매 중 BEV 비중"><div class="tbar"><div class="ttrack"><b style="bottom:calc(42.2% + 1px)">7.6%</b><i style="height:42.2%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(50.0% + 1px)">9.0%</b><i style="height:50.0%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(72.2% + 1px)">13.0%</b><i style="height:72.2%"></i></div><div class="tlab">2026 1~3Q</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.2% + 1px)">14.8%</b><i style="height:82.2%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">2025년 23.8만 대(+18.9%) → 2026 1~3Q 31.9만 대(약 +73%) · 2026 3Q 12.3만 대(+75.4%) · 3Q26 BEV 비중 14.8%(xEV 36.2% 중)</div></div></div></div><div class="blk"><div class="blk-h">주요 EV 지표 (2026 3Q · 2025)</div><div class="tiles t4"><div class="tile"><div class="k">서유럽 EV 판매</div><div class="v">6.3만 대</div><div class="s">+163% YoY · 서유럽 비중 43.2%</div></div><div class="tile"><div class="k">국내 EV 판매</div><div class="v">2.3만 대</div><div class="s">비중 23.0% (+8.1%p YoY)</div></div><div class="tile"><div class="k">2025 글로벌 EV</div><div class="v">23.8만 대</div><div class="s">+18.9% · 역대 최대</div></div><div class="tile"><div class="k">2026 목표</div><div class="v">EV +79%</div><div class="s">서유럽 EV 비중 33% 목표</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>파워트레인별 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“미국, 유럽 등 선진 시장에서 HEV와 EV 판매가 늘어나면서 평균판매단가(ASP)가 개선됐다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“인센티브(판매장려금)·가격 측면에서도 7,270억원가량 영업이익이 감소했다. 최근 서유럽과 국내 등지에서 EV 판매 확대를 추진하는 과정에서 전략적인 인센티브 확대, 가격인하 정책을 실시했다”</blockquote></figure><ul class="pts"><li><strong class="kw">EV 판매 확대</strong>가 매출(ASP)에는 기여하지만, 2026 3Q에는 EV 인센티브·가격 인하가 7,270억 원의 이익 감소 요인으로 작용했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">전동화 판매 성장률 (2026 3Q, 전년 동기 대비)</div><div class="cmpgrid" style="--nw:88px;--vw:45px"><div class="crow me"><span class="cn">서유럽 EV 판매</span><div class="cbar"><i style="width:100.0%"></i></div><b>+163%</b></div><div class="crow me"><span class="cn">기아 EV 판매</span><div class="cbar"><i style="width:46.3%"></i></div><b>+75.4%</b></div><div class="crow"><span class="cn">기아 xEV 판매</span><div class="cbar"><i style="width:28.8%"></i></div><b>+47.0%</b></div><div class="crow"><span class="cn">기아 전체 판매</span><div class="cbar"><i style="width:4.2%"></i></div><b>+6.9%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">주요 시장 EV 판매 비중 (2026 3Q)</div><div class="cmpgrid" style="--nw:124px;--vw:38px"><div class="crow me"><span class="cn">서유럽</span><div class="cbar"><i style="width:100.0%"></i></div><b>43.2%</b></div><div class="crow me"><span class="cn">국내</span><div class="cbar"><i style="width:53.2%"></i></div><b>23.0%</b></div><div class="crow"><span class="cn">기아 글로벌 BEV 비중</span><div class="cbar"><i style="width:34.3%"></i></div><b>14.8%</b></div></div></div></div><div class="cmpnote">2026 3Q 서유럽 EV 판매(+163%)와 국내 EV(+75.4%)가 성장을 주도. 서유럽 EV 비중 43.2%는 전년 19.2%에서 두 배 이상 상승했고, 국내 EV 비중도 23.0%로 8.1%p 올랐습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">EV 전용 라인업</strong> — EV3·EV4·EV5·EV6·EV9·PV5</li><li><strong class="kw">E-GMP 플랫폼</strong> — 800V 고속충전·주행거리 경쟁력</li><li><strong class="kw">유럽 현지 생산</strong> — EV4 슬로바키아 질리나 생산(유럽 최대 633km)</li><li><strong class="kw">EV4 유럽 COTY 최종 후보</strong> — 2026 올해의 자동차상 7개 최종 후보</li><li><strong class="kw">2026년 EV4 GT 출시</strong> — 유럽 전동화 리딩 브랜드 강화</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">서유럽 EV 판매 +163%</strong> (2026 3Q 6.3만 대) · 비중 43.2%</li><li><strong class="kw">국내 EV 판매 비중 23.0%</strong> (2026 3Q, +8.1%p)</li><li><strong class="kw">2026년 EV 판매 +79% 목표</strong> — 서유럽 EV 비중 33%까지 확대</li><li><strong class="kw">미국 보조금 종료 대응</strong> — 미국은 HEV 중심 PT 최적화로 수익성 방어</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">미국 IRA EV 세액공제 종료(2025.9.30)</strong> — 미국 EV 수요 위축</li><li><strong class="kw">EV 인센티브·가격 인하</strong> — 2026 3Q 7,270억 원 이익 감소 요인</li><li><strong class="kw">중국 저가 EV 경쟁</strong> — BYD 등 중국 브랜드의 유럽·신흥국 공세</li><li><strong class="kw">미국 관세 15%</strong> — 수입 EV 가격 경쟁력 부담</li></ul></div></div></div></div><div class="pfoot">출처: 기아 2025년 글로벌 소매 판매 실적·2026년 3분기 경영실적 발표·2026 3Q IR 자료 · 현대차그룹 뉴스룸</div></section><section class="card sec psec" id="ice"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>가솔린·내연기관 (ICE)</h2><div class="kind">차종 구분 · SUV · 승용차 · 상용차</div></div><div class="psec-share"><div class="ps"><i>2025 소매 비중</i><b>76.1%</b><span>238.7만 대 도출</span></div><div class="ps"><i>2026 1~3Q 소매</i><b>66.2%</b><span>162.0만 대 도출</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">파워트레인별 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">파워트레인별 미공시</div></div><div class="mc gold"><div class="k">세계 시장점유율</div><div class="v">글로벌 4.0%</div><div class="s">2026 1~3Q · 역대 최고 · 중국 제외 5.0% · 미국 5.8%(3Q26)</div></div></div></div><div class="blk"><div class="blk-h">판매 비중 추이 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 소매 (도출)</div><div class="v">238.7만 대</div><div class="s">비중 76.1% · 313.6만 − xEV 74.9만</div></div><div class="tile"><div class="k">2026 1~3Q 소매 (도출)</div><div class="v">162.0만 대</div><div class="s">비중 66.2% · 244.8만 − xEV 82.8만</div></div><div class="tile"><div class="k">2026 3Q ICE 비중</div><div class="v">63.8%</div><div class="s">전년 동기 73.6% → -9.8%p</div></div><div class="tile"><div class="k">2026 1~3Q 글로벌 점유율</div><div class="v">4.0%</div><div class="s">역대 최고 · 중국 제외 5.0%</div></div></div><div class="trend"><div class="trend-cap">글로벌 소매 판매 중 ICE 비중 — Y축 0~80%</div><div class="tbars" role="img" aria-label="글로벌 소매 판매 중 ICE 비중 — Y축 0~80%"><div class="tbar"><div class="ttrack"><b style="bottom:calc(95.1% + 1px)">76.1%</b><i style="height:95.1%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(92.0% + 1px)">73.6%</b><i style="height:92.0%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.8% + 1px)">66.2%</b><i style="height:82.8%"></i></div><div class="tlab">2026 1~3Q</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.8% + 1px)">63.8%</b><i style="height:79.8%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">ICE는 전체 소매 − xEV로 도출. 2025년 76.1% → 2026 1~3Q 66.2% → 3Q26 63.8%로 하락 추세 · 2026 3Q RV 비중(국내) 65.3%→ 전 차종 SUV·RV 중심</div></div></div></div><div class="blk"><div class="blk-h">주요 시장 판매·점유율 (2025 / 2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">북미 판매 (2025)</div><div class="v">108.3만 대</div><div class="s">+2.5% · 미국 85.2만 대(+7.0%, 소매)</div></div><div class="tile"><div class="k">국내 (2025)</div><div class="v">54.6만 대</div><div class="s">+1.1% · 점유율 33.0% (2026 3Q 36.8%)</div></div><div class="tile"><div class="k">인도 (2025)</div><div class="v">28.0만 대</div><div class="s">+14.4% · 점유율 6.1% (2026 3Q 6.5%)</div></div><div class="tile"><div class="k">미국 3Q26</div><div class="v">23.4만 대</div><div class="s">+7.8% · 점유율 5.8% (분기 역대 최고)</div></div><div class="tile wide"><div class="k">중국 3Q26</div><div class="v">1.6만 대</div><div class="s">-26.8% · 점유율 0.3%</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>파워트레인별 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“미국의 자동차 관세율 조정(25%→15%) 영향 등으로 전년 동기 대비 영업이익 규모가 3,560억원가량 늘었다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“원자재 가격 상승(3,680억원)과 중동 분쟁 장기화 여파(2,090억원) 등 외부 요인으로 5,700억원가량의 영업이익 감소요인이 발생했다”</blockquote></figure><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“인센티브·가격 측면에서도 7,270억원가량 영업이익이 감소했다”</blockquote></figure><ul class="pts"><li><strong class="kw">ICE 중심 물량</strong>이 여전히 66%대인 만큼 미국 관세(15%)·인센티브·원자재 변화가 연결 수익성에 가장 크게 작용합니다.</li><li>2026 3Q 영업이익률 5.8%(관세 제외 시 약 8%).</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">기아 주요 시장 점유율 (2026 3Q)</div><div class="cmpgrid" style="--nw:84px;--vw:106px"><div class="crow me"><span class="cn">국내</span><div class="cbar"><i style="width:100.0%"></i></div><b>36.8% · 역대 최고</b></div><div class="crow"><span class="cn">인도</span><div class="cbar"><i style="width:17.7%"></i></div><b>6.5%</b></div><div class="crow me"><span class="cn">미국</span><div class="cbar"><i style="width:15.8%"></i></div><b>5.8% · 분기 최고</b></div><div class="crow"><span class="cn">서유럽</span><div class="cbar"><i style="width:10.9%"></i></div><b>4.0%</b></div><div class="crow me"><span class="cn">글로벌 (1~3Q)</span><div class="cbar"><i style="width:10.9%"></i></div><b>4.0% · 역대 최고</b></div></div></div><div class="cmpcard"><div class="cmp-cap">글로벌 판매 성장률 vs 산업수요 (2026 3Q)</div><div class="cmpgrid" style="--nw:124px;--vw:64px"><div class="crow me"><span class="cn">기아 글로벌 소매</span><div class="cbar"><i style="width:100.0%"></i></div><b>+6.9% YoY</b></div><div class="crow me"><span class="cn">기아 2026 1~3Q 소매</span><div class="cbar"><i style="width:79.7%"></i></div><b>+5.5% YoY</b></div><div class="crow"><span class="cn">글로벌 산업수요</span><div class="cbar"><i style="width:2.0%"></i></div><b>-6.0% YoY</b></div></div></div></div><div class="cmpnote">글로벌 산업수요가 2026 3Q -6.0% 역성장한 가운데 기아 소매는 +6.9% 성장하며 점유율 4.0%(1~3Q 누적, 역대 최고)를 기록했습니다. 국내 36.8%·미국 5.8%는 분기 기준 최고치입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">RV 중심 라인업</strong> — 쏘렌토·스포티지·카니발·셀토스 (국내 RV 비중 65.3%)</li><li><strong class="kw">현지 생산 거점</strong> — 미국(조지아)·멕시코(40만 대)·슬로바키아·인도(43.1만 대)</li><li><strong class="kw">신차 효과</strong> — 텔루라이드 후속·신형 셀토스·픽업 타스만</li><li><strong class="kw">글로벌 판매망</strong> — 2025년 역대 최대 판매 313.6만 대</li><li><strong class="kw">미국 관세율 인하</strong> — 25%→15% 조정으로 3Q26 기저효과 약 5,300억 원</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">인도 +38.5%</strong> (2026 3Q 8.9만 대) — 신형 셀토스·쏘렌토·시로스 EV</li><li><strong class="kw">북미 도매 +7.6%</strong> (2026 3Q 30만 대) · 미국 소매 +7.8%</li><li><strong class="kw">서유럽 +16.9%</strong> (2026 3Q 14.5만 대) — 대중화 EV·가격 경쟁력</li><li><strong class="kw">2026 인도 목표 33만 대</strong> (+16%) · 글로벌 점유율 4.0%</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">미국 관세 15%</strong> — 2026 3Q 관세 비용 7,010억 원(전년 1조 2,340억)</li><li><strong class="kw">아중동 -23%</strong> — 중동 분쟁 장기화로 판매 차질</li><li><strong class="kw">중국 -26.8%</strong> — 현지 브랜드·EV 경쟁 심화, 점유율 0.3%</li><li><strong class="kw">ICE 비중 하락</strong> — 2025년 76.1% → 2026 1~3Q 66.2%</li><li><strong class="kw">원자재·환율 변동</strong> — 비철금속 가격 상승·우호적 환율 되돌림 가능성</li></ul></div></div></div></div><div class="pfoot">출처: 기아 2025년 경영실적 발표·2025년 사업보고서·2026년 3분기 경영실적 발표·2026 3Q IR 자료 · 현대차그룹 뉴스룸</div></section><section class="card sec psec" id="rvp"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>RV·PBV (목적기반차량)</h2><div class="kind">차종 구분 · RV(SUV·미니밴) · PBV(PV5·PV7)</div></div><div class="psec-share"><div class="ps"><i>2025 국내 RV 비중</i><b>65.3%</b><span>-0.4%p YoY</span></div><div class="ps"><i>2026 PV5 판매 (1~8월)</i><b>약 3.9만 대</b><span>연간 목표 5.4만 대</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc na"><div class="k">매출 기여도</div><div class="v">비공개</div><div class="s">RV·PBV 별도 미공시</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">RV·PBV 별도 미공시</div></div><div class="mc gold"><div class="k">유럽 C-세그 전기밴</div><div class="v">30.4% 1위</div><div class="s">2026 상반기 PV5 · Dataforce · 12개국 1위</div></div></div></div><div class="blk"><div class="blk-h">PV5 글로벌 판매·RV 비중 <small>2025 연간 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 국내 RV 비중</div><div class="v">65.3%</div><div class="s">2024년 65.7% → -0.4%p</div></div><div class="tile"><div class="k">2025 미국 RV 비중</div><div class="v">75.0%</div><div class="s">서유럽 74.3% · 중국 77.6%</div></div><div class="tile"><div class="k">2026 1~8월 PV5 국내</div><div class="v">19,216대</div><div class="s">+118.4% YoY</div></div><div class="tile"><div class="k">2026 상반기 PV5 유럽</div><div class="v">13,603대</div><div class="s">C-세그 전기밴 30.4% 1위</div></div></div><div class="trend"><div class="trend-cap">PV5 글로벌 판매 누적 (2026, 대)</div><div class="tbars" role="img" aria-label="PV5 글로벌 판매 누적 (2026, 대)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(36.5% + 1px)">1.64만</b><i style="height:36.5%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(59.1% + 1px)">2.66만</b><i style="height:59.1%"></i></div><div class="tlab">1~5월</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(65.1% + 1px)">2.93만</b><i style="height:65.1%"></i></div><div class="tlab">1~6월</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(86.7% + 1px)">약 3.9만</b><i style="height:86.7%"></i></div><div class="tlab">1~8월</div></div></div><div class="trend-note">2025년 출시 첫해 국내 3,836대(8~12월) → 2026년 1Q 16,405대(국내 8,086+해외 8,319), 상반기 29,293대(국내 약 1.5만·유럽 14,013), 1~8월 약 3.9만 대(연간 목표 5.4만 대).</div></div></div></div><div class="blk"><div class="blk-h">PBV 핵심 지표</div><div class="tiles t5"><div class="tile"><div class="k">PV5 2025 국내</div><div class="v">3,836대</div><div class="s">출시 첫해 8~12월 · 초기 인도</div></div><div class="tile"><div class="k">PV5 2026 상반기</div><div class="v">2.93만 대</div><div class="s">국내 약 1.5만 · 유럽 1.40만 대</div></div><div class="tile"><div class="k">유럽 C-세그 전기밴</div><div class="v">30.4%</div><div class="s">2026 상반기 1위 · 덴마크 63%·아일랜드 62%·영국 54%</div></div><div class="tile"><div class="k">화성 EVO 플랜트</div><div class="v">연 10만 대</div><div class="s">East PV5 · West 2027년 15만 대(PV7·PV9)</div></div><div class="tile wide"><div class="k">PBV 컨버전 센터</div><div class="v">연 4만 대</div><div class="s">2025년 9월 가동 · 98개 작업셀</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>RV·PBV 별도 매출·영업이익은 공시되지 않습니다.</li></ul><figure class="irq"><figcaption>2026 3Q 경영실적</figcaption><blockquote>“4분기 국내에선 신차인 셀토스 하이브리드뿐 아니라 쏘렌토·카니발 등 주력 차종의 HEV 판매에 주력하고, 미국에선 셀토스 하이브리드를 신규 출시하며 텔루라이드 하이브리드 생산능력을 확충한다”</blockquote></figure><ul class="pts"><li><strong class="kw">PV5</strong>는 2025년 8월 양산 후 2026년 상반기 글로벌 2.93만 대(유럽 1.40만 대)로 빠르게 성장 — 유럽 C-세그먼트 전기밴 점유율 30.4% 1위.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">기아 주요 시장 RV 판매 비중 (2025)</div><div class="cmpgrid" style="--nw:64px;--vw:74px"><div class="crow"><span class="cn">중국</span><div class="cbar"><i style="width:100.0%"></i></div><b>77.6% (도매)</b></div><div class="crow"><span class="cn">미국</span><div class="cbar"><i style="width:96.6%"></i></div><b>75.0% (소매)</b></div><div class="crow"><span class="cn">서유럽</span><div class="cbar"><i style="width:95.7%"></i></div><b>74.3% (소매)</b></div><div class="crow me"><span class="cn">국내</span><div class="cbar"><i style="width:84.1%"></i></div><b>65.3%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">PBV 판매 목표 (만 대)</div><div class="cmpgrid" style="--nw:101px;--vw:62px"><div class="crow me"><span class="cn">2030년 목표</span><div class="cbar"><i style="width:100.0%"></i></div><b>23.2만 대</b></div><div class="crow me"><span class="cn">2026년 PV5 목표</span><div class="cbar"><i style="width:23.3%"></i></div><b>5.4만 대</b></div></div></div></div><div class="cmpnote">국내 RV 판매 비중은 65.3%로 전년 대비 소폭(-0.4%p) 하락했으나 미국·서유럽 모두 74~75%대. PV5는 2026년 상반기 유럽 C-세그먼트 전기밴 시장점유율 30.4%로 1위에 올랐고, 2030년 PBV 23.2만 대 목표를 제시했습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">PBV 전용 플랫폼 E-GMP.S</strong> — PV5 패신저·카고·샤시캡·WAV</li><li><strong class="kw">화성 EVO 플랜트</strong> — East 10만 대(PV5), West 15만 대(2027.6 PV7·PV9)</li><li><strong class="kw">PBV 컨버전 센터</strong> — 연 4만 대, 98개 작업셀·14개 검사셀</li><li><strong class="kw">PV5 라인업</strong> — 2026년 기본 7종+컨버전 5종 등 12종 추가</li><li><strong class="kw">PV7(2027)·PV9(2029)</strong> — 2030년 PBV 23.2만 대 목표</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">PV5 글로벌 판매 급증</strong> — 2026 상반기 2.93만 대, 1~8월 약 3.9만 대</li><li><strong class="kw">유럽 전기밴 1위</strong> — C-세그먼트 점유율 30.4%, 12개국 1위</li><li><strong class="kw">국내 1~8월 19,216대</strong> (+118.4% YoY)</li><li><strong class="kw">2030년 PBV 23.2만 대 목표</strong> — PV7 2027년·PV9 2029년 출시</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">PBV 초기 수요 변동</strong> — 2026년 8월 국내 판매 1,744대(7월 대비 -29.4%)</li><li><strong class="kw">생산 램프업 부담</strong> — 조립라인 18UPH(설계 능력의 절반 수준)</li><li><strong class="kw">관세·보조금 정책</strong> — 미국 관세·각국 전기차 보조금 축소</li><li><strong class="kw">상용차 경쟁</strong> — 기존 상용차 업체 및 중국 전기밴 공세</li></ul></div></div></div></div><div class="pfoot">출처: 기아 2025년 사업보고서·2026년 3분기 경영실적 발표·2026 3Q IR 자료 · Dataforce(유럽 C-세그 전기밴) · 글로벌오토뉴스·ZDNet 코리아(2026.9)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">기아 연결 · 2026 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>기아는 판매 증가에도 <strong class="kw">2026년 3Q 말 부채비율 59.9%</strong>로 낮은 편이며, 총차입금 1.97조 원 대비 현금·단기금융자산 21.48조 원으로 <strong class="kw">순현금 구조</strong>를 유지합니다.</li><li>2025년 말 61.8%에서 소폭 하락했습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">59.9%<small>부채 37.33조 원 ÷ 자본 62.27조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>37.33조 원</b></li><li><span>자본총계</span><b>62.27조 원</b></li><li><span>총차입금</span><b>1.97조 원</b></li><li><span>현금·단기금융자산</span><b>21.48조 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">61.8%<small>부채 37.79조 원 ÷ 자본 61.19조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>37.79조 원</b></li><li><span>자본총계</span><b>61.19조 원</b></li><li><span>총차입금</span><b>2.73조 원</b></li><li><span>현금·단기금융자산</span><b>22.11조 원</b></li></ul></div></div><div class="note">기아 2025년 결산공고·2026년 3분기 연결검토보고서(요약재무제표) 기준. 총차입금·현금은 StockAnalysis(DART 공시 집계) 기준.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">11건</span></div><ol class="srclist"><li><em>01</em><div><b>기아 2025년 경영실적 발표</b><span>2025년 매출 114.14조·영업이익 9.08조, 글로벌 소매 313.6만 대, 친환경차 74.9만 대(HEV 45.4만·EV 23.8만)</span></div></li><li><em>02</em><div><b>기아 2026년 3분기 경영실적 발표 · IR</b><span>3Q 매출 31.60조·영업이익 1.82조, xEV 36.2%·EV 12.3만 대·HEV 17.2만 대, 시장별 점유율</span></div></li><li><em>03</em><div><b>기아 2026 3Q IR 자료</b><span>전동화 차량 판매 비중(HEV 20.7%·PHEV 0.7%·BEV 14.8%), 2026 1~3Q 소매 2,448천 대(HEV 487천·BEV 319천), 지역별 판매</span></div></li><li><em>04</em><div><b>기아 2025년 사업보고서(제82기)</b><span>생산능력 311.4만 대·가동률 91.6%, 주요 차종, 시장별 판매 전략, 2026년 판매 전략</span></div></li><li><em>05</em><div><b>현대차그룹 뉴스룸</b><span>기아 2026년 3분기 경영실적 발표(2026.10.29) — EV·HEV·PBV 판매 및 시장 점유율</span></div></li><li><em>06</em><div><b>오토데이터(AutoData)</b><span>미국 HEV 시장점유율 — 기아 10.6% (2026 3Q)</span></div></li><li><em>07</em><div><b>Dataforce</b><span>유럽 C-세그먼트 전기밴 시장점유율 — PV5 30.4% 1위 (2026 상반기)</span></div></li><li><em>08</em><div><b>글로벌오토뉴스 · ZDNet 코리아</b><span>PV5 판매·화성 EVO 플랜트·PBV 2030 목표 (2026.9 보도)</span></div></li><li><em>09</em><div><b>SNE리서치 · 하나증권</b><span>미국 HEV 브랜드 점유율(2025년 7월 누적)</span></div></li><li><em>10</em><div><b>기아 2026 3Q 연결검토보고서 · StockAnalysis(DART 공시 집계)</b><span>부채·자본·차입금·현금 (2026-09-30 / 2025-12-31)</span></div></li><li><em>11</em><div><b>회사 공시 수치로 계산</b><span>ICE 비중(전체 − xEV), 2025 1~3Q/2026 1~3Q 소매 증감률, 3Q26 글로벌 BEV 비중</span></div></li></ol><div class="note">파워트레인·차종별 매출·영업이익은 기아가 공시하지 않아 “비공개”로 표기했습니다. ICE와 PHEV 비중은 전체 소매 − xEV 등 공시 수치로 계산한 도출값입니다. 2025년 친환경차 749천 대 중 HEV 454천·BEV 238천을 제외한 PHEV는 약 57천 대(1.8%)로 계산했습니다. PV5 판매는 보도·회사 발표 기준(2026년 1~8월 약 3.9만 대)이며 월별 집계 기준에 따라 소폭 다를 수 있습니다. 2026 3Q 말 부채비율은 연결검토보고서 기준입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#000270">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · 기아(000270) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #000270 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
