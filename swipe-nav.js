@@ -1,4 +1,4 @@
-/* East Renaissance Technology — mobile left/right swipe tab navigation (Soft Fade)
+/* East Renaissance Technology — mobile left/right swipe tab navigation (Soft Pop / Scale)
  *
  * 탭 순서 : 홈(index.html) ↔ 종목분석(chart.html) ↔ 13F(13f.html) ↔ 스터디(study.html)
  * 사용법  : 4개 메인 페이지에 <script src="swipe-nav.js?v=1" defer></script> 한 줄.
@@ -7,11 +7,12 @@
  * - 모바일 touch 전용 · 의존성 0 · 외부 요청 0 · 개인정보 수집/저장 0
  * - 표·차트(svg/canvas)·가로 스크롤 영역·버튼/링크/입력칸 위에서는 스와이프를 무시한다.
  * - 왼쪽으로 쓸기(dx < 0) → 다음 탭, 오른쪽으로 쓸기(dx > 0) → 이전 탭. 끝단에서는 무시.
- * - 전환 효과 "부드러운 페이드(Fade)" — 좌·우 방향과 무관하게 움직임 없는 순수 크로스페이드(260ms ease)
- *     · ::view-transition-old(root): opacity 1 → 0 (260ms ease, mix-blend-mode: normal)
- *     · ::view-transition-new(root): opacity 0 → 1 (260ms ease, mix-blend-mode: normal)
+ * - 전환 효과 "살짝 팝 (Scale)" — 떠나는 화면은 살짝 작아지며 사라지고(1 → 0.96), 새 화면은 살짝 작은 상태에서 톡 커지며 등장(0.94 → 1)
+ *     · ::view-transition-old(root): scale(1) → scale(0.96), opacity 1 → 0 (240ms cubic-bezier(0.22, 1, 0.36, 1), mix-blend-mode: normal)
+ *     · ::view-transition-new(root): scale(0.94) → scale(1), opacity 0 → 1 (280ms cubic-bezier(0.22, 1, 0.36, 1), mix-blend-mode: normal)
+ *     · transform-origin: center center
  *   Cross-document View Transitions(@view-transition { navigation: auto; } + CSS keyframes)로 처리하고,
- *   미지원 브라우저는 이전 화면 exit(opacity 1 → 0, 140ms ease) → 이동 → 새 화면 enter(opacity 0 → 1, 240ms ease)
+ *   미지원 브라우저는 이전 화면 exit(scale 1 → 0.96 + opacity 1 → 0, 130ms) → 이동 → 새 화면 enter(scale 0.94 → 1 + opacity 0 → 1, 260ms)
  *   폴백으로 처리한다. prefers-reduced-motion이면 모두 끈다.
  * - 스와이프 사실만 sessionStorage['er_swipe_dir'] = 'left'|'right' 로 1회성 전달한다(즉시 삭제).
  */
@@ -24,9 +25,11 @@
   var MIN_DX = 72;        // 최소 수평 이동(px)
   var DOM_RATIO = 1.8;    // 수평 우세: |dx| > |dy| * 1.8
   var MAX_MS = 650;       // 최대 허용 시간(ms)
-  var FADE_MS = 260;      // View Transitions 크로스페이드 시간(ms)
-  var EXIT_MS = 140;      // 폴백: 떠나는 화면 fade out 시간(ms)
-  var ENTER_MS = 240;     // 폴백: 도착 화면 fade in 시간(ms)
+  var OLD_MS = 240;       // View Transitions: 떠나는 화면 scale down + fade 시간(ms)
+  var NEW_MS = 280;       // View Transitions: 새 화면 scale pop in 시간(ms)
+  var EXIT_MS = 130;      // 폴백: 떠나는 화면 exit 시간(ms)
+  var ENTER_MS = 260;     // 폴백: 도착 화면 enter 시간(ms)
+  var EASE = 'cubic-bezier(0.22, 1, 0.36, 1)'; // 살짝 팝 이징
   var STORE_KEY = 'er_swipe_dir';
   var STYLE_ID = 'er-swipe-nav-style';
   var IND_ID = 'er-swipe-indicator';
@@ -68,19 +71,19 @@
     try { sessionStorage.removeItem(STORE_KEY); } catch (e) {}
   }
 
-  /* ── 스타일 주입: @view-transition + 부드러운 페이드 keyframes + 폴백 + 인디케이터 ── */
+  /* ── 스타일 주입: @view-transition + 살짝 팝 keyframes + 폴백 + 인디케이터 ── */
   function injectStyle() {
     if (document.getElementById(STYLE_ID)) return;
     var css = ''
       + '@view-transition { navigation: auto; }'
-      /* 부드러운 페이드 (Fade) — 방향과 무관한 순수 크로스페이드 260ms ease */
-      + '@keyframes erFadeOut { from { opacity: 1; } to { opacity: 0; } }'
-      + '@keyframes erFadeIn { from { opacity: 0; } to { opacity: 1; } }'
-      + '::view-transition-old(root) { animation: erFadeOut ' + FADE_MS + 'ms ease both; mix-blend-mode: normal; }'
-      + '::view-transition-new(root) { animation: erFadeIn ' + FADE_MS + 'ms ease both; mix-blend-mode: normal; }'
-      /* 폴백(View Transitions 미지원): exit(opacity 1 → 0, 140ms ease) → enter(opacity 0 → 1, 240ms ease) */
-      + 'html.er-swipe-exit { animation: erFadeOut ' + EXIT_MS + 'ms ease both; }'
-      + 'html.er-swipe-enter { animation: erFadeIn ' + ENTER_MS + 'ms ease both; }'
+      /* 살짝 팝 (Scale) — old: scale(1) → scale(0.96) + opacity 1 → 0 (240ms), new: scale(0.94) → scale(1) + opacity 0 → 1 (280ms) */
+      + '@keyframes erPopOut { from { transform: scale(1); opacity: 1; } to { transform: scale(0.96); opacity: 0; } }'
+      + '@keyframes erPopIn { from { transform: scale(0.94); opacity: 0; } to { transform: scale(1); opacity: 1; } }'
+      + '::view-transition-old(root) { animation: erPopOut ' + OLD_MS + 'ms ' + EASE + ' both; mix-blend-mode: normal; transform-origin: center center; }'
+      + '::view-transition-new(root) { animation: erPopIn ' + NEW_MS + 'ms ' + EASE + ' both; mix-blend-mode: normal; transform-origin: center center; }'
+      /* 폴백(View Transitions 미지원): exit(scale 1 → 0.96, opacity 1 → 0, 130ms) → enter(scale 0.94 → 1, opacity 0 → 1, 260ms) */
+      + 'html.er-swipe-exit { animation: erPopOut ' + EXIT_MS + 'ms ' + EASE + ' both; transform-origin: center center; }'
+      + 'html.er-swipe-enter { animation: erPopIn ' + ENTER_MS + 'ms ' + EASE + ' both; transform-origin: center center; }'
       + '@media (prefers-reduced-motion: reduce) { html.er-swipe-exit, html.er-swipe-enter { animation: none; } ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*), ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; } }'
       + '#' + IND_ID + ' { position: fixed; top: 50%; transform: translateY(-50%); z-index: 2147483000; pointer-events: none; padding: 7px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; line-height: 1.1; letter-spacing: 0.01em; color: #e6cf9c; background: rgba(11, 18, 32, 0.88); border: 1px solid rgba(230, 207, 156, 0.45); box-shadow: 0 6px 18px rgba(2, 6, 16, 0.35); opacity: 0; white-space: nowrap; }'
       + '#' + IND_ID + '.er-left { left: 10px; }'
@@ -92,8 +95,8 @@
   }
 
   /* ── 도착 페이지 처리 ──
-   *  - View Transitions 지원: ::view-transition-old/new(root) 크로스페이드가 그대로 재생 (260ms ease)
-   *  - 미지원 폴백: enter 페이드(opacity 0 → 1, 240ms ease)
+   *  - View Transitions 지원: ::view-transition-old/new(root) 살짝 팝(old 240ms / new 280ms)이 그대로 재생
+   *  - 미지원 폴백: enter 팝(scale 0.94 → 1, opacity 0 → 1, 260ms)
    *  - prefers-reduced-motion: 효과 없음
    *  - 저장된 스와이프 표시는 어느 경우든 1회성으로 즉시 삭제 */
   var arrivedDir = '';
@@ -115,7 +118,7 @@
     if (supportsCrossDocVT()) {
       arrivedDir = dir;
       // 안전 정리 타이머(느린 첫 렌더 대비, pagereveal에서 더 일찍 정리한다)
-      setTimeout(function () { if (arrivedDir === dir) arrivedDir = ''; }, FADE_MS + 3000);
+      setTimeout(function () { if (arrivedDir === dir) arrivedDir = ''; }, NEW_MS + 3000);
       return;
     }
 
@@ -127,7 +130,7 @@
     if (!arrivedDir) return;
     var dir = arrivedDir;
     arrivedDir = '';
-    if (ev && ev.viewTransition) return; // VT 크로스페이드가 처리한다
+    if (ev && ev.viewTransition) return; // VT 살짝 팝 전환이 처리한다
     // 이 탐색에서 View Transition이 시작되지 않았으면 폴백 enter 재생
     if (!prefersReducedMotion()) playEnterFallback(dir);
   }
@@ -173,7 +176,7 @@
     }
   }
 
-  /* ── 전환 시작: 스와이프 표시 저장 + (VT 지원) 즉시 이동 / (폴백) exit 페이드 후 이동 ── */
+  /* ── 전환 시작: 스와이프 표시 저장 + (VT 지원) 즉시 이동 / (폴백) exit 살짝 팝 후 이동 ── */
   var navigating = false;
   function beginSwipeNav(dir, file) {
     if (navigating) return;
@@ -187,7 +190,7 @@
       return;
     }
 
-    // 폴백: 떠나는 화면을 140ms 페이드아웃한 뒤 이동 (도착 페이지에서 240ms 페이드인)
+    // 폴백: 떠나는 화면을 130ms 살짝 작아지며 사라지게 한 뒤 이동 (도착 페이지에서 260ms 살짝 팝 등장)
     var root = document.documentElement;
     if (!root || !root.classList) { navigateTo(file); return; }
     root.classList.add('er-swipe-exit');
