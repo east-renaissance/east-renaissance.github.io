@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="CJ제일제당(097950) 사업분야 상세 리포트 — 라이프스타일식품 · 핵심소재 · 기술소재 · 물류 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>CJ제일제당 (097950) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#097950">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">CJ CheilJedang Corporation · Business Detail</p>
+    <h1>CJ제일제당 사업분야 상세<span class="code">097950</span></h1>
+    <div class="sub">동일 발행기업(097950) · 보통주 · 우선주(097955) 상장 · 식품·핵심소재·기술소재·물류 4축 상세 리포트</div>
+    <div class="chips"><span class="tag">식품·바이오 (식품·아미노산·소재·물류)</span><span class="badge">1~3Q 영업이익 8,047억(-21.8%) · 핵심소재 3Q 1,085억(+36%) · 부채비율 165.8%</span><span class="tag">4대 사업부문 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#food"><b>01</b>라이프스타일식품</a><a href="#core"><b>02</b>핵심소재 (BIO)</a><a href="#tech"><b>03</b>기술소재</a><a href="#logistics"><b>04</b>물류 (CJ대한통운)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">CJ제일제당 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">27조 3,426억 원</div><div class="s">영업이익 1조 2,336억 · 당기순이익 -4,170억(적자)</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">21조 8,684억 원</div><div class="s">-0.1% YoY · 3Q 7조 3,952억(-0.6%)</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">8,047억 원</div><div class="s">-21.8% YoY · 3Q 3,090억(-10.8%)</div></div><div class="kpi"><div class="k">주당배당금 (2025)</div><div class="v">7,500원</div><div class="s">중간배당 포함 · 2024년 5,500원 → +36.4%</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>라이프스타일식품 · 핵심소재 · 기술소재 · 물류</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#food" aria-label="라이프스타일식품 상세 섹션으로 이동"><span class="num">01</span><span class="nm">라이프스타일식품<em>Food</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">35.2%</b><span class="cs">9조 6,318억 원 (연결)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">34.5%</b><span class="cs">7조 5,389억 원 (연결)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">설탕 77%·햇반 66%</b><span class="cs">2025 순매출 9조 6,318억 · 영업이익 4,088억 · 1~3Q26 영업이익 2,874억 · 3Q 매출 2조 5,744억(+3.8%)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 순매출 9조 6,318억(35.2%)·영업이익 4,088억 → 1~3Q26 2,874억(+2.7%) · 3Q 매출 2조 5,744억(+3.8%)·1,187억 · 해외 1조 5,093억</span></td></tr><tr><th scope="row" class="axis"><a href="#core" aria-label="핵심소재 (BIO) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">핵심소재<em>Core Materials</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">19.1%</b><span class="cs">5조 2,192억 원 (연결)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">19.4%</b><span class="cs">4조 2,388억 원 (연결)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">영업이익 1,085억</b><span class="cs">2025 순매출 5조 2,192억 · 영업이익 3,335억 · 1~3Q26 영업이익 2,593억 · 3Q 1,085억(+36.0%)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 순매출 5조 2,192억(19.1%)·영업이익 3,335억 → 1~3Q26 2,593억 · 3Q26 매출 1조 4,230억(+7.0%)·1,085억(+36.0%) · 아미노산·핵산 세계 1위</span></td></tr><tr><th scope="row" class="axis"><a href="#tech" aria-label="기술소재 상세 섹션으로 이동"><span class="num">03</span><span class="nm">기술소재<em>Technical Materials</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">2.9%</b><span class="cs">7,943억 원 (연결)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">3.1%</b><span class="cs">6,745억 원 (연결)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">매출 2,326억</b><span class="cs">2025 순매출 7,943억 · 영업손실 -148억 · 1~3Q26 영업손실 -334억 · 3Q 매출 2,326억(+20.2%)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 순매출 7,943억(2.9%)·영업손실 -148억 → 1~3Q26 -334억 · 3Q26 매출 2,326억(+20.2%)·영업손실 -242억</span></td></tr><tr><th scope="row" class="axis"><a href="#logistics" aria-label="물류 (CJ대한통운) 상세 섹션으로 이동"><span class="num">04</span><span class="nm">물류<em>Logistics</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">42.8%</b><span class="cs">11조 6,973억 원 (연결)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">43.0%</b><span class="cs">9조 4,163억 원 (연결)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">글로벌 3조 3,699억</b><span class="cs">2025 순매출 11조 6,973억 · 영업이익 5,061억 · 1~3Q26 영업이익 2,915억 · CL·택배·글로벌·건설</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 순매출 11조 6,973억(42.8%)·영업이익 5,061억 → 1~3Q26 2,915억(-24.2%) · CL 2조 7,609억·택배 2조 9,308억·글로벌 3조 3,699억·건설 8,736억</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 비중은 사업부문 순매출(연결) 기준이며, 영업이익 기여도는 부문 영업이익 합계(8,047억 원, 2026년 1~3분기) 대비 비중입니다.</div></div>
+    <p class="intro">CJ그룹의 식품·바이오 핵심 계열사로, 라이프스타일식품(가공식품·HMR·설탕·밀가루·식용유), 핵심소재(사료용 아미노산·조미소재), 기술소재(PHA·알지네이트·효소), 물류(CJ대한통운) 4개 부문을 운영합니다. 2025년 연결 매출 27조 3,426억 원(+0.4%)·영업이익 1조 2,336억 원(-15.0%)·당기순이익 -4,170억 원(적자 전환), 2026년 1~3분기(중단영업 F&amp;C 제외) 매출 21조 8,684억 원(-0.1%)·영업이익 8,047억 원(-21.8%)·세전이익 2,668억 원(-56.4%)을 기록했습니다. 3분기 매출 7조 3,952억 원·영업이익 3,090억 원이며, CJ대한통운을 제외하면 매출 4조 2,300억(+5.7%)·영업이익 2,030억 원(+6.9%)입니다. 2025년 결산과 중간배당을 합한 보통주 주당배당금은 7,500원(2024년 5,500원)입니다.</p>
+    <div class="segs"><span class="seg">라이프스타일식품</span><span class="seg">핵심소재 (BIO)</span><span class="seg">기술소재</span><span class="seg">물류 (CJ대한통운)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 사업부문별 순매출 비중 (연결)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (순매출 27조 3,426억)</span><b>라이프스타일식품 35.2% · 핵심소재 19.1% · 기술소재 2.9% · 물류 42.8%</b></div><div class="stack"><span style="width:35.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="라이프스타일식품 35.2%">35.2%</span><span style="width:19.1%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="핵심소재 19.1%">19.1%</span><span style="width:2.9%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="기술소재 2.9%"></span><span style="width:42.8%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="물류 42.8%">42.8%</span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (순매출 21조 8,684억)</span><b>라이프스타일식품 34.5% · 핵심소재 19.4% · 기술소재 3.1% · 물류 43%</b></div><div class="stack"><span style="width:34.5%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="라이프스타일식품 34.5%">34.5%</span><span style="width:19.4%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="핵심소재 19.4%">19.4%</span><span style="width:3.1%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="기술소재 3.1%"></span><span style="width:43%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="물류 43%">43%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>라이프스타일식품</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>핵심소재</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>기술소재</span><span><i style="background:#8c764e"></i>물류</span></div></div>
+    <div class="note">사업보고서·분기보고서의 사업부문별 매출·영업이익 표(순매출, 연결) 기준 비중(%). 2025년 라이프스타일식품 9조 6,318억·핵심소재 5조 2,192억·기술소재 7,943억·물류 11조 6,973억(합계 27조 3,426억), 2026년 1~3분기 라이프스타일식품 7조 5,389억·핵심소재 4조 2,388억·기술소재 6,745억·물류 9조 4,163억(합계 21조 8,684억)입니다. 부문 총매출 기준(내부매출 포함)으로는 2026년 1~3분기 라이프스타일식품 11조 8,475억·핵심소재 6조 250억·기술소재 1조 522억·물류 10조 3,843억 원입니다. 2026년 1~3분기 수치는 2026년 3월 매각이 종결된 F&amp;C부문 14개사를 중단영업으로 제외한 계속영업 기준입니다.</div>
+  </section>
+
+  <section class="card sec psec" id="food"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>라이프스타일식품</h2><div class="kind">식품 · 가공식품·HMR(햇반·비비고)·냉동(만두·김치)·육가공(캔햄)·설탕·밀가루·식용유·해외(미주·유럽·중국·베트남)</div></div><div class="psec-share"><div class="ps"><i>2025 순매출 비중</i><b>35.2%</b><span>9조 6,318억 원 (연결)</span></div><div class="ps"><i>2026 1~3Q 순매출 비중</i><b>34.5%</b><span>7조 5,389억 원 (연결)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">34.5%</div><div class="s">2025년 9조 6,318억(35.2%) → 2026 1~3Q 7조 5,389억(34.5%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">35.7%</div><div class="s">2025년 4,088억(33.1%) → 2026 1~3Q 2,874억(35.7%) · 부문 영업이익 합계 8,047억 대비</div></div><div class="mc gold"><div class="k">국내 시장점유율</div><div class="v">설탕 77%·햇반 66%</div><div class="s">밀가루 58%·캔햄 65%·냉동만두 42% · 닐슨코리아 2025년 소매 기준</div></div></div></div><div class="blk"><div class="blk-h">라이프스타일식품 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 순매출</div><div class="v">9조 6,318억</div><div class="s">연결 순매출의 35.2% · 영업이익 4,088억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">2,874억</div><div class="s">+2.7% YoY (1~3Q25 2,798억)</div></div><div class="tile"><div class="k">3Q26 매출</div><div class="v">2조 5,744억</div><div class="s">+3.8% YoY · 영업이익 1,187억</div></div><div class="tile"><div class="k">3Q26 해외 매출</div><div class="v">1조 5,093억</div><div class="s">+3.7% YoY · 유럽 +26%·베트남 +14%·중국 +8%·미주 +3%</div></div></div><div class="trend"><div class="trend-cap">라이프스타일식품 순매출 (억 원)</div><div class="tbars" role="img" aria-label="라이프스타일식품 순매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(81.8% + 1px)">9조 4,542</b><i style="height:81.8%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(87.7% + 1px)">9조 6,318</b><i style="height:87.7%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(18.0% + 1px)">7조 5,389</b><i style="height:18.0%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">라이프스타일식품 순매출(억 원, 연결). 2024년 9조 4,542억 → 2025년 9조 6,318억(+1.9%) → 2026년 1~3분기 7조 5,389억. 부문 영업이익은 2024년 5,797억 → 2025년 4,088억 → 2026년 1~3분기 2,874억 원입니다(1~3Q25 2,798억 원).</div></div></div></div><div class="blk"><div class="blk-h">라이프스타일식품 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">해외 식품 3Q26</div><div class="v">매출 1조 5,093억</div><div class="s">+3.7% YoY · 해외 비중 58.6%</div></div><div class="tile"><div class="k">국내 식품 3Q26</div><div class="v">매출 1조 651억</div><div class="s">+3.9% YoY · 가정간편식·냉동·김치</div></div><div class="tile"><div class="k">설탕·밀가루</div><div class="v">점유율 77%·58%</div><div class="s">닐슨코리아 2025년 소매 기준</div></div><div class="tile"><div class="k">햇반·캔햄·냉동만두</div><div class="v">점유율 66%·65%·42%</div><div class="s">2025년 소매 · 2024년 70%·64%·45%</div></div><div class="tile wide"><div class="k">부문 총매출</div><div class="v">1~3Q26 11조 8,475억</div><div class="s">내부매출 포함 · 순매출 7조 5,389억</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>라이프스타일식품은 가공식품(햇반·비비고·김치·냉동만두), 육가공(캔햄·스팸), 설탕·밀가루·식용유 등 기초 식품, 해외 식품 사업으로 구성됩니다.</li></ul><figure class="irq"><figcaption>CJ제일제당 2026년 3분기 실적발표</figcaption><blockquote>“라이프스타일식품 매출 2조 5,744억 원(+3.8%), 영업이익 1,187억 원. 해외 매출 1조 5,093억 원(+3.7%)으로 미주 +3%, 유럽 +26%, 중국 +8%, 베트남 +14% 성장”</blockquote></figure><figure class="irq"><figcaption>CJ제일제당 2026년 3분기 실적발표</figcaption><blockquote>“국내 매출 1조 651억 원(+3.9%). 가정간편식·냉동 식품 등 주력 제품 성장세 지속”</blockquote></figure><ul class="pts"><li><strong class="kw">라이프스타일식품은 2026년 1~3분기 순매출 7조 5,389억 원·영업이익 2,874억 원</strong> 으로 매출(34.5%)과 이익(35.7%) 모두 4개 부문 중 최대입니다.</li><li>영업이익은 전년 동기(2,798억 원) 대비 2.7% 늘어 완만한 성장을 이어갔습니다.</li><li><strong class="kw">해외 식품이 성장을 견인</strong>합니다.</li><li>3분기 해외 매출은 1조 5,093억 원(+3.7%)으로 매출의 58.6%를 차지했고, 국내는 1조 651억 원(+3.9%)입니다.</li><li>국내 소매 점유율은 설탕 77%·밀가루 58%·캔햄 65%·햇반 66%·냉동만두 42%(닐슨코리아, 2025년)입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">라이프스타일식품 2026 3Q 매출 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:64px"><div class="crow me"><span class="cn">해외</span><div class="cbar"><i style="width:100.0%"></i></div><b>1조 5,093</b></div><div class="crow"><span class="cn">국내</span><div class="cbar"><i style="width:70.6%"></i></div><b>1조 651</b></div></div></div><div class="cmpcard"><div class="cmp-cap">라이프스타일식품 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:41px"><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:100.0%"></i></div><b>5,797</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:70.5%"></i></div><b>4,088</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:49.6%"></i></div><b>2,874</b></div></div></div></div><div class="cmpnote">라이프스타일식품의 2026년 3분기 매출은 해외 1조 5,093억 원(+3.7%)·국내 1조 651억 원(+3.9%)입니다. 1~3분기 부문 총매출은 11조 8,475억 원, 순매출은 7조 5,389억 원입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 종합식품 1위</strong> — 설탕 77%·밀가루 58%·햇반 66%·캔햄 65%</li><li><strong class="kw">비비고·햇반 글로벌 브랜드</strong> — 3Q26 해외 매출 1조 5,093억</li><li><strong class="kw">미주·유럽·중국·베트남 생산기지</strong> — 유럽 +26%·베트남 +14%</li><li><strong class="kw">R&amp;D·제조 기술력</strong> — HMR 신제품·프리미엄화</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">해외 식품 성장</strong> — 유럽 +26%·베트남 +14%·중국 +8%</li><li><strong class="kw">가정간편식·냉동</strong> — 국내 +3.9%</li><li><strong class="kw">K-푸드 글로벌 확산</strong> — 비비고·김치</li><li><strong class="kw">F&amp;C 매각 종결</strong> — 2026년 3월 저수익 사업 정리</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">영업이익 정체</strong> — 1~3Q26 +2.7% YoY</li><li><strong class="kw">국내 식품 수요 둔화</strong> — 내수 성장 제한</li><li><strong class="kw">원가·판관비 상승</strong> — 곡물·포장재·인건비</li><li><strong class="kw">경쟁 심화</strong> — 오리온·농심·풀무원</li></ul></div></div></div></div><div class="pfoot">출처: CJ제일제당 2025년 사업보고서(제19기) · 2026년 3분기 분기보고서 · CJ제일제당 2026년 3분기 실적발표 · 닐슨코리아</div></section><section class="card sec psec" id="core"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>핵심소재 (BIO)</h2><div class="kind">아미노산·조미소재 · 사료용 아미노산(라이신·메치오닌·트립토판·발린·아르지닌)·조미소재(핵산·MSG)·Specialty Nutrition</div></div><div class="psec-share"><div class="ps"><i>2025 순매출 비중</i><b>19.1%</b><span>5조 2,192억 원 (연결)</span></div><div class="ps"><i>2026 1~3Q 순매출 비중</i><b>19.4%</b><span>4조 2,388억 원 (연결)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">19.4%</div><div class="s">2025년 5조 2,192억(19.1%) → 2026 1~3Q 4조 2,388억(19.4%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">32.2%</div><div class="s">2025년 3,335억(27.0%) → 2026 1~3Q 2,593억(32.2%) · 부문 영업이익 합계 8,047억 대비</div></div><div class="mc gold"><div class="k">핵심소재 3Q26</div><div class="v">영업이익 1,085억</div><div class="s">매출 1조 4,230억(+7.0%) · 영업이익 +36.0% · 사료용 아미노산·조미소재</div></div></div></div><div class="blk"><div class="blk-h">핵심소재 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 순매출</div><div class="v">5조 2,192억</div><div class="s">연결 순매출의 19.1% · 영업이익 3,335억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">2,593억</div><div class="s">-16.7% YoY (1~3Q25 3,112억)</div></div><div class="tile"><div class="k">3Q26 매출</div><div class="v">1조 4,230억</div><div class="s">+7.0% YoY · 영업이익 1,085억(+36.0%)</div></div><div class="tile"><div class="k">부문 영업이익률</div><div class="v">6.1%</div><div class="s">2026 1~3Q 2,593억 ÷ 4조 2,388억 (3Q 7.6%)</div></div></div><div class="trend"><div class="trend-cap">핵심소재 순매출 (억 원)</div><div class="tbars" role="img" aria-label="핵심소재 순매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(71.0% + 1px)">5조 4,205</b><i style="height:71.0%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(61.0% + 1px)">5조 2,192</b><i style="height:61.0%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(11.9% + 1px)">4조 2,388</b><i style="height:11.9%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">핵심소재(사료용 아미노산·조미소재) 순매출(억 원, 연결). 2024년 5조 4,205억 → 2025년 5조 2,192억(-3.7%) → 2026년 1~3분기 4조 2,388억. 부문 영업이익은 2024년 3,318억 → 2025년 3,335억 → 2026년 1~3분기 2,593억 원입니다(1~3Q25 3,112억 원).</div></div></div></div><div class="blk"><div class="blk-h">핵심소재 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">사료용 아미노산</div><div class="v">라이신·메치오닌·트립토판</div><div class="s">발린·아르지닌 등 · 세계 1위 그린 BIO</div></div><div class="tile"><div class="k">조미소재</div><div class="v">핵산 세계 1위</div><div class="s">핵산·MSG·천연 조미소재</div></div><div class="tile"><div class="k">3Q26 실적</div><div class="v">매출 1조 4,230억</div><div class="s">영업이익 1,085억(+36.0%) · 판매 확대·수익성 개선</div></div><div class="tile"><div class="k">1~3Q26</div><div class="v">매출 4조 2,388억</div><div class="s">영업이익 2,593억 · 부문 영업이익의 32.2%</div></div><div class="tile wide"><div class="k">Specialty Nutrition</div><div class="v">고부가 아미노산</div><div class="s">동물영양·식품·헬스케어용 고기능성 소재</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>핵심소재 부문은 사료용 아미노산(라이신·메치오닌·트립토판·발린·아르지닌), 조미소재(핵산·MSG), Specialty Nutrition 등 발효 기반 바이오 소재를 생산합니다.</li></ul><figure class="irq"><figcaption>CJ제일제당 2026년 3분기 실적발표</figcaption><blockquote>“핵심소재 매출 1조 4,230억 원(+7.0%), 영업이익 1,085억 원(+36.0%). 사료용 아미노산 판매 확대와 조미소재 수익성 개선이 기여했다”</blockquote></figure><figure class="irq"><figcaption>CJ제일제당 2026년 3분기 실적발표</figcaption><blockquote>“핵심소재 1~3분기 매출 4조 2,388억 원, 영업이익 2,593억 원”</blockquote></figure><ul class="pts"><li><strong class="kw">핵심소재는 2026년 1~3분기 영업이익 2,593억 원</strong> 으로 부문 영업이익의 32.2%를 차지하며 라이프스타일식품(35.7%)에 이어 두 번째 이익 축입니다.</li><li>3분기에는 매출 1조 4,230억 원(+7.0%)·영업이익 1,085억 원(+36.0%)으로 수익성이 크게 개선됐습니다.</li><li><strong class="kw">사료용 아미노산과 핵산(조미소재)에서 세계 1위</strong> 지위를 보유하고 있습니다.</li><li>2025년에는 매출 5조 2,192억 원·영업이익 3,335억 원으로 이익률 6.4%를 냈습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">핵심소재 2026 분기 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:41px"><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>1,085</b></div><div class="crow"><span class="cn">1Q26</span><div class="cbar"><i style="width:82.3%"></i></div><b>893</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:56.7%"></i></div><b>615</b></div></div></div><div class="cmpcard"><div class="cmp-cap">핵심소재 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:41px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>3,335</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:99.5%"></i></div><b>3,318</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:77.8%"></i></div><b>2,593</b></div></div></div></div><div class="cmpnote">핵심소재 2026년 1~3분기 매출은 4조 2,388억 원, 영업이익은 2,593억 원입니다. 3분기 매출은 전년 동기 대비 7.0% 늘고 영업이익은 36.0% 늘었습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">사료용 아미노산 세계 1위</strong> — 라이신·메치오닌·트립토판·발린</li><li><strong class="kw">핵산(조미소재) 세계 1위</strong> — 발효·정제 기술</li><li><strong class="kw">글로벌 생산기지</strong> — 중국·인도네시아·말레이시아·브라질·미국</li><li><strong class="kw">그린 BIO 원가 경쟁력</strong> — 옥수수·발효 기반 수직계열화</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">사료용 아미노산 판매 확대</strong> — 3Q26 매출 +7.0%</li><li><strong class="kw">조미소재 수익성 개선</strong> — 3Q26 영업이익 +36.0%</li><li><strong class="kw">Specialty Nutrition</strong> — 고부가 아미노산</li><li><strong class="kw">바이오 소재 확장</strong> — PHA 등 기반 소재</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">아미노산 판가 변동</strong> — 중국 증설·경쟁</li><li><strong class="kw">원료(옥수수·설탕) 가격</strong> — 원가 민감</li><li><strong class="kw">1~3Q26 영업이익 -16.7%</strong> — 3분기 회복 전 분기 부진</li><li><strong class="kw">환율·물류비</strong> — 수출 비중 높음</li></ul></div></div></div></div><div class="pfoot">출처: CJ제일제당 2025년 사업보고서(제19기) · 2026년 3분기 분기보고서 · CJ제일제당 2026년 3분기 실적발표</div></section><section class="card sec psec" id="tech"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>기술소재</h2><div class="kind">바이오 소재 · PHA(세계 최초 amorphous PHA 양산)·알지네이트·효소·바이오 기반 고분자·기능성 소재</div></div><div class="psec-share"><div class="ps"><i>2025 순매출 비중</i><b>2.9%</b><span>7,943억 원 (연결)</span></div><div class="ps"><i>2026 1~3Q 순매출 비중</i><b>3.1%</b><span>6,745억 원 (연결)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">3.1%</div><div class="s">2025년 7,943억(2.9%) → 2026 1~3Q 6,745억(3.1%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">-4.1%</div><div class="s">2025년 -148억(-1.2%) → 2026 1~3Q -334억(-4.1%) · 부문 영업이익 합계 8,047억 대비</div></div><div class="mc gold"><div class="k">기술소재 3Q26</div><div class="v">매출 2,326억</div><div class="s">+20.2% YoY · 영업손실 -242억 · PHA·알지네이트·효소</div></div></div></div><div class="blk"><div class="blk-h">기술소재 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 순매출</div><div class="v">7,943억</div><div class="s">연결 순매출의 2.9% · 영업손실 -148억</div></div><div class="tile"><div class="k">2026 1~3Q 영업손실</div><div class="v">-334억</div><div class="s">1~3Q25 -323억 → 적자 확대</div></div><div class="tile"><div class="k">3Q26 매출</div><div class="v">2,326억</div><div class="s">+20.2% YoY · 영업손실 -242억</div></div><div class="tile"><div class="k">부문 총매출</div><div class="v">1~3Q26 1조 522억</div><div class="s">순매출 6,745억 · 내부매출 포함</div></div></div><div class="trend"><div class="trend-cap">기술소재 순매출 (억 원)</div><div class="tbars" role="img" aria-label="기술소재 순매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(92.3% + 1px)">8,770</b><i style="height:92.3%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(64.8% + 1px)">7,943</b><i style="height:64.8%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(24.8% + 1px)">6,745</b><i style="height:24.8%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">기술소재 순매출(억 원, 연결). 2024년 8,770억 → 2025년 7,943억(-9.4%) → 2026년 1~3분기 6,745억. 부문 영업손익은 2024년 199억 → 2025년 -148억 → 2026년 1~3분기 -334억 원입니다(1~3Q25 -323억 원).</div></div></div></div><div class="blk"><div class="blk-h">기술소재 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">PHA</div><div class="v">세계 최초 amorphous PHA 양산</div><div class="s">바이오 기반 생분해성 고분자</div></div><div class="tile"><div class="k">알지네이트</div><div class="v">바이오 소재</div><div class="s">식품·의료용 알지네이트</div></div><div class="tile"><div class="k">효소</div><div class="v">산업용 효소</div><div class="s">제지·섬유·식품용</div></div><div class="tile"><div class="k">3Q26 손익</div><div class="v">매출 2,326억·영업손실 -242억</div><div class="s">매출 +20.2% · 적자 지속</div></div><div class="tile wide"><div class="k">1~3Q26</div><div class="v">매출 6,745억·영업손실 -334억</div><div class="s">부문 영업이익률 -4.9%</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>기술소재 부문은 바이오 기반 고분자(PHA·알지네이트), 산업용 효소, 기능성 소재 등을 생산하는 신소재 부문입니다.</li></ul><figure class="irq"><figcaption>CJ제일제당 2026년 3분기 실적발표</figcaption><blockquote>“기술소재 매출 2,326억 원(+20.2%), 영업손실 -242억 원”</blockquote></figure><figure class="irq"><figcaption>CJ제일제당 2025년 사업보고서</figcaption><blockquote>“기술소재 부문은 독자 미생물 발효 기술을 바탕으로 세계 최초 amorphous PHA를 양산하며 바이오 기반 고분자 소재 사업으로 영역을 확장하고 있다”</blockquote></figure><ul class="pts"><li><strong class="kw">기술소재는 4개 부문 중 유일하게 적자</strong>로, 2025년 -148억 원 → 2026년 1~3분기 -334억 원으로 적자가 확대됐습니다.</li><li>다만 3분기 매출은 2,326억 원(+20.2%)으로 성장세를 이어갔습니다.</li><li><strong class="kw">PHA·알지네이트·효소 등 바이오 기반 소재</strong>로, 매출 비중은 3.1%에 불과하지만 장기 성장 잠재력을 가진 축입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">기술소재 매출·영업손익 추이 (억 원)</div><div class="cmpgrid" style="--nw:122px;--vw:41px"><div class="crow me"><span class="cn">2025 매출</span><div class="cbar"><i style="width:100.0%"></i></div><b>7,943</b></div><div class="crow"><span class="cn">2026 1~3Q 매출</span><div class="cbar"><i style="width:84.9%"></i></div><b>6,745</b></div><div class="crow"><span class="cn">2026 1~3Q 영업손익</span><div class="cbar"><i style="width:2.0%"></i></div><b>-334</b></div></div></div><div class="cmpcard"><div class="cmp-cap">기술소재 영업손익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:36px"><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:100.0%"></i></div><b>199</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:2.0%"></i></div><b>-148</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:2.0%"></i></div><b>-334</b></div></div></div></div><div class="cmpnote">기술소재는 2024년 199억 원 흑자에서 2025년 -148억 원, 2026년 1~3분기 -334억 원으로 적자가 이어지고 있습니다. 3분기 매출은 2,326억 원(+20.2%)입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">세계 최초 amorphous PHA 양산</strong> — 생분해성 바이오 고분자</li><li><strong class="kw">알지네이트</strong> — 식품·의료용 바이오 소재</li><li><strong class="kw">산업용 효소</strong> — 발효·정제 기술 기반</li><li><strong class="kw">미생물 발효 기술</strong> — CJ제일제당 BIO R&amp;D</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">PHA 상업화</strong> — 친환경 포장·소재 수요</li><li><strong class="kw">바이오 고분자 확장</strong> — 석유계 대체</li><li><strong class="kw">매출 +20.2%</strong> — 3Q26</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">적자 확대</strong> — 1~3Q26 -334억</li><li><strong class="kw">신소재 상업화 속도</strong> — 고객 인증·양산</li><li><strong class="kw">원가·설비 투자</strong></li><li><strong class="kw">글로벌 경기</strong> — 산업용 소재 수요</li></ul></div></div></div></div><div class="pfoot">출처: CJ제일제당 2025년 사업보고서(제19기) · 2026년 3분기 분기보고서 · CJ제일제당 2026년 3분기 실적발표</div></section><section class="card sec psec" id="logistics"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>물류 (CJ대한통운)</h2><div class="kind">물류 · CJ대한통운(CL 계약물류·택배·글로벌 포워딩·건설)·e-풀필먼트·국제택배</div></div><div class="psec-share"><div class="ps"><i>2025 순매출 비중</i><b>42.8%</b><span>11조 6,973억 원 (연결)</span></div><div class="ps"><i>2026 1~3Q 순매출 비중</i><b>43.0%</b><span>9조 4,163억 원 (연결)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">43.0%</div><div class="s">2025년 11조 6,973억(42.8%) → 2026 1~3Q 9조 4,163억(43.0%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">36.2%</div><div class="s">2025년 5,061억(41.0%) → 2026 1~3Q 2,915억(36.2%) · 부문 영업이익 합계 8,047억 대비</div></div><div class="mc gold"><div class="k">물류 사업별 매출</div><div class="v">글로벌 3조 3,699억</div><div class="s">1~3Q26 · CL 2조 7,609억·택배 2조 9,308억·건설 8,736억</div></div></div></div><div class="blk"><div class="blk-h">물류 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 순매출</div><div class="v">11조 6,973억</div><div class="s">연결 순매출의 42.8% · 영업이익 5,061억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">2,915억</div><div class="s">-24.2% YoY (1~3Q25 3,844억)</div></div><div class="tile"><div class="k">물류 2025 영업이익</div><div class="v">5,061억</div><div class="s">영업이익률 4.3% · 2026 1~3Q 3.1%</div></div><div class="tile"><div class="k">부문 영업이익률</div><div class="v">3.1%</div><div class="s">2026 1~3Q 2,915억 ÷ 9조 4,163억</div></div></div><div class="trend"><div class="trend-cap">물류 부문 순매출 (억 원)</div><div class="tbars" role="img" aria-label="물류 부문 순매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(62.2% + 1px)">11조 4,880</b><i style="height:62.2%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(67.4% + 1px)">11조 6,973</b><i style="height:67.4%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(10.4% + 1px)">9조 4,163</b><i style="height:10.4%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">물류(CJ대한통운) 부문 순매출(억 원, 연결). 2024년 11조 4,880억 → 2025년 11조 6,973억(+1.8%) → 2026년 1~3분기 9조 4,163억. 부문 영업이익은 2024년 5,208억 → 2025년 5,061억 → 2026년 1~3분기 2,915억 원입니다(1~3Q25 3,844억 원).</div></div></div></div><div class="blk"><div class="blk-h">물류 주요 지표 (2026 1~3Q)</div><div class="tiles t5"><div class="tile"><div class="k">CL (계약물류)</div><div class="v">2조 7,609억</div><div class="s">이커머스·유통·제조 계약물류</div></div><div class="tile"><div class="k">택배</div><div class="v">2조 9,308억</div><div class="s">국내 택배 1위 · 단가 경쟁</div></div><div class="tile"><div class="k">글로벌</div><div class="v">3조 3,699억</div><div class="s">포워딩·국제택배·해외 법인</div></div><div class="tile"><div class="k">건설</div><div class="v">8,736억</div><div class="s">물류센터·인프라 건설</div></div><div class="tile wide"><div class="k">유의사항</div><div class="v">2026.2.6 불성실공시</div><div class="s">리비아 대수로 중재 반소 지연공시로 지정</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>물류 부문은 CJ대한통운을 통해 CL(계약물류), 택배, 글로벌(포워딩·국제택배), 건설의 4개 사업을 운영합니다.</li></ul><figure class="irq"><figcaption>CJ제일제당 2026년 3분기 실적발표</figcaption><blockquote>“물류 부문 1~3분기 매출 9조 4,163억 원, 영업이익 2,915억 원. 택배 단가 경쟁과 비용 부담으로 전년 동기 대비 감소했다”</blockquote></figure><figure class="irq"><figcaption>CJ제일제당 2026년 3분기 실적발표</figcaption><blockquote>“3분기 연결 영업이익 3,090억 원 중 CJ대한통운 제외 시 매출 4조 2,300억 원(+5.7%)·영업이익 2,030억 원(+6.9%)”</blockquote></figure><ul class="pts"><li><strong class="kw">물류는 매출 비중 43.0%로 4개 부문 중 가장 크지만</strong> 영업이익률은 3.1%(2026년 1~3분기)로 낮습니다.</li><li>1~3분기 영업이익 2,915억 원으로 전년 동기(3,844억 원) 대비 24.2% 줄었습니다.</li><li><strong class="kw">사업별 매출은 글로벌 3조 3,699억·택배 2조 9,308억·CL 2조 7,609억·건설 8,736억 원</strong>(2026년 1~3분기)입니다.</li><li>CJ대한통운은 리비아 대수로 프로젝트 중재 반소 지연공시로 2026년 2월 6일 불성실공시법인으로 지정됐습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">물류 사업별 매출 (2026 1~3Q, 억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:64px"><div class="crow me"><span class="cn">글로벌</span><div class="cbar"><i style="width:100.0%"></i></div><b>3조 3,699</b></div><div class="crow"><span class="cn">택배</span><div class="cbar"><i style="width:87.0%"></i></div><b>2조 9,308</b></div><div class="crow"><span class="cn">CL</span><div class="cbar"><i style="width:81.9%"></i></div><b>2조 7,609</b></div><div class="crow"><span class="cn">건설</span><div class="cbar"><i style="width:25.9%"></i></div><b>8,736</b></div></div></div><div class="cmpcard"><div class="cmp-cap">물류 부문 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:41px"><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:100.0%"></i></div><b>5,208</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:97.2%"></i></div><b>5,061</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:56.0%"></i></div><b>2,915</b></div></div></div></div><div class="cmpnote">물류 부문의 2025년 사업별 매출은 CL 3조 4,658억·택배 3조 7,449억·글로벌 4조 2,099억·건설 8,021억 원이었습니다. 2026년 1~3분기에는 글로벌 3조 3,699억·택배 2조 9,308억·CL 2조 7,609억·건설 8,736억 원입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">CJ대한통운 국내 물류 1위</strong> — 택배·CL·글로벌 네트워크</li><li><strong class="kw">e-풀필먼트</strong> — 이커머스 물류 통합 서비스</li><li><strong class="kw">글로벌 포워딩</strong> — 1~3Q26 매출 3조 3,699억</li><li><strong class="kw">물류센터·인프라</strong> — 건설 부문 8,736억</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">글로벌 물류 확대</strong> — 1~3Q26 3조 3,699억</li><li><strong class="kw">e-풀필먼트</strong> — 이커머스 고객 확대</li><li><strong class="kw">CL 계약물류</strong> — 대형 화주 확보</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">택배 단가 경쟁</strong> — 쿠팡·한진 등</li><li><strong class="kw">인건비·유류비 상승</strong></li><li><strong class="kw">영업이익 -24.2%</strong> — 1~3Q26</li><li><strong class="kw">리비아 중재 불성실공시</strong> — 2026.2.6 지정</li></ul></div></div></div></div><div class="pfoot">출처: CJ제일제당 2025년 사업보고서(제19기) · 2026년 3분기 분기보고서 · CJ제일제당 2026년 3분기 실적발표 · CJ대한통운 공시(2026.2.6)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">CJ제일제당 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>CJ제일제당의 연결 <strong class="kw">부채비율은 165.8%</strong>(2026년 9월 말)로 2025년 말 157.5%에서 8.3%p 상승했습니다.</li><li>2026년 1~2월 사채 9,400억 원을 발행하는 등 총차입금이 11조 5,299억 원에서 12조 1,722억 원으로 늘었고, 현금 및 단기금융상품 1조 5,594억 원을 차감한 <strong class="kw">순차입금은 10조 6,127억 원</strong>입니다.</li><li>2025년에는 F&amp;C부문 매각 관련 손실 등으로 당기순이익 -4,170억 원(적자)을 기록하며 자본총계가 11조 5,512억 원에서 10조 9,864억 원으로 줄었습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">165.8%<small>부채 18조 2,200억 원 ÷ 자본 10조 9,864억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>18조 2,200억 원</b></li><li><span>자본총계</span><b>10조 9,864억 원</b></li><li><span>총차입금</span><b>12조 1,722억 원</b></li><li><span>순차입금</span><b>10조 6,127억 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">157.5%<small>부채 18조 1,936억 원 ÷ 자본 11조 5,512억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>18조 1,936억 원</b></li><li><span>자본총계</span><b>11조 5,512억 원</b></li><li><span>총차입금</span><b>11조 5,299억 원</b></li><li><span>순차입금</span><b>10조 1,437억 원</b></li></ul></div></div><div class="note">CJ제일제당 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준. 부채비율은 부채총계÷자본총계, 순차입금은 총차입금−현금및단기금융상품.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">7건</span></div><ol class="srclist"><li><em>01</em><div><b>CJ제일제당 2025년 사업보고서(제19기)</b><span>2025년 연결 매출 27조 3,426억·영업이익 1조 2,336억·당기순이익 -4,170억, 부문별 순매출·영업이익(라이프스타일식품 9조 6,318억/4,088억, 핵심소재 5조 2,192억/3,335억, 기술소재 7,943억/-148억, 물류 11조 6,973억/5,061억), 2025년 시장점유율(설탕 77%·밀가루 58%·캔햄 65%·햇반 66%·냉동만두 42%), 배당(연차 3,000원+중간 4,500원=7,500원), F&amp;C부문 14개사 매각예정, 셀렉타 매각 철회</span></div></li><li><em>02</em><div><b>CJ제일제당 2026년 3분기 분기보고서</b><span>1~3Q 연결 매출 21조 8,684억(-0.1%)·영업이익 8,047억(-21.8%)·세전이익 2,668억(-56.4%), 부문별 순매출·영업이익(라이프스타일식품 7조 5,389억/2,874억, 핵심소재 4조 2,388억/2,593억, 기술소재 6,745억/-334억, 물류 9조 4,163억/2,915억), 물류 사업별 매출(CL 2조 7,609억·택배 2조 9,308억·글로벌 3조 3,699억·건설 8,736억), 2026년 1~2월 사채 9,400억 발행</span></div></li><li><em>03</em><div><b>CJ제일제당 2026년 3분기 실적발표</b><span>3Q26 매출 7조 3,952억(-0.6%)·영업이익 3,090억(-10.8%)·당기순이익 616억(-48.3%), CJ대한통운 제외 시 매출 4조 2,300억(+5.7%)·영업이익 2,030억(+6.9%), 라이프스타일식품 3Q 매출 2조 5,744억(+3.8%)·영업이익 1,187억, 해외 1조 5,093억(+3.7%: 미주 +3%·유럽 +26%·중국 +8%·베트남 +14%), 국내 1조 651억(+3.9%), 기술소재 2,326억(+20.2%)/-242억, 핵심소재 1조 4,230억(+7.0%)/1,085억(+36.0%)</span></div></li><li><em>04</em><div><b>CJ제일제당 2026년 3분기 재무·배당 공시</b><span>1~3Q 2025 부문별 영업이익(라이프스타일식품 279,849백만·기술소재 -32,331백만·핵심소재 311,222백만·물류 384,381백만), 2025년 배당(보통주 연차 3,000원+중간 4,500원), 2026년 3월 24일 정기주주총회 연차배당 의안</span></div></li><li><em>05</em><div><b>CJ제일제당 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 29조 2,064억·부채 18조 2,200억·자본 10조 9,864억(2026.9), 자산 29조 7,448억·부채 18조 1,936억·자본 11조 5,512억(2025.12)</span></div></li><li><em>06</em><div><b>닐슨코리아</b><span>2025년 소매 시장점유율: 설탕 77%·밀가루 58%·캔햄 65%·햇반 66%·냉동만두 42%</span></div></li><li><em>07</em><div><b>회사 공시 수치로 계산</b><span>부문 순매출 비중, 부문 영업이익 기여도, 1~3Q 성장률, 부문 총매출 대비 순매출 차이</span></div></li></ol><div class="note">CJ제일제당의 부문별 수치는 사업보고서·분기보고서의 사업부문별 매출·영업이익 표(순매출, 연결) 기준이며, 부문 총매출(내부매출 포함)은 별도로 표기했습니다. 2026년 1~3분기 수치는 2026년 3월 매각이 종결된 F&amp;C부문 14개사를 중단영업으로 제외한 계속영업 기준이므로 2025년 연간 수치와 직접 비교에 주의가 필요합니다. 2025년 당기순이익 -4,170억 원은 F&amp;C 매각 등 구조조정 관련 손실의 영향이 큽니다. 2026년 3분기 실적은 잠정치입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#097950">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · CJ제일제당(097950) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #097950 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

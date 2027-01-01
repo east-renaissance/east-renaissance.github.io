@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="한화(000880) 사업분야 상세 리포트 — 방산·항공 · 조선 · 태양광·화학 · 금융 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>한화 (000880) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#000880">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">Hanwha Corporation · Business Detail</p>
+    <h1>한화 사업분야 상세<span class="code">000880</span></h1>
+    <div class="sub">동일 발행기업(000880) · 보통주 · 우선주(000885)·3우B(00088K) 상장 · 방산·항공·조선·태양광화학·금융 4축 상세 리포트</div>
+    <div class="chips"><span class="tag">지주 (방산·조선·태양광·금융)</span><span class="badge">1~3Q 영업이익 3.96조(+7.6%) · 한화오션 1.66조(+81%) · 금융 자산 50%</span><span class="tag">4대 사업부문 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#defense"><b>01</b>방산·항공</a><a href="#shipbuilding"><b>02</b>조선 (한화오션)</a><a href="#solar-chem"><b>03</b>태양광·화학 (한화솔루션)</a><a href="#finance"><b>04</b>금융 (한화생명·손보·증권)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">한화 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">74조 7,854억 원</div><div class="s">영업이익 4조 1,469억 · 당기순이익 1조 9,916억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">63조 6,903억 원</div><div class="s">+26.7% YoY · 3Q 16조 7,686억</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">3조 9,602억 원</div><div class="s">+7.6% YoY · 비금융 2조 3,989억·금융 1조 5,613억</div></div><div class="kpi"><div class="k">별도 순차입금 (3Q)</div><div class="v">5조 1,118억 원</div><div class="s">별도 부채비율 275% (2025년 말 210%)</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>방산·항공 · 조선 · 태양광·화학 · 금융</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#defense" aria-label="방산·항공 상세 섹션으로 이동"><span class="num">01</span><span class="nm">방산·항공<em>Defense</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">18.0%</b><span class="cs">15조 6,330억 원 (단순합계 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">12.7%</b><span class="cs">9조 3,492억 원 (단순합계 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">2조 4,564억</b><span class="cs">2025 매출 15조 6,330억 · 영업이익 2조 5,130억 · 1~3Q26 영업이익 1조 3,181억 · 한화에어로스페이스 2조 4,564억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 15조 6,330억(18.0%)·영업이익 2조 5,130억 → 1~3Q26 영업이익 1조 3,181억 · 한화에어로스페이스 1~3Q26 21조 1,382억·2조 4,564억</span></td></tr><tr><th scope="row" class="axis"><a href="#shipbuilding" aria-label="조선 (한화오션) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">조선<em>Shipbuilding</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">16.8%</b><span class="cs">14조 5,544억 원 (단순합계 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">18.2%</b><span class="cs">13조 4,240억 원 (단순합계 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">30.9%</b><span class="cs">2025 매출 14조 5,544억 · 영업이익 1조 1,142억 · 1~3Q26 영업이익 1조 5,590억 · 수주잔고 362억 달러</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 14조 5,544억(16.8%)·영업이익 1조 1,142억 → 1~3Q26 영업이익 1조 5,590억 · 한화오션 1~3Q26 12조 670억·1조 6,629억·수주잔고 362.2억 달러</span></td></tr><tr><th scope="row" class="axis"><a href="#solar-chem" aria-label="태양광·화학 (한화솔루션) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">태양광·화학<em>Solar·Chem</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">14.5%</b><span class="cs">12조 5,686억 원 (단순합계 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">18.1%</b><span class="cs">13조 3,410억 원 (단순합계 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">4,896억</b><span class="cs">2025 매출 12조 5,686억 · 영업손실 -7,908억 · 1~3Q26 영업이익 1,999억(흑자전환) · 한화솔루션 4,896억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 12조 5,686억(14.5%)·영업손실 -7,908억 → 1~3Q26 영업이익 1,999억(흑자전환) · 한화솔루션 12조 4,132억·4,896억</span></td></tr><tr><th scope="row" class="axis"><a href="#finance" aria-label="금융 (한화생명·손보·증권) 상세 섹션으로 이동"><span class="num">04</span><span class="nm">금융<em>Finance</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">36.9%</b><span class="cs">31조 9,554억 원 (단순합계 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">43.3%</b><span class="cs">31조 8,852억 원 (단순합계 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">생명 173.2%</b><span class="cs">2025 매출 31조 9,554억 · 영업이익 1조 8,467억 · 1~3Q26 영업이익 1조 5,003억 · 한화생명 9,511억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 31조 9,554억(36.9%)·영업이익 1조 8,467억 → 1~3Q26 영업이익 1조 5,003억 · 한화생명 9,511억·K-ICS 173.2%·손보 231.1%</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 부문 수치는 사업보고서·분기보고서의 부문별 손익(연결조정 전 단순합계) 기준이며, 영업이익 비중은 부문 영업이익 합계(연결조정 전) 대비 비중입니다. 2026년 8월 인적분할 이후 사업부문이 변경됐습니다.</div></div>
+    <p class="intro">한화그룹의 지주회사로, 한화에어로스페이스(방산·항공엔진), 한화오션(조선), 한화솔루션(태양광·케미칼), 한화생명·한화손해보험·한화투자증권(금융), ㈜한화 건설·글로벌 부문을 거느립니다. 2025년 연결 매출 74조 7,854억 원·영업이익 4조 1,469억 원·당기순이익 1조 9,916억 원, 2026년 1~3분기 매출 63조 6,903억 원(+26.7%)·영업이익 3조 9,602억 원(+7.6%)·당기순이익 2조 8,179억 원(+63.7%)을 기록했습니다. 2026년 8월 1일 인적분할로 한화비전·한화호텔앤드리조트·한화갤러리아·한화모멘텀·한화로보틱스 등이 분할신설회사로 승계되어 중단영업으로 분류됐고, 이와 관련한 사업양도이익 1조 825억 원이 별도 세전이익에 반영됐습니다.</p>
+    <div class="segs"><span class="seg">방산·항공 (한화에어로스페이스·한화시스템)</span><span class="seg">조선 (한화오션)</span><span class="seg">태양광·화학 (한화솔루션)</span><span class="seg">금융 (한화생명·한화손해보험·한화투자증권)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 사업부문별 매출 비중 (연결조정 전 단순합계)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (단순합계 86조 6,167억)</span><b>방산·항공 18% · 조선 16.8% · 태양광·화학 14.5% · 금융 36.9% · 기타 13.7%</b></div><div class="stack"><span style="width:18%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="방산·항공 18%">18%</span><span style="width:16.8%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="조선 16.8%">16.8%</span><span style="width:14.5%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="태양광·화학 14.5%">14.5%</span><span style="width:36.9%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="금융 36.9%">36.9%</span><span style="width:13.7%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="기타 13.7%">13.7%</span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (단순합계 73조 7,125억)</span><b>방산·항공 12.7% · 조선 18.2% · 태양광·화학 18.1% · 금융 43.3% · 기타 7.7%</b></div><div class="stack"><span style="width:12.7%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="방산·항공 12.7%">12.7%</span><span style="width:18.2%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="조선 18.2%">18.2%</span><span style="width:18.1%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="태양광·화학 18.1%">18.1%</span><span style="width:43.3%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="금융 43.3%">43.3%</span><span style="width:7.7%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="기타 7.7%">7.7%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>방산·항공</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>조선</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>태양광·화학</span><span><i style="background:#8c764e"></i>금융</span><span><i style="background:rgba(185, 196, 213, 0.55)"></i>기타</span></div></div>
+    <div class="note">사업보고서·분기보고서의 연결회사 부문별 손익 내역(연결조정 전 단순합계) 기준 비중(%). 2025년 화약제조업 15조 6,330억·조선업 14조 5,544억·화학제조업 5조 8,557억·태양광사업 6조 7,130억·금융업 31조 9,554억·건설업 3조 2,252억·도소매업 3조 8,534억·레저/서비스업 3조 3,182억·기타 1조 5,086억(단순합계 86조 6,167억, 연결조정 -11조 8,313억, 연결 매출 74조 7,854억), 2026년 1~3분기 화약제조업 9조 3,492억·조선업 13조 4,240억·화학제조업 5조 3,793억·태양광사업 7조 9,618억·금융업 31조 8,852억·건설업 2조 2,312억·도소매업 1조 5,806억·레저/서비스업 7,327억·기타 1조 1,685억(단순합계 73조 7,125억, 연결조정 -10조 222억, 연결 매출 63조 6,903억)입니다. 금융업은 보험사 매출(수입보험료 등)이 포함되어 비중이 큰 반면, 2026년 8월 인적분할로 한화비전·호텔앤드리조트·갤러리아·모멘텀·로보틱스가 중단영업으로 분류되어 1~3분기 사업부문 수치에서 제외됐습니다.</div>
+  </section>
+
+  <section class="card sec psec" id="defense"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>방산·항공</h2><div class="kind">방산·항공 · 자주포·장갑차·유도무기(한화에어로스페이스)·레이더·전자광학(한화시스템)·항공엔진·산업용 화약</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>18.0%</b><span>15조 6,330억 원 (단순합계 기준)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>12.7%</b><span>9조 3,492억 원 (단순합계 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 비중</div><div class="v">12.7%</div><div class="s">2025년 15조 6,330억(18.0%) → 2026 1~3Q 9조 3,492억(12.7%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">26.1%</div><div class="s">2025년 2조 5,130억(49.5%) → 2026 1~3Q 1조 3,181억(26.1%) · 부문 합계 대비</div></div><div class="mc gold"><div class="k">한화에어로스페이스 1~3Q26</div><div class="v">2조 4,564억</div><div class="s">매출 21조 1,382억 · 영업이익률 11.6% · 3Q 영업이익 4,520억(7.4%)</div></div></div></div><div class="blk"><div class="blk-h">방산·항공 매출·이익 <small>2025 1~3Q · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">15조 6,330억</div><div class="s">단순합계의 18.0% · 영업이익 2조 5,130억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">1조 3,181억</div><div class="s">한화에어로스페이스 2조 4,564억 (3Q 4,520억)</div></div><div class="tile"><div class="k">한화에어로스페이스 3Q26</div><div class="v">영업이익 4,520억</div><div class="s">영업이익률 7.4% · 전분기 1조 3,655억 대비 감소</div></div><div class="tile"><div class="k">한화에어로스페이스 2025</div><div class="v">매출 26조 7,029억</div><div class="s">영업이익 3조 893억(11.6%) · 방산 수출 확대</div></div></div><div class="trend"><div class="trend-cap">방산·항공 매출 (억 원)</div><div class="tbars" role="img" aria-label="방산·항공 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(18.0% + 1px)">8조 8,042</b><i style="height:18.0%"></i></div><div class="tlab">1~3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(86.3% + 1px)">15조 6,330</b><i style="height:86.3%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(23.5% + 1px)">9조 3,492</b><i style="height:23.5%"></i></div><div class="tlab">1~3Q26</div></div></div><div class="trend-note">화약제조업 부문(방산·항공엔진·시큐리티·산업용 화약) 매출(억 원, 연결조정 전). 2025년 1~3분기 8조 8,042억 → 2025년 15조 6,330억 → 2026년 1~3분기 9조 3,492억. 영업이익은 2025년 2조 5,130억 → 2026년 1~3분기 1조 3,181억 원입니다(1~3Q25 1조 7,548억).</div></div></div></div><div class="blk"><div class="blk-h">방산·항공 주요 지표 (2026 1~3Q)</div><div class="tiles t5"><div class="tile"><div class="k">한화에어로스페이스</div><div class="v">매출 21조 1,382억</div><div class="s">영업이익 2조 4,564억 · 3Q 6조 943억·4,520억</div></div><div class="tile"><div class="k">방산부문</div><div class="v">매출 4조 2,040억</div><div class="s">1~3Q26 · 한화에어로스페이스 지상방산 등</div></div><div class="tile"><div class="k">항공엔진부문</div><div class="v">매출 1조 7,226억</div><div class="s">1~3Q26 · 한화에어로스페이스 항공엔진</div></div><div class="tile"><div class="k">한화시스템 방산</div><div class="v">매출 1조 7,892억</div><div class="s">1~3Q26 · 레이더·전자광학·전술통신</div></div><div class="tile wide"><div class="k">산업용 화약</div><div class="v">매출 6,794억</div><div class="s">1~3Q26 · ㈜한화 글로벌부문 · 국내 선도</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>방산·항공 축은 한화에어로스페이스(지상방산·항공엔진), 한화시스템(방산·ICT), ㈜한화 글로벌부문(산업용 화약)으로 구성됩니다.</li><li>한화비전·한화모멘텀·한화로보틱스는 2026년 8월 인적분할로 분할신설회사에 승계되었습니다.</li></ul><figure class="irq"><figcaption>㈜한화 2026년 3분기 실적발표(2026.11.12)</figcaption><blockquote>“한화에어로스페이스는 항공우주 및 자회사 매출 증가에도 지상방산 부문의 국내외 납품물량 일시적 감소로 전체 매출과 영업이익이 감소했다”</blockquote></figure><figure class="irq"><figcaption>㈜한화 2026년 3분기 실적발표(2026.11.12)</figcaption><blockquote>“2026년 전망: 한화에어로스페이스 지상방산 부문의 견조한 수주잔고 및 내수/수출물량 지속 증가, 항공엔진부문의 물량 증가 전망”</blockquote></figure><ul class="pts"><li><strong class="kw">한화에어로스페이스는 2026년 1~3분기 매출 21조 1,382억 원·영업이익 2조 4,564억 원</strong>을 기록했습니다.</li><li>다만 3분기 영업이익은 4,520억 원(7.4%)으로 전분기(1조 3,655억 원) 대비 크게 줄었는데, 지상방산 납품 물량이 일시적으로 감소한 영향입니다.</li><li><strong class="kw">방산·항공은 2025년 부문 영업이익의 49.5%</strong> 를 차지하던 최대 이익원이었으나, 2026년 1~3분기에는 조선(30.9%)이 이익 비중에서 앞섰습니다.</li><li>2026년 6월에는 한화에어로스페이스 대전사업장 중대재해와 생산 중단 사실이 분할 증권신고서에 추가됐습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">한화에어로스페이스 분기 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:64px"><div class="crow me"><span class="cn">2Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>1조 3,655</b></div><div class="crow"><span class="cn">1Q26</span><div class="cbar"><i style="width:46.8%"></i></div><b>6,389</b></div><div class="crow"><span class="cn">3Q26</span><div class="cbar"><i style="width:33.1%"></i></div><b>4,520</b></div></div></div><div class="cmpcard"><div class="cmp-cap">방산·항공 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>2조 5,130</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:52.5%"></i></div><b>1조 3,181</b></div></div></div></div><div class="cmpnote">한화에어로스페이스 1~3분기 매출은 21조 1,382억 원(1Q 5조 7,510억·2Q 9조 2,929억·3Q 6조 943억), 영업이익은 2조 4,564억 원(1Q 6,389억·2Q 1조 3,655억·3Q 4,520억)입니다. 3분기 영업이익률은 7.4%입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">한화에어로스페이스</strong> — 자주포·장갑차·유도무기 등 지상방산 수출 확대</li><li><strong class="kw">항공엔진</strong> — 1~3Q26 매출 1조 7,226억 · 항공기용 엔진 부품·모듈·RSP</li><li><strong class="kw">한화시스템</strong> — 레이더·전자광학·전술통신·전투지휘체계</li><li><strong class="kw">산업용 화약</strong> — ㈜한화 글로벌부문 · 국내 화약시장 선도기업</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">지상방산 수출 물량 증가</strong> — 2026년 전망</li><li><strong class="kw">항공엔진 물량 확대</strong> — RSP·부품 사업</li><li><strong class="kw">한화시스템 방산/ICT</strong> — 성장세 지속 전망</li><li><strong class="kw">인적분할 후 사업 집중</strong> — 방산·조선·에너지 중심 재편</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">3Q26 지상방산 납품 물량 일시 감소</strong> — 영업이익 4,520억</li><li><strong class="kw">대전사업장 중대재해·생산 중단</strong> — 2026년 6월 공시</li><li><strong class="kw">방산 수출 일정·환율 변동</strong></li><li><strong class="kw">인적분할(2026.8.1)</strong> — 비교기간 재작성·사업범위 변경</li></ul></div></div></div></div><div class="pfoot">출처: ㈜한화 2025년 사업보고서(제74기 정정, 2026.03.31) · 2026년 3분기 분기보고서(제75기 정정, 2026.11.30) · ㈜한화 2026년 3분기 실적발표(2026.11.12)</div></section><section class="card sec psec" id="shipbuilding"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>조선 (한화오션)</h2><div class="kind">조선 · LNG·LPG·원유운반선·컨테이너선(상선)·잠수함·수상함(특수선)·FPSO·해상풍력 설치선(EPU)</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>16.8%</b><span>14조 5,544억 원 (단순합계 기준)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>18.2%</b><span>13조 4,240억 원 (단순합계 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 비중</div><div class="v">18.2%</div><div class="s">2025년 14조 5,544억(16.8%) → 2026 1~3Q 13조 4,240억(18.2%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">30.9%</div><div class="s">2025년 1조 1,142억(22.0%) → 2026 1~3Q 1조 5,590억(30.9%) · 부문 합계 대비</div></div><div class="mc gold"><div class="k">선박 수주량 점유율</div><div class="v">30.9%</div><div class="s">한화오션 · 2025년 국내 1위 · 수주잔고 165척 362.2억 달러</div></div></div></div><div class="blk"><div class="blk-h">조선 매출·이익 <small>2025 1~3Q · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">14조 5,544억</div><div class="s">단순합계의 16.8% · 영업이익 1조 1,142억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">1조 5,590억</div><div class="s">한화오션 1조 6,629억(+81%) · 영업이익률 11.6%</div></div><div class="tile"><div class="k">3Q26 한화오션</div><div class="v">영업이익 4,857억</div><div class="s">매출 3조 4,139억(+13%) · 영업이익률 14.2%</div></div><div class="tile"><div class="k">수주잔고 (9월말)</div><div class="v">362.2억 달러</div><div class="s">165척 · 상선 268.3억·EPU 39.1억·특수선 54.8억</div></div></div><div class="trend"><div class="trend-cap">조선업 매출 (억 원)</div><div class="tbars" role="img" aria-label="조선업 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(25.6% + 1px)">10조 7,900</b><i style="height:25.6%"></i></div><div class="tlab">1~3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.3% + 1px)">14조 5,544</b><i style="height:79.3%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(63.2% + 1px)">13조 4,240</b><i style="height:63.2%"></i></div><div class="tlab">1~3Q26</div></div></div><div class="trend-note">조선업 부문 매출(억 원, 연결조정 전, 한화오션 및 종속회사). 2025년 1~3분기 10조 7,900억 → 2025년 14조 5,544억 → 2026년 1~3분기 13조 4,240억. 영업이익은 2025년 1조 1,142억 → 2026년 1~3분기 1조 5,590억 원입니다(1~3Q25 9,255억).</div></div></div></div><div class="blk"><div class="blk-h">조선 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">한화오션 1~3Q26</div><div class="v">매출 12조 670억</div><div class="s">영업이익 1조 6,629억(+81%) · 3Q 3조 4,139억</div></div><div class="tile"><div class="k">상선 (LNG·LPG·원유)</div><div class="v">매출 비중 75.3%</div><div class="s">1~3Q26 · 영업이익 기여도 102.7%</div></div><div class="tile"><div class="k">에너지플랜트 (EPU)</div><div class="v">매출 비중 23.3%</div><div class="s">1~3Q26 · FPSO·해상풍력 설치선</div></div><div class="tile"><div class="k">특수선 (잠수함·수상함)</div><div class="v">매출 비중 8.4%</div><div class="s">1~3Q26 · 국내 유일 잠수함 건조</div></div><div class="tile wide"><div class="k">수주잔고</div><div class="v">165척 362.2억 달러</div><div class="s">9월 말 인도기준 · 상선 268.3억 달러</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>조선 축은 한화오션(상선·특수선·EPU)과 종속회사 한화오션에코텍·한화오션엔지니어링 등으로 구성됩니다.</li><li>한화오션은 2025년 선박 수주량 점유율 30.9%로 국내 1위를 기록했습니다.</li></ul><figure class="irq"><figcaption>한화오션 2026년 3분기 실적발표</figcaption><blockquote>“3분기 매출 3조 4,139억 원(+13%), 영업이익 4,857억 원으로 영업이익률 14.2%를 기록했다”</blockquote></figure><figure class="irq"><figcaption>㈜한화 2026년 3분기 실적발표(2026.11.12)</figcaption><blockquote>“한화오션은 고수익 프로젝트 매출 인식 확대에 따른 상선 중심의 실적 호조로 4분기에도 수익성 개선이 지속될 전망이다”</blockquote></figure><ul class="pts"><li><strong class="kw">한화오션 2026년 1~3분기 영업이익 1조 6,629억 원(+81%)</strong> 으로 2025년 연간(1조 1,676억 원)을 3분기 만에 넘어섰습니다.</li><li>3분기 영업이익률은 14.2%로 고수익 프로젝트 매출 인식이 확대됐습니다.</li><li><strong class="kw">수주잔고는 165척 362.2억 달러</strong>(2026년 9월 말, 인도기준)로 안정적인 일감을 확보했습니다.</li><li>상선이 매출의 75.3%로 이익을 견인했고, 특수선은 국내 유일의 잠수함 건조 역량을 보유하고 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">한화오션 2026 1~3Q 부문별 매출 비중 (%)</div><div class="cmpgrid" style="--nw:78px;--vw:38px"><div class="crow me"><span class="cn">상선</span><div class="cbar"><i style="width:100.0%"></i></div><b>75.3%</b></div><div class="crow"><span class="cn">에너지플랜트</span><div class="cbar"><i style="width:30.9%"></i></div><b>23.3%</b></div><div class="crow"><span class="cn">특수선</span><div class="cbar"><i style="width:11.2%"></i></div><b>8.4%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">조선 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>1조 5,590</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:71.5%"></i></div><b>1조 1,142</b></div></div></div></div><div class="cmpnote">한화오션의 2026년 3분기 수주잔고는 상선 268.3억 달러·EPU 39.1억 달러·특수선 54.8억 달러로 구성됩니다. 2025년 선박 수주량 점유율은 30.9%로 국내 1위였습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 유일 잠수함 건조 역량</strong> — 특수선 1~3Q26 매출 8.4%</li><li><strong class="kw">수주잔고 362.2억 달러</strong> — 165척 · LNG·LPG·원유운반선</li><li><strong class="kw">LNG선·고부가 상선</strong> — 상선 매출 비중 75.3%</li><li><strong class="kw">옥포·거제·영암 조선소</strong> — 대형 선박 건조 캐파</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">고수익 프로젝트 매출 인식</strong> — 3Q26 영업이익률 14.2%</li><li><strong class="kw">LNG·친환경 선박 수주</strong> — 선가 상승 사이클</li><li><strong class="kw">해상풍력·EPU</strong> — 에너지플랜트 매출 비중 23.3%</li><li><strong class="kw">특수선·해외 함정 수출</strong> — 장기 성장동력</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">건조 원가·인력 부족</strong> — 후판·기자재·숙련공</li><li><strong class="kw">환율 변동</strong> — 달러 수주·원가 구조</li><li><strong class="kw">특수선 일정 지연</strong> — 잠수함·수상함</li><li><strong class="kw">중국 조선소 경쟁</strong> — 저가 수주</li></ul></div></div></div></div><div class="pfoot">출처: ㈜한화 2025년 사업보고서 · 2026년 3분기 분기보고서(2026.11.30) · 한화오션 2025년 사업보고서·2026년 3분기 실적발표 · ㈜한화 2026년 3분기 실적발표</div></section><section class="card sec psec" id="solar-chem"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>태양광·화학 (한화솔루션)</h2><div class="kind">태양광·화학 · 태양광 셀·모듈(큐셀부문)·석유화학(케미칼부문: LDPE·PVC·가성소다)·첨단소재</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>14.5%</b><span>12조 5,686억 원 (단순합계 기준)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>18.1%</b><span>13조 3,410억 원 (단순합계 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 비중</div><div class="v">18.1%</div><div class="s">2025년 12조 5,686억(14.5%) → 2026 1~3Q 13조 3,410억(18.1%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">4.0%</div><div class="s">2025년 -7,908억(-15.6%) → 2026 1~3Q +1,999억(4.0%) · 흑자전환</div></div><div class="mc gold"><div class="k">한화솔루션 1~3Q26</div><div class="v">4,896억</div><div class="s">연결 영업이익 4,896억 · 1Q 926억·2Q 3,065억·3Q 905억 · 매출 12조 4,132억</div></div></div></div><div class="blk"><div class="blk-h">태양광·화학 매출·이익 <small>2025 1~3Q · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">12조 5,686억</div><div class="s">단순합계의 14.5% · 영업손실 -7,908억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">1,999억</div><div class="s">태양광 1,267억 + 화학 732억 (흑자전환)</div></div><div class="tile"><div class="k">한화솔루션 3Q26</div><div class="v">영업이익 905억</div><div class="s">매출 3조 9,486억(2.3%) · 2Q 3,065억 대비 감소</div></div><div class="tile"><div class="k">한화솔루션 2025</div><div class="v">영업손실 -3,648억</div><div class="s">4Q25 -4,898억 일회성 반영 · 1~3Q26 누적 4,896억</div></div></div><div class="trend"><div class="trend-cap">태양광·화학 매출 (억 원)</div><div class="tbars" role="img" aria-label="태양광·화학 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(21.4% + 1px)">8조 7,132</b><i style="height:21.4%"></i></div><div class="tlab">1~3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(69.6% + 1px)">12조 5,686</b><i style="height:69.6%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.3% + 1px)">13조 3,410</b><i style="height:79.3%"></i></div><div class="tlab">1~3Q26</div></div></div><div class="trend-note">태양광사업+화학제조업 부문 매출(억 원, 연결조정 전). 2025년 1~3분기 8조 7,132억 → 2025년 12조 5,686억 → 2026년 1~3분기 13조 3,410억. 영업손익은 2025년 -7,908억(태양광 -4,574억·화학 -3,334억) → 2026년 1~3분기 +1,999억 원(태양광 1,267억·화학 732억)으로 흑자 전환했습니다.</div></div></div></div><div class="blk"><div class="blk-h">태양광·화학 주요 지표 (2026 1~3Q)</div><div class="tiles t5"><div class="tile"><div class="k">태양광 (큐셀)</div><div class="v">매출 7조 9,618억</div><div class="s">1~3Q26 · 영업이익 1,267억 · 영업이익률 1.6%</div></div><div class="tile"><div class="k">케미칼 (화학)</div><div class="v">매출 5조 3,793억</div><div class="s">1~3Q26 · 영업이익 732억 · LDPE·PVC·가성소다</div></div><div class="tile"><div class="k">한화솔루션 분기 영업이익</div><div class="v">926 → 3,065 → 905억</div><div class="s">1Q26 → 2Q26 → 3Q26 · 2Q가 정점</div></div><div class="tile"><div class="k">미국 태양광 모듈</div><div class="v">Section 232</div><div class="s">4분기 모듈 판매단가 상승 · EPC 일정·원가 변동성</div></div><div class="tile wide"><div class="k">3Q26 매출</div><div class="v">3조 9,486억</div><div class="s">한화솔루션 연결 · 전년 동기 대비 +17%</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>태양광·화학 축은 한화솔루션의 큐셀부문(태양광 셀·모듈·발전)과 케미칼부문(LDPE·PVC·가성소다 등), 첨단소재(한화첨단소재)로 구성됩니다.</li></ul><figure class="irq"><figcaption>한화솔루션 2026년 3분기 실적발표</figcaption><blockquote>“한화솔루션은 항공우주 및 자회사 매출 증가에도 태양광 모듈 판가 상승과 케미칼 원가 절감으로 3분기 영업이익 905억 원을 기록했다”</blockquote></figure><figure class="irq"><figcaption>㈜한화 2026년 3분기 실적발표(2026.11.12)</figcaption><blockquote>“2026년 전망: 한화솔루션 태양광 미국 공장 가동 정상화 및 케미칼 원가 절감 노력으로 실적 개선 전망. 다만 4분기 Section 232 등에 따른 모듈 판매단가 상승에도 EPC 프로젝트 일정, 원가 변동으로 단기 실적 변동성 예상”</blockquote></figure><ul class="pts"><li><strong class="kw">2025년 -7,908억 원 손실에서 2026년 1~3분기 +1,999억 원으로 흑자 전환</strong>했습니다.</li><li>한화솔루션 연결 기준으로는 2025년 -3,648억 원(4분기 -4,898억 원 일회성 비용 포함) → 2026년 1~3분기 4,896억 원입니다.</li><li><strong class="kw">태양광 판가 상승과 케미칼 원가 절감</strong>이 실적 개선을 이끌었으나, 3분기 한화솔루션 영업이익은 905억 원으로 2분기(3,065억 원)보다 줄었습니다.</li><li>4분기에는 미국 Section 232·EPC 일정·원가 변동성 요인이 남아 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">한화솔루션 분기 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:41px"><div class="crow me"><span class="cn">2Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>3,065</b></div><div class="crow"><span class="cn">1Q26</span><div class="cbar"><i style="width:30.2%"></i></div><b>926</b></div><div class="crow"><span class="cn">3Q26</span><div class="cbar"><i style="width:29.5%"></i></div><b>905</b></div></div></div><div class="cmpcard"><div class="cmp-cap">태양광·화학 영업손익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:48px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>+1,999</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:2.0%"></i></div><b>-7,908</b></div></div></div></div><div class="cmpnote">한화솔루션 연결 매출은 2025년 13조 3,331억 원·영업손실 -3,648억 원, 2026년 1~3분기 12조 4,132억 원·영업이익 4,896억 원입니다. 2025년 4분기 영업손실 -4,898억 원에는 일회성 비용이 포함됐습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">미국 태양광 생산기지</strong> — Section 232 관세·모듈 판가 상승 수혜</li><li><strong class="kw">Q CELLS 글로벌 브랜드</strong> — 웨이퍼·셀·모듈 수직계열화</li><li><strong class="kw">케미칼 기초소재</strong> — LDPE·PVC·가성소다 · 원가 경쟁력</li><li><strong class="kw">첨단소재</strong> — 자동차 부품·전자소재·태양광소재</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">미국 공장 가동 정상화</strong> — 2026년 실적 개선 전망</li><li><strong class="kw">모듈 판매단가 상승</strong> — Section 232 효과</li><li><strong class="kw">케미칼 원가 절감</strong> — 1~3Q26 영업이익 732억</li><li><strong class="kw">EPC·에너지솔루션</strong> — 태양광 발전 프로젝트</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">미국 관세·정책 변동</strong> — Section 232·IRA</li><li><strong class="kw">EPC 일정·원가 변동성</strong> — 4분기 실적 변동</li><li><strong class="kw">케미칼 업황 부진</strong> — 글로벌 공급과잉</li><li><strong class="kw">중국 태양광 공급과잉</strong> — 모듈 가격 경쟁</li></ul></div></div></div></div><div class="pfoot">출처: ㈜한화 2025년 사업보고서 · 2026년 3분기 분기보고서(2026.11.30) · 한화솔루션 2026년 3분기 실적발표 · ㈜한화 2026년 3분기 실적발표(2026.11.12)</div></section><section class="card sec psec" id="finance"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>금융 (한화생명·손보·증권)</h2><div class="kind">금융 · 생명보험(한화생명)·손해보험(한화손해보험)·증권(한화투자증권)·저축은행·자산운용</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>36.9%</b><span>31조 9,554억 원 (단순합계 기준)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>43.3%</b><span>31조 8,852억 원 (단순합계 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 비중</div><div class="v">43.3%</div><div class="s">2025년 31조 9,554억(36.9%) → 2026 1~3Q 31조 8,852억(43.3%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">29.7%</div><div class="s">2025년 1조 8,467억(36.4%) → 2026 1~3Q 1조 5,003억(29.7%) · 부문 합계 대비</div></div><div class="mc gold"><div class="k">K-ICS 지급여력비율</div><div class="v">생명 173.2%</div><div class="s">한화생명 2026.9 173.2%(2025년 157.5%) · 한화손보 231.1%(경과조치 전 185.9%)</div></div></div></div><div class="blk"><div class="blk-h">금융 매출·이익 <small>2025 1~3Q · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">31조 9,554억</div><div class="s">단순합계의 36.9% · 영업이익 1조 8,467억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">1조 5,003억</div><div class="s">한화생명 9,511억 · 한화손보·증권 등 5,492억</div></div><div class="tile"><div class="k">한화생명 3Q26</div><div class="v">영업손실 -1,565억</div><div class="s">해외 신종자본증권 환평가손실 등 비경상 요인</div></div><div class="tile"><div class="k">K-ICS (2026.9)</div><div class="v">생명 173.2% · 손보 231.1%</div><div class="s">2025년 말 생명 157.5% · 손보 209.0%</div></div></div><div class="trend"><div class="trend-cap">금융업 매출 (억 원)</div><div class="tbars" role="img" aria-label="금융업 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(24.0% + 1px)">23조 6,024</b><i style="height:24.0%"></i></div><div class="tlab">1~3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.7% + 1px)">31조 9,554</b><i style="height:79.7%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.2% + 1px)">31조 8,852</b><i style="height:79.2%"></i></div><div class="tlab">1~3Q26</div></div></div><div class="trend-note">금융업 부문 매출(억 원, 연결조정 전, 수입보험료 등 포함). 2025년 1~3분기 23조 6,024억 → 2025년 31조 9,554억 → 2026년 1~3분기 31조 8,852억(+35%). 영업이익은 2025년 1조 8,467억 → 2026년 1~3분기 1조 5,003억 원입니다(1~3Q25 1조 5,439억).</div></div></div></div><div class="blk"><div class="blk-h">금융 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">한화생명 1~3Q26</div><div class="v">매출 28조 8,852억</div><div class="s">영업이익 9,511억(-2%) · 3Q -1,565억</div></div><div class="tile"><div class="k">한화생명 K-ICS</div><div class="v">173.2%</div><div class="s">2025년 말 157.5% → +15.7%p</div></div><div class="tile"><div class="k">한화손해보험 K-ICS</div><div class="v">231.1%</div><div class="s">경과조치 전 185.9% · 2025년 말 209.0%</div></div><div class="tile"><div class="k">한화투자증권</div><div class="v">매출 6조 4,766억</div><div class="s">1~3Q26 · 단순합계의 10.17%</div></div><div class="tile wide"><div class="k">금융업 비중</div><div class="v">50.06%</div><div class="s">분기보고서 연결조정 후 기준 비율(1~3Q26)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>금융 축은 한화생명(생명보험·자산관리), 한화손해보험(자동차·재산보험), 한화투자증권(증권·자산관리), 한화저축은행·한화자산운용 등으로 구성됩니다.</li></ul><figure class="irq"><figcaption>한화생명 2026년 3분기 실적발표</figcaption><blockquote>“CSM 상각익 증대에 따른 보험손익 확대 및 글로벌 우량 GP 운용펀드의 견조한 투자성과로 누계 매출액이 증가했으나, 3분기에는 해외 신종자본증권 환평가손실 등 비경상 요인으로 영업이익이 감소했다”</blockquote></figure><figure class="irq"><figcaption>㈜한화 2026년 3분기 실적발표(2026.11.12)</figcaption><blockquote>“금융 부문: 보험 손익 개선된 가운데 해외 신종자본증권 환평가손실 등 비경상 요인으로 영업이익 감소. 2026년 전망: 고수익성 신계약 CSM 확보 및 보유 CSM 증대, 신규투자수익률 제고”</blockquote></figure><ul class="pts"><li><strong class="kw">한화생명은 2026년 1~3분기 매출 28조 8,852억 원·영업이익 9,511억 원(-2%)</strong> 을 기록했습니다.</li><li>3분기에는 계절·환율 변동에 따른 해외 신종자본증권 환평가손실로 -1,565억 원을 냈으나, 이는 달러 발행·달러 상환 구조상 실질 손실이 아닌 회계상 변동입니다.</li><li><strong class="kw">지급여력비율은 한화생명 173.2%(2025년 말 157.5%), 한화손해보험 231.1%(경과조치 적용, 적용 전 185.9%)</strong> 로 개선됐습니다.</li><li>금융 부문은 연결 매출의 절반(50.06%)을 차지하지만 보험사 매출 특성상 이익 기여도(29.7%)는 상대적으로 낮습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">금융 계열사 2026 1~3Q 매출 (억 원)</div><div class="cmpgrid" style="--nw:78px;--vw:72px"><div class="crow me"><span class="cn">한화생명</span><div class="cbar"><i style="width:100.0%"></i></div><b>28조 8,852</b></div><div class="crow"><span class="cn">한화투자증권</span><div class="cbar"><i style="width:22.4%"></i></div><b>6조 4,766</b></div><div class="crow"><span class="cn">한화손해보험</span><div class="cbar"><i style="width:20.4%"></i></div><b>5조 8,874</b></div></div></div><div class="cmpcard"><div class="cmp-cap">금융 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>1조 8,467</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:81.2%"></i></div><b>1조 5,003</b></div></div></div></div><div class="cmpnote">2026년 1~3분기 금융 부문 영업이익 1조 5,003억 원 중 한화생명이 9,511억 원을 차지했습니다. 3분기에는 한화생명 -1,565억 원, 한화손해보험은 보험 손익 개선으로 흑자를 냈습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">한화생명</strong> — 국내 대형 생명보험사 · K-ICS 173.2%</li><li><strong class="kw">한화손해보험</strong> — 자동차·재산보험 · K-ICS 231.1%</li><li><strong class="kw">한화투자증권</strong> — 증권·자산관리 · 1~3Q26 매출 6조 4,766억</li><li><strong class="kw">보험·증권·자산운용 포트폴리오</strong> — 그룹 금융 시너지</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">CSM 확대</strong> — 고수익성 신계약 확보</li><li><strong class="kw">투자손익 개선</strong> — 신규투자수익률 제고</li><li><strong class="kw">글로벌 GP 운용펀드</strong> — 투자성과</li><li><strong class="kw">건전성 개선</strong> — K-ICS 상승</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">3Q26 해외 신종자본증권 환평가손실</strong> — 비경상 요인</li><li><strong class="kw">금리·환율·증시 변동성</strong> — 보험·증권 손익 변동</li><li><strong class="kw">IFRS17 CSM 경쟁</strong> — 신계약 마진</li><li><strong class="kw">자본 규제(K-ICS)</strong> — 자본 적정성 관리</li></ul></div></div></div></div><div class="pfoot">출처: ㈜한화 2025년 사업보고서(제74기 정정, 2026.03.31) · 2026년 3분기 분기보고서(제75기 정정, 2026.11.30) · ㈜한화 2026년 3분기 실적발표(2026.11.12)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">한화 연결 · 2026년 3Q 말 vs 2025년 말 (별도 기준 병기)</span></div><ul class="pts debt-pts"><li>한화의 연결 <strong class="kw">부채비율은 471.4%</strong>(2026년 9월 말)로 2025년 말 497.4%에서 낮아졌습니다.</li><li>부채 232조 9,371억 원의 대부분은 한화생명·한화손해보험의 보험계약부채(책임준비금)로, 총차입금 66조 7,007억 원 대비 현금 65조 5,439억 원으로 <strong class="kw">순차입금은 1조 1,568억 원</strong>에 불과합니다.</li><li>지주회사인 ㈜한화 별도 기준으로는 부채비율 275%(2025년 말 210%), 순차입금 5조 1,118억 원으로, 인적분할로 자본이 줄며 부채비율이 상승했습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">471.4%<small>부채 232조 9,371억 원 ÷ 자본 49조 4,095억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>232조 9,371억 원</b></li><li><span>자본총계</span><b>49조 4,095억 원</b></li><li><span>총차입금</span><b>66조 7,007억 원</b></li><li><span>순차입금</span><b>1조 1,568억 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">497.4%<small>부채 240조 8,941억 원 ÷ 자본 48조 4,353억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>240조 8,941억 원</b></li><li><span>자본총계</span><b>48조 4,353억 원</b></li><li><span>총차입금</span><b>63조 5,163억 원</b></li><li><span>순현금</span><b>3조 228억 원</b></li></ul></div></div><div class="note">한화 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준. 부채비율은 부채총계÷자본총계, 순차입금은 총차입금−현금및단기금융상품. 별도 부채비율·순차입금은 회사 IR(275%·5조 1,118억 원) 기준.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>㈜한화 2025년 사업보고서(제74기 기재정정, 2026.03.31)</b><span>2025년 연결 매출 74조 7,854억·영업이익 4조 1,469억·당기순이익 1조 9,916억, 부문별 손익 내역(화약 15조 6,330억/2조 5,130억, 조선 14조 5,544억/1조 1,142억, 태양광 6조 7,130억/-4,574억, 화학 5조 8,557억/-3,334억, 금융 31조 9,554억/1조 8,467억), K-ICS(한화생명 157.5%·한화손보 209.0%), 인적분할 계획, 자기주식 4,450,816주 소각</span></div></li><li><em>02</em><div><b>㈜한화 2026년 3분기 분기보고서(제75기 기재정정, 2026.11.30)</b><span>1~3Q 연결 매출 63조 6,903억(+26.7%)·영업이익 3조 9,602억(+7.6%)·당기순이익 2조 8,179억, 3Q 매출 16조 7,686억·영업이익 3,683억, 부문별 손익 내역(화약 9조 3,492억·조선 13조 4,240억·화학 5조 3,793억·태양광 7조 9,618억·금융 31조 8,852억), 부문별 매출 비중, 한화생명 K-ICS 173.2%·한화손해보험 231.1%</span></div></li><li><em>03</em><div><b>㈜한화 2026년 3분기 실적발표(2026.11.12)</b><span>연결 매출 63조 6,903억·영업이익 3조 9,602억, 비금융 매출 34조 966억·영업이익 2조 3,989억, 금융 매출 29조 5,937억·영업이익 1조 5,613억, 별도 매출 2조 9,013억·영업이익 3,549억, 사업양도이익 1조 825억, 별도 부채비율 275%·순차입금 5조 1,118억, 한화에어로스페이스·한화솔루션·한화생명 분기 실적</span></div></li><li><em>04</em><div><b>한화오션 2025년 사업보고서·2026년 3분기 실적발표</b><span>2025년 매출 12조 7,835억·영업이익 1조 1,676억, 2026 1~3Q 매출 12조 670억(+28%)·영업이익 1조 6,629억(+81%), 3Q 매출 3조 4,139억·영업이익 4,857억(14.2%), 수주잔고 165척 362.2억 달러, 2025년 선박 수주량 점유율 30.9%</span></div></li><li><em>05</em><div><b>한화솔루션 2026년 3분기 실적발표</b><span>2025년 매출 13조 3,331억·영업손실 -3,648억, 2026 1~3Q 매출 12조 4,132억·영업이익 4,896억(1Q 926억·2Q 3,065억·3Q 905억), 4Q25 영업손실 -4,898억</span></div></li><li><em>06</em><div><b>한화생명 2026년 3분기 실적발표</b><span>1~3Q26 매출 28조 8,852억·영업이익 9,511억(-2%), 1Q 4,808억·2Q 6,268억·3Q -1,565억, 2025년 매출 27조 4,364억·영업이익 1조 1,473억, K-ICS 173.2%</span></div></li><li><em>07</em><div><b>한화 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 282조 3,466억·부채 232조 9,371억·자본 49조 4,095억(2026.9), 자산 289조 3,294억·부채 240조 8,941억·자본 48조 4,353억(2025.12)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>부문 단순합계 비중, 영업이익 기여도, 1~3Q 성장률, 태양광·화학 합산</span></div></li></ol><div class="note">한화의 사업부문별 매출·영업이익은 사업보고서·분기보고서의 연결회사 부문별 손익 내역(연결조정 전 단순합계)입니다. 금융업 매출에는 생명·손해보험의 수입보험료 등이 포함되어 연결 매출의 절반을 차지하지만, 이익 기여도는 29.7%입니다. 2026년 8월 1일 인적분할로 한화비전·한화호텔앤드리조트·한화갤러리아·한화모멘텀·한화로보틱스 등이 분할신설회사로 승계되어 중단영업으로 분류됐으며, 2025년 1~3분기 비교 수치는 이를 반영해 재작성됐습니다. 2026년 3분기 실적은 잠정치입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#000880">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · 한화(000880) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #000880 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

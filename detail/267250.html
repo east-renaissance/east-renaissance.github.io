@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="HD현대(267250) 사업분야 상세 리포트 — 조선·해양 · 정유·화학 · 건설기계 · 전기전자·선박서비스 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>HD현대 (267250) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#267250">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">HD Hyundai Co., Ltd. · Business Detail</p>
+    <h1>HD현대 사업분야 상세<span class="code">267250</span></h1>
+    <div class="sub">동일 발행기업(267250) · 보통주 상장 (우선주 없음) · 조선·정유·건설기계·전기 4축 상세 리포트</div>
+    <div class="chips"><span class="tag">지주 (조선·정유·건설기계·전기)</span><span class="badge">1~3Q 영업이익 9.88조(+139%) · HD현대오일뱅크 3.66조 · 조선 4.45조 · 순현금 2.93조</span><span class="tag">4대 사업부문 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#shipbuilding"><b>01</b>조선·해양 (HD한국조선해양)</a><a href="#refining"><b>02</b>정유·화학 (HD현대오일뱅크)</a><a href="#machinery"><b>03</b>건설기계 (HD현대사이트솔루션)</a><a href="#electric"><b>04</b>전기전자·선박서비스 (HD현대일렉트릭·HD현대마린솔루션)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">HD현대 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">71조 2,594억 원</div><div class="s">영업이익 6조 996억(+104.5%) · 당기순이익 3조 6,754억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">64조 913억 원</div><div class="s">+22.0% YoY · 3Q 22조 800억(+21.2%)</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">9조 8,791억 원</div><div class="s">+139.3% YoY · 영업이익률 15.4% · 3Q 2조 9,197억</div></div><div class="kpi"><div class="k">순현금 (3Q 말)</div><div class="v">2조 9,348억 원</div><div class="s">2025년 말 순차입금 5조 5,694억 → 순현금 전환</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>조선·해양 · 정유·화학 · 건설기계 · 전기전자·선박서비스</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#shipbuilding" aria-label="조선·해양 (HD한국조선해양) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">조선·해양<em>Shipbuilding</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">41.8%</b><span class="cs">29조 7,621억 원 (연결 부문 매출)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">39.4%</b><span class="cs">25조 2,242억 원 (연결 부문 매출)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">33.6% (1위)</b><span class="cs">2025 매출 29조 7,621억 · 영업이익 3조 9,045억 · 1~3Q26 영업이익 4조 4,483억 · 3Q 1조 4,472억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 29조 7,621억(41.8%)·영업이익 3조 9,045억 → 1~3Q26 4조 4,483억 · 3Q 1조 4,472억 · 수주량 점유율 33.6%(2026.9) 1위</span></td></tr><tr><th scope="row" class="axis"><a href="#refining" aria-label="정유·화학 (HD현대오일뱅크) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">정유·화학<em>Refining</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">38.5%</b><span class="cs">28조 249억 원 (연결 부문 매출)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">41.7%</b><span class="cs">26조 7,443억 원 (연결 부문 매출)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">영업이익 9,009억</b><span class="cs">2025 매출 28조 249억 · 영업이익 4,740억 · 1~3Q26 영업이익 3조 6,585억 · 3Q 9,009억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 28조 249억(38.5%)·영업이익 4,740억 → 1~3Q26 3조 6,585억(흑자전환) · 3Q 9,009억(정유 8,216억·윤활 2,032억·석화 -1,238억)</span></td></tr><tr><th scope="row" class="axis"><a href="#machinery" aria-label="건설기계 (HD현대사이트솔루션) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">건설기계<em>Machinery</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">11.5%</b><span class="cs">8조 2,367억 원 (연결 부문 매출 기준 8조 2,141억)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">11.0%</b><span class="cs">7조 679억 원 (연결 부문 매출)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">영업이익 2,002억</b><span class="cs">2025 매출 8조 2,367억 · 영업이익 4,674억 · 1~3Q26 매출 7조 679억 · 3Q 영업이익 2,002억(+39.8%)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 8조 2,367억(11.5%)·영업이익 4,674억 → 1~3Q26 매출 7조 679억 · 3Q26 영업이익 2,002억(+39.8%) · 1~3Q26 부문 영업이익 비공개</span></td></tr><tr><th scope="row" class="axis"><a href="#electric" aria-label="전기전자·선박서비스 (HD현대일렉트릭·HD현대마린솔루션) 상세 섹션으로 이동"><span class="num">04</span><span class="nm">전기전자·선박서비스<em>Electric·Service</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">8.2%</b><span class="cs">5조 8,854억 원 (전기전자 3조 8,015억 + 선박서비스 1조 8,127억 + 기타)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">7.9%</b><span class="cs">5조 548억 원 (전기전자 3조 1,008억 + 선박서비스 1조 6,662억 + 기타)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">88.4억 달러</b><span class="cs">2025 매출 5조 8,854억 · 영업이익 1조 3,236억 · 1~3Q26 전기전자 8,298억 · 수주잔고 88.4억 달러</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 5조 8,854억(8.2%)·영업이익 1조 3,236억 → 1~3Q26 전기전자 8,298억(24.7%) · 수주잔고 88.4억 달러 · 마린솔루션 3Q 957억</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 비중은 연결 부문 매출 기준이며, 영업이익은 각 자회사 공시(연결) 기준입니다. 건설기계 부문의 2026년 1~3분기 영업이익은 분기보고서에 별도 공시되지 않아 비공개로 표기했습니다.</div></div>
+    <p class="intro">HD현대그룹의 지주회사로, HD한국조선해양(35.13% 지분, HD현대중공업·HD현대삼호·HD현대마린엔진 등 조선·해양·엔진), HD현대오일뱅크(73.85%, 정유·윤활유·석유화학), HD현대사이트솔루션(100%, HD현대건설기계·HD현대인프라코어), HD현대일렉트릭(35.74%, 전력기기), HD현대마린솔루션(55.32%, 선박 서비스) 등 연결종속회사 94개사를 거느립니다. 2025년 연결 매출 71조 2,594억 원(+5.2%)·영업이익 6조 996억 원(+104.5%)·당기순이익 3조 6,754억 원(지배 9,627억 원), 2026년 1~3분기 매출 64조 913억 원(+22.0%)·영업이익 9조 8,791억 원(+139.3%)·당기순이익 6조 5,779억 원을 기록했습니다. 조선(2026년 9월 말 수주량 점유율 33.6% 세계 1위)과 정유(정제마진 강세)가 동시에 호황을 누리며 분기 영업이익이 2조 원대를 넘어섰고, 순차입금 5조 5,694억 원에서 순현금 2조 9,348억 원으로 전환했습니다.</p>
+    <div class="segs"><span class="seg">조선·해양 (HD한국조선해양)</span><span class="seg">정유·화학 (HD현대오일뱅크)</span><span class="seg">건설기계 (HD현대사이트솔루션)</span><span class="seg">전기전자·선박서비스 (HD현대일렉트릭·HD현대마린솔루션)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 사업부문별 매출 비중 (연결)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (연결 매출 71조 2,594억)</span><b>조선·해양 41.8% · 정유·화학 38.5% · 건설기계 11.5% · 전기전자·선박서비스 8.2%</b></div><div class="stack"><span style="width:41.8%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="조선·해양 41.8%">41.8%</span><span style="width:38.5%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="정유·화학 38.5%">38.5%</span><span style="width:11.5%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="건설기계 11.5%">11.5%</span><span style="width:8.2%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="전기전자·선박서비스 8.2%">8.2%</span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (연결 매출 64조 913억)</span><b>조선·해양 39.4% · 정유·화학 41.7% · 건설기계 11% · 전기전자·선박서비스 7.9%</b></div><div class="stack"><span style="width:39.4%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="조선·해양 39.4%">39.4%</span><span style="width:41.7%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="정유·화학 41.7%">41.7%</span><span style="width:11%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="건설기계 11%">11%</span><span style="width:7.9%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="전기전자·선박서비스 7.9%">7.9%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>조선·해양</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>정유·화학</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>건설기계</span><span><i style="background:#8c764e"></i>전기전자·선박서비스</span></div></div>
+    <div class="note">사업보고서·분기보고서의 부문별 매출(연결) 기준 비중(%). 2025년 조선해양 29조 7,621억·정유 27조 3,978억·건설기계 8조 2,141억·전기전자 3조 8,015억·선박서비스 1조 8,127억·기타 2,712억(합계 71조 2,594억), 2026년 1~3분기 조선해양 25조 2,242억·정유 26조 7,443억·건설기계 7조 679억·전기전자 3조 1,008억·선박서비스 1조 6,662억·기타 2,878억(합계 64조 913억)입니다. HD현대일렉트릭(별도 연결 매출 2025년 4조 795억 원)과 &quot;전기전자&quot; 부문 매출은 내부거래·사업 범위 차이로 다릅니다.</div>
+  </section>
+
+  <section class="card sec psec" id="shipbuilding"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>조선·해양 (HD한국조선해양)</h2><div class="kind">조선·해양·엔진 · HD현대중공업(LNG·LPG·컨테이너선)·HD현대삼호·HD현대마린엔진(엔진기계)·HD현대에너지솔루션(태양광)·해양플랜트</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>41.8%</b><span>29조 7,621억 원 (연결 부문 매출)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>39.4%</b><span>25조 2,242억 원 (연결 부문 매출)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">39.4%</div><div class="s">2025년 29조 7,621억(41.8%) → 2026 1~3Q 25조 2,242억(39.4%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">45.0%</div><div class="s">2025년 3조 9,045억(64.0%) → 2026 1~3Q 4조 4,483억(45.0%) · 연결 영업이익 9조 8,791억 대비</div></div><div class="mc gold"><div class="k">선박 수주량 점유율</div><div class="v">33.6% (1위)</div><div class="s">2026년 9월 말 천GT 기준 · 한국조선해양플랜트협회 · HD현대중공업 33.6%(2025년 28.5%)</div></div></div></div><div class="blk"><div class="blk-h">조선·해양 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">29조 7,621억</div><div class="s">연결 매출의 41.8% · 영업이익 3조 9,045억(13.0%)</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">4조 4,483억</div><div class="s">3Q 1조 4,472억 · 2Q 1조 6,451억 · 1Q 1조 3,560억</div></div><div class="tile"><div class="k">3Q26 HD현대중공업</div><div class="v">영업이익 8,992억</div><div class="s">매출 5조 7,536억 · 영업이익률 15.6%</div></div><div class="tile"><div class="k">3Q26 HD현대삼호</div><div class="v">영업이익 4,790억</div><div class="s">매출 2조 3,704억 · 영업이익률 20.2%</div></div></div><div class="trend"><div class="trend-cap">HD한국조선해양 분기 영업이익 (억 원)</div><div class="tbars" role="img" aria-label="HD한국조선해양 분기 영업이익 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(35.6% + 1px)">1조 3,560</b><i style="height:35.6%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(64.5% + 1px)">1조 6,451</b><i style="height:64.5%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(44.7% + 1px)">1조 4,472</b><i style="height:44.7%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">HD한국조선해양 분기 영업이익(억 원). 2026년 1분기 1조 3,560억(1~3분기 누계 4조 4,483억에서 2·3분기 차감) → 2분기 1조 6,451억 → 3분기 1조 4,472억. 2025년 연간 영업이익은 3조 9,045억 원, 조선해양 부문 매출은 2025년 29조 7,621억 → 2026년 1~3분기 25조 2,242억 원입니다.</div></div></div></div><div class="blk"><div class="blk-h">조선·해양 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">HD현대중공업 3Q</div><div class="v">매출 5조 7,536억</div><div class="s">영업이익 8,992억(15.6%) · HD현대미포 합병(2025.12.1)</div></div><div class="tile"><div class="k">HD현대삼호 3Q</div><div class="v">매출 2조 3,704억</div><div class="s">영업이익 4,790억(20.2%) · 고선가 LNG선</div></div><div class="tile"><div class="k">엔진기계 3Q</div><div class="v">매출 1조 2,012억</div><div class="s">영업이익 2,901억 · HD현대마린엔진 2,114억·603억</div></div><div class="tile"><div class="k">해양플랜트 3Q</div><div class="v">매출 3,798억</div><div class="s">영업이익 1,264억 · 그린에너지 1,516억·118억</div></div><div class="tile wide"><div class="k">HD현대에너지솔루션 3Q</div><div class="v">매출 1,508억</div><div class="s">영업이익 204억 · 태양광 모듈</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>조선·해양 축은 HD한국조선해양(35.13% 지분) 아래 HD현대중공업, HD현대삼호, HD현대마린엔진, HD현대에너지솔루션 등으로 구성됩니다.</li><li>HD현대미포는 2025년 12월 1일 HD현대중공업에 합병됐습니다.</li></ul><figure class="irq"><figcaption>HD한국조선해양 2026년 3분기 실적발표</figcaption><blockquote>“3분기 매출 8조 2,862억 원, 영업이익 1조 4,472억 원. HD현대중공업 영업이익 8,992억 원(15.6%), HD현대삼호 4,790억 원(20.2%)”</blockquote></figure><figure class="irq"><figcaption>HD현대 2026년 3분기 실적발표(2026.10.23)</figcaption><blockquote>“조선 부문은 분기 매출 6조 8,393억 원, 영업이익 1조 1,453억 원을 기록했다. 엔진기계는 매출 1조 2,012억 원, 영업이익 2,901억 원”</blockquote></figure><ul class="pts"><li><strong class="kw">HD한국조선해양은 2026년 1~3분기 영업이익 4조 4,483억 원</strong> 으로 2025년 연간(3조 9,045억 원)을 3분기 만에 넘었습니다.</li><li>3분기 영업이익 1조 4,472억 원 중 HD현대중공업 8,992억·HD현대삼호 4,790억·엔진기계 2,901억 원이 주를 이뤘습니다.</li><li><strong class="kw">2026년 9월 말 선박 수주량 점유율 33.6%(2025년 28.5%)로 1위</strong> 입니다.</li><li>3분기 부문별로는 조선 매출 6조 8,393억 원·영업이익 1조 1,453억 원, 엔진기계 1조 2,012억 원·2,901억 원, 해양플랜트 3,798억 원·1,264억 원입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">2026 3Q 조선·해양 부문별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:66px;--vw:64px"><div class="crow me"><span class="cn">조선</span><div class="cbar"><i style="width:100.0%"></i></div><b>1조 1,453</b></div><div class="crow"><span class="cn">엔진기계</span><div class="cbar"><i style="width:25.3%"></i></div><b>2,901</b></div><div class="crow"><span class="cn">해양플랜트</span><div class="cbar"><i style="width:11.0%"></i></div><b>1,264</b></div><div class="crow"><span class="cn">그린에너지</span><div class="cbar"><i style="width:2.0%"></i></div><b>118</b></div></div></div><div class="cmpcard"><div class="cmp-cap">조선·해양 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>4조 4,483</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:87.8%"></i></div><b>3조 9,045</b></div></div></div></div><div class="cmpnote">2025년 HD한국조선해양의 부문별 매출 비중은 조선 83.6%·엔진기계 9.7%·해양플랜트 4.2%·그린에너지 1.7%·기타 0.8%입니다. 2026년 3분기 영업이익률은 HD현대삼호 20.2%·HD현대중공업 15.6%입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">세계 1위 조선소 그룹</strong> — 선박 수주량 점유율 33.6%(2026.9)</li><li><strong class="kw">HD현대중공업·HD현대삼호</strong> — LNG선·LPG선·컨테이너선 고선가 수주</li><li><strong class="kw">엔진기계</strong> — HD현대마린엔진 · 3Q26 2,901억(영업이익률 24.1%)</li><li><strong class="kw">해양플랜트·그린에너지</strong> — HD현대에너지솔루션(태양광)</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">고선가 선박 매출 인식</strong> — 3Q26 영업이익률 15~20%</li><li><strong class="kw">LNG·LPG선 수주</strong> — 선가 상승 사이클</li><li><strong class="kw">엔진기계 고수익</strong> — 3Q26 2,901억</li><li><strong class="kw">미포 합병 시너지</strong> — 2025.12.1 HD현대중공업 합병</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">건조 원가·인력 부족</strong> — 후판·기자재·숙련공</li><li><strong class="kw">환율 변동</strong> — 달러 수주·원가 구조</li><li><strong class="kw">해양플랜트 일정·원가</strong></li><li><strong class="kw">중국 조선소 저가 경쟁</strong></li></ul></div></div></div></div><div class="pfoot">출처: HD현대 2025년 사업보고서 · 2026년 3분기 분기보고서 · HD한국조선해양·HD현대 2026년 3분기 실적발표(2026.10.23) · HD현대중공업 3분기 실적 · 클락슨</div></section><section class="card sec psec" id="refining"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>정유·화학 (HD현대오일뱅크)</h2><div class="kind">정유·화학 · HD현대오일뱅크(정유 52만 B/D·콘덴세이트 17만 B/D)·윤활유(HD현대쉘베이스오일)·석유화학(HD현대케미칼 등)</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>38.5%</b><span>28조 249억 원 (연결 부문 매출)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>41.7%</b><span>26조 7,443억 원 (연결 부문 매출)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">41.7%</div><div class="s">2025년 28조 249억(38.5%) → 2026 1~3Q 26조 7,443억(41.7%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">37.0%</div><div class="s">2025년 4,740억(7.8%) → 2026 1~3Q 3조 6,585억(37.0%) · 연결 영업이익 9조 8,791억 대비</div></div><div class="mc gold"><div class="k">HD현대오일뱅크 3Q26</div><div class="v">영업이익 9,009억</div><div class="s">정유 8,216억 · 윤활유 2,032억 · 석유화학 -1,238억</div></div></div></div><div class="blk"><div class="blk-h">정유·화학 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">28조 249억</div><div class="s">연결 매출의 38.5% · 영업이익 4,740억(1.7%)</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">3조 6,585억</div><div class="s">1~3Q25 -190억 → 흑자 전환 · 매출 +29.7%</div></div><div class="tile"><div class="k">3Q26 HD현대오일뱅크</div><div class="v">영업이익 9,009억</div><div class="s">매출 10조 437억 · 정유 8,216억·윤활 2,032억</div></div><div class="tile"><div class="k">정제능력</div><div class="v">52만 B/D</div><div class="s">원유 52만 B/D · 콘덴세이트 17만 B/D</div></div></div><div class="trend"><div class="trend-cap">HD현대오일뱅크 분기 영업이익 (억 원)</div><div class="tbars" role="img" aria-label="HD현대오일뱅크 분기 영업이익 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(28.9% + 1px)">9,335</b><i style="height:28.9%"></i></div><div class="tlab">1Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(88.3% + 1px)">1조 8,241</b><i style="height:88.3%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(26.7% + 1px)">9,009</b><i style="height:26.7%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">HD현대오일뱅크 분기 영업이익(억 원). 2026년 1분기 9,335억(1~3분기 누계 3조 6,585억에서 2·3분기 차감) → 2분기 1조 8,241억 → 3분기 9,009억. 2025년 연간 영업이익은 4,740억 원, 정유(정유·윤활유·석유화학) 부문 매출은 2025년 27조 3,978억 → 2026년 1~3분기 26조 7,443억 원입니다.</div></div></div></div><div class="blk"><div class="blk-h">정유·화학 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">정유 부문 3Q26</div><div class="v">영업이익 8,216억</div><div class="s">정제마진 강세 · 중동 변수 따른 제품 스프레드 확대</div></div><div class="tile"><div class="k">윤활유 부문 3Q26</div><div class="v">영업이익 2,032억</div><div class="s">고급 윤활기유·윤활유 제품</div></div><div class="tile"><div class="k">석유화학 3Q26</div><div class="v">영업손실 -1,238억</div><div class="s">적자 지속 · 납사 가격 전가 지연</div></div><div class="tile"><div class="k">2025 제품별 매출</div><div class="v">정유 86%·석화 10%·윤활 4%</div><div class="s">정유 24조 1,734억·석화 2조 8,641억·윤활 9,875억</div></div><div class="tile wide"><div class="k">HD현대케미칼</div><div class="v">2026.9 연결 제외</div><div class="s">HPC 자회사 연결 범위 변동 · HD현대쉘베이스오일</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>정유·화학 축은 HD현대오일뱅크(73.85% 지분)와 그 종속회사로, 정유(원유 52만 B/D·콘덴세이트 17만 B/D), 윤활유(HD현대쉘베이스오일), 석유화학(HD현대케미칼 등)을 영위합니다.</li></ul><figure class="irq"><figcaption>HD현대 2026년 3분기 실적발표(2026.10.23)</figcaption><blockquote>“HD현대오일뱅크는 3분기 매출 10조 437억 원, 영업이익 9,009억 원. 정유 부문 8,216억 원, 윤활유 부문 2,032억 원, 석유화학 부문 -1,238억 원”</blockquote></figure><figure class="irq"><figcaption>HD현대 2026년 3분기 실적발표(2026.10.23)</figcaption><blockquote>“HD현대오일뱅크 1~3분기 매출 27조 2,366억 원(+29.7%), 영업이익 3조 6,585억 원(1~3분기 2025년 -190억 원)”</blockquote></figure><ul class="pts"><li><strong class="kw">HD현대오일뱅크는 2026년 1~3분기 영업이익 3조 6,585억 원</strong> 으로 2025년 연간(4,740억 원)의 7.7배를 냈습니다.</li><li>1분기 9,335억·2분기 1조 8,241억·3분기 9,009억 원으로, 정제마진 강세가 실적을 이끌었습니다.</li><li><strong class="kw">석유화학은 3분기 -1,238억 원 적자</strong>가 이어졌고, 2026년 9월부터 HD현대케미칼(HPC)이 연결에서 제외되어 4분기부터 연결 실적에 반영되지 않습니다.</li><li>회사는 물환경보전법 위반 관련 항소심 벌금 5천만 원(상고 중) 소송도 진행 중입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">HD현대오일뱅크 2026 3Q 부문별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:48px"><div class="crow me"><span class="cn">정유</span><div class="cbar"><i style="width:100.0%"></i></div><b>8,216</b></div><div class="crow"><span class="cn">윤활유</span><div class="cbar"><i style="width:24.7%"></i></div><b>2,032</b></div><div class="crow"><span class="cn">석유화학</span><div class="cbar"><i style="width:2.0%"></i></div><b>-1,238</b></div></div></div><div class="cmpcard"><div class="cmp-cap">정유·화학 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>3조 6,585</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:13.0%"></i></div><b>4,740</b></div></div></div></div><div class="cmpnote">HD현대오일뱅크의 2026년 분기 영업이익은 1분기 9,335억→2분기 1조 8,241억→3분기 9,009억 원입니다. 2025년 제품별 매출 비중은 정유 86%·석유화학 10%·윤활유 4%입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">정제능력 52만 B/D·콘덴세이트 17만 B/D</strong> — 국내 정유 4대 정유사</li><li><strong class="kw">윤활유(HD현대쉘베이스오일)</strong> — 고급 윤활기유 · 3Q26 2,032억</li><li><strong class="kw">정유·석유화학 통합</strong> — HD현대케미칼 등</li><li><strong class="kw">수출 중심 정유</strong> — 동북아 정제마진 연동</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">정제마진 강세</strong> — 3Q26 정유 8,216억</li><li><strong class="kw">윤활유 고수익</strong> — 3Q26 2,032억</li><li><strong class="kw">정유 매출 +29.7%</strong> — 1~3Q26 27조 2,366억</li><li><strong class="kw">HPC 연결 제외</strong> — 2026.9 이후 손익 변동성 축소</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">석유화학 적자</strong> — 3Q26 -1,238억</li><li><strong class="kw">유가·환율 변동</strong> — 재고효과로 분기 변동</li><li><strong class="kw">정제마진 사이클</strong> — 중동 정세·중국 증설</li><li><strong class="kw">소송·규제</strong> — 물환경보전법 위반 항소심 벌금 5천만 원(상고)</li></ul></div></div></div></div><div class="pfoot">출처: HD현대 2025년 사업보고서 · 2026년 3분기 분기보고서 · HD현대 2026년 3분기 실적발표(2026.10.23)</div></section><section class="card sec psec" id="machinery"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>건설기계 (HD현대사이트솔루션)</h2><div class="kind">건설기계 · HD현대사이트솔루션(굴착기·휠로더 등)·HD현대건설기계·HD현대인프라코어(엔진·건설장비)·HD현대건설기계 중국·인도·브라질 법인</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>11.5%</b><span>8조 2,367억 원 (연결 부문 매출 기준 8조 2,141억)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>11.0%</b><span>7조 679억 원 (연결 부문 매출)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">11.0%</div><div class="s">2025년 8조 2,141억(11.5%) → 2026 1~3Q 7조 679억(11.0%) · 부문 매출 기준</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">2025년 4,674억(7.7%) · 2026 1~3Q 부문 영업이익 미공시 → 비공개</div></div><div class="mc gold"><div class="k">HD현대사이트솔루션 3Q26</div><div class="v">영업이익 2,002억</div><div class="s">매출 2조 1,756억 · 영업이익 +39.8% YoY · 2025년 4,674억(5.7%)</div></div></div></div><div class="blk"><div class="blk-h">건설기계 매출·이익 <small>2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">8조 2,367억</div><div class="s">연결 매출의 11.5% · 영업이익 4,674억(5.7%)</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">7조 679억</div><div class="s">3Q 2조 1,756억 · 2025년 연간의 86% 수준</div></div><div class="tile"><div class="k">3Q26 영업이익</div><div class="v">2,002억</div><div class="s">+39.8% YoY · 영업이익률 9.2%</div></div><div class="tile"><div class="k">2025 영업이익률</div><div class="v">5.7%</div><div class="s">4,674억 ÷ 8조 2,367억 · 2026년 3분기 9.2%로 개선</div></div></div><div class="trend"><div class="trend-cap">건설기계 부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="건설기계 부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(88.8% + 1px)">8조 2,141</b><i style="height:88.8%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(72.4% + 1px)">7조 679</b><i style="height:72.4%"></i></div><div class="tlab">2026 1~3Q</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(3.0% + 1px)">2조 1,756</b><i style="height:3.0%"></i></div><div class="tlab">2026 3Q</div></div></div><div class="trend-note">건설기계 부문 매출(억 원, 연결). 2025년 8조 2,141억 → 2026년 1~3분기 7조 679억. HD현대사이트솔루션 영업이익은 2025년 4,674억(5.7%) → 2026년 3분기 2,002억 원(+39.8%)을 기록했으나, 1~3분기 누계 부문 영업이익은 공시되지 않아 비공개로 표기했습니다.</div></div></div></div><div class="blk"><div class="blk-h">건설기계 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">HD현대사이트솔루션 3Q</div><div class="v">매출 2조 1,756억</div><div class="s">영업이익 2,002억(+39.8% YoY) · 영업이익률 9.2%</div></div><div class="tile"><div class="k">HD현대건설기계</div><div class="v">중국·신흥국 법인</div><div class="s">굴착기·휠로더 · 지역별 판매</div></div><div class="tile"><div class="k">HD현대인프라코어</div><div class="v">엔진·건설장비</div><div class="s">디젤엔진·방산 특수장비</div></div><div class="tile"><div class="k">미주·유럽</div><div class="v">건설경기 노출</div><div class="s">북미 인프라·주택 투자 변수</div></div><div class="tile wide"><div class="k">1~3Q26 부문 이익</div><div class="v">비공개</div><div class="s">분기보고서 부문별 영업이익 미공시</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>건설기계 축은 HD현대사이트솔루션(100% 지분) 아래 HD현대건설기계, HD현대인프라코어 등으로 구성됩니다.</li><li>HD현대사이트솔루션은 2025년 매출 8조 2,367억 원·영업이익 4,674억 원을 기록했습니다.</li></ul><figure class="irq"><figcaption>HD현대 2026년 3분기 실적발표(2026.10.23)</figcaption><blockquote>“HD현대사이트솔루션은 3분기 매출 2조 1,756억 원, 영업이익 2,002억 원으로 전년 동기 대비 39.8% 증가했다”</blockquote></figure><figure class="irq"><figcaption>HD현대 분기보고서(2026.11)</figcaption><blockquote>“건설기계 부문의 부문별 영업이익은 공시되지 않음(부문 매출 7조 679억 원)”</blockquote></figure><ul class="pts"><li><strong class="kw">2026년 1~3분기 매출 7조 679억 원</strong> 으로 2025년 연간(8조 2,367억 원)의 86% 수준입니다.</li><li>3분기 영업이익은 2,002억 원(+39.8%)으로 수익성이 개선됐습니다.</li><li><strong class="kw">1~3분기 누계 영업이익은 공시되지 않았습니다.</strong> 회사는 부문별 영업이익을 분기보고서에 별도 공시하지 않아, 2026년 1~3분기 이익 기여도는 비공개로 남깁니다.</li><li>2025년 영업이익률 5.7%에서 2026년 3분기 9.2%로 개선된 점만 확인됩니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">HD현대사이트솔루션 분기 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:103px"><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>2025 연간 4,674</b></div><div class="crow"><span class="cn">3Q26</span><div class="cbar"><i style="width:42.8%"></i></div><b>3Q26 2,002</b></div></div></div><div class="cmpcard"><div class="cmp-cap">건설기계 부문 매출 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>8조 2,141</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:86.0%"></i></div><b>7조 679</b></div></div></div></div><div class="cmpnote">HD현대사이트솔루션 2025년 영업이익은 4,674억 원(5.7%), 2026년 3분기는 2,002억 원(+39.8%)입니다. 2026년 1~3분기 누계 영업이익은 공시되지 않았습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">HD현대건설기계·인프라코어</strong> — 굴착기·휠로더·엔진</li><li><strong class="kw">중국·인도·브라질·유럽 생산기지</strong> — 글로벌 판매망</li><li><strong class="kw">방산·특수장비</strong> — 인프라코어 엔진·방산</li><li><strong class="kw">HD현대사이트솔루션 100% 지분</strong> — 지배구조 단순</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">3Q26 영업이익 +39.8%</strong> — 수익성 개선</li><li><strong class="kw">북미·인프라 수요</strong> — 건설장비 교체 주기</li><li><strong class="kw">신흥국 인프라 투자</strong> — 인도·동남아</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">북미·유럽 건설경기 둔화</strong></li><li><strong class="kw">신흥국 환율 변동</strong> — 달러·현지통화</li><li><strong class="kw">중국 경쟁</strong> — 저가 장비</li><li><strong class="kw">1~3Q26 이익 비공개</strong> — 부문 공시 한계</li></ul></div></div></div></div><div class="pfoot">출처: HD현대 2025년 사업보고서 · 2026년 3분기 분기보고서 · HD현대 2026년 3분기 실적발표(2026.10.23)</div></section><section class="card sec psec" id="electric"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>전기전자·선박서비스 (HD현대일렉트릭·HD현대마린솔루션)</h2><div class="kind">전력기기·선박 서비스 · HD현대일렉트릭(변압기·차단기·전동기·배전)·HD현대마린솔루션(AM·부품 유통·친환경 개조)·HD현대로보틱스(산업용 로봇)</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>8.2%</b><span>5조 8,854억 원 (전기전자 3조 8,015억 + 선박서비스 1조 8,127억 + 기타)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>7.9%</b><span>5조 548억 원 (전기전자 3조 1,008억 + 선박서비스 1조 6,662억 + 기타)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">7.9%</div><div class="s">2025년 5조 8,854억(8.2%) → 2026 1~3Q 5조 548억(7.9%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">8.4%</div><div class="s">2025년 1조 3,236억(21.7%) → 2026 1~3Q 8,298억(8.4%, 전기전자) · 마린솔루션 포함 시 확대</div></div><div class="mc gold"><div class="k">HD현대일렉트릭 수주잔고</div><div class="v">88.4억 달러</div><div class="s">2026 3Q 말 · 3Q 영업이익 2,845억(+15.1%) · 영업이익률 24.1%</div></div></div></div><div class="blk"><div class="blk-h">전기전자·선박서비스 매출·이익 <small>2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">5조 8,854억</div><div class="s">연결 매출의 8.2% · 영업이익 1조 3,236억</div></div><div class="tile"><div class="k">HD현대일렉트릭 2025</div><div class="v">매출 4조 795억</div><div class="s">영업이익 9,953억(24.4%)</div></div><div class="tile"><div class="k">HD현대일렉트릭 1~3Q26</div><div class="v">매출 3조 3,582억</div><div class="s">영업이익 8,298억(24.7%) · 3Q 2,845억(+15.1%)</div></div><div class="tile"><div class="k">HD현대마린솔루션 3Q26</div><div class="v">매출 6,501억</div><div class="s">영업이익 957억(+2.2%) · 골텐스 3,315억 인수</div></div></div><div class="trend"><div class="trend-cap">HD현대일렉트릭 영업이익 (억 원)</div><div class="tbars" role="img" aria-label="HD현대일렉트릭 영업이익 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(24.9% + 1px)">6,746</b><i style="height:24.9%"></i></div><div class="tlab">1~3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(70.8% + 1px)">9,953</b><i style="height:70.8%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(47.1% + 1px)">8,298</b><i style="height:47.1%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">HD현대일렉트릭 영업이익(억 원). 2025년 1~3분기 6,746억(2026년 1~3분기 +23.0% YoY 공시로부터 역산) → 2025년 9,953억(24.4%) → 2026년 1~3분기 8,298억 원(24.7%). 전기전자·선박서비스 부문 매출은 2025년 5조 8,854억 → 2026년 1~3분기 5조 548억 원입니다.</div></div></div></div><div class="blk"><div class="blk-h">전기전자·선박서비스 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">HD현대일렉트릭 3Q</div><div class="v">매출 1조 1,799억</div><div class="s">영업이익 2,845억(+15.1%) · 영업이익률 24.1%</div></div><div class="tile"><div class="k">수주잔고</div><div class="v">88.4억 달러</div><div class="s">2026 3Q 말 · 북미 데이터센터·전력망 투자</div></div><div class="tile"><div class="k">HD현대마린솔루션 3Q</div><div class="v">매출 6,501억</div><div class="s">영업이익 957억(+2.2%) · AM·친환경 개조·부품</div></div><div class="tile"><div class="k">골텐스 인수</div><div class="v">3,315억 원</div><div class="s">선박 서비스 사업 확장 · M&amp;A</div></div><div class="tile wide"><div class="k">HD현대로보틱스 3Q</div><div class="v">매출 904억·영업이익 13억</div><div class="s">산업용 로봇 · 흑자 전환</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>전기전자·선박서비스 축은 HD현대일렉트릭(35.74% 지분, 변압기·차단기·전동기·배전기기), HD현대마린솔루션(55.32%, 선박 AM·부품·친환경 개조), HD현대로보틱스(산업용 로봇)로 구성됩니다.</li></ul><figure class="irq"><figcaption>HD현대일렉트릭 2026년 3분기 실적발표</figcaption><blockquote>“3분기 매출 1조 1,799억 원, 영업이익 2,845억 원으로 전년 동기 대비 15.1% 증가했다. 수주잔고는 88.4억 달러”</blockquote></figure><figure class="irq"><figcaption>HD현대 2026년 3분기 실적발표(2026.10.23)</figcaption><blockquote>“HD현대마린솔루션은 3분기 매출 6,501억 원, 영업이익 957억 원(전년 동기 대비 2.2% 증가). 골텐스 인수(3,315억 원)로 사업을 확장했다”</blockquote></figure><ul class="pts"><li><strong class="kw">HD현대일렉트릭은 2026년 1~3분기 영업이익 8,298억 원(24.7%)</strong> 으로 2025년 연간(9,953억 원)의 83%를 3분기 만에 달성했습니다.</li><li>3분기 영업이익률은 24.1%로 그룹 내 가장 높은 수익성입니다.</li><li><strong class="kw">HD현대마린솔루션은 3분기 영업이익 957억 원(+2.2%)</strong> 으로 안정적 성장을 이어갔고, 골텐스(3,315억 원) 인수로 선박 서비스 영역을 넓혔습니다.</li><li>HD현대로보틱스는 3분기 영업이익 13억 원으로 흑자 전환했습니다.</li><li>다만 HD현대일렉트릭은 글로벌 상호관세의 영향을 추정할 수 없다고 사업보고서에 기재했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">2026 3Q 계열사 매출·영업이익 (억 원)</div><div class="cmpgrid" style="--nw:124px;--vw:64px"><div class="crow me"><span class="cn">HD현대일렉트릭 매출</span><div class="cbar"><i style="width:100.0%"></i></div><b>1조 1,799</b></div><div class="crow"><span class="cn">HD현대마린솔루션 매출</span><div class="cbar"><i style="width:55.1%"></i></div><b>6,501</b></div><div class="crow"><span class="cn">HD현대일렉트릭 영업이익</span><div class="cbar"><i style="width:24.1%"></i></div><b>2,845</b></div><div class="crow"><span class="cn">HD현대마린솔루션 영업이익</span><div class="cbar"><i style="width:8.1%"></i></div><b>957</b></div></div></div><div class="cmpcard"><div class="cmp-cap">HD현대일렉트릭 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:41px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>9,953</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:83.4%"></i></div><b>8,298</b></div></div></div></div><div class="cmpnote">HD현대일렉트릭의 2026년 3분기 수주잔고는 88.4억 달러입니다. HD현대마린솔루션은 3분기 영업이익 957억 원(+2.2%)을 기록했습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">HD현대일렉트릭</strong> — 변압기·차단기·전동기 · 수주잔고 88.4억 달러</li><li><strong class="kw">북미 전력망·데이터센터 투자</strong> — 초고압 변압기 수요</li><li><strong class="kw">HD현대마린솔루션</strong> — 선박 AM·부품 유통·친환경 개조</li><li><strong class="kw">HD현대로보틱스</strong> — 산업용 로봇</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">북미 전력 인프라</strong> — 수주잔고 88.4억 달러</li><li><strong class="kw">데이터센터 전력기기</strong> — 변압기·배전</li><li><strong class="kw">선박 서비스 M&amp;A</strong> — 골텐스 3,315억 인수</li><li><strong class="kw">로봇 사업 흑자전환</strong> — 3Q26 13억</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">글로벌 상호관세</strong> — 영향 추정 불가(사업보고서 기재)</li><li><strong class="kw">전력 인프라 투자 사이클</strong> — AI 설비투자 둔화 시</li><li><strong class="kw">환율·구리 가격</strong> — 전력기기 원가</li><li><strong class="kw">선박 서비스 경쟁</strong> — 글로벌 선박관리 업체</li></ul></div></div></div></div><div class="pfoot">출처: HD현대 2025년 사업보고서 · 2026년 3분기 분기보고서 · HD현대일렉트릭·HD현대 2026년 3분기 실적발표(2026.10.23)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">HD현대 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>HD현대의 연결 <strong class="kw">부채비율은 141.6%</strong>(2026년 9월 말)로 2025년 말 159.4%에서 17.8%p 낮아졌습니다.</li><li>조선·정유 호황으로 현금이 11조 1,638억 원에서 16조 1,322억 원으로 늘고 총차입금이 16조 7,332억 원에서 13조 1,973억 원으로 줄어 <strong class="kw">순차입금 5조 5,694억 원에서 순현금 2조 9,348억 원으로 전환</strong>했습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">141.6%<small>부채 49조 2,198억 원 ÷ 자본 34조 7,542억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>49조 2,198억 원</b></li><li><span>자본총계</span><b>34조 7,542억 원</b></li><li><span>총차입금</span><b>13조 1,973억 원</b></li><li><span>순현금</span><b>2조 9,348억 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">159.4%<small>부채 48조 3,508억 원 ÷ 자본 30조 3,351억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>48조 3,508억 원</b></li><li><span>자본총계</span><b>30조 3,351억 원</b></li><li><span>총차입금</span><b>16조 7,332억 원</b></li><li><span>순차입금</span><b>5조 5,694억 원</b></li></ul></div></div><div class="note">HD현대 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준. 부채비율은 부채총계÷자본총계, 순차입금은 총차입금−현금및단기금융상품.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>HD현대 2025년 사업보고서(제9기)</b><span>2025년 연결 매출 71조 2,594억·영업이익 6조 996억·당기순이익 3조 6,754억(지배 9,627억), 부문별 매출(조선해양 29조 7,621억·정유 27조 3,978억·건설기계 8조 2,141억·전기전자 3조 8,015억·선박서비스 1조 8,127억), 주요 종속회사 실적(HD한국조선해양 39,045억·HD현대오일뱅크 4,740억·HD현대사이트솔루션 4,674억·HD현대일렉트릭 9,953억·HD현대마린솔루션 3,501억), 비지배지분율(HD한국조선해양 64.87%·HD현대오일뱅크 26.15%·HD현대일렉트릭 64.11%·HD현대마린솔루션 44.68%), HD현대일렉트릭 지분율 35.74%, HD현대미포 합병(2025.12.1)</span></div></li><li><em>02</em><div><b>HD현대 2026년 3분기 분기보고서(2026.11)</b><span>1~3Q 연결 매출 64조 913억(+22.0%)·영업이익 9조 8,791억(+139.3%)·당기순이익 6조 5,779억, 3Q 매출 22조 800억·영업이익 2조 9,197억·당기순이익 1조 3,817억, 부문별 매출(조선해양 25조 2,242억·정유 26조 7,443억·건설기계 7조 679억·전기전자 3조 1,008억·선박서비스 1조 6,662억), HD현대케미칼 2026.9 연결 제외, HD현대오일뱅크 물환경보전법 항소심 벌금 5천만원</span></div></li><li><em>03</em><div><b>HD현대 2026년 3분기 실적발표(2026.10.23)</b><span>3Q26 매출 22조 800억(+21.2%)·영업이익 2조 9,197억(+71.5%)·당기순이익 1조 3,817억·OPM 13.2%, 2Q 매출 22.4조·영업이익 4조 1,246억, HD한국조선해양 3Q 매출 8조 2,862억·영업이익 1조 14,472억, HD현대오일뱅크 3Q 매출 10조 437억·영업이익 9,009억(정유 8,216억·윤활 2,032억·석화 -1,238억), HD현대사이트솔루션 3Q 매출 2조 1,756억·영업이익 2,002억, HD현대일렉트릭 3Q 1조 1,799억·2,845억, HD현대마린솔루션 3Q 6,501억·957억, HD현대로보틱스 3Q 904억·13억</span></div></li><li><em>04</em><div><b>HD한국조선해양·HD현대중공업·HD현대삼호 2026년 3분기 실적</b><span>3Q HD현대중공업 매출 5조 7,536억·영업이익 8,992억(15.6%), HD현대삼호 2조 3,704억·4,790억(20.2%), HD현대마린엔진 2,114억·603억, HD현대에너지솔루션 1,508억·204억, 부문별(조선 6조 8,393억/1조 1,453억, 해양플랜트 3,798억/1,264억, 엔진기계 1조 2,012억/2,901억, 그린에너지 1,516억/118억)</span></div></li><li><em>05</em><div><b>HD현대일렉트릭 2026년 3분기 실적발표</b><span>3Q 매출 1조 1,799억·영업이익 2,845억(+15.1%, 24.1%), 1~3Q 매출 3조 3,582억·영업이익 8,298억(24.7%), 수주잔고 88.4억 달러, 글로벌 상호관세 영향 추정 불가 기재</span></div></li><li><em>06</em><div><b>한국조선해양플랜트협회(KOSHIPA)</b><span>2026년 9월 말 선박 수주량 점유율 33.6%(천GT) 1위 · 2025년 28.5% (HD현대중공업)</span></div></li><li><em>07</em><div><b>HD현대 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 83조 9,740억·부채 49조 2,198억·자본 34조 7,542억(2026.9), 자산 78조 6,859억·부채 48조 3,508억·자본 30조 3,351억(2025.12)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>부문 매출 비중, 영업이익 기여도, 1~3Q 성장률, 1Q26 영업이익(차감 계산)</span></div></li></ol><div class="note">HD현대의 부문별 매출은 사업보고서·분기보고서의 연결 부문 매출이며, 각 축의 영업이익은 자회사 공시(연결) 기준입니다. 건설기계 부문(HD현대사이트솔루션)의 2026년 1~3분기 누계 영업이익은 분기보고서에 공시되지 않아 영업이익 기여도를 &quot;비공개&quot;로 표기했습니다. 전기전자 부문 매출(3조 8,015억 원)은 HD현대일렉트릭 별도 연결 매출(4조 795억 원)과 내부거래·범위 차이로 다릅니다. 1분기 영업이익(HD한국조선해양·HD현대오일뱅크)은 1~3분기 누계에서 2·3분기를 차감해 계산했습니다. 2026년 3분기 실적은 잠정치입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#267250">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · HD현대(267250) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #267250 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
