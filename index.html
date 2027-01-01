@@ -80,12 +80,14 @@
     box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
   }
   .site-header .wrap {
-    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center;
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "brand sections pages";
+    align-items: center;
     column-gap: 12px;
     min-height: var(--header-h);
     padding-top: 0; padding-bottom: 0;
   }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+  .brand { grid-area: brand; display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
   .brand-mark {
     flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
     display: grid; place-items: center;
@@ -99,16 +101,17 @@
     font-size: var(--fs-h3); letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
   }
   .brand-tag { font-size: var(--fs-caption); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .site-nav {
-    display: flex; align-items: center; justify-content: flex-end; gap: 1px;
-    min-width: 0;
+  /* 상단 탭: 하위 페이지(chart·13f·study)와 동일한 알약/탭 CSS (2027-01-02 통일) */
+  .site-nav, .page-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
     overflow-x: auto; overflow-y: hidden;
     scrollbar-width: none; -ms-overflow-style: none;
     -webkit-overflow-scrolling: touch;
     padding: 3px 0;
   }
-  .site-nav::-webkit-scrollbar { display: none; }
-  .site-nav a {
+  .site-nav::-webkit-scrollbar, .page-nav::-webkit-scrollbar { display: none; }
+  .site-nav a, .page-nav a {
     flex: 0 0 auto;
     display: inline-flex; align-items: center;
     min-height: 44px; padding: 0 11px;
@@ -117,21 +120,12 @@
     color: var(--muted); white-space: nowrap;
     transition: color .15s, background .15s;
   }
-  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
-  /* 외부 페이지 버튼(종목분석·13F): 데스크톱은 1줄 헤더 오른쪽, 모바일은 1단 오른쪽 */
-  .hd-actions {
-    display: flex; align-items: center; gap: 2px;
-    padding-left: 8px; border-left: 1px solid var(--line-soft);
-    white-space: nowrap;
-  }
-  .hd-actions a {
-    display: inline-flex; align-items: center; justify-content: center;
-    min-height: 44px; padding: 0 11px; border-radius: 999px;
-    text-decoration: none; font-size: var(--fs-caption); font-weight: 650;
-    color: var(--gold-light); white-space: nowrap;
-    transition: background .15s;
-  }
-  .hd-actions a:hover, .hd-actions a:focus-visible { background: rgba(217, 190, 131, 0.14); outline: none; }
+  .site-nav a:hover, .site-nav a:focus-visible,
+  .page-nav a:hover, .page-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active, .page-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  /* 데스크톱: 브랜드 | 섹션 앵커(분위기·마감·섹터·13F) | 페이지 탭(홈·종목분석·13F·스터디) */
+  .site-nav { grid-area: sections; justify-content: flex-end; }
+  .page-nav { grid-area: pages; padding-left: 8px; border-left: 1px solid var(--line-soft); }
 
   /* ── Hero ── */
   .hero { padding: 52px 0 8px; }
@@ -614,12 +608,12 @@
   @media (max-width: 960px) {
     .metric-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  /* 모바일 헤더 3단: 1단 로고 / 2단 페이지 탭(종목분석·13F·스터디) / 3단 섹션 탭(분위기·마감·섹터·13F) */
+  /* 모바일 헤더 3단: 1단 로고 / 2단 페이지 탭(홈·종목분석·13F·스터디) / 3단 섹션 탭(분위기·마감·섹터·13F) */
   @media (max-width: 919px) {
-    :root { --header-h: 120px; }
+    :root { --header-h: 121px; }
     .site-header .wrap {
       grid-template-columns: minmax(0, 1fr);
-      grid-template-areas: "brand" "actions" "nav";
+      grid-template-areas: "brand" "pages" "sections";
       column-gap: 0; row-gap: 0;
       min-height: 0;
       padding: 0 12px;
@@ -628,19 +622,15 @@
     .brand-tag { display: none; }
     .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
     .brand-name { font-size: var(--fs-h3); letter-spacing: 0.01em; }
-    .hd-actions {
-      grid-area: actions; justify-content: space-between;
-      border-left: 0; padding-left: 0; gap: 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
-    }
-    .hd-actions a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: var(--fs-caption); }
-    .site-nav {
-      grid-area: nav; justify-content: space-between;
+    .site-nav, .page-nav {
+      margin-left: 0; justify-content: space-between;
       overflow: visible;
       border-top: 1px solid rgba(255, 255, 255, 0.07);
       padding: 0 0 2px;
     }
-    .site-nav a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: var(--fs-caption); }
+    .page-nav { grid-area: pages; border-left: 0; padding-left: 0; }
+    .site-nav { grid-area: sections; }
+    .site-nav a, .page-nav a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: var(--fs-caption); }
   }
   @media (max-width: 560px) {
     .wrap { padding: 0 16px; }
@@ -721,17 +711,18 @@
         <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
       </span>
     </a>
+    <nav class="page-nav" aria-label="주요 메뉴">
+      <a href="index.html" class="active" aria-current="page">홈</a>
+      <a href="chart.html">종목분석</a>
+      <a href="13f.html">13F</a>
+      <a href="study.html">스터디</a>
+    </nav>
     <nav class="site-nav" aria-label="섹션 이동">
       <a href="#mood">분위기</a>
       <a href="#markets">마감</a>
       <a href="#sectors">섹터</a>
       <a href="#spotlight-13f">13F</a>
     </nav>
-    <div class="hd-actions" role="group" aria-label="페이지 이동">
-      <a href="chart.html">종목분석</a>
-      <a href="13f.html">13F</a>
-      <a href="study.html">스터디</a>
-    </div>
   </div>
 </header>
 
