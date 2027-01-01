@@ -50,11 +50,16 @@
   .site-nav a { text-decoration: none; font-size: 13px; font-weight: 600; color: var(--muted); padding: 8px 10px; border-radius: 999px; transition: color .15s, background .15s; white-space: nowrap; }
   .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
   .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); }
-  @media (max-width: 560px) {
-    .brand-tag { display: none; } .brand { flex: 0 1 auto; min-width: 0; gap: 8px; } .brand-text { min-width: 0; overflow: hidden; }
-    .brand-mark { width: 30px; height: 30px; font-size: 16px; border-radius: 8px; }
-    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
-    .site-nav a { padding: 6px 6px; font-size: 12px; }
+  @media (max-width: 620px) {
+    .site-header .wrap { flex-wrap: wrap; row-gap: 0; column-gap: 8px; padding: 4px 16px 2px; }
+    .brand-tag { display: none; } .brand { flex: 1 1 100%; min-width: 0; gap: 8px; } .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 14px; letter-spacing: 0.01em; overflow: hidden; text-overflow: ellipsis; }
+    .site-nav { flex: 1 1 100%; width: 100%; justify-content: space-between; gap: 0; border-top: 1px solid rgba(255,255,255,0.07); }
+    .site-nav a { flex: 1 1 0; text-align: center; padding: 8px 4px; font-size: 13px; }
+  }
+  @media (max-width: 400px) {
+    .site-nav a { font-size: 12.5px; padding: 8px 2px; }
   }
 
   /* ── Hero ── */
@@ -264,6 +269,7 @@
       <a href="index.html">홈</a>
       <a href="chart.html">종목분석</a>
       <a href="13f.html" class="active" aria-current="page">13F</a>
+      <a href="study.html">스터디</a>
     </nav>
   </div>
 </header>

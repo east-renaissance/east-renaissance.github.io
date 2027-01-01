@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="East Renaissance Technology — 투자 스터디 자료와 정리 노트를 모아 두는 공간입니다.">
+<title>스터디 — East Renaissance Technology</title>
+<style>
+  :root {
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --panel-2: #0d1729;
+    --line: rgba(217, 190, 131, 0.17);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.36);
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --text: #edf1f8;
+    --text-2: #ccd6e6;
+    --muted: #93a1b8;
+    --faint: #6b7a92;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 12px 32px rgba(2, 6, 16, 0.28);
+    --header-h: 58px;
+    --body-size: 14px;
+    --body-lh: 1.65;
+  }
+  * { box-sizing: border-box; }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--header-h) + 14px);
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.65;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  main.wrap { flex: 1 0 auto; width: 100%; }
+
+  /* ── Header: slim sticky glass (chart.html과 동일한 네이비·골드) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--muted); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+
+  /* ── Study hero ── */
+  .hero { padding: 56px 0 6px; }
+  .eyebrow {
+    margin: 0 0 10px; font-size: 11px; font-weight: 700; letter-spacing: 0.2em;
+    text-transform: uppercase; color: var(--gold);
+  }
+  .hero h1 {
+    margin: 0; font-size: clamp(30px, 6vw, 46px); line-height: 1.22; font-weight: 800;
+    letter-spacing: -0.03em; color: #f7f4ea;
+  }
+  .hero .lead {
+    margin: 14px 0 0; color: var(--muted); font-size: var(--body-size);
+    line-height: var(--body-lh); max-width: 620px;
+  }
+
+  /* ── Empty state card ── */
+  .study-card {
+    position: relative;
+    margin: 30px auto 0;
+    max-width: 720px;
+    padding: 46px 26px 42px;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(13, 23, 42, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-top: 2px solid rgba(217, 190, 131, 0.55);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .study-mark {
+    display: inline-grid; place-items: center;
+    width: 46px; height: 46px; margin-bottom: 16px;
+    border-radius: 13px;
+    border: 1px solid rgba(217, 190, 131, 0.42);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.16), rgba(217, 190, 131, 0.03));
+    color: var(--gold-light);
+  }
+  .study-mark svg { width: 22px; height: 22px; display: block; }
+  .study-title {
+    margin: 0;
+    font-size: clamp(19px, 3vw, 23px); font-weight: 800;
+    letter-spacing: -0.02em; line-height: 1.35; color: #f8f6ee;
+  }
+  .study-desc {
+    margin: 9px 0 0;
+    font-size: var(--body-size); line-height: var(--body-lh); color: var(--muted);
+  }
+  .back-home {
+    display: inline-flex; align-items: center; justify-content: center;
+    margin-top: 24px; min-height: 44px; padding: 0 20px;
+    border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36);
+    background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none;
+    font-size: 13px; font-weight: 700; white-space: nowrap;
+    transition: background .15s, border-color .15s;
+  }
+  .back-home:hover, .back-home:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: var(--gold); outline: none; }
+
+  /* ── Footer ── */
+  .site-footer {
+    margin-top: 64px; padding: 28px 0 calc(32px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    background: rgba(8, 13, 24, 0.62);
+  }
+  .site-footer .wrap { display: flex; flex-direction: column; gap: 7px; }
+  .site-footer .foot-line { font-size: 13px; color: var(--muted); }
+  .site-footer .foot-mark { font-family: Georgia, "Times New Roman", serif; font-weight: 700; color: var(--gold-light); font-size: 14.5px; }
+  .site-footer .foot-disc { font-size: 12px; color: var(--faint); line-height: 1.6; }
+  .visit-pill {
+    display: inline-flex; align-items: stretch; align-self: center;
+    margin: 6px auto 4px; padding: 8px 16px;
+    border: 1px solid rgba(217, 190, 131, 0.28);
+    border-radius: 999px;
+    background: rgba(17, 28, 49, 0.72);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 16px rgba(3, 8, 18, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+  }
+  .visit-pill .vp-cell { display: inline-flex; align-items: center; gap: 8px; padding: 1px 14px; }
+  .visit-pill .vp-cell:first-child { padding-left: 2px; }
+  .visit-pill .vp-cell:last-child { padding-right: 2px; }
+  .visit-pill .vp-ic { width: 14px; height: 14px; flex: none; color: rgba(217, 190, 131, 0.82); }
+  .visit-pill .vp-txt { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+  .visit-pill .vp-k { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #b6bccb; white-space: nowrap; }
+  .visit-pill .vp-dot { width: 6px; height: 6px; border-radius: 50%; background: #d9be83; box-shadow: 0 0 0 2px rgba(217, 190, 131, 0.12), 0 0 8px rgba(217, 190, 131, 0.85); }
+  .visit-pill .vp-sep { width: 1px; margin: 2px 0; background: linear-gradient(180deg, rgba(217, 190, 131, 0), rgba(217, 190, 131, 0.38) 18%, rgba(217, 190, 131, 0.38) 82%, rgba(217, 190, 131, 0)); }
+  .visit-pill b { font-size: 15px; font-weight: 700; letter-spacing: 0.01em; color: #ffffff; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .visit-pill #visit-total { color: #e6cf9c; }
+
+  /* ── Responsive ── */
+  @media (max-width: 620px) {
+    :root { --header-h: 92px; }
+    .site-header .wrap {
+      flex-wrap: wrap; flex-direction: row; row-gap: 0; column-gap: 8px;
+      align-content: center;
+      padding: 2px 12px;
+    }
+    .brand { flex: 1 1 100%; gap: 8px; }
+    .brand-tag { display: none; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 14px; letter-spacing: 0.01em; overflow: hidden; text-overflow: ellipsis; }
+    .site-nav {
+      flex: 1 1 100%; margin-left: 0; justify-content: space-between;
+      overflow: visible;
+      padding: 0 0 2px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .site-nav a { flex: 1 1 0; justify-content: center; min-height: 38px; padding: 0 4px; font-size: 13px; }
+    .hero { padding: 38px 0 4px; }
+    .study-card { margin-top: 24px; padding: 38px 18px 34px; }
+  }
+  @media (max-width: 400px) {
+    .site-nav a { font-size: 12.5px; padding: 0 2px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body data-page="study">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="index.html">← 메인으로</a>
+      <a href="chart.html">종목분석</a>
+      <a href="13f.html">13F</a>
+      <a href="study.html" class="active" aria-current="page">스터디</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-labelledby="study-title">
+    <p class="eyebrow">STUDY NOTES</p>
+    <h1 id="study-title">스터디</h1>
+    <p class="lead">투자 스터디 자료와 정리 노트를 모아 두는 공간입니다.</p>
+  </section>
+
+  <section class="study-card" aria-label="스터디 자료">
+    <span class="study-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10a2 2 0 0 1 2 2v13a1.5 1.5 0 0 0-1.5-1.5H5.5A1.5 1.5 0 0 1 4 16V5.5Z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H14a2 2 0 0 0-2 2v13a1.5 1.5 0 0 1 1.5-1.5h5A1.5 1.5 0 0 0 20 16V5.5Z"/><path d="M7.5 8h1.5M7.5 11h1.5M15 8h1.5M15 11h1.5"/></svg>
+    </span>
+    <h2 class="study-title">자료 준비 중입니다.</h2>
+    <p class="study-desc">정리된 자료가 추가되면 이곳에 순차적으로 공개됩니다.</p>
+    <a class="back-home" href="index.html">← 메인으로 돌아가기</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="foot-line"><span class="foot-mark">© East Renaissance Technology (@east-renaissance)</span> · 투자 참고용 공개 기록</span>
+    <div class="visit-pill" role="group" aria-label="방문자 통계">
+      <span class="vp-cell">
+        <svg class="vp-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3.1-6 7-6s7 2.5 7 6"/></svg>
+        <span class="vp-txt"><span class="vp-k"><span class="vp-dot" aria-hidden="true"></span>오늘</span><b id="visit-today">–</b></span>
+      </span>
+      <span class="vp-sep" aria-hidden="true"></span>
+      <span class="vp-cell">
+        <svg class="vp-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h16"/><path d="M7 20v-5"/><path d="M12 20V8"/><path d="M17 20v-8"/></svg>
+        <span class="vp-txt"><span class="vp-k">누적</span><b id="visit-total">–</b></span>
+      </span>
+    </div>
+    <span class="foot-disc">본 페이지의 내용은 공개된 시장 정보와 학습 자료를 정리한 것으로, 투자 권유나 종목 추천이 아닙니다. 투자 판단의 책임은 투자자 본인에게 있습니다.</span>
+  </div>
+</footer>
+
+<script src="counter.js" defer></script>
+</body>
+</html>
