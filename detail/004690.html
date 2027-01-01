@@ -467,6 +467,22 @@
   .foot-note b { color: var(--gold-cream); font-weight: 800; }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   @media (max-width: 640px) { :root { --fs-h2: 20px; } }
+  /* 2027-01-02 모바일(360~390px) UX 감사 보정: 가로 넘침·열 겹침·숫자/배지 잘림 제거 */
+  @media (max-width: 720px) {
+    /* 4축 비교 카드: 좁은 2열에서 보조 설명(.cs)·값(.cv)이 옆 칸으로 넘치지 않게 줄바꿈 허용 */
+    .ctable td .cs, .ctable td .cv { white-space: normal; }
+  }
+  @media (max-width: 560px) {
+    .chips { align-items: center; }
+    .badge { white-space: normal; max-width: 100%; line-height: 1.45; }
+    .psec-share { min-width: 0; }
+    .psec-share .ps { min-width: 0; padding: 8px 10px 7px; }
+    .psec-share .ps i, .psec-share .ps span { white-space: normal; line-height: 1.4; }
+    .psec-share .ps b { white-space: normal; }
+    .kpi .k { white-space: normal; overflow: visible; text-overflow: clip; }
+    .kpi .v { font-size: clamp(16px, 4.5vw, 24px); white-space: normal; }
+    .crow .cn { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.3; }
+  }
 </style>
 </head>
 <body>
