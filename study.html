@@ -1182,8 +1182,9 @@
     let lo = Infinity, hi = -Infinity;
     bars.forEach(b => { if (b[3] < lo) lo = b[3]; if (b[2] > hi) hi = b[2]; });
     ma20.forEach(v => { if (v != null) { if (v < lo) lo = v; if (v > hi) hi = v; } });
-    const padP = (hi - lo || hi * 0.1 || 1) * 0.06;
-    lo -= padP; hi += padP;
+    const rangeP = (hi - lo) || hi * 0.1 || 1;
+    hi += rangeP * 0.06;
+    lo = Math.max(0, lo - Math.min(rangeP * 0.06, lo * 0.06));
     const yP = v => priceTop + ((hi - v) / (hi - lo)) * priceH;
     const step = plotW / n;
     const xOf = i => padL + i * step + step / 2;
