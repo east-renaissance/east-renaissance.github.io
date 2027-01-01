@@ -1610,10 +1610,10 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         return `<div class="kf-c"><div class="k">${k}</div><div class="v ${cls}">${val}</div><div class="s">${s2 || ''}</div></div>`;
       };
       document.getElementById('kfCf').innerHTML =
-        cell('영업활동현금흐름 (OCF)', cf.ocf, '장사로 번 현금')
-        + cell('투자활동현금흐름 (ICF)', cf.icf, '설비·투자 유출입')
-        + cell('재무활동현금흐름', cf.fin, '차입·배당·자사주')
-        + cell('잉여현금흐름 (FCF)', cf.fcf, 'OCF − CAPEX(설비투자)');
+        cell('영업활동 (OCF)', cf.ocf, '장사로 번 현금')
+        + cell('투자활동 (ICF)', cf.icf, '설비·투자 유출입')
+        + cell('재무활동 (CFF)', cf.fin, '차입·배당·자사주')
+        + cell('잉여현금 (FCF)', cf.fcf, 'OCF − CAPEX(설비투자)');
       const finNote = KF_FIN.includes(m.co);
       document.getElementById('kfCfNote').innerHTML = finNote
         ? `금융업 특성상 대출·예수금(보험부채) 증감이 현금흐름에 크게 반영되어 일반 제조업과 같은 방식으로 해석하기 어렵습니다. 부채비율 ${m.debt != null ? kfNum(m.debt, 1) + '%' : '-'}도 예금·보험부채·신용거래 같은 영업부채가 큰 금융업 구조에서 나온 수치입니다.`
@@ -1657,15 +1657,15 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       return `<td class="${isLast || v == null ? (v == null ? 'dim' : 'est') : ''}">${v == null ? '-' : v.toFixed(1) + '%'}</td>`;
     }).join('') + '</tr>';
     tbl.innerHTML = `<thead><tr><th>지표</th>${yrs.map((y, i) => `<th class="${i === yrs.length - 1 ? 'est' : ''}">${y}</th>`).join('')}</tr></thead><tbody>`
-      + rowEok('매출액', h.rev) + rowEok('영업이익', h.op) + rowEok('영업활동현금흐름', h.ocf)
-      + rowEok('투자활동현금흐름(ICF)', h.icf) + rowEok('재무활동현금흐름(CFF)', h.cff)
-      + rowEok('잉여현금흐름(FCF)', h.fcf, true)
+      + rowEok('매출액', h.rev) + rowEok('영업이익', h.op) + rowEok('영업활동 (OCF)', h.ocf)
+      + rowEok('투자활동 (ICF)', h.icf) + rowEok('재무활동 (CFF)', h.cff)
+      + rowEok('잉여현금 (FCF)', h.fcf, true)
       + rowPct('영업이익률', opm, false) + rowPct('매출증가율', revG, true) + rowPct('영업이익 증가율', opG, true)
       + rowDps + rowRoe + rowDebt + '</tbody>';
     const fcfMissing = h.fcf.slice(0, -1).some(v => v == null);
     note.innerHTML = (isPref ? '우선주는 발행 기업(보통주)의 연결 실적과 보통주 주당배당금으로 표시합니다(위 평가지표의 주당배당금·배당수익률은 우선주 기준). ' : '')
       + '2020~2025년은 확정 실적, 2026년(E)은 최근 3개월 증권사 전망 평균(컨센서스)입니다. '
-      + '잉여현금흐름(FCF)은 영업활동현금흐름에서 설비투자(CAPEX)를 뺀 값이며, 투자활동현금흐름(ICF)·재무활동현금흐름(CFF)·부채비율은 확정 연도만 표시하고 2026년(E)은 제공하지 않습니다. '
+      + '잉여현금 (FCF)은 영업활동 (OCF)에서 설비투자(CAPEX)를 뺀 값이며, 투자활동 (ICF)·재무활동 (CFF)·부채비율은 확정 연도만 표시하고 2026년(E)은 제공하지 않습니다. '
       + '부채비율(%)은 대차대조표의 총부채÷총자본 기준(StockAnalysis 집계)입니다. '
       + (KF_FIN.includes(kfCommon) ? '금융회사의 FCF는 대출·예수금(보험부채) 증감이 크게 반영되어 일반 제조업과 같은 방식으로 해석하기 어렵습니다. 금융회사의 부채비율도 예금·보험부채 등 영업부채가 대부분이어서 일반 제조업 수치와 직접 비교하기 어렵습니다. ' : '')
       + (fcfMissing ? '일부 연도는 공개된 현금흐름 데이터가 없어 FCF를 표시하지 않았습니다. ' : '')
@@ -1678,11 +1678,16 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
   function kfSeriesData(h, tab) {
     const opm = h.rev.map((r, i) => (r && h.op[i] != null) ? h.op[i] / r * 100 : null);
     if (tab === 'pl') return { bars: h.rev, bars2: null, line: h.op, barName: '매출액', bar2Name: '', lineName: '영업이익',
-      barFmt: v => kfEok(v), lineFmt: v => kfEok(v), barColor: '#d9be83', bar2Color: '#4fe0a6', bar2Neg: '#ff867a', lineColor: '#e6cf9c', pct: false };
+      barFmt: v => kfEok(v), lineFmt: v => kfEok(v), barColor: '#d9be83', lineColor: '#f4f1ea', pct: false };
     if (tab === 'margin') return { bars: opm, bars2: null, line: h.roe, barName: '영업이익률', bar2Name: '', lineName: 'ROE',
-      barFmt: v => v.toFixed(1) + '%', lineFmt: v => v.toFixed(1) + '%', barColor: '#5fd48a', bar2Color: '#4fe0a6', bar2Neg: '#ff867a', lineColor: '#e6cf9c', pct: true };
-    return { bars: h.ocf, bars2: h.fcf, line: h.dps, barName: '영업활동현금흐름', bar2Name: '잉여현금흐름(FCF)', lineName: '주당배당금',
-      barFmt: v => kfEok(v), lineFmt: v => kfNum(v, 0) + '원', barColor: '#6fa8ff', bar2Color: '#4fe0a6', bar2Neg: '#ff867a', lineColor: '#e6cf9c', pct: false };
+      barFmt: v => v.toFixed(1) + '%', lineFmt: v => v.toFixed(1) + '%', barColor: '#c9ad6e', lineColor: '#f4f1ea', pct: true };
+    // 현금흐름·배당 탭: 샴페인 골드 톤온톤 4단계 막대(OCF·ICF·CFF·FCF) + 주당배당금(DPS) 선
+    return { groups: [
+        { name: '영업활동 (OCF)', arr: h.ocf, color: '#e6cf9c', neg: null },
+        { name: '투자활동 (ICF)', arr: h.icf || [], color: '#9e8452', neg: null },
+        { name: '재무활동 (CFF)', arr: h.cff || [], color: '#73654e', neg: null },
+        { name: '잉여현금 (FCF)', arr: h.fcf, color: '#c9ad6e', neg: '#cf7b70' }
+      ], line: h.dps, lineName: '주당배당금', lineFmt: v => kfNum(v, 0) + '원', barFmt: v => kfEok(v), lineColor: '#f4f1ea', pct: false };
   }
   // 위(roundTop) 또는 아래만 둥근 막대 경로
   function kfBarPath(x, y, w, h, r, roundTop) {
@@ -1726,8 +1731,9 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const W = 1000, H = 420, padT = 30, padB = 46;
     const plotH = H - padT - padB;
     const d = kfSeriesData(h, kfTab);
+    const groups = d.groups || null;
     const bars = d.bars, bars2 = d.bars2, line = d.line;
-    const allBars = bars2 ? bars.concat(bars2) : bars;
+    const allBars = groups ? groups.reduce((acc, g) => acc.concat(g.arr || []), []) : (bars2 ? bars.concat(bars2) : bars);
     const bv = allBars.filter(v => v != null && !isNaN(v));
     const lv = line.filter(v => v != null && !isNaN(v));
     const bmin = Math.min(0, ...(bv.length ? bv : [0])), bmax = Math.max(1e-9, ...(bv.length ? bv : [1]));
@@ -1739,13 +1745,18 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     let out = '';
 
     // 그라데이션 정의
-    const grad = (id, color, neg) => {
-      const c0 = neg ? '#ff867a' : color;
-      return `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c0}" stop-opacity="0.95"/><stop offset="0.55" stop-color="${c0}" stop-opacity="0.58"/><stop offset="1" stop-color="${c0}" stop-opacity="0.16"/></linearGradient>`;
+    const grad = (id, color, neg, solid) => {
+      const c0 = neg ? (solid ? color : '#ff867a') : color;
+      return solid
+        ? `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c0}" stop-opacity="0.98"/><stop offset="0.55" stop-color="${c0}" stop-opacity="0.86"/><stop offset="1" stop-color="${c0}" stop-opacity="0.52"/></linearGradient>`
+        : `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c0}" stop-opacity="0.95"/><stop offset="0.55" stop-color="${c0}" stop-opacity="0.58"/><stop offset="1" stop-color="${c0}" stop-opacity="0.16"/></linearGradient>`;
     };
-    out += '<defs>' + grad('kfGA', d.barColor, false)
-      + (bars2 ? grad('kfGB', d.bar2Color, false) + grad('kfGN', d.bar2Neg, true) : '')
-      + `<linearGradient id="kfGL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${d.lineColor}" stop-opacity="0.22"/><stop offset="1" stop-color="${d.lineColor}" stop-opacity="0"/></linearGradient>`
+    // 톤온톤 골드 막대는 아래쪽이 어둡게 죽지 않도록 불투명도를 높게 유지한다
+    const gradDefs = groups
+      ? groups.map((g, gi) => grad('kfG' + gi, g.color, false, true) + (g.neg ? grad('kfG' + gi + 'N', g.neg, true, true) : '')).join('')
+      : grad('kfGA', d.barColor, false) + (bars2 ? grad('kfGB', d.bar2Color, false) + grad('kfGN', d.bar2Neg, true) : '');
+    out += '<defs>' + gradDefs
+      + `<linearGradient id="kfGL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${d.lineColor}" stop-opacity="0.10"/><stop offset="1" stop-color="${d.lineColor}" stop-opacity="0"/></linearGradient>`
       + '</defs>';
 
     // Y축 눈금 (왼쪽 지표 열 우측 끝, 3개)
@@ -1766,16 +1777,29 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     out += `<line x1="${xL}" y1="${yZero.toFixed(1)}" x2="${xR}" y2="${yZero.toFixed(1)}" stroke="rgba(255,255,255,0.18)" stroke-width="1.4"/>`;
 
     // 막대 (상단 라운드·그라데이션, 2026(E)는 반투명 + 점선 테두리)
-    const barRect = (v, x, bw, fill, est) => {
+    const barRect = (v, x, bw, fill, est, rad) => {
       if (v == null || isNaN(v)) return '';
       const yy = yB(v);
       const top = Math.min(yy, yZero), hh = Math.max(2, Math.abs(yy - yZero));
       const neg = v < 0;
-      return `<path d="${kfBarPath(x, top, bw, hh, 6, !neg)}" fill="${fill}"${est ? ' opacity="0.55" stroke="rgba(255,255,255,0.34)" stroke-width="1" stroke-dasharray="4,3"' : ''}/>`;
+      return `<path d="${kfBarPath(x, top, bw, hh, rad || 6, !neg)}" fill="${fill}"${est ? ' opacity="0.55" stroke="rgba(255,255,255,0.34)" stroke-width="1" stroke-dasharray="4,3"' : ''}/>`;
     };
+    const kfBarGap = 2 * (1000 / tr.width);  // 화면 기준 약 2px 막대 간격
     for (let i = 0; i < n; i++) {
       const est = i === n - 1;
-      if (bars2) {
+      if (groups) {
+        // 4막대 그룹: 연도 열 중심 기준, 열 폭의 76%를 4등분
+        const k = groups.length;
+        const gw = cw[i] * 0.76;
+        const bw = Math.max(1, (gw - kfBarGap * (k - 1)) / k);
+        const x0 = cx[i] - gw / 2;
+        groups.forEach((g, gi) => {
+          const v = g.arr[i];
+          if (v == null || isNaN(v)) return;
+          const fill = (v < 0 && g.neg) ? `url(#kfG${gi}N)` : `url(#kfG${gi})`;
+          out += barRect(v, x0 + gi * (bw + kfBarGap), bw, fill, est, Math.min(5, bw * 0.3));
+        });
+      } else if (bars2) {
         const bw = Math.min(34, cw[i] * 0.25), gap = Math.min(6, cw[i] * 0.05);
         const x1 = cx[i] - bw - gap / 2;
         out += barRect(bars[i], x1, bw, 'url(#kfGA)', est);
@@ -1804,7 +1828,9 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         const area = lp + ` L${pts[pts.length - 1][0].toFixed(1)},${(padT + plotH).toFixed(1)} L${pts[0][0].toFixed(1)},${(padT + plotH).toFixed(1)} Z`;
         out += `<path d="${area}" fill="url(#kfGL)" stroke="none"/>`;
       }
-      out += `<path d="${lp}" fill="none" stroke="${d.lineColor}" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>`;
+      // 모든 탭의 선(영업이익·ROE·DPS)이 밝은 아이보리색이므로 어두운 외곽선을 깔아 막대 위에서도 또렷하게
+      out += `<path d="${lp}" fill="none" stroke="#0b1120" stroke-width="${(5 * 1000 / tr.width).toFixed(2)}" stroke-linejoin="round" stroke-linecap="round" opacity="0.72"/>`;
+      out += `<path d="${lp}" fill="none" stroke="${d.lineColor}" stroke-width="${(2 * 1000 / tr.width).toFixed(2)}" stroke-linejoin="round" stroke-linecap="round"/>`;
     });
     // 포인트 도트 + 마지막 유효점 할로 링
     let lastValid = -1;
@@ -1831,13 +1857,14 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       return `<span><i style="background:${color}"></i>${name} <b>${k >= 0 ? fmt(arr[k]) : '-'}</b></span>`;
     };
     const lk = lastIdx(line);
-    if (bars2) {
-      // 현금흐름·배당 탭: 3종 현금흐름(OCF·ICF·CFF) + FCF + DPS 값을 범례에 모두 표시
-      const fmtLast = (arr, fmt) => { const k = lastIdx(arr || []); return k >= 0 ? fmt(arr[k]) : '-'; };
-      leg.innerHTML = lg(d.barColor, d.barName, bars, d.barFmt)
-        + `<span><i style="background:#d9be83"></i>투자활동(ICF) <b>${fmtLast(h.icf, kfEok)}</b></span>`
-        + `<span><i style="background:#b58cff"></i>재무활동(CFF) <b>${fmtLast(h.cff, kfEok)}</b></span>`
-        + lg(d.bar2Color, d.bar2Name, bars2, d.barFmt)
+    if (groups) {
+      // 현금흐름·배당 탭: 4종 현금흐름(OCF·ICF·CFF·FCF) + 주당배당금(DPS)을 통일 명칭으로 모두 표시
+      leg.innerHTML = groups.map(g => {
+        const k = lastIdx(g.arr || []);
+        const v = k >= 0 ? g.arr[k] : null;
+        const negv = (v != null && v < 0 && g.neg);
+        return `<span><i style="background:${negv ? g.neg : g.color}"></i>${g.name} <b${negv ? ' style="color:' + g.neg + '"' : ''}>${v == null ? '-' : d.barFmt(v)}</b></span>`;
+      }).join('')
         + `<span><i style="background:${d.lineColor}"></i>${d.lineName} <b>${lk >= 0 ? d.lineFmt(line[lk]) : '-'}</b></span>`;
     } else {
       leg.innerHTML = lg(d.barColor, d.barName, bars, d.barFmt)
@@ -1870,10 +1897,12 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const add = (name, v, fmt) => { if (v != null && !isNaN(v)) parts.push(`<span><em>${name}</em><b>${fmt(v)}</b></span>`); };
     if (kfTab === 'cf') {
       add('매출액', h.rev[i], kfEok);
-      add('영업활동현금흐름(OCF)', h.ocf[i], kfEok);
-      add('투자활동현금흐름(ICF)', h.icf ? h.icf[i] : null, kfEok);
-      add('재무활동현금흐름(CFF)', h.cff ? h.cff[i] : null, kfEok);
-      add('잉여현금흐름(FCF)', h.fcf[i], kfEok);
+      d.groups.forEach(g => {
+        const v = g.arr[i];
+        if (v == null || isNaN(v)) return;
+        const negv = (v < 0 && g.neg);
+        parts.push(`<span><em><i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${negv ? g.neg : g.color};margin-right:5px;vertical-align:-0.5px"></i>${g.name}</em><b${negv ? ' style="color:' + g.neg + '"' : ''}>${d.barFmt(v)}</b></span>`);
+      });
       add('주당배당금', h.dps[i], v => kfNum(v, 0) + '원');
     } else {
       add(d.barName, d.bars[i], d.barFmt);
