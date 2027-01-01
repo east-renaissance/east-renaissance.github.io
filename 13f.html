@@ -32,6 +32,8 @@
     -webkit-font-smoothing: antialiased;
   }
   a { color: inherit; }
+  /* 본문 강조: Bold + 연한 샴페인 골드 (#e6cf9c) — 사이트 전면 통일 (2027-01-02) */
+  strong, b { color: var(--gold-light); font-weight: 700; }
   [hidden] { display: none !important; }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 18px; }
 
@@ -102,7 +104,7 @@
   .chip { cursor: pointer; font: inherit; font-size: 12.5px; font-weight: 700; color: var(--muted);
     background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line-soft); border-radius: 999px; padding: 6px 11px;
     transition: color .15s, background .15s, border-color .15s; }
-  .chip b { font-weight: 800; margin-left: 3px; opacity: 0.9; }
+  .chip b { font-weight: 800; margin-left: 3px; opacity: 0.9; color: inherit; }
   .chip:hover, .chip:focus-visible { color: var(--gold-light); border-color: var(--line); outline: none; }
   .chip.on { color: #0b1220; background: var(--gold-light); border-color: var(--gold-light); }
   .chip.chg-chip.new.on { background: var(--new); border-color: var(--new); }
@@ -144,7 +146,7 @@
 
   .qoq { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
   .mchip { font-size: 11.5px; font-weight: 800; letter-spacing: 0.02em; padding: 3px 9px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
-  .mchip b { font-weight: 800; margin-left: 2px; }
+  .mchip b { font-weight: 800; margin-left: 2px; color: inherit; }
   .mchip.new { color: var(--new); background: var(--new-bg); border-color: rgba(217, 190, 131, 0.3); }
   .mchip.add { color: var(--up); background: var(--up-bg); border-color: rgba(255, 123, 114, 0.25); }
   .mchip.reduce { color: var(--down); background: var(--down-bg); border-color: rgba(106, 169, 255, 0.25); }
