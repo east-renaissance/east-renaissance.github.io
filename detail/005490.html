@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="POSCO홀딩스(005490) 사업분야 상세 리포트 — 철강 · 이차전지소재 · 인프라-무역 · 인프라-건설·물류 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>POSCO홀딩스 (005490) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#005490">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">POSCO Holdings Inc. · Business Detail</p>
+    <h1>POSCO홀딩스 사업분야 상세<span class="code">005490</span></h1>
+    <div class="sub">동일 발행기업(005490) · 보통주 단일 상장 · 철강·이차전지소재·무역·건설 4축 상세 리포트</div>
+    <div class="chips"><span class="tag">지주 (철강·이차전지소재)</span><span class="badge">국내 조강 점유율 56.5% · 1~3Q 영업이익 2.47조(+36%) · 순차입금 11.8조</span><span class="tag">4대 사업부문 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#steel"><b>01</b>철강 (포스코)</a><a href="#battery"><b>02</b>이차전지소재</a><a href="#trading"><b>03</b>인프라-무역 (포스코인터내셔널)</a><a href="#construction"><b>04</b>인프라-건설·물류</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">POSCO홀딩스 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">69조 948억 원</div><div class="s">영업이익 1조 8,271억 · 당기순이익 5,044억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">56조 2,763억 원</div><div class="s">+7.7% YoY · 3Q 19조 1,410억</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">2조 4,710억 원</div><div class="s">+36.2% YoY · 3Q 9,450억(+47.9%)</div></div><div class="kpi"><div class="k">순차입금 (9월말)</div><div class="v">11조 8,370억 원</div><div class="s">전분기 대비 -4.3조 · 순부채비율 18.4%</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>철강 · 이차전지소재 · 인프라-무역 · 인프라-건설·물류</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#steel" aria-label="철강 (포스코) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">철강<em>Steel</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">50.7%</b><span class="cs">59조 4,132억 원 (부문 합산 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">48.7%</b><span class="cs">46조 2,247억 원 (부문 합산 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">56.5%</b><span class="cs">2025 매출 59조 4,132억 · 영업이익 1조 9,601억 · 국내 조강 점유율 56.5% · 1~3Q26 영업이익 1조 3,140억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 59조 4,132억(50.7%)·영업이익 1조 9,601억 · 1~3Q26 매출 46조 2,247억·영업이익 1조 3,140억 · 국내 조강 점유율 56.5%</span></td></tr><tr><th scope="row" class="axis"><a href="#battery" aria-label="이차전지소재 상세 섹션으로 이동"><span class="num">02</span><span class="nm">이차전지소재<em>Battery</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">2.8%</b><span class="cs">3조 3,384억 원 (부문 합산 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">3.3%</b><span class="cs">3조 1,424억 원 (부문 합산 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">+175억</b><span class="cs">2025 매출 3조 3,384억 · 영업손실 -4,409억 · 1~3Q26 영업이익 175억(흑자전환) · 포스코퓨처엠 3Q 820억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 3조 3,384억(2.8%)·영업손실 -4,409억 · 1~3Q26 영업이익 175억 흑자전환 · 포스코퓨처엠 3Q 영업이익 820억</span></td></tr><tr><th scope="row" class="axis"><a href="#trading" aria-label="인프라-무역 (포스코인터내셔널) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">인프라-무역<em>Trading</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">36.0%</b><span class="cs">42조 2,209억 원 (부문 합산 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">37.4%</b><span class="cs">35조 4,927억 원 (부문 합산 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">1조 1,684억</b><span class="cs">2025 매출 42조 2,209억 · 영업이익 1조 1,028억 · 1~3Q26 영업이익 1조 1,684억 · 에너지 3Q 2,391억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 42조 2,209억(36.0%)·영업이익 1조 1,028억 · 1~3Q26 영업이익 1조 1,684억 · 에너지 3Q 영업이익 2,391억</span></td></tr><tr><th scope="row" class="axis"><a href="#construction" aria-label="인프라-건설·물류 상세 섹션으로 이동"><span class="num">04</span><span class="nm">인프라-건설·물류<em>Construction</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">9.2%</b><span class="cs">10조 7,826억 원 (건설 7조 2,283억+물류 3조 5,542억)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">9.2%</b><span class="cs">8조 7,111억 원 (건설 5조 4,489억+물류 3조 2,623억)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">+2,251억</b><span class="cs">2025 매출 10조 7,826억 · 영업손익 -4,208억 · 1~3Q26 영업이익 2,251억 · 포스코이앤씨 3Q 480억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 10조 7,826억(9.2%)·영업손익 -4,208억 · 1~3Q26 영업이익 2,251억 흑자 전환 · 포스코이앤씨 3Q 480억</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 부문 매출·영업이익은 사업부문간 내부거래를 포함한 단순합계 기준(사업보고서·분기보고서)이며, 연결 매출·영업이익과는 내부거래 제거·연결조정만큼 차이가 있습니다.</div></div>
+    <p class="intro">포스코를 주력 자회사로 둔 철강·소재 지주회사로, 포스코인터내셔널(무역·에너지)과 포스코이앤씨(건설), 포스코퓨처엠(이차전지소재)을 함께 보유합니다. 2025년 연결 매출 69조 948억 원·영업이익 1조 8,271억 원·당기순이익 5,044억 원, 2026년 1~3분기 매출 56조 2,763억 원(+7.7%)·영업이익 2조 4,710억 원(+36.2%)·당기순이익 1조 6,800억 원(+106.7%)을 기록했습니다. 철강 판가 인상과 에너지·팜 사업 호조로 3개 분기 연속 증익을 냈고, 3분기 순차입금은 전분기 대비 4.3조 원 줄어 11조 8,370억 원이 되었습니다.</p>
+    <div class="segs"><span class="seg">철강 (포스코)</span><span class="seg">이차전지소재 (포스코퓨처엠·리튬)</span><span class="seg">인프라-무역 (포스코인터내셔널)</span><span class="seg">인프라-건설·물류 (포스코이앤씨·포스코DX)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 사업부문별 매출 비중 (부문 합산 기준)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (부문 합산 117조 2,551억)</span><b>철강 50.7% · 인프라-무역 36% · 인프라-건설·물류 9.2% · 이차전지소재 2.8% · 기타 1.3%</b></div><div class="stack"><span style="width:50.7%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="철강 50.7%">50.7%</span><span style="width:36%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="인프라-무역 36%">36%</span><span style="width:9.2%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="인프라-건설·물류 9.2%">9.2%</span><span style="width:2.8%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="이차전지소재 2.8%"></span><span style="width:1.3%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="기타 1.3%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (부문 합산 94조 9,877억)</span><b>철강 48.7% · 인프라-무역 37.4% · 인프라-건설·물류 9.2% · 이차전지소재 3.3% · 기타 1.5%</b></div><div class="stack"><span style="width:48.7%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="철강 48.7%">48.7%</span><span style="width:37.4%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="인프라-무역 37.4%">37.4%</span><span style="width:9.2%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="인프라-건설·물류 9.2%">9.2%</span><span style="width:3.3%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="이차전지소재 3.3%"></span><span style="width:1.5%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="기타 1.5%"></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>철강</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>인프라-무역</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>인프라-건설·물류</span><span><i style="background:#8c764e"></i>이차전지소재</span><span><i style="background:rgba(185, 196, 213, 0.55)"></i>기타</span></div></div>
+    <div class="note">사업보고서·분기보고서의 사업부문별 요약 재무현황(사업부문간 내부거래 포함 단순합계) 기준 비중(%). 2025년 철강 59조 4,132억·인프라 무역 42조 2,209억·건설 7조 2,283억·물류 등 3조 5,542억·이차전지소재 3조 3,384억·기타 1조 5,001억(합계 117조 2,551억), 2026년 1~3분기 철강 46조 2,247억·무역 35조 4,927억·건설 5조 4,489억·물류 등 3조 2,623억·이차전지소재 3조 1,424억·기타 1조 4,168억(합계 94조 9,877억)입니다. 연결 매출은 내부거래 제거 후 각각 69조 949억·56조 2,763억 원입니다.</div>
+  </section>
+
+  <section class="card sec psec" id="steel"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>철강 (포스코)</h2><div class="kind">철강 · 열연·냉연·스테인리스·후판·선재·자동차강판</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>50.7%</b><span>59조 4,132억 원 (부문 합산 기준)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>48.7%</b><span>46조 2,247억 원 (부문 합산 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">50.7%</div><div class="s">2025년 59조 4,132억 · 부문 합산 117조 2,551억의 50.7% (연결 69조 949억)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">61.8%</div><div class="s">2025년 1조 9,601억(61.8%) → 2026 1~3Q 1조 3,140억(35.3%)</div></div><div class="mc gold"><div class="k">국내 조강 점유율</div><div class="v">56.5%</div><div class="s">국내 조강 생산 62백만t 중 포스코 35백만t (2025, worldsteel)</div></div></div></div><div class="blk"><div class="blk-h">철강부문 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">59조 4,132억</div><div class="s">부문 합산의 50.7% · 연결 69조 949억</div></div><div class="tile"><div class="k">2025 영업이익</div><div class="v">1조 9,601억</div><div class="s">+19.8% YoY · 부문 영업이익의 61.8%</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">1조 3,140억</div><div class="s">3Q 포스코 별도 4,551억(OPM 4.6%)</div></div><div class="tile"><div class="k">국내 조강 점유율</div><div class="v">56.5%</div><div class="s">국내 62백만t 중 포스코 35백만t (2025)</div></div></div><div class="trend"><div class="trend-cap">철강부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="철강부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(85.4% + 1px)">62조 2,009</b><i style="height:85.4%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(74.7% + 1px)">59조 4,132</b><i style="height:74.7%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(23.9% + 1px)">46조 2,247</b><i style="height:23.9%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">철강부문 매출(억 원, 부문 합산). 2024년 62조 2,009억 → 2025년 59조 4,132억(-4.5%) → 2026년 1~3분기 46조 2,247억. 영업이익은 2024년 1조 6,368억 → 2025년 1조 9,601억(+19.8%) → 2026년 1~3분기 1조 3,140억입니다.</div></div></div></div><div class="blk"><div class="blk-h">철강부문 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">조강 설비 가동률</div><div class="v">90.9%</div><div class="s">3Q26 · 4Q 고로 보수 대비 생산 확대</div></div><div class="tile"><div class="k">탄소강 판매가격</div><div class="v">98.2만 원/t</div><div class="s">2Q 96.2만 → 3Q 98.2만 원 (+2만 원)</div></div><div class="tile"><div class="k">내수 비중</div><div class="v">55.6%</div><div class="s">2025년 51.9% → 2Q26 54%대 → 3Q26 55.6%</div></div><div class="tile"><div class="k">8CGL 착공</div><div class="v">연 45만t</div><div class="s">광양 자동차용 용융아연도금강판 2026.09 착공</div></div><div class="tile wide"><div class="k">해외철강 3Q</div><div class="v">영업이익 990억</div><div class="s">PT.KP 490억 · P-MH 90억 · PY VINA 70억</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>철강부문은 포스코 국내외 철강 사업(열연·냉연·스테인리스·후판·선재 및 해외 철강 법인)으로 구성되며, 2025년 영업이익 1조 9,601억 원을 기록했습니다.</li></ul><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 실적발표(2026.11.02)</figcaption><blockquote>“철강부문에서는 포스코가 원료 단가 상승에도 판매가격 상승과 판매량 증가에 힘입어 4분기 만에 4천억원대 영업이익을 회복해 그룹 전체 수익성을 견인”</blockquote></figure><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 컨퍼런스콜</figcaption><blockquote>“철강 부문 전체 매출 15조 8,680억원(비중 82.9%), 영업이익 5,660억원. 당사 별도 매출 9조 9,570억원, 영업이익 4,551억원, 영업이익률 4.6%(1Q 2.5% → 2Q 2.9% → 3Q 4.6%). 탄소강 판매가격은 전분기 톤당 96만 2,000원에서 98만 2,000원으로 인상”</blockquote></figure><ul class="pts"><li><strong class="kw">철강부문은 2025년 영업이익 1조 9,601억 원으로 부문 영업이익의 61.8%</strong>를 차지하며 그룹 수익성의 기반입니다.</li><li><strong class="kw">국내 조강 점유율 56.5%</strong>(2025, worldsteel)로 압도적 1위이며, 4분기에는 광양 2고로·열연·연주 대규모 보수로 생산 -92만t·판매 -57만t이 예상됩니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">국내 조강 생산 점유율 (2025, %)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow me"><span class="cn">포스코</span><div class="cbar"><i style="width:100.0%"></i></div><b>56.5%</b></div><div class="crow"><span class="cn">타사</span><div class="cbar"><i style="width:77.0%"></i></div><b>43.5%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">해외 철강 법인 2026 3Q 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:104px;--vw:29px"><div class="crow me"><span class="cn">인도네시아 PT.KP</span><div class="cbar"><i style="width:100.0%"></i></div><b>490</b></div><div class="crow"><span class="cn">인도 P-MH</span><div class="cbar"><i style="width:18.4%"></i></div><b>90</b></div><div class="crow"><span class="cn">베트남 PY VINA</span><div class="cbar"><i style="width:14.3%"></i></div><b>70</b></div></div></div></div><div class="cmpnote">국내 조강 생산은 2025년 62백만 톤으로 포스코가 35백만 톤(56.5%)을 생산했습니다(2024년 55.2%, 2023년 53.5%). 해외 철강은 3분기 매출 4조 2,860억 원·영업이익 990억 원으로 회복세를 이어갔습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 조강 점유율 56.5%</strong> — 포항·광양 일관제철소</li><li><strong class="kw">원료·제조 원가 경쟁력</strong> — 고로·전기로 포트폴리오</li><li><strong class="kw">자동차강판 등 고부가 제품</strong> — 8CGL 연 45만t 신설</li><li><strong class="kw">해외 철강 거점</strong> — 인도네시아 PT.KP·인도 P-MH·베트남 PY VINA</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">판가 인상·원가 절감</strong> — 3Q 영업이익률 4.6%로 회복</li><li><strong class="kw">고부가 자동차강판 8CGL</strong> — 2026.09 착공</li><li><strong class="kw">해외 철강 이익 개선</strong> — 장가항 매각 후 이익 회복</li><li><strong class="kw">내수 비중 회복</strong> — 3Q 55.6%</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">4Q 광양 2고로 대규모 보수</strong> — 생산 -92만t·판매 -57만t, 2027년 1Q까지 영향</li><li><strong class="kw">중국 공급과잉·저가 수입재</strong></li><li><strong class="kw">원료탄 가격 상승</strong> — 주원료비 2Q 대비 +4.4%</li><li><strong class="kw">미국 관세·통상 정책</strong></li><li><strong class="kw">에너지·인건비·환율</strong></li></ul></div></div></div></div><div class="pfoot">출처: POSCO홀딩스 2025년 사업보고서(제58기, 2026.03.11) · 2026년 3분기 분기보고서(2026.11.13) · 2026년 3분기 실적발표(2026.11.02)·컨퍼런스콜 · 포스코그룹 뉴스룸(2026.11.02) · worldsteel</div></section><section class="card sec psec" id="battery"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>이차전지소재</h2><div class="kind">이차전지소재 · 양극재·음극재(포스코퓨처엠)·리튬·니켈</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>2.8%</b><span>3조 3,384억 원 (부문 합산 기준)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>3.3%</b><span>3조 1,424억 원 (부문 합산 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">2.8%</div><div class="s">2025년 3조 3,384억 · 부문 합산의 2.8% (2026 1~3Q 3.3%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">-13.9%</div><div class="s">2025년 -4,409억(-13.9%) → 2026 1~3Q +175억(0.5%) · 흑자전환</div></div><div class="mc gold"><div class="k">흑자 전환 (1~3Q26)</div><div class="v">+175억</div><div class="s">2025년 연간 -4,409억 → 2026년 1~3분기 175억 · 3Q는 -170억</div></div></div></div><div class="blk"><div class="blk-h">이차전지소재 매출·손익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">3조 3,384억</div><div class="s">부문 합산의 2.8% · 영업손실 -4,409억</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">3조 1,424억</div><div class="s">영업이익 175억 (흑자전환)</div></div><div class="tile"><div class="k">3Q26 영업손익</div><div class="v">-170억</div><div class="s">리튬 가격 하락·계절성 · 재고평가손 290억</div></div><div class="tile"><div class="k">포스코퓨처엠 (3Q26)</div><div class="v">영업이익 820억</div><div class="s">매출 8,350억 · OPM 9.8%</div></div></div><div class="trend"><div class="trend-cap">이차전지소재부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="이차전지소재부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(69.2% + 1px)">3조 8,299</b><i style="height:69.2%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(28.2% + 1px)">3조 3,384</b><i style="height:28.2%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(11.9% + 1px)">3조 1,424</b><i style="height:11.9%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">이차전지소재부문 매출(억 원, 부문 합산). 2024년 3조 8,299억 → 2025년 3조 3,384억 → 2026년 1~3분기 3조 1,424억. 영업이익은 2024년 -2,775억 → 2025년 -4,409억 → 2026년 1~3분기 175억으로 개선됐으나, 3분기 단독으로는 -170억 원입니다.</div></div></div></div><div class="blk"><div class="blk-h">이차전지소재 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">포스코퓨처엠</div><div class="v">8,350억 / 820억</div><div class="s">3Q 매출·영업이익 · 기초소재 300억·에너지소재 520억</div></div><div class="tile"><div class="k">필바라리튬솔루션</div><div class="v">-670억</div><div class="s">3Q 매출 860억 · 광석 원료비 부담</div></div><div class="tile"><div class="k">포스코아르헨티나</div><div class="v">-180억</div><div class="s">3Q 매출 660억 · 동절기 생산 감소</div></div><div class="tile"><div class="k">리튬 2공장</div><div class="v">2.5만t 준공</div><div class="s">2026.09 준공 · 2027년 6월 램프업 완료 목표</div></div><div class="tile wide"><div class="k">재고평가손</div><div class="v">290억</div><div class="s">3Q 리튬 3사 실적에 반영</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>이차전지소재부문은 포스코퓨처엠(양극재·음극재·기초소재)과 포스코필바라리튬솔루션·포스코아르헨티나(리튬), 포스코HY클린메탈(니켈) 등으로 구성됩니다.</li></ul><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 실적발표(2026.11.02)</figcaption><blockquote>“이차전지소재부문에서는 포스코퓨처엠이 양극재 판매 회복 및 판가 상승 등으로 전분기 대비 영업이익을 개선했으나 글로벌 리튬가격 하락과 포스코아르헨티나 동절기 생산량 감소 등 계절성 요인에 따라 영업손실로 전환”</blockquote></figure><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 컨퍼런스콜</figcaption><blockquote>“이차전지소재 매출 1조 1,120억원(비중 5.8%), 영업손실 170억원. 포스코퓨처엠 매출 8,350억원·영업이익 820억원(OPM 9.8%). 포스코필바라리튬솔루션 매출 860억원·영업손실 670억원, 포스코아르헨티나 660억원·영업손실 180억원”</blockquote></figure><ul class="pts"><li><strong class="kw">이차전지소재부문은 2025년 영업손실 -4,409억 원 → 2026년 1~3분기 영업이익 175억 원</strong>으로 흑자 전환했지만, 3분기 단독으로는 -170억 원을 기록했습니다.</li><li><strong class="kw">포스코퓨처엠은 3분기 영업이익 820억 원(OPM 9.8%)</strong>을 냈으나 리튬 자회사 3사의 적자가 이를 상쇄했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">리튬 자회사 2026 3Q 영업손익 (억 원)</div><div class="cmpgrid" style="--nw:102px;--vw:36px"><div class="crow me"><span class="cn">포스코퓨처엠</span><div class="cbar"><i style="width:100.0%"></i></div><b>820</b></div><div class="crow"><span class="cn">HY클린메탈</span><div class="cbar"><i style="width:2.0%"></i></div><b>-70</b></div><div class="crow"><span class="cn">포스코아르헨티나</span><div class="cbar"><i style="width:2.0%"></i></div><b>-180</b></div><div class="crow"><span class="cn">필바라리튬솔루션</span><div class="cbar"><i style="width:2.0%"></i></div><b>-670</b></div></div></div><div class="cmpcard"><div class="cmp-cap">이차전지소재부문 영업손익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:48px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>175</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:2.0%"></i></div><b>-4,409</b></div></div></div></div><div class="cmpnote">3분기 리튬 자회사 실적에는 리튬 가격 하락에 따른 재고자산 평가손 290억 원이 반영됐습니다. 유가·원료가 급등락에 따라 분기 손익 변동성이 큽니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">양극재·음극재·리튬·니켈 수직계열화</strong></li><li><strong class="kw">포스코 그룹 원료·소재 시너지</strong></li><li><strong class="kw">아르헨티나 리튬 2공장(2.5만t)</strong></li><li><strong class="kw">포항 LFP 전환</strong> — ESS 시장 대응</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">아르헨티나 2공장</strong> — 2027년 하반기부터 이익 기여 전망</li><li><strong class="kw">LFP 양극재 전환</strong> — ESS 시장 확대</li><li><strong class="kw">포스코퓨처엠 흑자</strong> — 3Q OPM 9.8%</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">리튬 가격 하락</strong> — 재고평가손 290억</li><li><strong class="kw">리튬 3사 적자</strong> — 필바라·아르헨티나·HY클린메탈</li><li><strong class="kw">동절기 생산량 감소</strong> — 계절성</li><li><strong class="kw">고객사 수요 변동</strong> — 전기차·ESS 수요</li></ul></div></div></div></div><div class="pfoot">출처: POSCO홀딩스 2026년 3분기 분기보고서(2026.11.13) · 2026년 3분기 컨퍼런스콜(2026.11) · 포스코그룹 뉴스룸(2026.11.02) · 2025년 사업보고서</div></section><section class="card sec psec" id="trading"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>인프라-무역 (포스코인터내셔널)</h2><div class="kind">인프라-무역 · 철강·화학 트레이딩·LNG E&amp;P·발전·터미널·식량</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>36.0%</b><span>42조 2,209억 원 (부문 합산 기준)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>37.4%</b><span>35조 4,927억 원 (부문 합산 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">36.0%</div><div class="s">2025년 42조 2,209억 · 부문 합산의 36.0% (2026 1~3Q 37.4%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">34.7%</div><div class="s">2025년 1조 1,028억(34.7%) → 2026 1~3Q 1조 1,684억(31.4%)</div></div><div class="mc gold"><div class="k">1~3Q26 영업이익</div><div class="v">1조 1,684억</div><div class="s">2025년 연간 1조 1,028억 초과 · 부문 영업이익의 31.4%</div></div></div></div><div class="blk"><div class="blk-h">인프라-무역 매출·이익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">42조 2,209억</div><div class="s">부문 합산의 36.0% · 영업이익 1조 1,028억</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">35조 4,927억</div><div class="s">영업이익 1조 1,684억 · 부문 영업이익 비중 31.4%</div></div><div class="tile"><div class="k">3Q26 포스코인터</div><div class="v">9조 270억</div><div class="s">영업이익 4,010억 (OPM 4.4%)</div></div><div class="tile"><div class="k">에너지 3Q26</div><div class="v">영업이익 2,391억</div><div class="s">미얀마 980억 · Senex 551억 · 발전 852억 · 터미널 157억</div></div></div><div class="trend"><div class="trend-cap">인프라(무역)부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="인프라(무역)부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(86.0% + 1px)">42조 9,032</b><i style="height:86.0%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(81.5% + 1px)">42조 2,209</b><i style="height:81.5%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(36.6% + 1px)">35조 4,927</b><i style="height:36.6%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">인프라(무역)부문 매출(억 원, 부문 합산). 2024년 42조 9,032억 → 2025년 42조 2,209억(-1.6%) → 2026년 1~3분기 35조 4,927억. 영업이익은 2024년 1조 1,137억 → 2025년 1조 1,028억 → 2026년 1~3분기 1조 1,684억입니다.</div></div></div></div><div class="blk"><div class="blk-h">인프라-무역 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">미얀마 가스전</div><div class="v">980억</div><div class="s">3Q 영업이익 · 매출 1,620억 · 판매량 44.2 Bcf</div></div><div class="tile"><div class="k">호주 Senex</div><div class="v">551억</div><div class="s">3Q 영업이익 · 매출 1,933억 · 판매량 14.3 Bcf</div></div><div class="tile"><div class="k">발전</div><div class="v">852억</div><div class="s">3Q 영업이익 · 매출 4,870억 · SMP 상승</div></div><div class="tile"><div class="k">LNG 터미널</div><div class="v">157억</div><div class="s">3Q 영업이익 · 임대용량 70.5만 KL</div></div><div class="tile wide"><div class="k">미국 셰일가스</div><div class="v">인수 추진</div><div class="s">펜실베이니아 Chord 지분 100% · 연 100만t LNG환산</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>인프라(무역)부문은 포스코인터내셔널의 철강·화학 트레이딩과 LNG 가스전(E&amp;P)·발전·터미널, 식량·바이오 사업을 포함합니다.</li></ul><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 실적발표(2026.11.02)</figcaption><blockquote>“인프라부문에서는 포스코인터내셔널이 가스전 사업과 인도네시아 팜 사업의 생산확대 등에 힘입어 견조한 수익성을 유지했으며, 포스코이앤씨 수주 증대 등으로 영업이익이 전분기 대비 증가”</blockquote></figure><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 컨퍼런스콜</figcaption><blockquote>“포스코인터내셔널 매출 9조 270억원, 영업이익 4,010억원(OPM 4.4%). 에너지 매출 1조 4,720억원·영업이익 2,390억원 — 호주 세넥스 단계적 증산과 LNG 액화 플랜트향 공급 확대. 철강 소재 등 매출 7조 5,550억원·영업이익 1,620억원”</blockquote></figure><ul class="pts"><li><strong class="kw">인프라-무역부문은 2025년 영업이익 1조 1,028억 원 → 2026년 1~3분기 1조 1,684억 원</strong>으로 이미 전년 연간을 넘어섰습니다.</li><li><strong class="kw">에너지 부문이 3분기 영업이익 2,391억 원</strong>으로 전사 이익을 이끌었고, 미국 셰일가스 상류자산 인수로 LNG 밸류체인을 확장하고 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">포스코인터내셔널 2026 3Q 부문별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:78px;--vw:41px"><div class="crow me"><span class="cn">에너지</span><div class="cbar"><i style="width:100.0%"></i></div><b>2,391</b></div><div class="crow"><span class="cn">팜</span><div class="cbar"><i style="width:35.0%"></i></div><b>837</b></div><div class="crow"><span class="cn">철강</span><div class="cbar"><i style="width:21.5%"></i></div><b>513</b></div><div class="crow"><span class="cn">소재바이오</span><div class="cbar"><i style="width:6.1%"></i></div><b>145</b></div><div class="crow"><span class="cn">구동모터코아</span><div class="cbar"><i style="width:2.8%"></i></div><b>67</b></div></div></div><div class="cmpcard"><div class="cmp-cap">인프라(무역) 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>1조 1,684</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:94.4%"></i></div><b>1조 1,028</b></div></div></div></div><div class="cmpnote">3분기 포스코인터내셔널의 에너지 영업이익은 2,391억 원(YoY +19.6%)으로, 미얀마 가스전 980억 원·Senex 551억 원·발전 852억 원·LNG 터미널 157억 원으로 구성됩니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">LNG 풀 밸류체인</strong> — 미얀마 가스전·호주 Senex·발전·LNG 터미널</li><li><strong class="kw">글로벌 트레이딩 네트워크</strong> — 127개 해외 거점</li><li><strong class="kw">인도네시아 팜 사업</strong> — PT.PAR 인수로 생산 확대</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">미국 셰일가스 인수</strong> — 2040년까지 연 1,000억 영업이익 목표</li><li><strong class="kw">광양 제2LNG터미널</strong> — 저장용량 93만→133만 KL</li><li><strong class="kw">Senex 증산</strong> — 3배 증산 효과 지속</li><li><strong class="kw">인도네시아 팜</strong> — PT.PAR 인수 효과</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">환율 변동</strong> — 3Q 철강 영업이익 -23.8%·소재바이오 -25.6%</li><li><strong class="kw">유가·LNG 가격·SMP 변동</strong></li><li><strong class="kw">철강 트레이딩 마진 축소</strong></li><li><strong class="kw">미국 셰일가스 인수 종결·통합 리스크</strong></li></ul></div></div></div></div><div class="pfoot">출처: POSCO홀딩스 2026년 3분기 분기보고서(2026.11.13) · 2026년 3분기 컨퍼런스콜 · 포스코그룹 뉴스룸(2026.11.02) · 2025년 사업보고서 · 포스코인터내셔널 2026 3Q 실적발표(2026.11.02)</div></section><section class="card sec psec" id="construction"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>인프라-건설·물류</h2><div class="kind">인프라-건설·물류 · 포스코이앤씨(건설)·포스코DX(물류·IT)</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>9.2%</b><span>10조 7,826억 원 (건설 7조 2,283억+물류 3조 5,542억)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>9.2%</b><span>8조 7,111억 원 (건설 5조 4,489억+물류 3조 2,623억)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">9.2%</div><div class="s">2025년 10조 7,826억 · 부문 합산의 9.2% (2026 1~3Q 9.2%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">-13.3%</div><div class="s">2025년 -4,208억(-13.3%) → 2026 1~3Q +2,251억(6.0%) · 흑자전환</div></div><div class="mc gold"><div class="k">흑자 전환 (1~3Q26)</div><div class="v">+2,251억</div><div class="s">건설 1,554억 + 물류 등 697억 · 2025년 -4,208억</div></div></div></div><div class="blk"><div class="blk-h">건설·물류 매출·손익 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">10조 7,826억</div><div class="s">건설 7조 2,283억 + 물류 등 3조 5,542억</div></div><div class="tile"><div class="k">2025 영업손익</div><div class="v">-4,208억</div><div class="s">건설 -5,044억 · 물류 등 +836억</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">2,251억</div><div class="s">건설 1,554억 + 물류 등 697억 (흑자전환)</div></div><div class="tile"><div class="k">포스코이앤씨 3Q26</div><div class="v">480억</div><div class="s">매출 1조 7,630억 · OPM 2.7%</div></div></div><div class="trend"><div class="trend-cap">인프라(건설·물류) 매출 (억 원)</div><div class="tbars" role="img" aria-label="인프라(건설·물류) 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(87.1% + 1px)">13조 9,688</b><i style="height:87.1%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(47.3% + 1px)">10조 7,826</b><i style="height:47.3%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(21.4% + 1px)">8조 7,111</b><i style="height:21.4%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">인프라(건설부문+물류 등 부문) 매출(억 원, 부문 합산). 2024년 13조 9,688억 → 2025년 10조 7,826억 → 2026년 1~3분기 8조 7,111억. 영업손익은 2024년 +2,123억 → 2025년 -4,208억 → 2026년 1~3분기 +2,251억입니다.</div></div></div></div><div class="blk"><div class="blk-h">건설·물류 주요 지표 (2026 3Q)</div><div class="tiles t4"><div class="tile"><div class="k">포스코이앤씨 3Q</div><div class="v">1조 7,630억</div><div class="s">영업이익 480억 · 영업이익률 2.7%</div></div><div class="tile"><div class="k">건축 vs 플랜트</div><div class="v">1조 1,560억 / 5,660억</div><div class="s">3Q 매출 · 영업이익 480억 / 30억</div></div><div class="tile"><div class="k">수주잔고 (2025말)</div><div class="v">48조 72억</div><div class="s">포스코이앤씨 수주잔고 총액</div></div><div class="tile"><div class="k">포스코DX·물류</div><div class="v">영업이익 697억</div><div class="s">2026 1~3Q · 물류·IT 서비스</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>인프라-건설·물류부문은 포스코이앤씨의 플랜트·건축 건설 사업과 포스코DX 등 물류·IT 서비스로 구성됩니다.</li></ul><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 실적발표(2026.11.02)</figcaption><blockquote>“인프라부문에서는 포스코인터내셔널이 가스전 사업과 인도네시아 팜 사업의 생산확대 등에 힘입어 견조한 수익성을 유지했으며, 포스코이앤씨 수주 증대 등으로 영업이익이 전분기 대비 증가”</blockquote></figure><figure class="irq"><figcaption>POSCO홀딩스 2026년 3분기 컨퍼런스콜</figcaption><blockquote>“포스코이앤씨 매출 1조 7,630억원·영업이익 480억원(OPM 2.7%). 플랜트 매출 5,660억원·영업이익 30억원, 건축 매출 1조 1,560억원·영업이익 480억원”</blockquote></figure><ul class="pts"><li><strong class="kw">인프라-건설·물류는 2025년 영업손익 -4,208억 원 → 2026년 1~3분기 +2,251억 원</strong>으로 흑자 전환했습니다.</li><li>2025년 건설부문 영업손실 -5,044억 원은 <strong class="kw">사고 및 공사중단에 따른 추가원가</strong>가 주된 원인이었고, 2026년에는 수주 증대와 원가 안정으로 이익을 회복했습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">건설·물류부문 영업손익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:48px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>2,251</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:94.4%"></i></div><b>2,124</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:2.0%"></i></div><b>-4,208</b></div></div></div><div class="cmpcard"><div class="cmp-cap">포스코이앤씨 2026 3Q 부문별 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:29px"><div class="crow me"><span class="cn">건축</span><div class="cbar"><i style="width:100.0%"></i></div><b>480</b></div><div class="crow"><span class="cn">플랜트</span><div class="cbar"><i style="width:6.2%"></i></div><b>30</b></div></div></div></div><div class="cmpnote">2025년 건설부문 영업손실(-5,044억 원)은 사고 및 공사중단에 따른 추가원가 인식 등이 주요 원인이었습니다. 2026년 3분기 포스코이앤씨 영업이익률은 2.7%입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">포스코그룹 플랜트·건축 수행 역량</strong></li><li><strong class="kw">수주잔고 48조 72억 원</strong> (포스코이앤씨, 2025년 말)</li><li><strong class="kw">포스코DX 물류·IT 시너지</strong></li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">수주 증대</strong> — 포스코이앤씨 3Q 영업이익 개선</li><li><strong class="kw">플랜트·해외 EPC</strong></li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">건설 원가·사고 리스크</strong> — 2025년 대규모 영업손실</li><li><strong class="kw">부동산 PF·건설경기</strong></li><li><strong class="kw">수주 경쟁 심화</strong></li></ul></div></div></div></div><div class="pfoot">출처: POSCO홀딩스 2026년 3분기 분기보고서(2026.11.13) · 2026년 3분기 컨퍼런스콜(2026.11) · 포스코그룹 뉴스룸(2026.11.02) · 2025년 사업보고서</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">POSCO홀딩스 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>POSCO홀딩스는 <strong class="kw">부채비율 64.5%</strong>(2026년 9월 말)로 2025년 말 68.6%에서 낮아졌고, 총차입금 28조 5,117억 원 대비 현금 및 단기투자자산 15조 4,321억 원으로 <strong class="kw">순차입금 13조 796억 원</strong>입니다.</li><li>회사는 3분기 포스코인터내셔널·포스코DX 지분 일부(2.5조 원)와 우리금융 지분(7,000억 원) 매각, 원화 강세 효과로 <strong class="kw">순차입금을 전분기 대비 4.3조 원 줄여 11조 8,370억 원, 순부채비율 18.4%</strong>라고 밝혔습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">64.5%<small>부채 41.59조 원 ÷ 자본 64.51조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>41조 5,884억 원</b></li><li><span>자본총계</span><b>64조 5,050억 원</b></li><li><span>총차입금</span><b>28조 5,117억 원</b></li><li><span>순차입금</span><b>13조 796억 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">68.6%<small>부채 42.81조 원 ÷ 자본 62.38조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>42조 8,147억 원</b></li><li><span>자본총계</span><b>62조 3,777억 원</b></li><li><span>총차입금</span><b>29조 8,327억 원</b></li><li><span>순차입금</span><b>14조 1,336억 원</b></li></ul></div></div><div class="note">POSCO홀딩스 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준(StockAnalysis 정리). 부채비율은 부채총계÷자본총계, 순차입금은 총차입금−현금 및 단기투자자산. 회사 발표 순차입금(11조 8,370억·순부채비율 18.4%)은 회사 정의에 따른 수치입니다.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>POSCO홀딩스 2025년 사업보고서(제58기, 2026.03.11)</b><span>2025년 연결 매출 69조 948억·영업이익 1조 8,271억·당기순이익 5,044억, 부문별 매출·영업이익(철강 59조 4,132억/1조 9,601억, 인프라 무역 42조 2,209억/1조 1,028억, 건설 7조 2,283억/-5,044억, 물류 등 3조 5,542억/836억, 이차전지소재 3조 3,384억/-4,409억), 국내 조강 점유율 56.5%(worldsteel)</span></div></li><li><em>02</em><div><b>POSCO홀딩스 2026년 3분기 실적발표(2026.11.02)·DART 공정공시</b><span>3Q 매출 19조 1,410억(+10.9%)·영업이익 9,450억(+47.9%)·순이익 3,800억, 1~3Q 매출 56조 2,763억(+7.7%)·영업이익 2조 4,710억(+36.2%)·당기순이익 1조 6,800억(+106.7%), 순차입금 11조 8,370억·순부채비율 18.4%</span></div></li><li><em>03</em><div><b>POSCO홀딩스 2026년 3분기 분기보고서(2026.11.13)</b><span>부문별 1~3Q 매출·영업이익(철강 46조 2,247억/1조 3,140억, 인프라 무역 35조 4,927억/1조 1,684억, 건설 5조 4,489억/1,554억, 물류 등 3조 2,623억/697억, 이차전지소재 3조 1,424억/175억, 기타 1조 4,168억/9,978억), 매출 품목별 현황</span></div></li><li><em>04</em><div><b>POSCO홀딩스 2026년 3분기 컨퍼런스콜(2026.11)</b><span>철강 매출 15조 8,680억·영업이익 5,660억, 포스코 별도 영업이익 4,551억(OPM 4.6%), 포스코퓨처엠 8,350억/820억, 필바라리튬솔루션 860억/-670억, 포스코아르헨티나 660억/-180억, 포스코인터 9조 270억/4,010억, 포스코이앤씨 1조 7,630억/480억, 재고평가손 290억, 4Q 생산·판매 감소 전망</span></div></li><li><em>05</em><div><b>포스코그룹 뉴스룸(2026.11.02)</b><span>3Q 매출 19조 1,410억·영업이익 9,450억·순이익 3,800억, 철강 4분기 만에 4,000억대 영업이익 회복, 이차전지소재 영업손실 전환, 인프라 이익 증가, 8CGL 착공, 아르헨티나 리튬 2공장 준공, 미국 Chord 셰일가스 인수계약</span></div></li><li><em>06</em><div><b>뉴스핌(2026.11.02)·미래에셋증권 리포트(2026.11.03)</b><span>3Q 철강 판매가격 98만 2,000원/t, 조강 가동률 90.9%, 4Q 광양 2고로 보수로 생산 -92만t·판매 -57만t, 부문별 분기 실적 테이블</span></div></li><li><em>07</em><div><b>POSCO홀딩스 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 106조 933억·부채 41조 5,884억·자본 64조 5,050억 (2026.9), 자산 105조 1,924억·부채 42조 8,147억·자본 62조 3,777억 (2025.12)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>부문 합산 비중, 영업이익 기여도, 인프라 건설·물류 합산, 1~3Q 성장률</span></div></li></ol><div class="note">POSCO홀딩스의 부문별 매출·영업이익은 사업보고서·분기보고서의 &quot;사업부문별 요약 재무현황&quot;으로, 사업부문간 내부거래를 포함한 단순합계입니다. 따라 부문 합계(2025년 117조 2,551억 원, 2026년 1~3분기 94조 9,877억 원)는 내부거래 제거 후 연결 매출(69조 949억 원·56조 2,763억 원)보다 큽니다. 분기 단독(3분기) 부문 수치는 회사 컨퍼런스콜 기준이며, 1~3분기 누적과 기준(내부거래 제거 여부)이 다소 다를 수 있습니다. 2026년 3분기 실적은 잠정치입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#005490">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · POSCO홀딩스(005490) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #005490 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

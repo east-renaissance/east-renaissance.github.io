@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="LS ELECTRIC(010120) 사업분야 상세 리포트 — 전력기기·시스템 · 자동화 · 금속(LS메탈) · IT서비스 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>LS ELECTRIC (010120) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#010120">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">LS ELECTRIC Co., Ltd. · Business Detail</p>
+    <h1>LS ELECTRIC 사업분야 상세<span class="code">010120</span></h1>
+    <div class="sub">동일 발행기업(010120) · 보통주 단일 상장 · 전력·자동화·금속·IT 4축 상세 리포트</div>
+    <div class="chips"><span class="tag">전력기기 · 자동화</span><span class="badge">국내 전력기기 점유율 63.8% · 수주잔고 7조 430억 · OPM 12.4%</span><span class="tag">4대 사업부문 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#power"><b>01</b>전력기기·시스템 (전력)</a><a href="#auto"><b>02</b>자동화 (PLC·인버터)</a><a href="#metal"><b>03</b>금속 (LS메탈)</a><a href="#it"><b>04</b>IT서비스</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">LS ELECTRIC 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">4조 9,658억 원</div><div class="s">영업이익 4,264억 · 당기순이익 2,842억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">4조 8,313억 원</div><div class="s">+40.4% YoY · 3Q 1조 8,778억(분기 최대)</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">5,386억 원</div><div class="s">+81.5% YoY · OPM 11.1% (3Q 12.4%)</div></div><div class="kpi"><div class="k">수주잔고 (9월말)</div><div class="v">7조 430억 원</div><div class="s">+73% YoY · +1% QoQ · 신규수주 3Q 1조 5,928억</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>전력기기·시스템 · 자동화 · 금속(LS메탈) · IT서비스</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#power" aria-label="전력기기·시스템 (전력) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">전력기기·시스템<em>Power</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">78.7%</b><span class="cs">5조 2,341억 원 · 4부문 정규화 (연결 공시 101.2%)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">83.5%</b><span class="cs">5조 4,075억 원 · 4부문 정규화 (연결 공시 111.9%)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">63.8%</b><span class="cs">1~3Q 매출 5조 4,075억 (전년동기 +52%) · 수주잔고 7조 430억(+73%) · 국내 점유율 63.8%</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 5조 2,341억 · 2026 1~3Q 5조 4,075억(+52%) · 수주잔고 7조 430억(+73%) · 국내 전력기기 점유율 63.8%</span></td></tr><tr><th scope="row" class="axis"><a href="#auto" aria-label="자동화 (PLC·인버터) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">자동화<em>Automation</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">9.1%</b><span class="cs">5,792억 원 · 4부문 정규화 (연결 공시 11.7%)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">6.7%</b><span class="cs">4,327억 원 · 4부문 정규화 (연결 공시 9.0%)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">31.4%</b><span class="cs">1~3Q 매출 4,327억 (-0.8%) · 국내 점유율 31.4% · 1~3Q 영업이익 112억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 5,792억 · 2026 1~3Q 4,327억(-0.8%) · 국내 자동화기기 점유율 31.4% · 영업이익 112억</span></td></tr><tr><th scope="row" class="axis"><a href="#metal" aria-label="금속 (LS메탈) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">금속<em>Metal</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">10.1%</b><span class="cs">6,435억 원 · 4부문 정규화 (연결 공시 13.0%)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">7.9%</b><span class="cs">5,134억 원 · 4부문 정규화 (연결 공시 10.6%)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">동관 35%</b><span class="cs">1~3Q 매출 5,134억 (+9.7%) · 동관 국내 35% · STS관 16%</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 6,435억 · 2026 1~3Q 5,134억(+9.7%) · 동관 국내 35% · STS관 16%</span></td></tr><tr><th scope="row" class="axis"><a href="#it" aria-label="IT서비스 상세 섹션으로 이동"><span class="num">04</span><span class="nm">IT서비스<em>IT</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">2.1%</b><span class="cs">1,369억 원 · 4부문 정규화 (연결 공시 2.8%)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">1.8%</b><span class="cs">1,192억 원 · 4부문 정규화 (연결 공시 2.5%)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">+22.1%</b><span class="cs">1~3Q 매출 1,192억 (+22.1%) · 1~3Q 영업이익 62억 · ERP·데이터센터</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 매출 1,369억 · 2026 1~3Q 1,192억(+22.1%) · 영업이익 62억 · LS그룹 IT 내부거래 기반</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 비중은 연결조정을 제외한 4부문 정규화 매출 기준이며, 공시 부문 비율(연결 매출 대비)은 전력 101.2%→111.9%, 자동화 11.7%→9.0%, 금속 13.0%→10.6%, IT 2.8%→2.5%입니다.</div></div>
+    <p class="intro">발전소에서 수용가까지 전력기기·시스템을 공급하고 산업자동화(PLC·인버터), 금속(동관·STS관), IT서비스를 운영하는 LS그룹 계열사입니다. 미국 전력망·데이터센터 투자로 수출이 늘며 2025년 매출 4조 9,658억 원·영업이익 4,264억 원·당기순이익 2,842억 원, 2026년 1~3분기 매출 4조 8,313억 원(+40.4%)·영업이익 5,386억 원(+81.5%, 영업이익률 11.1%)을 기록했습니다. 3분기 단독으로는 매출 1조 8,778억 원(+54.4% YoY)·영업이익 2,335억 원(+131.7% YoY, OPM 12.4%)의 분기 최대 실적을 냈고, 9월 말 수주잔고는 7조 430억 원(+73% YoY)까지 늘었습니다.</p>
+    <div class="segs"><span class="seg">전력 (전력기기·시스템·HVDC·ESS)</span><span class="seg">자동화 (PLC·인버터·자동화시스템)</span><span class="seg">금속 (LS메탈 동관·STS관)</span><span class="seg">IT서비스 (ERP·데이터센터·스마트팩토리)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 사업부문별 매출 비중 (4부문 정규화)</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (연결 4조 9,658억)</span><b>전력기기·시스템 78.7% · 자동화 9.1% · 금속 10.1% · IT서비스 2.1%</b></div><div class="stack"><span style="width:78.7%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="전력기기·시스템 78.7%">78.7%</span><span style="width:9.1%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="자동화 9.1%">9.1%</span><span style="width:10.1%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="금속 10.1%">10.1%</span><span style="width:2.1%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="IT서비스 2.1%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (연결 4조 8,313억)</span><b>전력기기·시스템 83.5% · 자동화 6.7% · 금속 7.9% · IT서비스 1.8%</b></div><div class="stack"><span style="width:83.5%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="전력기기·시스템 83.5%">83.5%</span><span style="width:6.7%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="자동화 6.7%">6.7%</span><span style="width:7.9%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="금속 7.9%">7.9%</span><span style="width:1.8%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="IT서비스 1.8%"></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>전력기기·시스템</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>자동화</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>금속</span><span><i style="background:#8c764e"></i>IT서비스</span></div></div>
+    <div class="note">2025년 사업보고서·2026년 3분기 분기보고서의 부문 매출(연결조정 전 부문 합계) 가운데 연결조정을 제외한 4부문을 정규화한 비중(%). 공시 연결 매출 대비 비율은 2025년 전력 101.2%·자동화 11.7%·금속 13.0%·IT 2.8%, 2026년 1~3분기 전력 111.9%·자동화 9.0%·금속 10.6%·IT 2.5%이며 연결조정(2025년 -28.5%, 2026년 1~3분기 -34.0%)을 제외해 합계가 100%가 되도록 재계산했습니다.</div>
+  </section>
+
+  <section class="card sec psec" id="power"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>전력기기·시스템 (전력)</h2><div class="kind">전력 · 배전기기·배전반·변압기·초고압 GIS·HVDC·ESS</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>78.7%</b><span>5조 2,341억 원 · 4부문 정규화 (연결 공시 101.2%)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>83.5%</b><span>5조 4,075억 원 · 4부문 정규화 (연결 공시 111.9%)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">78.7%</div><div class="s">2025년 5조 2,341억 · 4부문 정규화 78.7% (연결 4조 9,658억의 101.2%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">95.1%</div><div class="s">2025년 4,041억(94.8%) → 2026 1~3Q 5,123억(95.1%) · 부문 영업이익 공시 기준</div></div><div class="mc gold"><div class="k">국내 시장점유율</div><div class="v">63.8%</div><div class="s">저압·고압 전력기기 국내 63.8% · 배전반 32.6% (2025, 회사 추정)</div></div></div></div><div class="blk"><div class="blk-h">전력부문 매출·수주 <small>2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">5조 2,341억</div><div class="s">4부문 정규화 78.7% · 연결 공시 101.2%</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">5조 4,075억</div><div class="s">전년동기 3조 5,586억 대비 +52.0%</div></div><div class="tile"><div class="k">3Q26 매출</div><div class="v">1조 2,730억</div><div class="s">주요 제품 6개 합산 · +75.7% YoY</div></div><div class="tile"><div class="k">수주잔고 (3Q말)</div><div class="v">7조 430억</div><div class="s">+73% YoY · 초고압변압기 3조 1,670억</div></div></div><div class="trend"><div class="trend-cap">전력 주요제품 분기 매출 합산 (억 원)</div><div class="tbars" role="img" aria-label="전력 주요제품 분기 매출 합산 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(16.6% + 1px)">7,244</b><i style="height:16.6%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(62.8% + 1px)">10,707</b><i style="height:62.8%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(89.7% + 1px)">12,730</b><i class="alt" style="height:89.7%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">배전기기·배전반·중저압변압기·초고압변압기·초고압GIS·전력신재생 6개 제품의 분기 매출 합산(억 원). 3Q26 1조 2,730억으로 3Q25(7,244억) 대비 +75.7%, 2Q26(10,707억) 대비 +18.9%. 부문 전체(내부거래 포함)로는 2025년 5조 2,341억, 2026년 1~3분기 5조 4,075억.</div></div></div></div><div class="blk"><div class="blk-h">전력부문 주요 지표 (2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">초고압변압기</div><div class="v">1,830억</div><div class="s">+106% YoY · 수주잔고 3조 1,670억</div></div><div class="tile"><div class="k">배전반</div><div class="v">5,416억</div><div class="s">+120% YoY · 수주잔고 2조 2,472억</div></div><div class="tile"><div class="k">초고압GIS</div><div class="v">548억</div><div class="s">+77% YoY · 수주잔고 4,544억</div></div><div class="tile"><div class="k">전력신재생</div><div class="v">947억</div><div class="s">+107% YoY · ESS·태양광 EPC</div></div><div class="tile wide"><div class="k">북미 생산기지</div><div class="v">텍사스·유타</div><div class="s">LS ELECTRIC Utah 2027년 하반기 증설 완공 예정</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>전력부문은 배전기기·배전반·변압기·초고압 GIS·HVDC·ESS를 국내외 전력청·데이터센터·산업체에 공급하며, 2025년 영업이익 4,041억 원을 냈습니다.</li></ul><figure class="irq"><figcaption>LS ELECTRIC 2026년 3분기 경영실적(2026.10)</figcaption><blockquote>“전력사업의 미국과 국내 고수익 프로젝트 및 제품 증가. 3Q26 전력 매출 1조 2,924억원·영업이익 1,935억원(영업이익률 15.0%) — 국내매출 47%·해외매출 53%”</blockquote></figure><figure class="irq"><figcaption>LS ELECTRIC 2025년 사업보고서</figcaption><blockquote>“전력부문 매출 5조 2,341억원(연결의 101.2%), 영업이익 4,041억원. 주요 고객은 한국전력·특약점·에너지 다소비 기업이며, 2025년 11월 4,598억원 규모 북미 IOU 신재생 초고압변압기 공급계약 체결”</blockquote></figure><ul class="pts"><li><strong class="kw">전력부문 영업이익은 2025년 4,041억 원 → 2026년 1~3분기 5,123억 원</strong>으로 전사 영업이익의 95.1%를 차지합니다.</li><li><strong class="kw">국내 저압·고압 전력기기 점유율 63.8%, 배전반 32.6%</strong>(2025년 자체 추정)로 국내 1위 지위를 유지하고 있으며, 수주잔고 7조 430억 원은 2025년 전력 매출의 1.3배 규모입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">국내 전력기기·배전반 시장점유율 (2025, %)</div><div class="cmpgrid" style="--nw:124px;--vw:38px"><div class="crow me"><span class="cn">LS ELECTRIC (전력기기)</span><div class="cbar"><i style="width:100.0%"></i></div><b>63.8%</b></div><div class="crow"><span class="cn">기타 (전력기기)</span><div class="cbar"><i style="width:56.7%"></i></div><b>36.2%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">시장점유율 (회사 추정, 2025, %)</div><div class="cmpgrid" style="--nw:119px;--vw:38px"><div class="crow me"><span class="cn">전력기기(저압·고압)</span><div class="cbar"><i style="width:100.0%"></i></div><b>63.8%</b></div><div class="crow"><span class="cn">배전반</span><div class="cbar"><i style="width:51.1%"></i></div><b>32.6%</b></div></div></div></div><div class="cmpnote">전력기기(저압·고압) 국내 점유율은 2023년 63.0% → 2024년 61.6% → 2025년 63.8%, 배전반은 26.0% → 26.6% → 32.6%로 상승했습니다. 회사가 생산하는 양산 제품을 대상으로 자체 추정한 수치입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 전력기기 점유율 63.8%</strong> — 저압부터 초고압까지 전력 Total Solution</li><li><strong class="kw">수주잔고 7조 430억 원</strong> — 초고압변압기 3조 1,670억·배전반 2조 2,472억</li><li><strong class="kw">PT&amp;T(전력시험기술원)</strong> — 세계 6번째 규모 4,000MVA 단락시험 설비</li><li><strong class="kw">북미 생산기지</strong> — 텍사스 배스트롭·유타 공장</li><li><strong class="kw">HVDC·765kV 레퍼런스</strong> — 동해안-동서울 HVDC 5,610억 수주 등</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">미국 전력망·데이터센터 투자</strong> — 초고압변압기·배전반 수요 급증</li><li><strong class="kw">초고압변압기 CAPA 확대</strong> — 부산 증설·LS파워솔루션 인수로 1조 원 규모</li><li><strong class="kw">3Q 신규수주 1조 5,928억(+133% YoY)</strong> — 2Q 2조 835억에 이어 고수주</li><li><strong class="kw">DC(직류) 전환 대응</strong> — 천안 DC Factory·SST·DC 차단기</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">환율 변동</strong> — 원화 강세 시 수출 채산성 압박</li><li><strong class="kw">미국 관세·통상 정책</strong> — 대미 수출 비중 확대에 따른 불확실성</li><li><strong class="kw">원자재 가격</strong> — 전기동·전기강판 등 원가 상승</li><li><strong class="kw">경쟁 심화</strong> — 중국·인도·유럽 전력기기 업체 증설</li><li><strong class="kw">연결조정 확대</strong> — 내부거래 비중 증가로 부문 매출 왜곡</li></ul></div></div></div></div><div class="pfoot">출처: LS ELECTRIC 2026년 3분기 실적발표(2026.10)·IR 자료 · 2026년 3분기 분기보고서(2026.11.16) · 2025년 사업보고서(제52기, 2026.03.18) · LS일렉트릭 보도자료(2026.10.21) · DART 공정공시(2026.10.22)</div></section><section class="card sec psec" id="auto"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>자동화 (PLC·인버터)</h2><div class="kind">자동화 · PLC·인버터·자동화시스템·빌딩자동화</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>9.1%</b><span>5,792억 원 · 4부문 정규화 (연결 공시 11.7%)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>6.7%</b><span>4,327억 원 · 4부문 정규화 (연결 공시 9.0%)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">9.1%</div><div class="s">2025년 5,792억 · 4부문 정규화 9.1% (연결의 11.7%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">2.1%</div><div class="s">2025년 99억(2.3%) → 2026 1~3Q 112억(2.1%)</div></div><div class="mc gold"><div class="k">국내 시장점유율</div><div class="v">31.4%</div><div class="s">국내 자동화기기 점유율 31.4% (2025, 회사 추정·전년 30.2%)</div></div></div></div><div class="blk"><div class="blk-h">자동화부문 매출 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">5,792억</div><div class="s">4부문 정규화 9.1% · 연결의 11.7%</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">4,327억</div><div class="s">전년동기 4,360억 대비 -0.8%</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">112억</div><div class="s">영업이익률 2.6% · 2025년 99억</div></div><div class="tile"><div class="k">국내 점유율</div><div class="v">31.4%</div><div class="s">2025년 자동화기기 국내 점유율 (2024년 30.2%)</div></div></div><div class="trend"><div class="trend-cap">자동화부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="자동화부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(84.3% + 1px)">5,902</b><i style="height:84.3%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.7% + 1px)">5,792</b><i style="height:82.7%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(61.8% + 1px)">4,327</b><i style="height:61.8%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">자동화부문 연간·누적 매출(억 원). 2025년 5,792억으로 전년 5,902억 대비 -1.9%, 2026년 1~3분기 4,327억으로 전년동기 4,360억 대비 -0.8%. 전기차·2차전지·반도체 설비투자 둔화가 이어졌습니다.</div></div></div></div><div class="blk"><div class="blk-h">자동화부문 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">PLC</div><div class="v">국내 1위</div><div class="s">XGK·XGI·XGB 시리즈 · 스마트팩토리 핵심 제어기기</div></div><div class="tile"><div class="k">인버터</div><div class="v">에너지 절감</div><div class="s">G100·iS7 등 산업용 인버터 · 에너지효율 규제 수혜</div></div><div class="tile"><div class="k">빌딩자동화</div><div class="v">LS사우타</div><div class="s">에너지 효율화 빌딩 솔루션</div></div><div class="tile"><div class="k">천안 DC Factory</div><div class="v">추진 중</div><div class="s">전력시장 DC화 대응 SST·DC 차단기·DC/DC 컨버터</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>자동화부문은 PLC·인버터·자동화시스템·빌딩자동화를 공급하며, 국내에서는 글로벌 선진사에 맞서는 유일한 로컬 대기업입니다.</li></ul><figure class="irq"><figcaption>LS ELECTRIC 2025년 사업보고서</figcaption><blockquote>“자동화부문 매출 5,792억원(연결의 11.7%), 영업이익 99억원. PLC·인버터 주요 고객은 자동차·전자·반도체·디스플레이 생산설비 업체, 지자체, 수자원공사 등”</blockquote></figure><figure class="irq"><figcaption>LS ELECTRIC 2026년 3분기 분기보고서</figcaption><blockquote>“자동화부문 1~3분기 매출 4,327억원, 영업이익 112억원 — 매출은 전년동기와 유사하나 수익성은 개선”</blockquote></figure><ul class="pts"><li><strong class="kw">자동화부문 매출은 2025년 5,792억 원 → 2026년 1~3분기 4,327억 원(-0.8%)</strong>으로 정체됐지만, <strong class="kw">영업이익은 99억 원 → 112억 원</strong>으로 늘었습니다.</li><li><strong class="kw">국내 자동화기기 점유율 31.4%</strong>로 2024년(30.2%)보다 높아졌습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">국내 자동화기기 시장점유율 (2025, %)</div><div class="cmpgrid" style="--nw:98px;--vw:38px"><div class="crow"><span class="cn">기타 (해외·국내)</span><div class="cbar"><i style="width:100.0%"></i></div><b>68.6%</b></div><div class="crow me"><span class="cn">LS ELECTRIC</span><div class="cbar"><i style="width:45.8%"></i></div><b>31.4%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">자동화부문 영업이익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:68px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>112 (+13%)</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:88.4%"></i></div><b>99</b></div></div></div></div><div class="cmpnote">자동화기기 국내 점유율은 2023년 31.5% → 2024년 30.2% → 2025년 31.4%로 30% 안팎을 유지하고 있습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 유일 로컬 대기업</strong> — PLC·인버터 국산화 50년 축적</li><li><strong class="kw">전국 유통·A/S 인프라</strong> — 글로벌 선진사 대비 경쟁 우위</li><li><strong class="kw">국내 점유율 31.4%</strong></li><li><strong class="kw">전력·자동화 결합 솔루션</strong> — 스마트팩토리·에너지효율 통합 제어</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">고령화·고임금화·안전규제</strong> — 자동화 투자 구조적 증가</li><li><strong class="kw">스마트팩토리·디지털 전환</strong></li><li><strong class="kw">DC 전환</strong> — SST·DC 차단기 등 차세대 제품</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">설비투자 경기 민감</strong> — 반도체·2차전지 투자 둔화</li><li><strong class="kw">글로벌 선진사 경쟁</strong> — 지멘스·미쓰비시 등과 기술·브랜드 경쟁</li><li><strong class="kw">부문 비중 축소</strong> — 연결 매출의 9% 수준</li></ul></div></div></div></div><div class="pfoot">출처: LS ELECTRIC 2025년 사업보고서(제52기) · 2026년 3분기 분기보고서 · 2026년 3분기 실적발표(2026.10)</div></section><section class="card sec psec" id="metal"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>금속 (LS메탈)</h2><div class="kind">금속 · 동관·STS관·후육관 (LS메탈)</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>10.1%</b><span>6,435억 원 · 4부문 정규화 (연결 공시 13.0%)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>7.9%</b><span>5,134억 원 · 4부문 정규화 (연결 공시 10.6%)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">10.1%</div><div class="s">2025년 6,435억 · 4부문 정규화 10.1% (연결의 13.0%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">2.0%</div><div class="s">2025년 86억(2.0%) → 2026 1~3Q 76억(1.4%)</div></div><div class="mc gold"><div class="k">국내 시장점유율</div><div class="v">동관 35%</div><div class="s">동관 국내 35% · STS관 16% (LS메탈, 2025년 추정)</div></div></div></div><div class="blk"><div class="blk-h">금속부문 매출 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">6,435억</div><div class="s">전년 대비 +4.2% · 연결의 13.0%</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">5,134억</div><div class="s">전년동기 4,679억 대비 +9.7%</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">76억</div><div class="s">2025년 86억 · 영업이익률 1.5%</div></div><div class="tile"><div class="k">동관 국내 점유율</div><div class="v">35%</div><div class="s">STS관 16% (LS메탈, 2025년 추정)</div></div></div><div class="trend"><div class="trend-cap">금속부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="금속부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.4% + 1px)">6,178</b><i style="height:82.4%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(85.8% + 1px)">6,435</b><i style="height:85.8%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(68.5% + 1px)">5,134</b><i style="height:68.5%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">금속부문 연간·누적 매출(억 원). 2025년 6,435억(전년 6,178억 대비 +4.2%), 2026년 1~3분기 5,134억(전년동기 4,679억 대비 +9.7%). LME 전기동 가격 상승(2025년 $12,453/톤, 2026년 3분기 $13,432/톤)이 판가를 끌어올렸습니다.</div></div></div></div><div class="blk"><div class="blk-h">금속부문 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">동관</div><div class="v">국내 35%</div><div class="s">에어컨·공조 열교환기용 공업용 동관, 건축 배관용</div></div><div class="tile"><div class="k">STS관</div><div class="v">국내 16%</div><div class="s">건축 배관·조선·해양·가스플랜트용 스테인리스관</div></div><div class="tile"><div class="k">LME 전기동 (2025)</div><div class="v">$12,453/톤</div><div class="s">2024년 $8,653/톤 대비 +43.9%</div></div><div class="tile"><div class="k">LME 전기동 (3Q26)</div><div class="v">$13,432/톤</div><div class="s">전년동기 대비 +41% · 판가 상승 요인</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>금속부문은 LS메탈이 동관·STS관·후육관을 생산·판매하며, 동관은 공조·건축 배관, STS관은 조선·플랜트용으로 공급됩니다.</li></ul><figure class="irq"><figcaption>LS ELECTRIC 2025년 사업보고서</figcaption><blockquote>“LS메탈 매출 6,435억원(수출 4,328억·내수 2,107억), 생산능력 5,395억원, 생산실적 4,459억원. 동관 국내 점유율 35%·STS관 16%. 동관 가격(내수) 2025년 16,153천원/톤으로 전년 14,934천원/톤에서 상승”</blockquote></figure><figure class="irq"><figcaption>LS ELECTRIC 2026년 3분기 분기보고서</figcaption><blockquote>“금속부문 1~3분기 매출 5,134억원, 영업이익 76억원 — 전기동 가격 상승에 따른 판가 상승으로 매출 증가”</blockquote></figure><ul class="pts"><li><strong class="kw">금속부문 매출은 2026년 1~3분기 5,134억 원(+9.7% YoY)</strong>으로 늘었지만 마진은 1%대에 머물렀습니다.</li><li><strong class="kw">동관 국내 35%·STS관 16%</strong> 점유율을 보유했지만, 중국·국내 중소업체 저가 공세가 이어지고 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">국내 동관·STS관 시장점유율 (LS메탈, 2025, %)</div><div class="cmpgrid" style="--nw:91px;--vw:26px"><div class="crow"><span class="cn">기타 (동관)</span><div class="cbar"><i style="width:100.0%"></i></div><b>65%</b></div><div class="crow me"><span class="cn">LS메탈 (동관)</span><div class="cbar"><i style="width:53.8%"></i></div><b>35%</b></div><div class="crow"><span class="cn">LS메탈 (STS관)</span><div class="cbar"><i style="width:24.6%"></i></div><b>16%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">금속부문 매출 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:41px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>6,435</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:79.8%"></i></div><b>5,134</b></div></div></div></div><div class="cmpnote">동관 국내 점유율은 2023~2025년 36%→35%→35%, STS관은 22%→16%→16%로 하락 후 횡보했습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">동관 국내 35%</strong> — 고효율 박판 생산기술</li><li><strong class="kw">STS관 국내 16%</strong> — 조선·플랜트용 특수강</li><li><strong class="kw">합금관 특허</strong> — 국내외 신합금관 개발</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">LME 전기동 가격 상승</strong> — 판가 전가</li><li><strong class="kw">LNG·조선 수요</strong> — STS 후육관 수요 확대</li><li><strong class="kw">신합금관 판매 비중 확대</strong></li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">중국·국내 중소업체 저가 공세</strong></li><li><strong class="kw">전기동 가격·환율 변동</strong></li><li><strong class="kw">저마진</strong> — 영업이익률 1%대</li><li><strong class="kw">에어컨 등 전방산업 경기</strong></li></ul></div></div></div></div><div class="pfoot">출처: LS ELECTRIC 2025년 사업보고서(제52기) · 2026년 3분기 분기보고서 · LS ELECTRIC 2026년 3분기 실적발표(2026.10)</div></section><section class="card sec psec" id="it"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>IT서비스</h2><div class="kind">IT · ERP·데이터센터·스마트팩토리·RPA</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>2.1%</b><span>1,369억 원 · 4부문 정규화 (연결 공시 2.8%)</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>1.8%</b><span>1,192억 원 · 4부문 정규화 (연결 공시 2.5%)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">2.1%</div><div class="s">2025년 1,369억 · 4부문 정규화 2.1% (연결의 2.8%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">1.5%</div><div class="s">2025년 66억(1.5%) → 2026 1~3Q 62억(1.2%)</div></div><div class="mc gold"><div class="k">매출 성장률 (1~3Q26)</div><div class="v">+22.1%</div><div class="s">1~3Q26 1,192억 vs 1~3Q25 976억</div></div></div></div><div class="blk"><div class="blk-h">IT서비스 매출 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">1,369억</div><div class="s">전년 대비 +16.9% · 연결의 2.8%</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">1,192억</div><div class="s">전년동기 대비 +22.1%</div></div><div class="tile"><div class="k">2026 1~3Q 영업이익</div><div class="v">62억</div><div class="s">영업이익률 5.2% · 2025년 66억</div></div><div class="tile"><div class="k">주요 고객</div><div class="v">LS그룹사</div><div class="s">ERP 유지보수·데이터센터·SI·스마트팩토리</div></div></div><div class="trend"><div class="trend-cap">IT서비스 매출 (억 원)</div><div class="tbars" role="img" aria-label="IT서비스 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(73.2% + 1px)">1,171</b><i style="height:73.2%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(85.6% + 1px)">1,369</b><i style="height:85.6%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(74.5% + 1px)">1,192</b><i style="height:74.5%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">IT서비스(IT부문) 연간·누적 매출(억 원). 2025년 1,369억(전년 대비 +16.9%), 2026년 1~3분기 1,192억(전년동기 976억 대비 +22.1%).</div></div></div></div><div class="blk"><div class="blk-h">IT서비스 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">ERP</div><div class="v">구축·유지보수</div><div class="s">LS그룹 계열사 ERP 시스템 운영</div></div><div class="tile"><div class="k">데이터센터</div><div class="v">임대·운영</div><div class="s">IT 인프라·데이터센터 임대 서비스</div></div><div class="tile"><div class="k">스마트팩토리·RPA</div><div class="v">구축·운영</div><div class="s">제조·물류 자동화, RPA 구축 및 유지보수</div></div><div class="tile"><div class="k">IT 통합구매</div><div class="v">회선·시스템</div><div class="s">인터넷 회선 통합구매·SI 시스템 설계</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>IT서비스부문은 ERP 설계·구축·유지보수, 데이터센터 임대, 스마트팩토리·RPA 구축을 수행하며, 주요 고객은 LS그룹 계열사입니다.</li></ul><figure class="irq"><figcaption>LS ELECTRIC 2025년 사업보고서</figcaption><blockquote>“IT사업 매출 1,369억원(연결의 2.8%), 영업이익 66억원. ERP 유지보수·데이터센터·IT 시스템 설계 구축·스마트팩토리·RPA 사업 영위”</blockquote></figure><figure class="irq"><figcaption>LS ELECTRIC 2026년 3분기 분기보고서</figcaption><blockquote>“IT부문 1~3분기 매출 1,192억원, 영업이익 62억원 — 전년동기 976억원 대비 +22.1%”</blockquote></figure><ul class="pts"><li><strong class="kw">IT서비스 매출은 2026년 1~3분기 1,192억 원(+22.1% YoY)</strong>으로 4개 부문 중 가장 빠르게 늘었습니다.</li><li>다만 <strong class="kw">연결 매출의 2% 수준</strong>으로 그룹 내부 거래 비중이 높습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">4개 부문 2026년 1~3분기 매출 성장률 (YoY, %)</div><div class="cmpgrid" style="--nw:98px;--vw:45px"><div class="crow me"><span class="cn">전력기기·시스템</span><div class="cbar"><i style="width:100.0%"></i></div><b>+52.0%</b></div><div class="crow"><span class="cn">IT서비스</span><div class="cbar"><i style="width:42.5%"></i></div><b>+22.1%</b></div><div class="crow"><span class="cn">금속</span><div class="cbar"><i style="width:18.7%"></i></div><b>+9.7%</b></div><div class="crow"><span class="cn">자동화</span><div class="cbar"><i style="width:2.0%"></i></div><b>-0.8%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">IT서비스 매출 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:41px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>1,369</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:87.1%"></i></div><b>1,192</b></div></div></div></div><div class="cmpnote">IT서비스부문은 4개 부문 중 가장 작지만, 2026년 1~3분기 두 자릿수 성장률(+22.1%)을 기록했습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">LS그룹 IT 내부 시장</strong> — 안정적 거래처</li><li><strong class="kw">스마트팩토리·RPA 구축 역량</strong></li><li><strong class="kw">데이터센터 운영 노하우</strong></li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">그룹사 디지털 전환</strong> — ERP·클라우드·보안 수요</li><li><strong class="kw">스마트팩토리·RPA 확산</strong></li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">그룹 내부 거래 의존</strong></li><li><strong class="kw">소규모 부문</strong> — 연결의 2.5%</li><li><strong class="kw">IT 인력·인건비 상승</strong></li></ul></div></div></div></div><div class="pfoot">출처: LS ELECTRIC 2025년 사업보고서(제52기) · 2026년 3분기 분기보고서(2026.11.16)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">LS ELECTRIC 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>LS ELECTRIC은 <strong class="kw">부채비율이 2025년 말 131.1% → 2026년 2분기 말 172% → 3분기 말 145.4%</strong>로 변동했습니다.</li><li>총차입금 1조 5,386억 원 대비 현금 및 단기투자자산 8,495억 원으로 <strong class="kw">순차입금 6,891억 원</strong>입니다(회사 IR 발표 차입금 1조 5,032억·현금성자산 7,981억·순차입금 7,050억·부채비율 146%).</li><li>3분기 중 자본총계가 늘며 부채비율과 순차입금이 함께 낮아졌습니다.</li></ul><div class="debt-grid"><div class="debt-card"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">145.4%<small>부채 3조 7,537억 원 ÷ 자본 2조 5,819억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>3조 7,537억 원</b></li><li><span>자본총계</span><b>2조 5,819억 원</b></li><li><span>총차입금</span><b>1조 5,386억 원</b></li><li><span>순차입금</span><b>6,891억 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">131.1%<small>부채 2조 8,121억 원 ÷ 자본 2조 1,445억 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>2조 8,121억 원</b></li><li><span>자본총계</span><b>2조 1,445억 원</b></li><li><span>총차입금</span><b>1조 3,896억 원</b></li><li><span>순차입금</span><b>5,617억 원</b></li></ul></div></div><div class="note">LS ELECTRIC 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준(StockAnalysis 정리). 부채비율은 부채총계÷자본총계, 순차입금은 총차입금−현금 및 단기투자자산. 회사 IR 발표(부채비율 146%·순차입금 7,050억)은 회사 기준 수치입니다.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>LS ELECTRIC 2025년 사업보고서(제52기, 2026.03.18)</b><span>2025년 매출 4조 9,658억·영업이익 4,264억·당기순이익 2,842억, 부문별 매출·영업이익(전력 5조 2,341억/4,041억, 자동화 5,792억/99억, 금속 6,435억/86억, IT 1,369억/66억), 국내 점유율(전력기기 63.8%·배전반 32.6%·자동화 31.4%·동관 35%·STS관 16%)</span></div></li><li><em>02</em><div><b>LS ELECTRIC 2026년 3분기 실적발표(2026.10)·IR 자료</b><span>3Q 매출 1조 8,778억(+54.4%)·영업이익 2,335억(+131.7%, OPM 12.4%), 신규수주 1조 5,928억, 수주잔고 7조 430억(+73%), 제품별 매출·수주잔고, 재무현황(부채비율 146%·순차입금 7,050억)</span></div></li><li><em>03</em><div><b>LS ELECTRIC 2026년 3분기 분기보고서(2026.11.16)</b><span>1~3Q 매출 4조 8,313억(+40.4%)·영업이익 5,386억(+81.5%), 부문별 1~3Q 매출·영업이익(전력 5조 4,075억/5,123억, 자동화 4,327억/112억, 금속 5,134억/76억, IT 1,192억/62억), 수출·내수 실적</span></div></li><li><em>04</em><div><b>LS ELECTRIC DART 공정공시(2026.10.22)</b><span>3Q 매출 1조 8,778억(+54.4%)·영업이익 2,335억(+131.7%), 1~3Q 누적 매출 4조 8,313억(+40.4%)·영업이익 5,386억(+81.5%)</span></div></li><li><em>05</em><div><b>LS그룹·LS일렉트릭 보도자료(2026.10.21)</b><span>분기 사상 최대 실적, 3분기까지 누적 영업이익이 전년 연간 실적 초과, 어닝 서프라이즈</span></div></li><li><em>06</em><div><b>LS ELECTRIC 2026년 3Q IR(2025년 요약재무)</b><span>25년 연속 영업이익 흑자, 초고압변압기 CAPA 1조 원 규모(부산 증설·LS파워솔루션 인수), 미국 텍사스·유타 생산기지</span></div></li><li><em>07</em><div><b>LS ELECTRIC 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 6조 3,355억·부채 3조 7,560억·자본 2조 5,796억 (2026.9), 자산 4조 9,567억·부채 2조 8,154억·자본 2조 1,413억 (2025.12)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>4부문 정규화 비중, 전력 주요제품 6개 합산 분기 매출, 1~3Q 성장률, 영업이익 기여도</span></div></li></ol><div class="note">회사 부문 매출은 내부거래(연결조정 전)를 포함해 연결 매출 대비 비율이 100%를 넘을 수 있어, 비중은 연결조정을 제외한 4부문 정규화 값으로 표시하고 공시 부문 비율을 병기했습니다. 국내 시장점유율(전력기기·배전반·자동화기기·동관·STS관)은 회사가 사업보고서에서 자체 추정한 값입니다. 2026년 3분기 실적은 잠정·검토 전 수치이며, 전력부문 3분기 매출·영업이익(1조 2,924억·1,935억)은 회사 3Q IR 자료 기준입니다. 2026년 1~3분기 부문 실적은 3분기 분기보고서(당분기 누적) 기준입니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#010120">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · LS ELECTRIC(010120) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #010120 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

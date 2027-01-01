@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="두산에너빌리티(034020) 사업분야 상세 리포트 — 두산에너빌리티(발전설비) · 두산밥캣 · 두산퓨얼셀 3축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>두산에너빌리티 (034020) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#034020">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">Doosan Enerbility Co., Ltd. · Business Detail</p>
+    <h1>두산에너빌리티 사업분야 상세<span class="code">034020</span></h1>
+    <div class="sub">동일 발행기업(034020) · 보통주 단일 상장 · 발전설비·두산밥캣·연료전지 3축 상세 리포트</div>
+    <div class="chips"><span class="tag">발전설비 · 건설기계</span><span class="badge">국내 원전 주기기 100% · 수주잔고 26조 5,805억 · 1~3Q 수주 10조</span><span class="tag">3대 사업부문 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">3축 비교</a><a href="#energy"><b>01</b>두산에너빌리티 (발전설비)</a><a href="#bobcat"><b>02</b>두산밥캣 (건설기계)</a><a href="#fuelcell"><b>03</b>두산퓨얼셀 (연료전지)</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">두산에너빌리티 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">17조 578억 원</div><div class="s">영업이익 7,627억 · 당기순이익 2,051억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">13조 4,354억 원</div><div class="s">+10.1% YoY · 3Q 4조 4,495억(+14.7%)</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">8,090억 원</div><div class="s">+46.9% YoY · OPM 6.0% (3Q 5.9%)</div></div><div class="kpi"><div class="k">수주잔고 (9월말)</div><div class="v">26조 5,805억 원</div><div class="s">+70.9% YoY · 1~3Q 수주 9조 9,990억(+85.5%)</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">3축 비교 요약 <small>두산에너빌리티(발전설비) · 두산밥캣 · 두산퓨얼셀</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#energy" aria-label="두산에너빌리티 (발전설비) 상세 섹션으로 이동"><span class="num">01</span><span class="nm">두산에너빌리티<em>Enerbility</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">45.7%</b><span class="cs">순매출 7조 7,889억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">43.9%</b><span class="cs">순매출 5조 8,937억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">100%</b><span class="cs">1~3Q 매출 5조 8,937억 · 영업이익 2,755억(+105%) · 수주잔고 26조 5,805억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 7조 7,889억 · 1~3Q26 5조 8,937억 · 영업이익 2,755억(+105%) · 수주잔고 26조 5,805억 · 국내 원전 주기기 100%</span></td></tr><tr><th scope="row" class="axis"><a href="#bobcat" aria-label="두산밥캣 (건설기계) 상세 섹션으로 이동"><span class="num">02</span><span class="nm">두산밥캣<em>Bobcat</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">51.5%</b><span class="cs">순매출 8조 7,917억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">53.3%</b><span class="cs">순매출 7조 1,583억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">6.9%</b><span class="cs">1~3Q 매출 7조 1,583억 · 영업이익 6,661억 · 3Q 매출 2조 4,635억(+16.5%)</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 8조 7,917억(51.5%) · 1~3Q26 7조 1,583억 · 3Q 매출 2조 4,635억(+16.5%) · 영업이익 1,674억(+25.3%)</span></td></tr><tr><th scope="row" class="axis"><a href="#fuelcell" aria-label="두산퓨얼셀 (연료전지) 상세 섹션으로 이동"><span class="num">03</span><span class="nm">두산퓨얼셀<em>FuelCell</em></span></a></th><td class="cell" data-label="2025 기준"><b class="cv">2.4%</b><span class="cs">순매출 4,181억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">2.3%</b><span class="cs">순매출 3,123억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">-22.2%</b><span class="cs">1~3Q 매출 3,123억 · 영업손실 -693억 · 2025년 매출 4,181억 · 영업손실 -1,057억</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 4,181억·영업손실 -1,057억 · 1~3Q26 3,123억·영업손실 -693억 · SOFC 초도생산 학습비용</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~03 상세 섹션으로 이동합니다. 비중·실적은 부문별 순매출(연결조정 후) 기준이며, 두산에너빌리티 부문의 수주·영업이익률은 회사가 IR에서 발표하는 해외 자회사 포함 관리연결 기준을 함께 병기했습니다.</div></div>
+    <p class="intro">원자력·복합화력 발전설비의 설계·제작과 주단조 소재, 해상풍력·연료전지 기자재를 공급하는 발전설비 기업입니다. 건설기계 자회사 두산밥캣이 연결 매출의 절반 이상을 차지합니다. 2025년 매출 17조 578억 원·영업이익 7,627억 원·당기순이익 2,051억 원, 2026년 1~3분기 매출 13조 4,354억 원(+10.1%)·영업이익 8,090억 원(+46.9%, 영업이익률 6.0%)·당기순이익 3,015억 원(+97.5%)을 기록했습니다. 원자력·가스터빈 중심의 고수익 사업 믹스 개선과 수주 확대로 3분기 말 수주잔고가 26조 5,805억 원(+70.9% YoY)까지 늘었습니다.</p>
+    <div class="segs"><span class="seg">두산에너빌리티 (원전·가스터빈·복합 EPC·주단조)</span><span class="seg">두산밥캣 (소형 건설기계·포터블 파워)</span><span class="seg">두산퓨얼셀 (발전용 연료전지)</span><span class="seg">기타 (골프장·위탁운영 등)</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 부문별 순매출 비중</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (연결 17조 578억)</span><b>두산밥캣 51.5% · 두산에너빌리티 45.7% · 두산퓨얼셀 2.4% · 기타 0.4%</b></div><div class="stack"><span style="width:51.5%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="두산밥캣 51.5%">51.5%</span><span style="width:45.7%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="두산에너빌리티 45.7%">45.7%</span><span style="width:2.4%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="두산퓨얼셀 2.4%"></span><span style="width:0.4%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="기타 0.4%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (연결 13조 4,354억)</span><b>두산밥캣 53.3% · 두산에너빌리티 43.9% · 두산퓨얼셀 2.3% · 기타 0.5%</b></div><div class="stack"><span style="width:53.3%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="두산밥캣 53.3%">53.3%</span><span style="width:43.9%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="두산에너빌리티 43.9%">43.9%</span><span style="width:2.3%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="두산퓨얼셀 2.3%"></span><span style="width:0.5%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="기타 0.5%"></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>두산밥캣</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>두산에너빌리티</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>두산퓨얼셀</span><span><i style="background:#8c764e"></i>기타</span></div></div>
+    <div class="note">2025년 사업보고서와 2026년 3분기 분기보고서의 부문별 순매출(연결조정 반영 후) 기준 비중(%). 2025년 두산에너빌리티 7조 7,889억·두산밥캣 8조 7,917억·두산퓨얼셀 4,181억·기타 약 590억, 2026년 1~3분기 두산에너빌리티 5조 8,937억·두산밥캣 7조 1,583억·두산퓨얼셀 3,123억·기타 711억입니다(기타는 도출값).</div>
+  </section>
+
+  <section class="card sec psec" id="energy"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>두산에너빌리티 (발전설비)</h2><div class="kind">발전설비 · 원자력(NSSS)·가스터빈·복합 EPC·주단조·해상풍력</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>45.7%</b><span>순매출 7조 7,889억 원</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>43.9%</b><span>순매출 5조 8,937억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">45.7%</div><div class="s">2025년 7조 7,889억 · 연결 17조 578억 (2026 1~3Q 43.9%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">34.1%</div><div class="s">2025년 3,023억(39.6%) → 2026 1~3Q 2,755억(34.1%) · 3Q 분기 1,211억(OPM 6.6%)</div></div><div class="mc gold"><div class="k">국내 원전 점유율</div><div class="v">100%</div><div class="s">국내 원전 주기기 100% · 해외 3.0% (최근 10년 신규원전 기준, 2025)</div></div></div></div><div class="blk"><div class="blk-h">수주잔고·부문 실적 <small>2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 순매출</div><div class="v">7조 7,889억</div><div class="s">연결의 45.7% · 영업이익 3,023억</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">5조 8,937억</div><div class="s">관리연결 5조 9,538억(+7.8%) · 영업이익 2,755억(+105%)</div></div><div class="tile"><div class="k">1~3Q 신규수주</div><div class="v">9조 9,990억</div><div class="s">+85.5% YoY · 연간 목표의 75.2%</div></div><div class="tile"><div class="k">3Q 영업이익률</div><div class="v">6.6%</div><div class="s">관리연결 기준 · 2Q 4.4% → 3Q 6.6%</div></div></div><div class="trend"><div class="trend-cap">에너빌리티 부문 수주잔고 (억 원)</div><div class="tbars" role="img" aria-label="에너빌리티 부문 수주잔고 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(27.8% + 1px)">15조 5,543</b><i style="height:27.8%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(77.6% + 1px)">25조 5,288</b><i style="height:77.6%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(82.9% + 1px)">26조 5,805</b><i class="alt" style="height:82.9%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">에너빌리티 부문 수주잔고(억 원). 3Q25 15조 5,543억 → 2Q26 25조 5,288억 → 3Q26 26조 5,805억(+70.9% YoY). 2026년 1~3분기 누적 신규수주 9조 9,990억 원(+85.5% YoY)으로 연간 목표 13조 3,000억 원의 75.2%를 달성했습니다.</div></div></div></div><div class="blk"><div class="blk-h">에너빌리티 주요 지표 (2026 3분기)</div><div class="tiles t5"><div class="tile"><div class="k">체코 두코바니 NSSS</div><div class="v">4조 4,770억</div><div class="s">2025.12.15 계약 · 수주잔고 4조 754억 · 진행률 8.97%</div></div><div class="tile"><div class="k">가스터빈 점유율</div><div class="v">국내 53.4%</div><div class="s">ST 국내 43.4% · 해외 ST 9.0% · GT 해외 2.1%</div></div><div class="tile"><div class="k">SMR</div><div class="v">테라파워 수주</div><div class="s">테라파워 SMR 핵심 기자재 제작 계약 · 4Q 약 1조 원 추가 추진</div></div><div class="tile"><div class="k">해상풍력</div><div class="v">국내 59.6%</div><div class="s">국내 해상풍력 점유율 (2025) · 신재생 4Q 약 7,000억 추진</div></div><div class="tile wide"><div class="k">주단조</div><div class="v">단조 37.0%</div><div class="s">국내 선박품·Crankshaft·금형공구강 중량 기준</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>두산에너빌리티 부문은 원자력 주기기(NSSS·원자로·증기발생기), 가스터빈·증기터빈, 복합발전 EPC, 주단조품, 해상풍력 기자재를 공급합니다.</li></ul><figure class="irq"><figcaption>두산에너빌리티 2026년 3분기 경영실적(2026.10.29)</figcaption><blockquote>“에너빌리티(관리연결) 3분기 누적 매출 5조 9,538억원(+7.8%)·영업이익 2,755억원(+105.0%)·영업이익률 4.6%(+2.2%p). 3분기 매출 1조 8,249억원(-18.3% QoQ), 영업이익 1,211억원(영업이익률 6.6%) — 원자력·가스터빈 중심 고수익 사업 Mix 개선”</blockquote></figure><figure class="irq"><figcaption>두산에너빌리티 2026년 3분기 분기보고서</figcaption><blockquote>“당사는 아시아, 미주, 유럽 중심으로 성장한 발전설비 시장에서 국내 주요 발전소의 주기기 공급을 주도. 원자력발전 분야에서는 국내외 원자력 주기기 공급 실적과 우수한 제작역량을 바탕으로 팀코리아의 체코 신규원전 수주 이후 한국수력원자력과 기자재 공급 계약을 체결. NuScale SMR 소재제작에 이어 기자재 제작 수주를 위한 영업활동을 전개”</blockquote></figure><ul class="pts"><li><strong class="kw">에너빌리티 부문 영업이익은 2026년 1~3분기 2,755억 원(+105% YoY)</strong>으로 연결 영업이익 8,090억 원의 34.1%를 차지합니다.</li><li><strong class="kw">3분기 말 수주잔고 26조 5,805억 원</strong>은 2025년 에너빌리티 매출(7조 7,889억 원)의 3.4배 규모로, 2026년 4분기 SMR 약 1조 원·복합화력 주기기 5,000억 원·해외 복합 EPC 5,000억 원·해상풍력 등 7,000억 원의 추가 수주를 추진 중입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">국내 발전설비 점유율 (2025, %)</div><div class="cmpgrid" style="--nw:82px;--vw:38px"><div class="crow me"><span class="cn">원자력 주기기</span><div class="cbar"><i style="width:100.0%"></i></div><b>100%</b></div><div class="crow"><span class="cn">해상풍력</span><div class="cbar"><i style="width:59.6%"></i></div><b>59.6%</b></div><div class="crow"><span class="cn">가스터빈(GT)</span><div class="cbar"><i style="width:53.4%"></i></div><b>53.4%</b></div><div class="crow"><span class="cn">증기터빈(ST)</span><div class="cbar"><i style="width:43.4%"></i></div><b>43.4%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">에너빌리티 부문 수주잔고 추이 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:72px"><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>26조 5,805</b></div><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:96.0%"></i></div><b>25조 5,288</b></div><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:58.5%"></i></div><b>15조 5,543</b></div></div></div></div><div class="cmpnote">국내 원전 주기기는 한국전력·한수원·IPP 발주 기준 100%를 공급하고 있으며, 해외 원전 주기기 점유율은 최근 약 10년간 국가별 신규원전 기준 3.0%입니다. 가스터빈 국내 점유율은 2024년 52.0% → 2025년 53.4%로 상승했습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 원전 주기기 100%</strong> — NSSS·원자로·증기발생기·냉각펌프</li><li><strong class="kw">가스터빈 국내 53.4%</strong> — 대형 가스터빈 국산화</li><li><strong class="kw">수주잔고 26조 5,805억 원</strong> — 3.4년치 매출 물량</li><li><strong class="kw">주단조 설비</strong> — 단조 37.0%·주조 20.5% 국내 점유율</li><li><strong class="kw">체코 원전 레퍼런스</strong> — 두코바니 5,6호기 NSSS 4조 4,770억 계약</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">1~3Q 신규수주 9조 9,990억(+85.5%)</strong> — 오만 미스파, 하동복합, 베트남 오몬3 등</li><li><strong class="kw">SMR</strong> — 테라파워 핵심 기자재 계약, NuScale 기자재 영업</li><li><strong class="kw">체코·UAE 등 해외 원전</strong> — 설계·기자재 매출 인식 시작</li><li><strong class="kw">고수익 믹스 개선</strong> — 원자력·가스터빈 확대로 OPM 2.4%→4.6%</li><li><strong class="kw">4Q 추가 수주 파이프라인 약 2.7조 원</strong></li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">체코 시공계약 협상 종료</strong> — 한수원 구두 통보, 재입찰 참여 입장(2026.10.29). 기존 NSSS·터빈 공급계약은 유지</li><li><strong class="kw">매출 인식 시차</strong> — 수주잔고 대비 분기 매출 변동성(3Q 매출 -18.3% QoQ)</li><li><strong class="kw">환율·원자재</strong> — 원화 강세 시 수출 채산성·자재비 부담</li><li><strong class="kw">해외 EPC 리스크</strong> — 중동·동남아 프로젝트 원가·현지 변수</li><li><strong class="kw">미국 관세·통상 정책</strong></li></ul></div></div></div></div><div class="pfoot">출처: 두산에너빌리티 2026년 3분기 실적발표(2026.10.29)·DART 공정공시 · 2026년 3분기 분기보고서(2026.11.13) · 2025년 사업보고서(제63기, 2026.03.20) · (주)두산 2026년 3분기 경영실적 IR(2026.11.09)</div></section><section class="card sec psec" id="bobcat"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>두산밥캣 (건설기계)</h2><div class="kind">건설기계 · 소형 건설기계(Compact)·포터블 파워·산업차량</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>51.5%</b><span>순매출 8조 7,917억 원</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>53.3%</b><span>순매출 7조 1,583억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">53.3%</div><div class="s">2025년 8조 7,917억(51.5%) → 2026 1~3Q 7조 1,583억(53.3%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">90.0%</div><div class="s">2025년 6,861억(90.0%) · 2026 1~3Q 6,661억(82.3%) · 3Q 분기 1,674억</div></div><div class="mc gold"><div class="k">3Q 영업이익률</div><div class="v">6.9%</div><div class="s">3Q26 영업이익 1,674억(+25.3% YoY) · 2Q26 11.9% → 3Q 6.9%</div></div></div></div><div class="blk"><div class="blk-h">두산밥캣 분기 실적 <small>2025 3Q · 2026 2Q·3Q</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 순매출</div><div class="v">8조 7,917억</div><div class="s">연결의 51.5% · 영업이익 6,861억(90.0%)</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">7조 1,583억</div><div class="s">연결의 53.3% · 영업이익 6,661억</div></div><div class="tile"><div class="k">2026 3Q 매출</div><div class="v">2조 4,635억</div><div class="s">+16.5% YoY · +0.6% QoQ</div></div><div class="tile"><div class="k">2026 3Q 영업이익</div><div class="v">1,674억</div><div class="s">+25.3% YoY · 영업이익률 6.9%</div></div></div><div class="trend"><div class="trend-cap">두산밥캣 분기 매출 (억 원)</div><div class="tbars" role="img" aria-label="두산밥캣 분기 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(51.3% + 1px)">2조 1,152</b><i style="height:51.3%"></i></div><div class="tlab">3Q25</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.0% + 1px)">2조 4,479</b><i style="height:79.0%"></i></div><div class="tlab">2Q26</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(80.3% + 1px)">2조 4,635</b><i class="alt" style="height:80.3%"></i></div><div class="tlab">3Q26</div></div></div><div class="trend-note">두산밥캣 분기 매출(억 원). 3Q26 2조 4,635억으로 전년동기 대비 +16.5%, 전분기 대비 +0.6%. 주요 시장 소형장비 판매 증대와 효율적인 가격정책이 성장을 이끌었습니다.</div></div></div></div><div class="blk"><div class="blk-h">두산밥캣 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">미국 제조업 PMI</div><div class="v">9개월 연속 확장</div><div class="s">미국 산업생산 상승세 지속 · 3Q26 기준</div></div><div class="tile"><div class="k">소형 건설기계</div><div class="v">Compact 장비</div><div class="s">CTL·MEX 등 컴팩트 건설기계 · 북미 최대 브랜드</div></div><div class="tile"><div class="k">포터블 파워</div><div class="v">Air Compressor</div><div class="s">이동식 전기·공압 생산장비(발전기·압축기)</div></div><div class="tile"><div class="k">환율</div><div class="v">1,423.38원</div><div class="s">3Q26 평균 원/달러 (2Q26 1,501.93원 · 3Q25 1,385.28원)</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>두산밥캣은 Compact 건설기계(CTL·MEX), 포터블 파워(공기압축기·발전기), 산업차량을 북미·유럽 중심으로 판매하는 소형 건설기계 회사입니다.</li></ul><figure class="irq"><figcaption>두산밥캣 2026년 3분기 실적(2026.10.29)</figcaption><blockquote>“3분기 매출액 2조 4,635억원(+16.5% YoY), 영업이익 1,674억원(+25.3% YoY), 영업이익률 6.9% — 주요 시장 소형장비 판매 증대 및 효율적인 가격정책. 美 산업생산 상승세 지속, 제조업 PMI 9개월 연속 경기 확장 국면 유지”</blockquote></figure><figure class="irq"><figcaption>두산에너빌리티 2026년 3분기 분기보고서</figcaption><blockquote>“두산밥캣은 연결기준으로 Construction Equipment 및 유압기기의 생산·판매 사업을 영위. 2026년 1~3분기 순매출 7조 1,583억원, 영업이익 6,661억원, 분기순이익 4,252억원”</blockquote></figure><ul class="pts"><li><strong class="kw">두산밥캣은 2026년 1~3분기 연결 영업이익 8,090억 원의 82.3%인 6,661억 원을 벌어들여</strong> 그룹 이익의 버팀목입니다.</li><li>다만 3분기 영업이익률은 2분기 11.9% → 3분기 6.9%로 낮아져, <strong class="kw">분기별 판매·비용 변동성이 큽니다.</strong></li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">두산밥캣 분기 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:92px"><div class="crow"><span class="cn">2Q26</span><div class="cbar"><i style="width:100.0%"></i></div><b>2,917</b></div><div class="crow me"><span class="cn">3Q26</span><div class="cbar"><i style="width:57.4%"></i></div><b>1,674 (+25.3%)</b></div><div class="crow"><span class="cn">3Q25</span><div class="cbar"><i style="width:45.8%"></i></div><b>1,336</b></div></div></div><div class="cmpcard"><div class="cmp-cap">부문별 2026 1~3Q 영업이익 (억 원)</div><div class="cmpgrid" style="--nw:90px;--vw:41px"><div class="crow me"><span class="cn">두산밥캣</span><div class="cbar"><i style="width:100.0%"></i></div><b>6,661</b></div><div class="crow"><span class="cn">두산에너빌리티</span><div class="cbar"><i style="width:41.4%"></i></div><b>2,755</b></div><div class="crow"><span class="cn">기타</span><div class="cbar"><i style="width:2.3%"></i></div><b>154</b></div><div class="crow"><span class="cn">두산퓨얼셀</span><div class="cbar"><i style="width:2.0%"></i></div><b>-693</b></div></div></div></div><div class="cmpnote">두산밥캣은 3분기 매출은 전분기와 비슷했지만 영업이익은 2,917억 원 → 1,674억 원으로 -42.6% 줄었습니다. 영업이익률은 2분기 11.9%, 3분기 6.9%였습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">북미 소형 건설기계 최강자</strong> — Compact Equipment 브랜드</li><li><strong class="kw">딜러 네트워크</strong> — 북미·유럽 중심 글로벌 유통망</li><li><strong class="kw">포터블 파워·산업차량</strong> — 사업 포트폴리오 다각화</li><li><strong class="kw">그룹 이익의 82~90%</strong> — 안정적 현금창출</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">미국 인프라·산업생산</strong> — PMI 9개월 연속 확장</li><li><strong class="kw">가격정책 효율화</strong> — 매출 증대·이익률 방어</li><li><strong class="kw">신흥시장 커버리지 확대</strong> — 신규 딜러 모집</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">미국 관세·무역정책</strong> — 북미 매출 비중 높음</li><li><strong class="kw">미국 건설경기·금리</strong></li><li><strong class="kw">환율 변동</strong> — 원/달러 1,423원(3Q26)</li><li><strong class="kw">경쟁 심화</strong> — 캐터필러 등 대형사 및 중국 업체</li><li><strong class="kw">분기 이익 변동성</strong> — 2Q 11.9% → 3Q 6.9%</li></ul></div></div></div></div><div class="pfoot">출처: 두산에너빌리티 2026년 3분기 분기보고서(2026.11.13) · 2025년 사업보고서(제63기) · (주)두산 2026년 3분기 경영실적 IR(2026.11.09) · DART 공정공시(2026.10.29)</div></section><section class="card sec psec" id="fuelcell"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>두산퓨얼셀 (연료전지)</h2><div class="kind">연료전지 · 발전용 연료전지(PAFC·SOFC)·장기유지보수</div></div><div class="psec-share"><div class="ps"><i>2025 매출 비중</i><b>2.4%</b><span>순매출 4,181억 원</span></div><div class="ps"><i>2026 1~3Q 매출 비중</i><b>2.3%</b><span>순매출 3,123억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">2.3%</div><div class="s">2025년 4,181억(2.4%) → 2026 1~3Q 3,123억(2.3%)</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">-8.6%</div><div class="s">2025년 -1,057억(-13.9%) → 2026 1~3Q -693억(-8.6%) · 적자 지속</div></div><div class="mc"><div class="k">영업이익률 (1~3Q26)</div><div class="v">-22.2%</div><div class="s">영업손실 -693억 ÷ 매출 3,123억 · 2025년 -25.3%</div></div></div></div><div class="blk"><div class="blk-h">두산퓨얼셀 실적 추이 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 매출</div><div class="v">4,181억</div><div class="s">연결의 2.4% · 영업손실 -1,057억</div></div><div class="tile"><div class="k">2026 1~3Q 매출</div><div class="v">3,123억</div><div class="s">연결의 2.3% · 영업손실 -693억</div></div><div class="tile"><div class="k">2025 영업손익</div><div class="v">-1,057억</div><div class="s">2024년 -17억 대비 적자 확대</div></div><div class="tile"><div class="k">2026 1~3Q 영업손익</div><div class="v">-693억</div><div class="s">영업이익률 -22.2%</div></div></div><div class="trend"><div class="trend-cap">두산퓨얼셀 매출 (억 원)</div><div class="tbars" role="img" aria-label="두산퓨얼셀 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(6.9% + 1px)">344</b><i style="height:6.9%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(83.6% + 1px)">4,181</b><i style="height:83.6%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(62.5% + 1px)">3,123</b><i style="height:62.5%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">두산퓨얼셀 연간·누적 매출(억 원). 2024년 344억 원에서 2025년 4,181억 원으로 늘었으나, 2026년 1~3분기에는 3,123억 원으로 전년 연간의 75% 수준입니다. 신제품 SOFC 초도생산 학습비용 등으로 적자가 이어졌습니다.</div></div></div></div><div class="blk"><div class="blk-h">두산퓨얼셀 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">발전용 연료전지</div><div class="v">PAFC·SOFC</div><div class="s">건물·산업용 발전용 연료전지 기자재 공급</div></div><div class="tile"><div class="k">장기유지보수</div><div class="v">LTSA</div><div class="s">연료전지 발전소 장기유지보수 서비스</div></div><div class="tile"><div class="k">SOFC 신제품</div><div class="v">초도생산</div><div class="s">신제품 SOFC 초도생산 학습비용으로 적자 확대</div></div><div class="tile"><div class="k">수소·CHPS</div><div class="v">정책 연동</div><div class="s">수소발전 입찰시장(CHPS) 정책에 실적 연동</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>두산퓨얼셀은 발전용 연료전지 기자재 공급과 연료전지 발전소 장기유지보수(LTSA)를 주요 사업으로 합니다.</li></ul><figure class="irq"><figcaption>두산에너빌리티 2025년 사업보고서(제63기)</figcaption><blockquote>“두산퓨얼셀 부문은 신제품 SOFC 초도생산 학습비용 등으로 적자가 확대. 2025년 순매출 4,181억원, 영업손실 1,057억원”</blockquote></figure><figure class="irq"><figcaption>두산에너빌리티 2026년 3분기 분기보고서</figcaption><blockquote>“두산퓨얼셀 2026년 1~3분기 순매출 3,123억원, 영업손실 693억원, 분기순손실 968억원. 발전용 연료전지 기자재 공급 및 연료전지 발전소 장기유지보수서비스 제공”</blockquote></figure><ul class="pts"><li><strong class="kw">두산퓨얼셀은 2025년 영업손실 -1,057억 원 → 2026년 1~3분기 -693억 원</strong>으로 적자 폭은 줄었지만 여전히 연결 영업이익을 8.6% 차감합니다.</li><li><strong class="kw">적자 지속의 배경은 SOFC 신제품 초도생산 학습비용과 연료전지 보급 정책 연동</strong>입니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">부문별 2026 1~3Q 영업이익률 (%)</div><div class="cmpgrid" style="--nw:90px;--vw:45px"><div class="crow"><span class="cn">두산밥캣</span><div class="cbar"><i style="width:100.0%"></i></div><b>9.3%</b></div><div class="crow me"><span class="cn">두산에너빌리티</span><div class="cbar"><i style="width:50.5%"></i></div><b>4.7%</b></div><div class="crow"><span class="cn">두산퓨얼셀</span><div class="cbar"><i style="width:2.0%"></i></div><b>-22.2%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">두산퓨얼셀 영업손익 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:48px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>-693</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:152.5%"></i></div><b>-1,057</b></div></div></div></div><div class="cmpnote">부문별 1~3분기 영업이익률은 두산에너빌리티 4.7%(관리연결 4.6%), 두산밥캣 9.3%, 두산퓨얼셀 -22.2%입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">국내 발전용 연료전지 설치 레퍼런스</strong></li><li><strong class="kw">장기유지보수(LTSA) 계약</strong> — 반복 매출</li><li><strong class="kw">두산그룹 제조·영업 시너지</strong></li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">SOFC 신제품</strong> — 초도생산 이후 수익성 개선 여부</li><li><strong class="kw">수소발전 입찰시장(CHPS)</strong> — 정책 물량</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">적자 지속</strong> — 2025년 -1,057억, 1~3Q26 -693억</li><li><strong class="kw">SOFC 초도생산 학습비용</strong></li><li><strong class="kw">정책 의존</strong> — 수소발전 입찰 물량·제도 변화</li><li><strong class="kw">경쟁</strong> — 연료전지 업체 간 입찰 경쟁</li></ul></div></div></div></div><div class="pfoot">출처: 두산에너빌리티 2025년 사업보고서(제63기) · 2026년 3분기 분기보고서(2026.11.13) · DART 공정공시(2026.10.29)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">두산에너빌리티 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>두산에너빌리티는 <strong class="kw">부채비율 145.6%</strong>(2026년 9월 말)로 2025년 말(129.1%)보다 16.5%p 높아졌고, 총차입금도 6조 2,345억 원 → 7조 4,487억 원으로 늘며 <strong class="kw">순차입금 4조 8,226억 원</strong>(2025년 말 3조 457억 원)이 되었습니다.</li><li>자본총계는 12조 9억 원 → 11조 4,860억 원으로 줄어, 자기자본 대비 차입금 비중이 높은 구조입니다.</li></ul><div class="debt-grid"><div class="debt-card silver"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">145.6%<small>부채 16.72조 원 ÷ 자본 11.49조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>16조 7,238억 원</b></li><li><span>자본총계</span><b>11조 4,860억 원</b></li><li><span>총차입금</span><b>7조 4,487억 원</b></li><li><span>순차입금</span><b>4조 8,226억 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">129.1%<small>부채 15.50조 원 ÷ 자본 12.01조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>15조 5,039억 원</b></li><li><span>자본총계</span><b>12조 9억 원</b></li><li><span>총차입금</span><b>6조 2,345억 원</b></li><li><span>순차입금</span><b>3조 457억 원</b></li></ul></div></div><div class="note">두산에너빌리티 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준(StockAnalysis 정리). 부채비율은 부채총계÷자본총계, 순차입금은 총차입금−현금 및 단기투자자산.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">8건</span></div><ol class="srclist"><li><em>01</em><div><b>두산에너빌리티 2025년 사업보고서(제63기, 2026.03.20)</b><span>2025년 매출 17조 578억·영업이익 7,627억·당기순이익 2,051억, 부문별 실적(두산에너빌리티 7조 7,889억, 두산밥캣 8조 7,917억, 두산퓨얼셀 4,181억), 시장점유율(원전 국내 100%·해외 3.0%, GT 국내 53.4%, ST 국내 43.4%, 해상풍력 59.6%, 단조 37.0%)</span></div></li><li><em>02</em><div><b>두산에너빌리티 2026년 3분기 실적발표(2026.10.29)·DART 공정공시</b><span>3Q 매출 4조 4,495억(+14.7%)·영업이익 2,612억(+90.6%), 1~3Q 매출 13조 4,354억·영업이익 8,090억(+46.9%)·당기순이익 3,015억, 3Q 수주·매출·영업이익(에너빌리티·두산밥캣)</span></div></li><li><em>03</em><div><b>두산에너빌리티 2026년 3분기 분기보고서(2026.11.13)</b><span>부문별 매출·영업이익(두산에너빌리티 5조 8,937억/2,755억, 두산밥캣 7조 1,583억/6,661억, 두산퓨얼셀 3,123억/-693억), 체코 두코바니 NSSS 계약 4조 4,770억·수주잔고 4조 754억, 원전 해외 점유율 3.0%</span></div></li><li><em>04</em><div><b>(주)두산 2026년 3분기 경영실적 IR(2026.11.09)</b><span>에너빌리티 관리연결 1~3Q 매출 5조 9,538억(+7.8%)·영업이익 2,755억(+105%), 3Q 매출 1조 8,249억·영업이익 1,211억(OPM 6.6%), 두산밥캣 3Q 매출 2조 4,635억(+16.5%)·영업이익 1,674억(+25.3%)</span></div></li><li><em>05</em><div><b>연합인포맥스·쿠키뉴스·블로터(2026.10.29)</b><span>1~3Q 누적 매출 13조 4,354억·영업이익 8,090억, 에너빌리티 누적 수주 9조 9,990억(+85.5%), 수주잔고 26조 5,805억(+70.9% YoY), 4Q SMR 약 1조 등 추가 수주 추진</span></div></li><li><em>06</em><div><b>연합뉴스(2026.10.29)</b><span>3Q 영업이익 2,612억(+90.6%), 매출 4조 4,494억(+14.7%), 순이익 149억 흑자전환, 시장 전망치 2,484억 상회</span></div></li><li><em>07</em><div><b>두산에너빌리티 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 28조 2,098억·부채 16조 7,238억·자본 11조 4,860억 (2026.9), 자산 27조 5,132억·부채 15조 5,039억·자본 12조 9억 (2025.12)</span></div></li><li><em>08</em><div><b>회사 공시 수치로 계산</b><span>부문 순매출 비중, 기타 부문 매출(연결−3개 부문), 1Q26 도출값(1~3Q−2Q−3Q), 영업이익 기여도</span></div></li></ol><div class="note">부문별 매출·영업이익은 2026년 3분기 분기보고서의 보고부문(두산에너빌리티·두산밥캣·두산퓨얼셀·기타) 기준이며, 두산에너빌리티 부문의 수주잔고·영업이익률은 해외 자회사를 포함한 회사 IR 관리연결 기준을 함께 표기했습니다. 2025년 기타 부문 매출은 연결 매출에서 3개 부문 순매출을 차감한 도출값(약 590억 원)입니다. 2026년 3분기 실적은 잠정치로 외부감사인 검토에 따라 달라질 수 있으며, 체코 두코바니 시공계약은 한수원의 협상 종료 통보(2026.10.29) 이후 재입찰을 앞두고 있습니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#034020">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · 두산에너빌리티(034020) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #034020 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="고려아연(010130) 사업분야 상세 리포트 — 아연·연 제련 · 금·은 귀금속 · 동·전해동박 · 자원순환·미국 제련소 4축 매출 비중, 시장점유율, 수익성, 경쟁 구도, 핵심 해자와 리스크.">
+<title>고려아연 (010130) 사업분야 상세 · East Renaissance Technology</title>
+<style>
+  :root {
+    --ground: #0a1120;
+    --navy: #0a1120;
+    --navy-2: #0e1930;
+    --panel: #121e36;
+    --text: #edf1f8;
+    --body: #cfd8e6;
+    --quiet: #93a1b8;
+    --faint: #6b7a92;
+    --gold: #d9be83;
+    --gold-light: #e6cf9c;
+    --gold-warm: #f6ecd3;
+    --silver: #e8ecf4;
+    --silver-dim: #b9c4d5;
+    --line: rgba(217, 190, 131, 0.20);
+    --line-soft: rgba(255, 255, 255, 0.075);
+    --line-strong: rgba(217, 190, 131, 0.44);
+    --hair: rgba(217, 190, 131, 0.16);
+    --ink: rgba(7, 12, 24, 0.55);
+    --radius: 20px;
+    --radius-md: 14px;
+    --radius-sm: 11px;
+    --shadow: 0 14px 36px rgba(2, 6, 16, 0.30);
+    --header-h: 58px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background:
+      radial-gradient(1100px 520px at 88% -12%, rgba(217, 190, 131, 0.12), transparent 62%),
+      radial-gradient(900px 600px at -12% 28%, rgba(38, 72, 140, 0.26), transparent 62%),
+      linear-gradient(180deg, #0b1324 0%, var(--navy) 38%, #080e1a 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: Pretendard, "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+    line-height: 1.55;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::selection { background: rgba(217, 190, 131, 0.28); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 12px calc(36px + env(safe-area-inset-bottom)); }
+  @media (min-width: 760px) { .wrap { padding: 22px 22px 44px; } }
+
+  /* ── Site header (chart.html과 동일한 네이비·골드 sticky glass) ── */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(9, 15, 28, 0.72);
+    -webkit-backdrop-filter: saturate(160%) blur(18px);
+    backdrop-filter: saturate(160%) blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 1px 0 rgba(217, 190, 131, 0.07);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; gap: 12px;
+    min-height: var(--header-h);
+    max-width: 1120px;
+    padding-top: 0; padding-bottom: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; flex: 0 0 auto; }
+  .brand-mark {
+    flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
+    display: grid; place-items: center;
+    border: 1px solid rgba(217, 190, 131, 0.75); color: var(--gold-light);
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-name {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: 15.5px; letter-spacing: 0.015em; color: var(--gold-light); white-space: nowrap;
+  }
+  .brand-tag { font-size: 11px; color: var(--quiet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .site-nav {
+    display: flex; align-items: center; gap: 1px;
+    margin-left: auto; min-width: 0; flex: 0 1 auto;
+    overflow-x: auto; overflow-y: hidden;
+    scrollbar-width: none; -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    padding: 3px 0;
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 11px;
+    border-radius: 999px;
+    text-decoration: none; font-size: 13px; font-weight: 650;
+    color: var(--quiet); white-space: nowrap;
+    transition: color .15s, background .15s;
+  }
+  .site-nav a:hover, .site-nav a:focus-visible { color: var(--gold-light); background: rgba(217, 190, 131, 0.10); outline: none; }
+  .site-nav a.active { color: var(--gold-light); background: rgba(217, 190, 131, 0.14); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.30); }
+  @media (max-width: 560px) {
+    .brand-tag { display: none; }
+    .brand { flex: 0 1 auto; min-width: 0; }
+    .brand-text { min-width: 0; overflow: hidden; }
+    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-name { font-size: 12px; letter-spacing: 0; overflow: hidden; text-overflow: ellipsis; }
+    .site-header .wrap { gap: 8px; }
+    .site-nav a { padding: 0 8px; font-size: 12px; }
+  }
+
+  /* ── 상단 뒤로가기 · 헤더 ── */
+  .back-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 2px 0 10px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 12px; border-radius: 999px;
+    border: 1px solid rgba(217, 190, 131, 0.36); background: rgba(217, 190, 131, 0.08);
+    color: var(--gold-light); text-decoration: none; font-size: 12.5px; font-weight: 700;
+    transition: background .15s, border-color .15s;
+  }
+  .back-link:hover, .back-link:focus-visible { background: rgba(217, 190, 131, 0.18); border-color: #d9be83; outline: none; }
+  .back-asof { font-size: 11.5px; color: var(--faint); font-weight: 600; }
+
+  .page-head { margin: 4px 0 12px; padding: 0 2px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font-size: clamp(23px, 4.4vw, 32px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.22; color: #f7f4ea; }
+  h1 .code { font-size: 0.52em; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin-left: 4px; vertical-align: 0.22em; }
+  .sub { font-size: 12.5px; color: var(--quiet); margin-top: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: var(--quiet); background: rgba(255,255,255,0.05); border: 1px solid var(--line-soft); white-space: nowrap; }
+  .badge { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #0b1220; background: linear-gradient(100deg, var(--gold-light), var(--gold)); white-space: nowrap; }
+  .badge.navy { color: var(--gold-light); background: rgba(217, 190, 131, 0.12); border: 1px solid rgba(217, 190, 131, 0.42); }
+
+  /* ── 카드 공통 ── */
+  .card {
+    background: linear-gradient(180deg, rgba(19, 31, 54, 0.92) 0%, rgba(12, 22, 40, 0.94) 100%);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 14px;
+    min-width: 0;
+  }
+  @media (min-width: 600px) { .card { padding: 20px 20px; } }
+  .sec + .sec { margin-top: 18px; }
+
+  .card-head { display: flex; align-items: baseline; gap: 8px 10px; flex-wrap: wrap; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+  .card-head h2 { margin: 0; font-size: clamp(19px, 2.8vw, 22px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.25; }
+  .card-head .asof { font-size: 12px; color: var(--quiet); font-weight: 600; }
+
+  /* ── 목차(스티키) ── */
+  .toc {
+    position: sticky; top: var(--header-h); z-index: 30;
+    display: flex; gap: 5px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; padding: 8px 2px 9px; margin: 0 -2px 10px;
+    background: linear-gradient(180deg, rgba(9, 15, 28, 0.92) 70%, rgba(9, 15, 28, 0));
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc a {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 999px; text-decoration: none;
+    font-size: 12px; font-weight: 700; color: var(--quiet); white-space: nowrap;
+    background: rgba(7, 12, 24, 0.6); border: 1px solid var(--line-soft);
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .toc a:hover, .toc a:focus-visible { color: var(--gold-light); border-color: rgba(217, 190, 131, 0.42); background: rgba(217, 190, 131, 0.12); outline: none; }
+  .toc a b { font-weight: 800; color: var(--gold); font-size: 10.5px; letter-spacing: 0.02em; }
+  section[id], #compare { scroll-margin-top: calc(var(--header-h) + 54px); }
+
+  /* ── 회사 개요 · KPI ── */
+  .kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
+  .kpi {
+    position: relative; overflow: hidden;
+    background: linear-gradient(180deg, rgba(12, 21, 38, 0.72), rgba(7, 12, 24, 0.50));
+    border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+    padding: 13px 13px 12px 16px; min-width: 0;
+  }
+  .kpi::before { content: ''; position: absolute; left: 0; top: 13px; bottom: 13px; width: 2px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), rgba(217, 190, 131, 0.12)); }
+  .kpi .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .kpi .v { margin-top: 4px; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); line-height: 1.14; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .kpi .s { margin-top: 4px; font-size: 11px; line-height: 1.45; color: var(--faint); word-break: keep-all; }
+
+  .intro { margin: 14px 0 0; font-size: 14.5px; line-height: 1.7; color: #dfe6f2; word-break: keep-all; }
+  .segs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .seg { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; color: #dbe3f0; background: rgba(255,255,255,0.055); border: 1px solid var(--line-soft); word-break: keep-all; }
+
+  /* ── 매출 구성 스택 바 ── */
+  .mixbar { margin-top: 10px; padding: 12px 13px 11px; background: rgba(7, 12, 24, 0.42); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .mixbar .row + .row { margin-top: 12px; }
+  .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: 11.5px; font-weight: 700; color: var(--quiet); }
+  .mixbar .lab b { color: #e9eef7; font-weight: 700; }
+  .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: 11px; font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
+  .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
+  .stack .bev { background: linear-gradient(180deg, rgba(217, 190, 131, 0.62), rgba(166, 140, 90, 0.62)); color: #17202f; }
+  .stack .etc { background: rgba(140, 118, 78, 0.55); color: #f3ead6; }
+  .mixlegend { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 11px; color: var(--quiet); }
+  .mixlegend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -0.5px; }
+  .note { margin-top: 10px; font-size: 11.5px; line-height: 1.6; color: var(--faint); word-break: keep-all; }
+  .note b { color: var(--quiet); font-weight: 700; }
+
+  /* ── 4축 비교 요약표 ── */
+  .cmpwrap { margin-top: 12px; padding: 12px 14px 10px; background: rgba(7, 12, 24, 0.40); border: 1px solid var(--line-soft); border-radius: var(--radius-md); }
+  .cmpwrap .blk-h { margin-bottom: 8px; }
+  .cmpwrap .note { margin-top: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ctable { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .ctable thead th {
+    padding: 7px 12px 8px; text-align: left; white-space: nowrap;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: var(--gold-light);
+    background: rgba(217, 190, 131, 0.055);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctable thead th:first-child { border-radius: 10px 0 0 0; }
+  .ctable thead th:last-child { border-radius: 0 10px 0 0; }
+  .ctable tbody th, .ctable tbody td { padding: 10px 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+  .ctable tbody tr:last-child th, .ctable tbody tr:last-child td { border-bottom: 0; }
+  .ctable tbody tr { transition: background .15s; }
+  .ctable tbody tr:hover { background: rgba(217, 190, 131, 0.045); }
+  .axis a { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; border-radius: 8px; }
+  .axis a:hover .nm, .axis a:focus-visible .nm { color: var(--gold-light); }
+  .axis a:focus-visible { outline: 2px solid rgba(217, 190, 131, 0.5); outline-offset: 3px; }
+  .axis .num {
+    flex: 0 0 auto; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 12px; font-weight: 700; color: var(--gold-light);
+    border: 1px solid rgba(217, 190, 131, 0.48);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.20), rgba(217, 190, 131, 0.03));
+  }
+  .axis .nm { display: block; font-size: 13.5px; font-weight: 800; color: #f4f1e6; line-height: 1.25; letter-spacing: -0.01em; transition: color .15s; }
+  .axis .nm em { display: block; font-style: normal; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: var(--quiet); margin-top: 1px; }
+  .ctable td .cl { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); margin-bottom: 1px; white-space: nowrap; }
+  .ctable td .cv { font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ctable td .cs { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600; color: var(--quiet); white-space: nowrap; }
+  .ctable td.stk .cs { display: block; margin-left: 0; margin-top: 3px; white-space: normal; }
+  .ctable td.pt .ptx { display: block; font-size: 12px; line-height: 1.55; color: #d5deec; font-weight: 600; }
+
+  @media (max-width: 720px) {
+    .tablewrap { overflow: visible; }
+    .ctable, .ctable tbody, .ctable tr, .ctable th, .ctable td { display: block; }
+    .ctable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .ctable tbody { display: flex; flex-direction: column; gap: 10px; }
+    .ctable tbody tr {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px;
+      padding: 13px 14px; border: 1px solid var(--line-soft); border-radius: var(--radius-md);
+      background: rgba(7, 12, 24, 0.45);
+    }
+    .ctable tbody tr:hover { background: rgba(7, 12, 24, 0.45); }
+    .ctable th.axis { grid-column: 1 / -1; padding: 0 0 10px; border-bottom: 1px solid var(--line-soft); }
+    .ctable tbody td { padding: 0; border: 0; }
+    .ctable tbody td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 10px; font-weight: 700; letter-spacing: 0.02em; color: var(--faint); }
+    .ctable td .cl { display: none; }
+    .ctable td.pt { grid-column: 1 / -1; }
+    .ctable td.stk .cs { display: inline-block; margin-left: 6px; margin-top: 0; }
+  }
+
+  /* ── 파워트레인 섹션 ── */
+  .psec { padding: 0; overflow: hidden; }
+  .psec-head {
+    display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap;
+    padding: 18px 16px 16px;
+    background:
+      radial-gradient(560px 180px at 0% 0%, rgba(217, 190, 131, 0.13), transparent 72%),
+      linear-gradient(180deg, rgba(217, 190, 131, 0.075), rgba(217, 190, 131, 0.01));
+    border-bottom: 1px solid var(--line);
+  }
+  @media (min-width: 600px) { .psec-head { padding: 20px 20px 18px; } }
+  .psec-idx {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center;
+    font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700;
+    color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.55);
+    background: linear-gradient(145deg, rgba(217, 190, 131, 0.22), rgba(217, 190, 131, 0.03));
+    box-shadow: 0 0 18px rgba(217, 190, 131, 0.10);
+  }
+  .psec-tt { min-width: 0; flex: 1 1 auto; }
+  .psec-tt h2 { margin: 0; font-size: clamp(19px, 3vw, 24px); font-weight: 800; letter-spacing: -0.02em; color: #f7f4ea; line-height: 1.22; }
+  .psec-tt .kind { margin-top: 3px; font-size: 12px; color: var(--quiet); font-weight: 600; }
+  .psec-share { display: flex; gap: 8px; flex: 0 0 auto; }
+  .psec-share .ps {
+    min-width: 108px; padding: 8px 12px 7px; border-radius: 12px;
+    background: rgba(7, 12, 24, 0.62); border: 1px solid var(--line-soft); text-align: right;
+  }
+  .psec-share .ps i { display: block; font-style: normal; font-size: 10px; font-weight: 700; color: var(--quiet); letter-spacing: 0.02em; white-space: nowrap; }
+  .psec-share .ps b { display: block; font-size: 20px; font-weight: 800; color: var(--gold-light); letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .psec-share .ps span { display: block; font-size: 10.5px; color: var(--quiet); font-weight: 600; white-space: nowrap; }
+  @media (max-width: 560px) {
+    .psec-share { flex: 1 1 100%; }
+    .psec-share .ps { flex: 1 1 0; min-width: 0; }
+  }
+  .psec-body { padding: 16px 14px 18px; display: flex; flex-direction: column; gap: 16px; }
+  @media (min-width: 600px) { .psec-body { padding: 18px 20px 20px; gap: 16px; } }
+  .blk { min-width: 0; }
+  .blk + .blk { border-top: 1px solid var(--hair); padding-top: 16px; }
+
+  .blk-h { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin: 0 0 10px; font-size: 13px; font-weight: 800; color: var(--gold-light); letter-spacing: 0.01em; }
+  .blk-h::before { content: ''; width: 3px; height: 12px; border-radius: 2px; background: linear-gradient(180deg, var(--gold-light), var(--gold)); }
+  .blk-h small { font-size: 10.5px; font-weight: 600; color: var(--faint); margin-left: 1px; }
+
+  /* 핵심 지표 카드 */
+  .m3 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.36fr); gap: 9px; }
+  @media (max-width: 640px) { .m3 { grid-template-columns: 1fr; } }
+  .mc { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 12px 13px 11px; min-width: 0; }
+  .mc .k { font-size: 11px; font-weight: 700; color: var(--quiet); letter-spacing: 0.01em; }
+  .mc .v { margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: #f7f9fc; line-height: 1.2; }
+  .mc .s { margin-top: 5px; font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  .mc.na { background: rgba(7, 12, 24, 0.30); }
+  .mc.na .v { color: var(--faint); font-size: 18px; font-weight: 700; }
+  .mc.gold {
+    border-color: rgba(217, 190, 131, 0.50);
+    background: linear-gradient(180deg, rgba(217, 190, 131, 0.100), rgba(7, 12, 24, 0.42) 70%);
+  }
+  .mc.gold .k { color: rgba(230, 207, 156, 0.95); }
+  .mc.gold .v { color: var(--gold-light); font-size: 22px; }
+  .mc.gold .s { color: var(--quiet); }
+
+  /* 통계 타일 */
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  @media (min-width: 760px) {
+    .tiles.t4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .tiles.t5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .tiles.t3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .tiles.stats2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles .tile.wide { grid-column: span 2; }
+  .tile { background: rgba(7, 12, 24, 0.52); border: 1px solid var(--line-soft); border-radius: var(--radius-sm); padding: 11px 12px 10px; min-width: 0; }
+  .tile .k { font-size: 11px; font-weight: 700; color: var(--quiet); }
+  .tile .v { margin-top: 3px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.02em; color: #f2f6fc; line-height: 1.25; word-break: keep-all; }
+  .tile .s { margin-top: 3px; font-size: 11px; line-height: 1.5; color: var(--faint); word-break: keep-all; }
+  .tile.gold { border-color: rgba(217, 190, 131, 0.42); }
+  .tile.gold .k { color: var(--gold-light); }
+  .tile.gold .v { color: var(--gold-warm); }
+
+  /* 판매 실적(타일 2×2) + 추이 차트 2열 */
+  .sales { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 960px) {
+    .sales { grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr); gap: 14px; align-items: stretch; }
+  }
+  .trend { display: flex; flex-direction: column; background: rgba(7, 12, 24, 0.46); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 10px; min-width: 0; }
+  .trend-cap { font-size: 11.5px; font-weight: 700; color: var(--quiet); margin-bottom: 2px; }
+  .tbars { display: flex; align-items: stretch; gap: 6px; flex: 1 1 auto; min-height: 150px; height: 150px; padding-top: 22px; }
+  .tbar { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .ttrack { position: relative; flex: 1 1 auto; }
+  .ttrack::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: rgba(255, 255, 255, 0.16); }
+  .ttrack i { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: min(40px, 72%); border-radius: 6px 6px 2px 2px; background: linear-gradient(180deg, #efdcae 0%, rgba(217, 190, 131, 0.42) 100%); box-shadow: 0 0 18px rgba(217, 190, 131, 0.10); }
+  .ttrack i.alt { background: linear-gradient(180deg, rgba(217, 190, 131, 0.72) 0%, rgba(140, 118, 78, 0.35) 100%); }
+  .ttrack b { position: absolute; left: 50%; transform: translateX(-50%); margin-bottom: 4px; font-size: 11.5px; font-weight: 800; color: var(--gold-light); white-space: nowrap; }
+  .tlab { margin-top: 6px; text-align: center; font-size: 11px; font-weight: 700; color: var(--quiet); white-space: nowrap; }
+  .trend-note { margin-top: 9px; padding-top: 8px; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 11px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+
+  /* ── 줄글 → 불릿 + 볼드 + IR 라벨 칩 ── */
+  .kw { color: var(--gold-warm); font-weight: 800; }
+  .pts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .pts li { position: relative; padding-left: 16px; font-size: 13px; line-height: 1.65; color: var(--body); word-break: keep-all; }
+  .pts li::before { content: '•'; position: absolute; left: 2px; top: 0; color: var(--gold); font-weight: 800; font-size: 13px; line-height: 1.65; }
+  .profit .pts + .irq, .profit .irq + .pts { margin-top: 10px; }
+  .irq {
+    margin: 8px 0 0; padding: 11px 14px 12px 15px;
+    border: 1px solid rgba(217, 190, 131, 0.22); border-left: 3px solid var(--gold);
+    border-radius: 4px 12px 12px 4px;
+    background: linear-gradient(90deg, rgba(217, 190, 131, 0.11), rgba(217, 190, 131, 0.03) 62%, rgba(7, 12, 24, 0.20));
+  }
+  .irq figcaption {
+    display: inline-flex; align-items: center; margin: 0 0 5px; padding: 2px 8px;
+    border-radius: 999px; background: rgba(217, 190, 131, 0.16); border: 1px solid rgba(217, 190, 131, 0.30);
+    color: var(--gold-light); font-size: 10.5px; font-weight: 800; letter-spacing: 0.02em;
+  }
+  .irq blockquote { margin: 0; font-size: 13px; line-height: 1.62; color: #efe6cf; font-weight: 600; word-break: keep-all; }
+
+  /* ── 경쟁 구도 ── */
+  .cmps { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 860px) { .cmps.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .cmpcard { background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 13px 14px 12px; min-width: 0; }
+  .cmp-cap { display: flex; gap: 6px; margin-bottom: 9px; font-size: 11.5px; font-weight: 700; color: var(--quiet); line-height: 1.45; word-break: keep-all; }
+  .cmp-cap::before { content: '▸'; color: var(--gold); font-weight: 800; }
+  .cmpgrid { display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; }
+  .crow { grid-column: 1 / -1; display: grid; grid-template-columns: var(--nw, 92px) minmax(0, 1fr) var(--vw, 84px); column-gap: 10px; align-items: center; padding: 6px 8px; border-radius: 9px; }
+  .crow + .crow { margin-top: 2px; }
+  .crow .cn { font-size: 12.5px; color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
+  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--silver-dim); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: 12.5px; }
+  .crow.me { background: linear-gradient(90deg, rgba(217, 190, 131, 0.14), rgba(217, 190, 131, 0.035)); box-shadow: inset 0 0 0 1px rgba(217, 190, 131, 0.24); }
+  .crow.me .cn { color: var(--gold-light); }
+  .crow.me .cbar i { background: linear-gradient(90deg, rgba(217, 190, 131, 0.60), #efdcae); box-shadow: 0 0 12px rgba(217, 190, 131, 0.35); }
+  .crow.me b { color: var(--gold-light); }
+  .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(217, 190, 131, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: 11.5px; line-height: 1.6; color: var(--quiet); word-break: keep-all; }
+
+  /* ── 해자 · 성장 · 리스크 ── */
+  .moats { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  @media (min-width: 720px) {
+    .moats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+    .moats li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .moats li { position: relative; padding: 10px 12px 10px 28px; border-radius: 12px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .moats li::before { content: '◆'; position: absolute; left: 11px; top: 11px; font-size: 8px; color: var(--gold); }
+
+  .swot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  @media (min-width: 720px) { .swot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .swcol { border-radius: var(--radius-md); padding: 13px 14px 14px; background: rgba(7, 12, 24, 0.50); border: 1px solid var(--line-soft); min-width: 0; }
+  .swcol.up { border-color: rgba(217, 190, 131, 0.42); background: linear-gradient(180deg, rgba(217, 190, 131, 0.10), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol.silver { border-color: rgba(232, 236, 244, 0.26); background: linear-gradient(180deg, rgba(232, 236, 244, 0.07), rgba(7, 12, 24, 0.42) 46%); }
+  .swcol h5 { margin: 0 0 9px; padding-bottom: 8px; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; border-bottom: 1px solid rgba(255, 255, 255, 0.07); }
+  .swcol.up h5 { color: #e6cf9c; }
+  .swcol.silver h5 { color: var(--silver); }
+  .swcol h5::before { content: ''; width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+  .swcol.up h5::before { background: #e6cf9c; box-shadow: 0 0 7px rgba(217, 190, 131, 0.65); }
+  .swcol.silver h5::before { background: #e8ecf4; box-shadow: 0 0 6px rgba(232, 236, 244, 0.45); }
+  .swcol ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .swcol li { position: relative; padding-left: 12px; font-size: 12.5px; line-height: 1.62; color: var(--body); word-break: keep-all; }
+  .swcol li::before { content: ''; position: absolute; left: 1px; top: 8px; width: 4px; height: 4px; border-radius: 50%; }
+  .swcol.up li::before { background: #d9be83; }
+  .swcol.silver li::before { background: rgba(232, 236, 244, 0.85); }
+  .swcol.silver .kw { color: #f4f7fb; }
+
+  .pfoot { padding: 10px 16px 12px; border-top: 1px solid var(--hair); background: rgba(4, 8, 16, 0.28); font-size: 10.5px; line-height: 1.55; color: var(--faint); word-break: keep-all; }
+  @media (min-width: 600px) { .pfoot { padding: 10px 20px 13px; } }
+
+  /* ── 부채비율 ── */
+  .debt-pts { margin-bottom: 14px; }
+  .debt-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 640px) { .debt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+  .debt-card { background: rgba(7, 12, 24, 0.52); border: 1px solid rgba(217, 190, 131, 0.30); border-radius: var(--radius-md); padding: 15px 16px 13px; min-width: 0; }
+  .debt-card.silver { border-color: rgba(232, 236, 244, 0.26); }
+  .debt-card h4 { margin: 0; font-size: 13.5px; font-weight: 800; color: #f2f5fa; line-height: 1.35; }
+  .debt-card h4 span { display: inline-block; margin-top: 4px; padding: 2px 7px; border-radius: 6px; font-size: 10.5px; font-weight: 700; color: var(--quiet); background: rgba(255, 255, 255, 0.055); border: 1px solid var(--line-soft); }
+  .debt-big { margin: 9px 0 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; color: var(--gold-light); font-variant-numeric: tabular-nums; line-height: 1.15; }
+  .debt-card.silver .debt-big { color: var(--silver); }
+  .debt-big small { display: block; margin-top: 3px; font-size: 11px; font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; }
+  .debt-list { margin: 10px 0 0; padding: 0; list-style: none; }
+  .debt-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed rgba(255, 255, 255, 0.09); font-size: 12px; line-height: 1.45; }
+  .debt-list li span { color: var(--quiet); }
+  .debt-list li b { color: #eef2f8; font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+  /* ── 출처 ── */
+  .srclist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 880px) {
+    .srclist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 12px; }
+    .srclist li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
+  .srclist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 9px; padding: 10px 12px; border-radius: 12px; background: rgba(7, 12, 24, 0.48); border: 1px solid var(--line-soft); }
+  .srclist li em { display: grid; place-items: center; align-self: start; width: 26px; height: 26px; border-radius: 8px; font-style: normal; font-size: 10.5px; font-weight: 800; color: var(--gold-light); border: 1px solid rgba(217, 190, 131, 0.38); background: rgba(217, 190, 131, 0.08); }
+  .srclist li b { display: block; font-size: 12.5px; font-weight: 800; color: #eef2f8; line-height: 1.45; word-break: keep-all; }
+  .srclist li span { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.55; color: var(--quiet); word-break: keep-all; }
+
+  .footnav { display: flex; justify-content: center; margin: 18px 0 0; }
+  .foot-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(217, 190, 131, 0.30); font-size: 11px; line-height: 1.6; color: var(--faint); text-align: center; }
+  .foot-note b { color: var(--quiet); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="East Renaissance Technology 홈">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-text">
+        <span class="brand-name">East Renaissance Technology</span>
+        <span class="brand-tag">경제적 자유를 향한 시장 기록</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../index.html">← 메인으로</a>
+      <a href="../chart.html" class="active" aria-current="page">종목분석</a>
+      <a href="../13f.html">13F</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+  <div class="back-row">
+    <a class="back-link" href="../chart.html?v=20270101#010130">← 종목분석으로 돌아가기</a>
+    <span class="back-asof">기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</span>
+  </div>
+
+  <header class="page-head">
+    <p class="eyebrow">Korea Zinc Co., Ltd. · Business Detail</p>
+    <h1>고려아연 사업분야 상세<span class="code">010130</span></h1>
+    <div class="sub">동일 발행기업(010130) · 보통주 단일 상장 · 2025년 재무제표 재작성 · 아연·금은·동·신사업 4축 상세 리포트</div>
+    <div class="chips"><span class="tag">비철금속</span><span class="badge">107분기 연속 영업흑자 · 은 매출 48.7% · 미국 제련소 74.3억 달러 투자</span><span class="tag">4대 사업축 분석</span><span class="badge navy">대표상품 상세 확장판</span></div>
+  </header>
+
+  <nav class="toc" aria-label="목차"><a href="#company">한눈에 보기</a><a href="#compare">4축 비교</a><a href="#zinc"><b>01</b>아연·연 제련</a><a href="#precious"><b>02</b>금·은 귀금속</a><a href="#copper"><b>03</b>동·전해동박·황산니켈</a><a href="#growth"><b>04</b>자원순환·신재생·미국 제련소</a><a href="#debt">부채비율</a><a href="#src">출처</a></nav>
+
+  <section class="card sec" id="company">
+    <div class="card-head"><h2>한눈에 보기</h2><span class="asof">고려아연 2025 · 2026 1~3분기</span></div>
+    <div class="kpis"><div class="kpi"><div class="k">2025 매출</div><div class="v">16조 5,878억 원</div><div class="s">영업이익 1조 2,319억 · 당기순이익 7,702억</div></div><div class="kpi"><div class="k">2026 1~3Q 매출</div><div class="v">18조 5,307억 원</div><div class="s">+56.8% YoY · 3Q 6조 861억</div></div><div class="kpi"><div class="k">2026 1~3Q 영업이익</div><div class="v">1조 4,748억 원</div><div class="s">+83.6% YoY · 3Q 1,417억(-48.2%)</div></div><div class="kpi"><div class="k">3Q26 영업이익률</div><div class="v">2.3%</div><div class="s">2Q 9.2% → 3Q 2.3% · 환율·귀금속·크루서블 비용</div></div></div>
+    <div class="cmpwrap" id="compare"><div class="blk-h">4축 비교 요약 <small>아연·연 제련 · 금·은 귀금속 · 동·전해동박 · 자원순환·미국 제련소</small></div><div class="tablewrap"><table class="ctable"><thead><tr><th scope="col">축</th><th scope="col">2025 기준</th><th scope="col">2026 1~3Q 기준</th><th scope="col">핵심 지표</th><th scope="col">한 줄 포인트</th></tr></thead><tbody><tr><th scope="row" class="axis"><a href="#zinc" aria-label="아연·연 제련 상세 섹션으로 이동"><span class="num">01</span><span class="nm">아연·연<em>Zinc</em></span></a></th><td class="cell" data-label="2025 기준"><span class="cl">별도</span><b class="cv">36.5%</b><span class="cs">아연 2조 5,541억 + 연 1조 2,931억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><span class="cl">별도</span><b class="cv">27.9%</b><span class="cs">아연 2조 3,123억 + 연 1조 376억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">64만 톤/년</b><span class="cs">2025 별도 매출 3조 8,472억 (36.5%) · 아연 600,006t·연 413,721t · 아연 국내 지배적</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 3조 8,472억(36.5%) · 1~3Q26 3조 3,499억(27.9%) · 아연 600,006t·연 413,721t · 생산능력 아연 64만t</span></td></tr><tr><th scope="row" class="axis"><a href="#precious" aria-label="금·은 귀금속 상세 섹션으로 이동"><span class="num">02</span><span class="nm">금·은<em>Precious</em></span></a></th><td class="cell" data-label="2025 기준"><span class="cl">별도</span><b class="cv">51.5%</b><span class="cs">금 1조 9,504억 + 은 3조 4,776억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><span class="cl">별도</span><b class="cv">62.4%</b><span class="cs">금 1조 6,364억 + 은 5조 8,484억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">48.7%</b><span class="cs">2025 별도 매출 5조 4,280억 (51.5%) · 금 단가 +42%·은 +110%(3Q26) · 은이 매출 48.7%</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 5조 4,280억(51.5%) → 1~3Q26 7조 4,848억(62.4%) · 은 매출 48.7% · 금·은 가격 급등(3Q26 +42%/+110%)</span></td></tr><tr><th scope="row" class="axis"><a href="#copper" aria-label="동·전해동박·황산니켈 상세 섹션으로 이동"><span class="num">03</span><span class="nm">동·전해동박<em>Copper</em></span></a></th><td class="cell" data-label="2025 기준"><span class="cl">별도</span><b class="cv">4.4%</b><span class="cs">전기동 매출 4,652억 원</span></td><td class="cell" data-label="2026 1~3Q 기준"><span class="cl">별도</span><b class="cv">4.4%</b><span class="cs">전기동 매출 5,264억 원</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">33,001t</b><span class="cs">2025 동 매출 4,652억 (4.4%) · 전기동 33,001t · 케이잼 전해동박·켐코 황산니켈</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 동 매출 4,652억(4.4%) · 1~3Q26 5,264억(4.4%) · 전기동 33,001t · LME 동 +41%</span></td></tr><tr><th scope="row" class="axis"><a href="#growth" aria-label="자원순환·신재생·미국 제련소 상세 섹션으로 이동"><span class="num">04</span><span class="nm">자원순환·미국<em>Growth</em></span></a></th><td class="cell" data-label="2025 기준"><span class="cl">연결</span><b class="cv">3.6%</b><span class="cs">폐기물처리 등 6,338억 원 (단순합산 기준)</span></td><td class="cell" data-label="2026 1~3Q 기준"><b class="cv">-2.5%</b><span class="cs">폐기물처리 등 영업손익 -318억 원 (단순합산 기준)</span></td><td class="cell stk" data-label="핵심 지표"><b class="cv">74.3억 달러</b><span class="cs">2025 폐기물처리 등 매출 6,338억 (-318억) · 크루서블 74.3억 달러 · 2029년 시운전 목표</span></td><td class="cell pt" data-label="한 줄 포인트"><span class="ptx">2025년 폐기물처리 등 6,338억·영업손익 -318억 · 미국 프로젝트 크루서블 74.3억 달러 · 2029년 시운전 목표</span></td></tr></tbody></table></div><div class="note">축 이름을 누르면 아래 01~04 상세 섹션으로 이동합니다. 비중은 고려아연 별도 제품별 매출 기준이며, 회사는 제품별 영업이익을 공시하지 않아 영업이익 기여도는 &quot;비공개&quot;로 표기했습니다.</div></div>
+    <p class="intro">아연·연·금·은·동을 제련하는 비철금속 기업으로, 호주 SMC·케이지트레이딩·케이잼(전해동박)·켐코(황산니켈)·스틸싸이클 등 종속회사를 통해 자원순환·이차전지 소재·미국 제련소로 사업을 확장하고 있습니다. 2025년 연결 매출 16조 5,878억 원·영업이익 1조 2,319억 원·당기순이익 7,702억 원, 2026년 1~3분기 매출 18조 5,307억 원(+56.8%)·영업이익 1조 4,748억 원(+83.6%)·당기순이익 9,310억 원(+65.4%)을 기록했습니다. 3분기 영업이익은 1,417억 원(-48.2% YoY)으로, 원/달러 환율 급락과 귀금속 가격 조정, 미국 테네시 제련소 프로젝트의 초기 투자비용이 실적을 눌렀습니다(107분기 연속 흑자).</p>
+    <div class="segs"><span class="seg">아연·연 제련</span><span class="seg">금·은 귀금속</span><span class="seg">동·전해동박·황산니켈</span><span class="seg">자원순환·신재생·미국 제련소</span></div>
+    <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 별도 제품별 매출 비중</div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 별도 (10조 5,342억)</span><b>은 33% · 아연 24.2% · 금 18.5% · 연 12.3% · 동 4.4% · 기타 7.6%</b></div><div class="stack"><span style="width:33%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="은 33%">33%</span><span style="width:24.2%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="아연 24.2%">24.2%</span><span style="width:18.5%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="금 18.5%">18.5%</span><span style="width:12.3%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="연 12.3%">12.3%</span><span style="width:4.4%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="동 4.4%"></span><span style="width:7.6%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.72), rgba(96, 80, 52, 0.70));color:#f6ecd3;" title="기타 7.6%">7.6%</span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 별도 (11조 9,977억)</span><b>은 48.7% · 아연 19.3% · 금 13.6% · 연 8.6% · 동 4.4% · 기타 5.3%</b></div><div class="stack"><span style="width:48.7%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="은 48.7%">48.7%</span><span style="width:19.3%;background:linear-gradient(180deg, rgba(217, 190, 131, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="아연 19.3%">19.3%</span><span style="width:13.6%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="금 13.6%">13.6%</span><span style="width:8.6%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="연 8.6%">8.6%</span><span style="width:4.4%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="동 4.4%"></span><span style="width:5.3%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.72), rgba(96, 80, 52, 0.70));color:#f6ecd3;" title="기타 5.3%">5.3%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>은</span><span><i style="background:rgba(217, 190, 131, 0.72)"></i>아연</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>금</span><span><i style="background:#8c764e"></i>연</span><span><i style="background:rgba(185, 196, 213, 0.55)"></i>동</span><span><i style="background:rgba(140, 118, 78, 0.62)"></i>기타</span></div></div>
+    <div class="note">고려아연 별도(지배회사) 기준 제품별 매출 비중(%). 2025년 별도 매출 10조 5,342억 원(은 3조 4,776억·아연 2조 5,541억·금 1조 9,504억·연 1조 2,931억·동 4,652억·기타 7,938억), 2026년 1~3분기 별도 매출 11조 9,977억 원(은 5조 8,484억·아연 2조 3,123억·금 1조 6,364억·연 1조 376억·동 5,264억·기타 6,366억)입니다. 연결 매출에는 케이지트레이딩(비철금속 수출입)·SMC 등 종속회사 매출이 포함됩니다.</div>
+  </section>
+
+  <section class="card sec psec" id="zinc"><div class="psec-head"><div class="psec-idx">01</div><div class="psec-tt"><h2>아연·연 제련</h2><div class="kind">아연·연 제련 · 온산제련소 아연·연·황산</div></div><div class="psec-share"><div class="ps"><i>2025 별도 매출 비중</i><b>36.5%</b><span>아연 2조 5,541억 + 연 1조 2,931억 원</span></div><div class="ps"><i>2026 1~3Q 별도 매출 비중</i><b>27.9%</b><span>아연 2조 3,123억 + 연 1조 376억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">36.5%</div><div class="s">2025년 별도 매출 10조 5,342억 중 3조 8,472억 (2026 1~3Q 27.9%)</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시 · 연결 영업이익 1조 2,319억(2025)</div></div><div class="mc gold"><div class="k">아연 생산능력</div><div class="v">64만 톤/년</div><div class="s">생산능력 아연 64만t·연 43만t · 2025년 가동률 100%</div></div></div></div><div class="blk"><div class="blk-h">아연·연 매출·생산 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 아연·연 매출</div><div class="v">3조 8,472억</div><div class="s">별도 매출의 36.5% (아연 24.2%+연 12.3%)</div></div><div class="tile"><div class="k">2025 생산량</div><div class="v">아연 600,006t·연 413,721t</div><div class="s">생산능력 아연 64만t·연 43만t · 가동률 100%</div></div><div class="tile"><div class="k">2026 3Q LME 아연</div><div class="v">$3,512/MT</div><div class="s">전년동기 대비 +27% · 정광 부족·제련소 가동 제약</div></div><div class="tile"><div class="k">2026 3Q LME 연</div><div class="v">$1,914/MT</div><div class="s">전년동기 대비 -2% · LME 재고 증가</div></div></div><div class="trend"><div class="trend-cap">아연·연 별도 매출 (억 원)</div><div class="tbars" role="img" aria-label="아연·연 별도 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(94.8% + 1px)">3조 9,811</b><i style="height:94.8%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(91.6% + 1px)">3조 8,472</b><i style="height:91.6%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(79.8% + 1px)">3조 3,499</b><i style="height:79.8%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">아연·연 합산 별도 매출(억 원). 2024년 3조 9,811억 → 2025년 3조 8,472억(-3.4%) → 2026년 1~3분기 3조 3,499억. 판매량이 아니라 가격·환율에 따라 변동하며, 2026년에는 귀금속(은·금) 매출 비중이 커지며 아연·연 비중이 27.9%로 낮아졌습니다.</div></div></div></div><div class="blk"><div class="blk-h">아연·연 제련 주요 지표 (2025~2026 3Q)</div><div class="tiles t5"><div class="tile"><div class="k">아연 생산</div><div class="v">600,006t</div><div class="s">2025년 온산제련소 · 2024년 630,151t</div></div><div class="tile"><div class="k">연 생산</div><div class="v">413,721t</div><div class="s">2025년 · 2024년 445,040t</div></div><div class="tile"><div class="k">아연 판매</div><div class="v">내수 50%·수출 50%</div><div class="s">2025년 판매량 기준 · 연 내수 49%·수출 51%</div></div><div class="tile"><div class="k">아연 단가 (3Q26)</div><div class="v">5,297,129원</div><div class="s">내수 기준 원/MT · 2025년 4,327,560원</div></div><div class="tile wide"><div class="k">황산 생산</div><div class="v">1,479,964t</div><div class="s">2025년 · 생산능력 150만t</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>아연·연 제련은 온산제련소에서 아연괴·연괴·황산을 생산하며, 아연은 국내 비철금속 시장에서 지배적 위치를 차지하고 있습니다.</li></ul><figure class="irq"><figcaption>고려아연 2025년 [기재정정]사업보고서(제52기)</figcaption><blockquote>“당사는 연간 아연 64만톤, 연 43만톤, 금 12톤, 은 2,500톤, 동 65,000톤, 황산 150만톤 등의 생산능력을 보유. 2025년 생산실적 아연 600,006톤·연 413,721톤·황산 1,479,964톤, 가동률 100%. 아연은 국내 비철금속시장에서 시장 지배적 위치”</blockquote></figure><figure class="irq"><figcaption>고려아연 2026년 3분기 분기보고서(2026.11.16)</figcaption><blockquote>“2026년 3분기 LME 아연 평균 USD 3,512.23/MT(전년 동기 대비 약 27% 상승) — 글로벌 경기 둔화로 수요 회복은 제한적이었으나 정광 부족 및 제련소 가동 제약 등 실물 공급 우려가 가격 상승요인. 연 LME 평균 USD 1,914.36/MT(약 2% 하락). 3분기 말 아연괴 LME 재고 약 121,600톤”</blockquote></figure><ul class="pts"><li><strong class="kw">아연·연 매출은 2025년 3조 8,472억 원(별도 매출의 36.5%)</strong>이지만, 2026년 1~3분기에는 3조 3,499억 원(27.9%)으로 비중이 낮아졌습니다.</li><li>이는 가격보다 은·금 매출 급증에 따른 상대적 효과입니다.</li><li><strong class="kw">아연 생산능력 64만 톤·가동률 100%</strong>로 세계 최대 수준의 단일 제련소 규모를 유지하고 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">주요 금속 2026 3Q LME 가격 (전년동기 대비, %)</div><div class="cmpgrid" style="--nw:106px;--vw:41px"><div class="crow"><span class="cn">은 ($73.52/oz)</span><div class="cbar"><i style="width:100.0%"></i></div><b>+110%</b></div><div class="crow"><span class="cn">금 ($4,553/oz)</span><div class="cbar"><i style="width:38.2%"></i></div><b>+42%</b></div><div class="crow"><span class="cn">동 ($13,432/MT)</span><div class="cbar"><i style="width:37.3%"></i></div><b>+41%</b></div><div class="crow me"><span class="cn">아연 ($3,512/MT)</span><div class="cbar"><i style="width:24.5%"></i></div><b>+27%</b></div><div class="crow"><span class="cn">연 ($1,914/MT)</span><div class="cbar"><i style="width:2.0%"></i></div><b>-2%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">아연·연 매출 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>3조 8,472</b></div><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:87.1%"></i></div><b>3조 3,499</b></div></div></div></div><div class="cmpnote">2026년 3분기 국제 금속가격은 은 +110%, 금 +42%, 동 +41%, 아연 +27%, 연 -2%를 기록했습니다. 아연·연 가격은 2025년 대비 상승했지만 원화 강세로 원화 환산 매출 증가는 제한됐습니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">아연 생산능력 64만 톤</strong> — 세계 최대 수준 단일 제련소</li><li><strong class="kw">아연 국내 시장 지배적 지위</strong></li><li><strong class="kw">금·은·동·황산 등 유가금속 회수</strong></li><li><strong class="kw">50년 축적 제련 기술·온산제련소 운영 경험</strong></li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">아연 정광 부족·공급 우려</strong> — 가격 상승 요인</li><li><strong class="kw">게르마늄 등 신규 제품</strong> — 포트폴리오 확대</li><li><strong class="kw">미국 제련소(크루서블)</strong> — 북미 핵심광물 시장 진입</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">환율 급락</strong> — 달러 결제 비중 큼(2Q 평균 1,502원 → 9월말 1,352.9원)</li><li><strong class="kw">연 가격 -2%</strong> — LME 재고 급증</li><li><strong class="kw">정광 수급·제련수수료(T/C)</strong></li><li><strong class="kw">전방산업 경기</strong> — 철강·자동차·건설</li></ul></div></div></div></div><div class="pfoot">출처: 고려아연 2025년 [기재정정]사업보고서(제52기, 2026.08.13) · 2026년 3분기 분기보고서(2026.11.16) · DART 공정공시(2026.11.04) · 매일경제·디지털데일리(2026.11.04)</div></section><section class="card sec psec" id="precious"><div class="psec-head"><div class="psec-idx">02</div><div class="psec-tt"><h2>금·은 귀금속</h2><div class="kind">금·은 귀금속 · 금·은 제련·판매 (LBMA·국내 내수)</div></div><div class="psec-share"><div class="ps"><i>2025 별도 매출 비중</i><b>51.5%</b><span>금 1조 9,504억 + 은 3조 4,776억 원</span></div><div class="ps"><i>2026 1~3Q 별도 매출 비중</i><b>62.4%</b><span>금 1조 6,364억 + 은 5조 8,484억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">51.5%</div><div class="s">2025년 별도 매출의 51.5% (금 18.5%·은 33.0%) → 2026 1~3Q 62.4%</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시</div></div><div class="mc gold"><div class="k">은 매출 비중</div><div class="v">48.7%</div><div class="s">2026 1~3Q 별도 매출 중 은 5조 8,484억 (2025년 33.0%)</div></div></div></div><div class="blk"><div class="blk-h">금·은 매출·생산 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 금·은 매출</div><div class="v">5조 4,280억</div><div class="s">별도 매출의 51.5% (은 33.0%·금 18.5%)</div></div><div class="tile"><div class="k">2026 1~3Q 금·은 매출</div><div class="v">7조 4,848억</div><div class="s">별도 매출의 62.4% (은 48.7%·금 13.6%)</div></div><div class="tile"><div class="k">2026 3Q 금·은 가격</div><div class="v">금 $4,553·은 $73.52</div><div class="s">전년동기 대비 금 +42%·은 +110% (LBMA)</div></div><div class="tile"><div class="k">2025 생산량</div><div class="v">금 12.49t·은 2,089.71t</div><div class="s">생산능력 금 12t·은 2,500t</div></div></div><div class="trend"><div class="trend-cap">금·은 합산 별도 매출 (억 원)</div><div class="tbars" role="img" aria-label="금·은 합산 별도 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(39.1% + 1px)">3조 1,318</b><i style="height:39.1%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(67.8% + 1px)">5조 4,280</b><i style="height:67.8%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(93.6% + 1px)">7조 4,848</b><i style="height:93.6%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">금·은 합산 별도 매출(억 원). 2024년 3조 1,318억 → 2025년 5조 4,280억(+73.3%) → 2026년 1~3분기 7조 4,848억. 2026년 1~3분기 매출은 2025년 연간의 137.9%로, 금·은 가격 급등과 은 수출 확대가 이끌었습니다.</div></div></div></div><div class="blk"><div class="blk-h">금·은 주요 지표</div><div class="tiles t5"><div class="tile"><div class="k">금 단가 (3Q26)</div><div class="v">218,996,653원</div><div class="s">내수 원/kg · 2025년 160,164,045원</div></div><div class="tile"><div class="k">은 단가 (3Q26)</div><div class="v">3,722,834원</div><div class="s">내수 원/kg · 2025년 1,981,440원</div></div><div class="tile"><div class="k">금 생산·판매</div><div class="v">12.49t</div><div class="s">2025년 생산 · 내수 84%·수출 16%</div></div><div class="tile"><div class="k">은 생산·판매</div><div class="v">2,089.71t</div><div class="s">2025년 생산 · 내수 27%·수출 73%</div></div><div class="tile wide"><div class="k">은 수출 매출 (1~3Q26)</div><div class="v">5조 2,787억</div><div class="s">별도 은 매출 5조 8,484억 중 수출 비중</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>금·은은 아연·연 제련 과정에서 회수하는 귀금속으로, 금은 내수 중심, 은은 수출 중심(73%)으로 판매됩니다.</li></ul><figure class="irq"><figcaption>고려아연 2026년 3분기 분기보고서(2026.11.16)</figcaption><blockquote>“2026년 3분기 LBMA 금 평균 USD 4,553.04/oz(전년 동기 대비 약 42% 상승), 은 평균 USD 73.52/oz(약 110% 상승). 미 연준의 3년 만의 기준금리 인상 및 매파적 통화정책, 중동 정세·고유가에 따른 인플레이션 우려로 연초 급등 이후 가격 조정 흐름 지속. 3분기 별도 은 매출 5조 8,484억원(비중 48.7%), 금 1조 6,364억원(13.6%)”</blockquote></figure><figure class="irq"><figcaption>고려아연 2025년 [기재정정]사업보고서(제52기)</figcaption><blockquote>“2025년 금 생산 12.49톤·은 2,089.71톤. 판매 비중은 금 내수 84%·수출 16%, 은 내수 27%·수출 73%”</blockquote></figure><ul class="pts"><li><strong class="kw">금·은 매출은 2026년 1~3분기 7조 4,848억 원으로 별도 매출의 62.4%</strong>를 차지하며, 2025년 연간(5조 4,280억 원)을 이미 넘어섰습니다.</li><li>다만 3분기에는 <strong class="kw">귀금속 가격 조정과 환율 급락</strong>으로 영업이익이 전분기 5,871억 원 → 1,417억 원으로 줄었습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">별도 매출 비중 (2026 1~3Q, %)</div><div class="cmpgrid" style="--nw:64px;--vw:38px"><div class="crow me"><span class="cn">은</span><div class="cbar"><i style="width:100.0%"></i></div><b>48.7%</b></div><div class="crow"><span class="cn">아연</span><div class="cbar"><i style="width:39.6%"></i></div><b>19.3%</b></div><div class="crow"><span class="cn">금</span><div class="cbar"><i style="width:27.9%"></i></div><b>13.6%</b></div><div class="crow"><span class="cn">동·기타</span><div class="cbar"><i style="width:19.9%"></i></div><b>9.7%</b></div><div class="crow"><span class="cn">연</span><div class="cbar"><i style="width:17.7%"></i></div><b>8.6%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">금·은 합산 매출 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:64px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>7조 4,848</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:72.5%"></i></div><b>5조 4,280</b></div></div></div></div><div class="cmpnote">2026년 1~3분기 별도 매출에서 은이 48.7%로 가장 큰 비중을 차지하며, 금·은 합산 비중은 62.4%입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">아연·연 제련 부산물로 귀금속 회수</strong> — 원가 경쟁력</li><li><strong class="kw">금 12t·은 2,500t 생산능력</strong></li><li><strong class="kw">LBMA 등 국제 규격 품질</strong></li><li><strong class="kw">은 수출 비중 73%</strong> — 글로벌 판매망</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">금·은 가격 급등</strong> — 2026 3Q 금 +42%·은 +110%</li><li><strong class="kw">은 산업용 수요</strong> — 전기·전자·태양광</li><li><strong class="kw">게르마늄 등 부산물 확대</strong></li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">귀금속 가격 조정</strong> — 연초 급등 후 하락</li><li><strong class="kw">환율 급락</strong> — 달러 결제 매출의 원화 환산 감소</li><li><strong class="kw">미 연준 긴축</strong> — 금리 인상 시 귀금속 하방 압력</li><li><strong class="kw">은 산업용 수요 둔화</strong></li></ul></div></div></div></div><div class="pfoot">출처: 고려아연 2026년 3분기 분기보고서(2026.11.16) · 2025년 [기재정정]사업보고서(제52기) · DART 공정공시(2026.11.04)</div></section><section class="card sec psec" id="copper"><div class="psec-head"><div class="psec-idx">03</div><div class="psec-tt"><h2>동·전해동박·황산니켈</h2><div class="kind">동·이차전지소재 · 전기동·전해동박(케이잼)·황산니켈(켐코)</div></div><div class="psec-share"><div class="ps"><i>2025 별도 매출 비중</i><b>4.4%</b><span>전기동 매출 4,652억 원</span></div><div class="ps"><i>2026 1~3Q 별도 매출 비중</i><b>4.4%</b><span>전기동 매출 5,264억 원</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">4.4%</div><div class="s">2025년 동 4,652억 · 별도 매출의 4.4% (2026 1~3Q 4.4%)</div></div><div class="mc na"><div class="k">영업이익 기여도</div><div class="v">비공개</div><div class="s">제품별 영업이익 미공시 · 케이잼·켐코 손익 별도 미공개</div></div><div class="mc gold"><div class="k">전기동 생산</div><div class="v">33,001t</div><div class="s">2025년 생산 · 생산능력 65,000t</div></div></div></div><div class="blk"><div class="blk-h">동 매출·생산 <small>2024 · 2025 · 2026 1~3분기</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 동 매출</div><div class="v">4,652억</div><div class="s">별도 매출의 4.4% (전년 대비 +19.5%)</div></div><div class="tile"><div class="k">2026 1~3Q 동 매출</div><div class="v">5,264억</div><div class="s">별도 매출의 4.4%</div></div><div class="tile"><div class="k">전기동 생산</div><div class="v">33,001t</div><div class="s">2025년 · 생산능력 65,000t</div></div><div class="tile"><div class="k">2026 3Q LME 동</div><div class="v">$13,432/MT</div><div class="s">전년동기 대비 +41% · 역대 최고 수준</div></div></div><div class="trend"><div class="trend-cap">전기동 별도 매출 (억 원)</div><div class="tbars" role="img" aria-label="전기동 별도 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(64.9% + 1px)">3,894</b><i style="height:64.9%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(77.5% + 1px)">4,652</b><i style="height:77.5%"></i></div><div class="tlab">2025</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(87.7% + 1px)">5,264</b><i style="height:87.7%"></i></div><div class="tlab">2026 1~3Q</div></div></div><div class="trend-note">전기동 별도 매출(억 원). 2024년 3,894억 → 2025년 4,652억(+19.5%) → 2026년 1~3분기 5,264억. 2026년 3분기 LME 동 평균은 $13,432/MT로 전년동기 대비 +41%를 기록했으나, 동 매출 비중은 4.4%로 안정적입니다.</div></div></div></div><div class="blk"><div class="blk-h">동·이차전지소재 주요 지표</div><div class="tiles t4"><div class="tile"><div class="k">전기동 생산</div><div class="v">33,001t</div><div class="s">2025년 · 2024년 32,121t</div></div><div class="tile"><div class="k">동 단가 (3Q26)</div><div class="v">19,866,767원</div><div class="s">내수 원/MT · 2025년 14,077,287원</div></div><div class="tile"><div class="k">케이잼 (전해동박)</div><div class="v">지분 100%</div><div class="s">울산 · 2차전지용 전해동박 생산 (2020 설립)</div></div><div class="tile"><div class="k">켐코 (황산니켈)</div><div class="v">자회사</div><div class="s">2018년 황산니켈 공장 준공 · 이차전지 소재</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>동은 전기동으로 판매되며, 자회사 케이잼(전해동박)과 켐코(황산니켈)를 통해 이차전지 소재 밸류체인을 확장하고 있습니다.</li></ul><figure class="irq"><figcaption>고려아연 2026년 3분기 분기보고서(2026.11.16)</figcaption><blockquote>“2026년 3분기 LME 동 평균 USD 13,432.28/MT(전년 동기 대비 약 41% 상승) — 역대 최저 수준의 정광 제련수수료(T/C) 및 미국 관세 부과 우려에 따른 프리미엄 선반영으로 역대 최고 수준의 LME 가격 지속. 3분기 전기동 내수 판매 비중 87%·수출 13%”</blockquote></figure><figure class="irq"><figcaption>고려아연 2025년 [기재정정]사업보고서(제52기)</figcaption><blockquote>“2025년 전기동 생산 33,001톤, 판매 비중 내수 87%·수출 13%. 2차전지 핵심소재인 전해동박 생산업(케이잼㈜, 지분 100%)과 황산니켈(켐코㈜) 사업을 추진”</blockquote></figure><ul class="pts"><li><strong class="kw">동 매출은 2025년 4,652억 원 → 2026년 1~3분기 5,264억 원</strong>으로 늘었지만 별도 매출 비중은 4.4%로 작습니다.</li><li><strong class="kw">LME 동 가격이 3분기 $13,432/MT(+41% YoY)로 역대 최고 수준</strong>을 기록하며 판가를 끌어올렸습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">동 관련 지표 (2025~2026 3Q)</div><div class="cmpgrid" style="--nw:124px;--vw:33px"><div class="crow me"><span class="cn">LME 동 가격 상승률</span><div class="cbar"><i style="width:100.0%"></i></div><b>+41%</b></div><div class="crow"><span class="cn">동 매출 비중 (1~3Q26)</span><div class="cbar"><i style="width:10.7%"></i></div><b>4.4%</b></div></div></div><div class="cmpcard"><div class="cmp-cap">동 매출 추이 (억 원)</div><div class="cmpgrid" style="--nw:69px;--vw:41px"><div class="crow me"><span class="cn">2026 1~3Q</span><div class="cbar"><i style="width:100.0%"></i></div><b>5,264</b></div><div class="crow"><span class="cn">2025</span><div class="cbar"><i style="width:88.4%"></i></div><b>4,652</b></div></div></div></div><div class="cmpnote">전기동 생산능력은 65,000톤으로 2025년 생산(33,001톤)의 약 2배 여력이 있습니다. 다만 동 정광 제련수수료(T/C)는 역대 최저 수준입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">전기동 65,000t 생산능력</strong></li><li><strong class="kw">케이잼 전해동박·켐코 황산니켈</strong> — 이차전지 소재</li><li><strong class="kw">아연·연 제련과의 통합 회수 공정</strong></li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">LME 동 가격 급등</strong> — +41% YoY</li><li><strong class="kw">전해동박·황산니켈</strong> — 이차전지 소재 확장</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">동 정광 T/C 최저 수준</strong></li><li><strong class="kw">이차전지 수요 변동</strong> — 전해동박 수익성</li><li><strong class="kw">미국 관세·통상 정책</strong></li></ul></div></div></div></div><div class="pfoot">출처: 고려아연 2026년 3분기 분기보고서(2026.11.16) · 2025년 [기재정정]사업보고서(제52기)</div></section><section class="card sec psec" id="growth"><div class="psec-head"><div class="psec-idx">04</div><div class="psec-tt"><h2>자원순환·신재생·미국 제련소</h2><div class="kind">신사업 · 자원순환(스틸싸이클·페달포인트)·신재생·미국 통합 제련소(크루서블)</div></div><div class="psec-share"><div class="ps"><i>2025 연결 매출 비중</i><b>3.6%</b><span>폐기물처리 등 6,338억 원 (단순합산 기준)</span></div><div class="ps"><i>2025 영업손익 비중</i><b>-2.5%</b><span>폐기물처리 등 영업손익 -318억 원 (단순합산 기준)</span></div></div></div><div class="psec-body"><div class="blk"><div class="blk-h">핵심 지표 <small>매출 기여도 · 영업이익 기여도 · 세계 시장점유율</small></div><div class="m3"><div class="mc"><div class="k">매출 기여도</div><div class="v">3.6%</div><div class="s">2025년 폐기물처리 등 6,338억 · 단순합산 매출 17조 5,349억의 3.6%</div></div><div class="mc"><div class="k">영업이익 기여도</div><div class="v">-2.5%</div><div class="s">2025년 폐기물처리 등 영업손익 -318억(-2.5%)</div></div><div class="mc gold"><div class="k">미국 제련소 투자</div><div class="v">74.3억 달러</div><div class="s">테네시주 프로젝트 크루서블 · 약 10.9조 원 · 2029년 시운전 목표</div></div></div></div><div class="blk"><div class="blk-h">자원순환·신사업 매출 <small>2023 · 2024 · 2025</small></div><div class="sales"><div class="tiles stats2"><div class="tile"><div class="k">2025 폐기물처리 등</div><div class="v">매출 6,338억</div><div class="s">단순합산 3.6% · 영업손익 -318억</div></div><div class="tile"><div class="k">미국 크루서블 투자</div><div class="v">74.3억 달러</div><div class="s">약 10.9조 원 · 테네시주 · 2029년 시운전 목표</div></div><div class="tile"><div class="k">자금 조달</div><div class="v">유상증자 19.4억 달러</div><div class="s">2026.01.05 Crucible Metals Holdings 출자 · CHIPS Act 2.1억 달러</div></div><div class="tile"><div class="k">생산 품목</div><div class="v">핵심광물 13종</div><div class="s">안티모니·갈륨 등 핵심광물 11종 + 반도체용 황산</div></div></div><div class="trend"><div class="trend-cap">폐기물처리 등 부문 매출 (억 원)</div><div class="tbars" role="img" aria-label="폐기물처리 등 부문 매출 (억 원)"><div class="tbar"><div class="ttrack"><b style="bottom:calc(46.8% + 1px)">3,277</b><i style="height:46.8%"></i></div><div class="tlab">2023</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(58.6% + 1px)">4,104</b><i style="height:58.6%"></i></div><div class="tlab">2024</div></div><div class="tbar"><div class="ttrack"><b style="bottom:calc(90.5% + 1px)">6,338</b><i style="height:90.5%"></i></div><div class="tlab">2025</div></div></div><div class="trend-note">폐기물처리 등 부문 매출(억 원, 연결 단순합산). 2023년 3,277억 → 2024년 4,104억 → 2025년 6,338억(+54.4%)으로 늘었으나 영업손익은 -318억 원으로 적자입니다. 2026년부터는 미국 크루서블 프로젝트 초기 비용이 연결 손익에 반영됩니다.</div></div></div></div><div class="blk"><div class="blk-h">신사업·미국 제련소 주요 지표</div><div class="tiles t5"><div class="tile"><div class="k">프로젝트 크루서블</div><div class="v">테네시주</div><div class="s">총투자 74.3억 달러 · 2029년 시운전 목표</div></div><div class="tile"><div class="k">미국 정부 파트너십</div><div class="v">Crucible JV</div><div class="s">미국 정부·전략적 투자자 출자 · CHIPS Act 보조금 2.1억 달러</div></div><div class="tile"><div class="k">환경평가 통과</div><div class="v">2026.09</div><div class="s">미국 연방정부 최종 환경평가(EA) 통과</div></div><div class="tile"><div class="k">스틸싸이클·페달포인트</div><div class="v">자원순환</div><div class="s">제강분진(HZinc)·미국 스크랩 트레이딩(Kataman 인수)</div></div><div class="tile wide"><div class="k">신재생·게르마늄</div><div class="v">확대</div><div class="s">신재생에너지 사업·게르마늄 본격 생산 추진</div></div></div></div><div class="blk"><div class="blk-h">수익성 · 마진 구조</div><div class="profit"><ul class="pts"><li>자원순환·신사업 부문은 스틸싸이클(제강분진 재활용), 페달포인트(미국 자원순환), 신재생에너지, 그리고 미국 테네시주 통합 비철금속 제련소 프로젝트로 구성됩니다.</li></ul><figure class="irq"><figcaption>고려아연 2025년 [기재정정]사업보고서(제52기)</figcaption><blockquote>“미국 정부와의 파트너십을 기반으로 미국 통합 비철금속 제련소 투자 결정. 2029년 시운전을 목표로 핵심광물 11종을 포함한 비철금속 13종 및 반도체용 황산을 생산할 계획. 총 예상 투자액 약 USD 7,432백만(한화 약 10.9조원). 당사·미국 정부·전략적 투자자가 출자한 Crucible JV LLC를 통해 약 USD 1,940백만 유상증자 조달 후 Crucible Metals Holdings에 출자”</blockquote></figure><figure class="irq"><figcaption>고려아연 2026년 3분기 실적발표(2026.11.04)</figcaption><blockquote>“3분기 연결 영업이익 1,417억원(-48.2% YoY) — 환율 하락, 귀금속 가격 하락, 미국 핵심광물 제련소 건설 사업인 프로젝트 크루서블의 초기 투자 비용 집행 등이 영향. 3분기 별도 영업이익 2,243억원보다 연결 영업이익이 826억원 적은 역전 발생”</blockquote></figure><ul class="pts"><li><strong class="kw">미국 제련소 프로젝트는 총 74.3억 달러(약 10.9조 원) 규모</strong>로 2029년 시운전을 목표로 하며, 2026년 9월 미국 연방정부 최종 환경평가를 통과했습니다.</li><li><strong class="kw">초기 투자비용이 연결 손익에 반영되며 3분기 연결 영업이익이 별도보다 826억 원 적은 역전</strong>이 발생했고, 투자 회수 전까지 연결 이익 부담이 이어질 수 있습니다.</li></ul></div></div><div class="blk"><div class="blk-h">글로벌 경쟁 구도</div><div class="cmps two"><div class="cmpcard"><div class="cmp-cap">수행 부문별 2025 매출·영업손익 (단순합산, 억 원)</div><div class="cmpgrid" style="--nw:114px;--vw:72px"><div class="crow"><span class="cn">비철금속 제조·판매</span><div class="cbar"><i style="width:100.0%"></i></div><b>12조 5,046</b></div><div class="crow"><span class="cn">비철금속 수출입</span><div class="cbar"><i style="width:35.2%"></i></div><b>4조 3,965</b></div><div class="crow me"><span class="cn">폐기물처리 등</span><div class="cbar"><i style="width:5.1%"></i></div><b>6,338</b></div></div></div><div class="cmpcard"><div class="cmp-cap">폐기물처리 등 부문 매출 추이 (억 원)</div><div class="cmpgrid" style="--nw:64px;--vw:41px"><div class="crow me"><span class="cn">2025</span><div class="cbar"><i style="width:100.0%"></i></div><b>6,338</b></div><div class="crow"><span class="cn">2024</span><div class="cbar"><i style="width:64.8%"></i></div><b>4,104</b></div><div class="crow"><span class="cn">2023</span><div class="cbar"><i style="width:51.7%"></i></div><b>3,277</b></div></div></div></div><div class="cmpnote">2025년 연결 부문별(단순합산) 매출은 비철금속 제조·판매 12조 5,046억 원(영업손익 1조 2,097억), 비철금속 수출입 4조 3,965억 원(718억), 폐기물처리 등 6,338억 원(-318억)입니다.</div></div><div class="blk"><div class="blk-h">핵심 해자</div><ul class="moats"><li><strong class="kw">50년 제련 기술·온산제련소 운영 경험</strong> — 미국 제련소에 적용</li><li><strong class="kw">미국 정부 파트너십</strong> — CHIPS Act·정책금융 지원</li><li><strong class="kw">자원순환(스틸싸이클·페달포인트)</strong> — 원료 자급·ESG</li></ul></div><div class="blk"><div class="swot"><div class="swcol up"><h5>주요 성장 동인</h5><ul><li><strong class="kw">프로젝트 크루서블</strong> — 2029년 시운전 · 핵심광물 13종</li><li><strong class="kw">게르마늄 본격 생산</strong> — 제품 포트폴리오 확대</li><li><strong class="kw">미국 자원순환(페달포인트)</strong> — 스크랩 트레이딩</li></ul></div><div class="swcol silver"><h5>핵심 리스크</h5><ul><li><strong class="kw">대규모 투자비·공사기간 연장</strong> — 총 74.3억 달러</li><li><strong class="kw">광물 가격 변동</strong> — 투자 수익성 영향</li><li><strong class="kw">재무 부담</strong> — 부채비율 101.7% (2026.9), 순차입금 6조 5,448억</li><li><strong class="kw">3Q26 연결 영업이익 역전(-826억)</strong> — 초기 비용 반영</li></ul></div></div></div></div><div class="pfoot">출처: 고려아연 2025년 [기재정정]사업보고서(제52기, 2026.08.13) · 2026년 3분기 분기보고서(2026.11.16) · DART 공정공시(2026.11.04) · 자본시장뉴스·연합뉴스(2026.11.04~05)</div></section>
+
+  <section class="card sec" id="debt"><div class="card-head"><h2>부채비율 설명</h2><span class="asof">고려아연 연결 · 2026년 3Q 말 vs 2025년 말</span></div><ul class="pts debt-pts"><li>고려아연은 미국 테네시 제련소(프로젝트 크루서블) 투자로 차입금이 크게 늘며 <strong class="kw">부채비율이 2025년 말 83.7% → 2026년 9월 말 101.7%</strong>로 높아졌습니다.</li><li>총차입금 8조 1,654억 원 대비 현금 및 단기투자자산 1조 6,206억 원으로 <strong class="kw">순차입금 6조 5,448억 원</strong>(2025년 말 1조 4,707억 원)입니다.</li><li>2026년 1월 유상증자(약 19.4억 달러) 대금을 미국 현지 합작법인(Crucible)에 출자했으며, 같은 기간 총차입금은 5조 9,602억 원 → 8조 1,654억 원으로 증가했습니다.</li></ul><div class="debt-grid"><div class="debt-card silver"><h4>2026년 3Q 말<span>연결</span></h4><div class="debt-big">101.7%<small>부채 11.04조 원 ÷ 자본 10.86조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>11조 433억 원</b></li><li><span>자본총계</span><b>10조 8,599억 원</b></li><li><span>총차입금</span><b>8조 1,654억 원</b></li><li><span>순차입금</span><b>6조 5,448억 원</b></li></ul></div><div class="debt-card"><h4>2025년 말<span>연결</span></h4><div class="debt-big">83.7%<small>부채 9.21조 원 ÷ 자본 11.00조 원</small></div><ul class="debt-list"><li><span>부채총계</span><b>9조 2,115억 원</b></li><li><span>자본총계</span><b>10조 9,989억 원</b></li><li><span>총차입금</span><b>5조 9,602억 원</b></li><li><span>순차입금</span><b>1조 4,707억 원</b></li></ul></div></div><div class="note">고려아연 2026년 3분기 분기보고서·2025년 사업보고서 연결재무제표(자산·부채·자본) 기준(StockAnalysis 정리). 부채비율은 부채총계÷자본총계, 순차입금은 총차입금−현금 및 단기투자자산.</div></section>
+
+  <section class="card sec" id="src"><div class="card-head"><h2>공식 출처 목록</h2><span class="asof">6건</span></div><ol class="srclist"><li><em>01</em><div><b>고려아연 2025년 [기재정정]사업보고서(제52기, 2026.08.13)</b><span>2025년 연결 매출 16조 5,878억·영업이익 1조 2,319억·당기순이익 7,702억(재무제표 재작성), 제품별 매출(은 3조 4,776억·아연 2조 5,541억·금 1조 9,504억·연 1조 2,931억·동 4,652억), 생산능력·생산실적(아연 600,006t·연 413,721t·금 12.49t·은 2,089.71t·동 33,001t), 연결 부문 실적, 미국 통합 비철금속 제련소 투자(총 74.3억 달러)</span></div></li><li><em>02</em><div><b>고려아연 2026년 3분기 분기보고서(2026.11.16)</b><span>1~3Q 매출 18조 5,307억(+56.8%)·영업이익 1조 4,748억(+83.6%)·순이익 9,310억, 3Q 매출 6조 861억(+46.3%)·영업이익 1,417억(-48.2%), 제품별 매출·단가, LME 가격 동향, 별도 실적(3Q 매출 3조 6,573억·영업이익 2,243억)</span></div></li><li><em>03</em><div><b>고려아연 2026년 3분기 실적발표(2026.11.04)·DART 공정공시</b><span>3Q 매출 6조 861억·영업이익 1,417억·순이익 2,254억, 누적 매출 18조 5,307억·영업이익 1조 4,748억·순이익 9,310억, 107분기 연속 영업흑자</span></div></li><li><em>04</em><div><b>연합뉴스(2026.11.04)·매일경제(2026.11.04)·자본시장뉴스(2026.11.05)·디지털데일리(2026.11.04)</b><span>3Q 영업이익 부진 원인(원/달러 환율 2Q 평균 1,502원 → 9월 말 1,352.9원, 귀금속 가격 하락, 프로젝트 크루서블 초기 비용), 연결 영업이익이 별도보다 826억 적은 역전, 3Q 주당 5,000원 배당·자사주 소각·액면분할 재추진</span></div></li><li><em>05</em><div><b>고려아연 연결재무제표(2025년 말·2026년 9월말)</b><span>자산 21조 9,032억·부채 11조 433억·자본 10조 8,599억 (2026.9), 자산 20조 2,104억·부채 9조 2,115억·자본 10조 9,989억 (2025.12)</span></div></li><li><em>06</em><div><b>회사 공시 수치로 계산</b><span>별도 제품별 비중, 금·은·아연·연·동 합산 매출, 1Q26 도출값(1~3Q−2Q−3Q), 성장률, 폐기물처리 등 부문 추이</span></div></li></ol><div class="note">고려아연은 2026년 8월 13일 기재정정 사업보고서에서 증권선물위원회 감리 결과(영업권 손상차손 등)를 반영해 2024년(제51기) 연결 당기순이익을 3,046억 원으로 재작성했습니다. 제품별 매출·생산량은 지배회사(별도) 기준이며, 연결 실적에는 케이지트레이딩·SMC 등 종속회사가 포함됩니다. 회사는 제품별 영업이익을 공시하지 않아 영업이익 기여도는 &quot;비공개&quot;로 표기했습니다. 2026년 3분기 실적은 잠정치로, 프로젝트 크루서블 초기 투자비용·환율·귀금속 가격 변동에 따라 분기 실적 변동성이 큽니다.</div></section>
+
+  <div class="footnav"><a class="back-link" href="../chart.html?v=20270101#010130">← 종목분석으로 돌아가기</a></div>
+  <div class="foot-note"><b>East Renaissance Technology</b> · 고려아연(010130) 사업분야 상세 리포트 · 기준일 2027-01-01 · 2025년 연간 · 2026년 1~3분기 공시·IR</div>
+</div>
+<script>
+(function () {
+  // 종목분석(chart.html)에서 넘어온 경우에는 브라우저 뒤로가기로 돌아가 직전에 보던 종목·탭을 그대로 복원하고,
+  // 직접 링크로 들어온 경우에도 href의 #010130 해시로 해당 종목을 바로 선택한다.
+  var links = document.querySelectorAll('a.back-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf('chart.html') !== -1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
