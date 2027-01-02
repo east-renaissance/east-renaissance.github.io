@@ -2161,7 +2161,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const fw = ths[0].getBoundingClientRect().width;
     const H = mob ? 276 : 420, padT = mob ? 24 : 30, padB = mob ? 30 : 46;
     const plotH = H - padT - padB;
-    const fsAx = mob ? (compact ? 10 : 11) : 14, fsYr = mob ? 11 : 20, yrDy = mob ? 10 : 12;
+    const fsAx = mob ? (compact ? 9.5 : 11) : 14, fsYr = mob ? 11 : 20, yrDy = mob ? 10 : 12;
     const lwOuter = mob ? 4 : (5 * 1000 / tr.width), lwInner = mob ? 1.7 : (2 * 1000 / tr.width);
     const dotR = mob ? 3.8 : 6, dotSw = mob ? 2 : 3, haloR = mob ? 8.5 : 13;
     const d = kfSeriesData(h, kfTab);
@@ -2198,7 +2198,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const pushT = v => { if (!ticks.some(t => Math.abs(t - v) < 1e-9)) ticks.push(v); };
     pushT(bmax); pushT((bmax + bmin) / 2); pushT(bmin);
     const axFmt = v => (Math.abs(v) < 1e-9) ? '0' : (d.pct ? (Math.round(v) + '%') : kfEok(v));
-    const xLab = compact ? Math.max(10, ((fw - 4) / tr.width) * W) : Math.max(10, ((fw - 12) / tr.width) * W);
+    const xLab = compact ? Math.max(10, ((fw - 2) / tr.width) * W) : Math.max(10, ((fw - 12) / tr.width) * W);
     const xL = (cx[0] - cw[0] / 2).toFixed(1), xR = (cx[n - 1] + cw[n - 1] / 2).toFixed(1);
     ticks.forEach(v => {
       const yy = yB(v);
