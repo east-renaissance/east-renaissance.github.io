@@ -2315,6 +2315,13 @@
   }
 
   /* ── 평가지표 · 재무 추이 (chart.html kf-sec 포맷) ── */
+  // 현금흐름 항목별 부호 색상 구분: OCF(+골드/−빨강) · ICF·CFF(+흰색/−골드) · FCF(+골드/−흰색)
+  function cfCls(kind, v) {
+    if (v == null || v === 0) return 'cneut';
+    if (kind === 'ocf') return v > 0 ? 'cpos' : 'cred';
+    if (kind === 'icf' || kind === 'cff') return v < 0 ? 'cpos' : 'cneut';
+    return v > 0 ? 'cpos' : 'cneg';
+  }
   function kfEok(v) {
     if (v == null || isNaN(v)) return '-';
     const a = Math.abs(v);
@@ -2451,7 +2458,7 @@
       years: years, cons: cons, est: years.map(y => cons.indexOf(y) !== -1),
       rev: arr(fin.rev), op: arr(fin.op), net: arr(fin.net),
       debt_ratio: arr(fin.debt_ratio), roe: arr(fin.roe), dps: arr(fin.dps),
-      ocf: years.map(() => null), icf: years.map(() => null), cff: years.map(() => null), fcf: years.map(() => null)
+      ocf: arr(fin.ocf), icf: arr(fin.icf), cff: arr(fin.cff), fcf: arr(fin.fcf)
     };
   }
   function finHeaderText(h) {
@@ -2483,8 +2490,9 @@
     const opm = h.rev.map((r, i) => (r && h.op[i] != null) ? h.op[i] / r * 100 : null);
     const revG = h.rev.map((v, i) => i === 0 ? null : kfYoy(v, h.rev[i - 1]));
     const opG = h.op.map((v, i) => i === 0 ? null : kfYoy(v, h.op[i - 1]));
-    const rowEok = (ld, lm, arr) => `<tr><td><span class="lbl-d">${ld}</span><span class="lbl-m">${lm}</span></td>` + arr.map((v, i) => {
-      const cls = h.est[i] ? 'est' : (v == null ? 'dim' : '');
+    const rowEok = (ld, lm, arr, kind) => `<tr><td><span class="lbl-d">${ld}</span><span class="lbl-m">${lm}</span></td>` + arr.map((v, i) => {
+      let cls = h.est[i] ? 'est' : (v == null ? 'dim' : '');
+      if (kind && v != null && !h.est[i]) cls = cfCls(kind, v);
       return kfCell2(v == null ? '-' : kfEok(v), v == null ? '-' : kfMAmt(v), cls);
     }).join('') + '</tr>';
     const rowPct = (ld, lm, arr, signed, unit) => `<tr><td><span class="lbl-d">${ld}</span><span class="lbl-m">${lm}</span></td>` + arr.map((v, i) => {
@@ -2499,12 +2507,19 @@
     const rowDebt = `<tr><td><span class="lbl-d">부채비율</span><span class="lbl-m">부채%</span></td>` + h.debt_ratio.map((v, i) => kfCell2(v == null ? '-' : v.toFixed(1) + '%', v == null ? '-' : kfMPct(v, false), h.est[i] ? 'est' : (v == null ? 'dim' : ''))).join('') + '</tr>';
     return `<thead><tr><th><span class="lbl-d">지표</span><span class="lbl-m">항목</span></th>${h.years.map((y, i) => `<th class="${h.est[i] ? 'est' : ''}"><span class="lbl-d">${yrs[i]}</span><span class="lbl-m">${h.est[i] ? "'" + String(y).slice(-2) + "E" : "'" + String(y).slice(-2)}</span></th>`).join('')}</tr></thead><tbody>`
       + rowEok('매출액', '매출', h.rev) + rowEok('영업이익', '영익', h.op) + rowEok('당기순이익', '순이익', h.net)
+      + rowEok('영업활동 (OCF)', 'OCF', h.ocf, 'ocf') + rowEok('투자활동 (ICF)', 'ICF', h.icf, 'icf')
+      + rowEok('재무활동 (CFF)', 'CFF', h.cff, 'cff') + rowEok('잉여현금 (FCF)', 'FCF', h.fcf, 'fcf')
       + rowPct('영업이익률', '영익률', opm, false, true) + rowPct('매출증가율', '매출↑', revG, true) + rowPct('영업이익 증가율', '영익↑', opG, true)
       + rowDps + rowRoe + rowDebt + '</tbody>';
   }
-  function histNoteText() {
-    return '확정 연도는 연간 실적, (E) 표시 연도는 최근 증권사 전망 평균(컨센서스)입니다. 부채비율은 대차대조표의 총부채÷총자본 기준입니다. '
-      + '현금흐름(OCF·ICF·CFF·FCF) 항목은 공개 데이터가 없어 표시하지 않았습니다. 자료: 네이버 금융.';
+  function histNoteText(h) {
+    const fcfMissing = !!(h && h.fcf && h.fcf.slice(0, -1).some(v => v == null));
+    return '확정 연도는 연간 실적, (E) 표시 연도는 최근 증권사 전망 평균(컨센서스)입니다. '
+      + '잉여현금 (FCF)은 영업활동 (OCF)에서 설비투자(CAPEX)를 뺀 값이며, 투자활동 (ICF)·재무활동 (CFF)·부채비율은 확정 연도만 표시하고 2026년(E)은 제공하지 않습니다. '
+      + '부채비율(%)은 대차대조표의 총부채÷총자본 기준(StockAnalysis 집계)입니다. '
+      + (fcfMissing ? '일부 연도는 공개된 현금흐름 데이터가 없어 FCF를 표시하지 않았습니다. ' : '')
+      + '금융회사는 수익 정의가 기관마다 달라 2023년 이후 매출·영업이익만 표시합니다. '
+      + '자료: Naver 금융(2023~2026) · StockAnalysis(DART 공시 집계, 2020~2025).';
   }
   function kfSeriesData(h, tab) {
     const opm = h.rev.map((r, i) => (r && h.op[i] != null) ? h.op[i] / r * 100 : null);
@@ -2767,7 +2782,7 @@
     kfFin = normalizeFin(d.fin);
     const tbl = $('kfHist'), note = $('kfHistNote');
     if (tbl) tbl.innerHTML = buildFinTableHTML(kfFin);
-    if (note) note.textContent = histNoteText();
+    if (note) note.textContent = histNoteText(kfFin);
     kfHoverIdx = -1;
     const svgEl = $('kfChart');
     if (svgEl) {
