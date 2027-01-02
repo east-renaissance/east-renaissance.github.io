@@ -220,7 +220,10 @@
   .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); }
   .mixbar .lab b { color: var(--gold-cream); font-weight: 800; }
   .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
-  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: var(--fs-caption); font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: var(--fs-caption); font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; container-type: inline-size; }
+  .stack span .sl { font-style: normal; }
+  /* 세그먼트 칸이 라벨 글자보다 좁으면(모바일) 안쪽 % 라벨을 숨긴다 — 위 .lab 줄에 같은 %가 이미 있다 */
+  @container (max-width: 32px) { .stack span .sl { display: none; } }
   @media (max-width: 620px) { .stack span { font-size: var(--fs-micro-sm); letter-spacing: -0.02em; } }
   .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
   .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
@@ -408,12 +411,14 @@
   .crow + .crow { margin-top: 2px; }
   .crow .cn { font-size: var(--body-size); color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
-  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
-  .crow b { font-weight: 800; color: var(--gold-cream); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: var(--body-size); }
+  .crow .cbar i { display: block; height: 100%; max-width: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--gold-cream); font-variant-numeric: tabular-nums; white-space: normal; text-align: right; line-height: 1.3; word-break: keep-all; font-size: var(--body-size); }
   .crow.me { background: linear-gradient(90deg, rgba(230, 207, 156, 0.14), rgba(230, 207, 156, 0.035)); box-shadow: inset 0 0 0 1px rgba(230, 207, 156, 0.24); }
   .crow.me .cn { color: var(--gold-light); }
   .crow.me .cbar i { background: linear-gradient(90deg, rgba(230, 207, 156, 0.60), #efdcae); box-shadow: 0 0 12px rgba(230, 207, 156, 0.35); }
   .crow.me b { color: var(--gold-cream); }
+  /* 음수 값 막대: 절댓값 최대 기준 정규화(≤100%) + 파랑 구분 색 (2027-01-02 모바일 전수 점검) */
+  .crow.neg .cbar i, .crow.neg.me .cbar i { background: linear-gradient(90deg, rgba(116, 179, 255, 0.40), rgba(116, 179, 255, 0.88)); box-shadow: none; }
   .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(230, 207, 156, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: var(--fs-caption); line-height: 1.6; color: var(--quiet); word-break: keep-all; }
 
   /* ── 해자 · 성장 · 리스크 ── */
@@ -552,6 +557,15 @@
     background: rgba(230, 207, 156, 0.20); border-color: var(--gold-light); color: var(--gold-cream); outline: none;
   }
   .chart-reset:active, .kf-detail-link:active, .toggle-btn:active, .tool-btn:active, .stk-bulk-btn:active, .sd-back-ses:active, .back-link:active, .sd-date:active, .mc-link:active, .study-back:active { transform: scale(0.97); }
+
+  /* ── 2027-01-02 모바일 전수 점검 보정: 목차 가로 스크롤 오른쪽 페이드 힌트 ── */
+  @media (max-width: 919px) {
+    .toc {
+      padding-right: 26px;
+      -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 24px), rgba(0, 0, 0, 0.35) calc(100% - 8px), transparent 100%);
+      mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 24px), rgba(0, 0, 0, 0.35) calc(100% - 8px), transparent 100%);
+    }
+  }
 </style>
 </head>
 <body>
@@ -594,7 +608,7 @@
     <p class="intro">현대자동차그룹의 완성차 핵심 기업으로, 승용·RV·상용차와 전기차(아이오닉·제네시스)를 생산·판매합니다. 자동차 본체에 더해 현대캐피탈·현대카드 등 금융부문과 현대로템 등 기타부문을 연결로 포함합니다.</p>
     <div class="segs"><span class="seg">차량 (완성차·부품·정비) 78.2%</span><span class="seg">금융 (현대캐피탈·현대카드·HCA) 약 16%</span><span class="seg">기타 (현대로템 철도차량 등) 5.6%</span></div>
     <div class="blk-h" style="margin-top:16px">2025 · 2026 1~3분기 파워트레인별 판매 비중</div>
-    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 도매 (413.8만 대)</span><b>ICE 76.8% · HEV 15.3% · BEV 6.7% · PHEV/FCEV 1.2%</b></div><div class="stack"><span class="ice" style="width:76.8%" title="ICE 76.8%">76.8%</span><span class="hev" style="width:15.3%" title="HEV 15.3%">15.3%</span><span class="bev" style="width:6.7%" title="BEV 6.7%">6.7%</span><span class="etc" style="width:1.2%" title="PHEV/FCEV 1.2%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (공시 3개 항목)</span><b>ICE 73.9% · HEV 18.3% · BEV 6.8% · 기타 1%</b></div><div class="stack"><span class="ice" style="width:73.9%" title="ICE 73.9%">73.9%</span><span class="hev" style="width:18.3%" title="HEV 18.3%">18.3%</span><span class="bev" style="width:6.8%" title="BEV 6.8%">6.8%</span><span class="etc" style="width:1%" title="기타 1%"></span></div></div><div class="mixlegend"><span><i style="background:rgba(232,236,244,0.78)"></i>ICE (가솔린·내연기관)</span><span><i style="background:#e6cf9c"></i>HEV (하이브리드)</span><span><i style="background:rgba(230,207,156,0.62)"></i>BEV (전기차)</span><span><i style="background:rgba(140,118,78,0.7)"></i>PHEV·FCEV 등</span></div></div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 도매 (413.8만 대)</span><b>ICE 76.8% · HEV 15.3% · BEV 6.7% · PHEV/FCEV 1.2%</b></div><div class="stack"><span class="ice" style="width:76.8%" title="ICE 76.8%"><i class="sl">76.8%</i></span><span class="hev" style="width:15.3%" title="HEV 15.3%"><i class="sl">15.3%</i></span><span class="bev" style="width:6.7%" title="BEV 6.7%"></span><span class="etc" style="width:1.2%" title="PHEV/FCEV 1.2%"></span></div></div><div class="row"><div class="lab"><span>2026년 1~3분기 (공시 3개 항목)</span><b>ICE 73.9% · HEV 18.3% · BEV 6.8% · 기타 1%</b></div><div class="stack"><span class="ice" style="width:73.9%" title="ICE 73.9%"><i class="sl">73.9%</i></span><span class="hev" style="width:18.3%" title="HEV 18.3%"><i class="sl">18.3%</i></span><span class="bev" style="width:6.8%" title="BEV 6.8%"></span><span class="etc" style="width:1%" title="기타 1%"></span></div></div><div class="mixlegend"><span><i style="background:rgba(232,236,244,0.78)"></i>ICE (가솔린·내연기관)</span><span><i style="background:#e6cf9c"></i>HEV (하이브리드)</span><span><i style="background:rgba(230,207,156,0.62)"></i>BEV (전기차)</span><span><i style="background:rgba(140,118,78,0.7)"></i>PHEV·FCEV 등</span></div></div>
     <div class="note">2025년 글로벌 도매 413.8만 대: ICE 76.8% · HEV 15.3% · BEV 6.7% · PHEV/FCEV 1.2%. 2026년 1~3분기는 공시된 세 항목(ICE 73.9% · HEV 18.3% · BEV 6.8%) 합계 99.0%, 잔여 1.0%는 PHEV·FCEV 등. 제네시스(브랜드)는 파워트레인 구분과 중복 집계됩니다. 파워트레인별 매출·영업이익은 미공시(차량부문 매출 145.6조·영업이익 8.47조만 공시).</div>
   </section>
 

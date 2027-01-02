@@ -220,7 +220,10 @@
   .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); }
   .mixbar .lab b { color: var(--gold-cream); font-weight: 800; }
   .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
-  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: var(--fs-caption); font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: var(--fs-caption); font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; container-type: inline-size; }
+  .stack span .sl { font-style: normal; }
+  /* 세그먼트 칸이 라벨 글자보다 좁으면(모바일) 안쪽 % 라벨을 숨긴다 — 위 .lab 줄에 같은 %가 이미 있다 */
+  @container (max-width: 32px) { .stack span .sl { display: none; } }
   @media (max-width: 620px) { .stack span { font-size: var(--fs-micro-sm); letter-spacing: -0.02em; } }
   .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
   .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
@@ -408,12 +411,14 @@
   .crow + .crow { margin-top: 2px; }
   .crow .cn { font-size: var(--body-size); color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
-  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
-  .crow b { font-weight: 800; color: var(--gold-cream); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: var(--body-size); }
+  .crow .cbar i { display: block; height: 100%; max-width: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--gold-cream); font-variant-numeric: tabular-nums; white-space: normal; text-align: right; line-height: 1.3; word-break: keep-all; font-size: var(--body-size); }
   .crow.me { background: linear-gradient(90deg, rgba(230, 207, 156, 0.14), rgba(230, 207, 156, 0.035)); box-shadow: inset 0 0 0 1px rgba(230, 207, 156, 0.24); }
   .crow.me .cn { color: var(--gold-light); }
   .crow.me .cbar i { background: linear-gradient(90deg, rgba(230, 207, 156, 0.60), #efdcae); box-shadow: 0 0 12px rgba(230, 207, 156, 0.35); }
   .crow.me b { color: var(--gold-cream); }
+  /* 음수 값 막대: 절댓값 최대 기준 정규화(≤100%) + 파랑 구분 색 (2027-01-02 모바일 전수 점검) */
+  .crow.neg .cbar i, .crow.neg.me .cbar i { background: linear-gradient(90deg, rgba(116, 179, 255, 0.40), rgba(116, 179, 255, 0.88)); box-shadow: none; }
   .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(230, 207, 156, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: var(--fs-caption); line-height: 1.6; color: var(--quiet); word-break: keep-all; }
 
   /* ── 해자 · 성장 · 리스크 ── */
@@ -552,6 +557,15 @@
     background: rgba(230, 207, 156, 0.20); border-color: var(--gold-light); color: var(--gold-cream); outline: none;
   }
   .chart-reset:active, .kf-detail-link:active, .toggle-btn:active, .tool-btn:active, .stk-bulk-btn:active, .sd-back-ses:active, .back-link:active, .sd-date:active, .mc-link:active, .study-back:active { transform: scale(0.97); }
+
+  /* ── 2027-01-02 모바일 전수 점검 보정: 목차 가로 스크롤 오른쪽 페이드 힌트 ── */
+  @media (max-width: 919px) {
+    .toc {
+      padding-right: 26px;
+      -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 24px), rgba(0, 0, 0, 0.35) calc(100% - 8px), transparent 100%);
+      mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 24px), rgba(0, 0, 0, 0.35) calc(100% - 8px), transparent 100%);
+    }
+  }
 </style>
 </head>
 <body>
@@ -594,7 +608,7 @@
     <p class="intro">발전·송전·배전 전 단계의 변압기·차단기·회전기기를 만드는 HD현대그룹 계열 전력기기 기업입니다. AI 데이터센터와 전력망 교체 수요로 미국 수출이 늘며 2025년 매출 4조 795억 원·영업이익 9,953억 원·당기순이익 7,318억 원, 2026년 1~3분기 매출 3조 3,582억 원(+15.2%)·영업이익 8,298억 원(+23.0%, 영업이익률 24.7%)을 기록했습니다. 3분기 말 수주잔고 88억 4,300만 달러(+26.6% YoY)로 분기 매출 기준 2년치가 넘는 물량을 확보했습니다.</p>
     <div class="segs"><span class="seg">전력기기 (초고압변압기·차단기)</span><span class="seg">배전기기·신사업 (배전변압기·BESS)</span><span class="seg">회전기기 (발전기·전동기)</span><span class="seg">종속법인 (미국·중국·중동 등)</span></div>
     <div class="blk-h" style="margin-top:16px">2025 · 2026 3분기 제품군별 매출 비중 (단일분기 · 3부문 정규화)</div>
-    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 3분기 (9,954억)</span><b>전력기기 64.9% · 배전기기·신사업 19.3% · 회전기기 15.8%</b></div><div class="stack"><span style="width:64.9%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="전력기기 64.9%">64.9%</span><span style="width:19.3%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="배전기기·신사업 19.3%">19.3%</span><span style="width:15.8%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="회전기기 15.8%">15.8%</span></div></div><div class="row"><div class="lab"><span>2026년 3분기 (1조 1,799억)</span><b>전력기기 52.4% · 배전기기·신사업 31.4% · 회전기기 16.2%</b></div><div class="stack"><span style="width:52.4%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="전력기기 52.4%">52.4%</span><span style="width:31.4%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="배전기기·신사업 31.4%">31.4%</span><span style="width:16.2%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="회전기기 16.2%">16.2%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>전력기기</span><span><i style="background:rgba(230, 207, 156, 0.72)"></i>배전기기·신사업</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>회전기기</span></div></div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 3분기 (9,954억)</span><b>전력기기 64.9% · 배전기기·신사업 19.3% · 회전기기 15.8%</b></div><div class="stack"><span style="width:64.9%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="전력기기 64.9%"><i class="sl">64.9%</i></span><span style="width:19.3%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="배전기기·신사업 19.3%"><i class="sl">19.3%</i></span><span style="width:15.8%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="회전기기 15.8%"><i class="sl">15.8%</i></span></div></div><div class="row"><div class="lab"><span>2026년 3분기 (1조 1,799억)</span><b>전력기기 52.4% · 배전기기·신사업 31.4% · 회전기기 16.2%</b></div><div class="stack"><span style="width:52.4%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="전력기기 52.4%"><i class="sl">52.4%</i></span><span style="width:31.4%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="배전기기·신사업 31.4%"><i class="sl">31.4%</i></span><span style="width:16.2%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="회전기기 16.2%"><i class="sl">16.2%</i></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>전력기기</span><span><i style="background:rgba(230, 207, 156, 0.72)"></i>배전기기·신사업</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>회전기기</span></div></div>
     <div class="note">2026년 3분기 실적발표의 제품군 분류(전력기기·배전기기+신사업·회전기기·종속법인+연결조정) 가운데 3개 제품군만 정규화한 비중(%). 종속법인·연결조정은 2025년 3분기 892억 원(9.0%), 2026년 3분기 1,454억 원(12.3%)으로 별도 제외했습니다. 2025년 연간 공시 비중은 전력기기 69.5%·배전기기 외 16.1%·회전기기 14.4%입니다.</div>
   </section>
 

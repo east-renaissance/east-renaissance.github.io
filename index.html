@@ -727,6 +727,19 @@
       font-size: var(--fs-micro-sm); font-weight: 700; line-height: 1.25; padding: 1px 5px;
     }
   }
+
+  /* ── 2027-01-02 모바일 전수 점검 보정: 13F 스포트라이트 KPI 2열 · 종가/등락률 분리 · 스파크라인 정렬 ── */
+  .spot-stock .spot-stat .v { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; }
+  .spot-stock .spot-stat .v em { margin-left: 0; }
+  .spot-stock .spot-stat .v em.down { color: var(--down); }
+  .dt-nw { white-space: nowrap; }
+  .spot-label .dt-nw { margin-left: 0; }
+  .metric-bar { grid-auto-rows: auto; }
+  .mbar-item { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; grid-row: span 4; row-gap: 5px; align-items: start; justify-items: start; }
+  .mbar-sub { margin-top: 0; }
+  @media (max-width: 480px) {
+    #spotlight-13f .spot-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
 </style>
 </head>
 <body data-page="home">
@@ -1318,6 +1331,37 @@
   </div>
 </footer>
 
+<script>
+(function () {
+  // 13F 스포트라이트 모바일 보정: 날짜(YYYY-MM-DD) 중간 줄바꿈 방지 · 하락 등락률 색 구분
+  var root = document.getElementById('spotlight-13f');
+  if (!root) return;
+  var ems = root.querySelectorAll('.spot-stock .spot-stat .v em');
+  for (var i = 0; i < ems.length; i++) {
+    if (/^[\s\-\u2212]/.test(ems[i].textContent)) ems[i].classList.add('down');
+  }
+  var re = /\d{4}-\d{2}-\d{2}/g;
+  var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+  var nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  for (var k = 0; k < nodes.length; k++) {
+    var n = nodes[k], s = n.nodeValue;
+    if (!/\d{4}-\d{2}-\d{2}/.test(s)) continue;
+    var frag = document.createDocumentFragment(), last = 0, m;
+    re.lastIndex = 0;
+    while ((m = re.exec(s))) {
+      if (m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index)));
+      var sp = document.createElement('span');
+      sp.className = 'dt-nw';
+      sp.textContent = m[0];
+      frag.appendChild(sp);
+      last = m.index + m[0].length;
+    }
+    if (last < s.length) frag.appendChild(document.createTextNode(s.slice(last)));
+    n.parentNode.replaceChild(frag, n);
+  }
+})();
+</script>
 <script src="counter.js" defer></script>
 <script src="swipe-nav.js?v=fade1" defer></script>
 </body>

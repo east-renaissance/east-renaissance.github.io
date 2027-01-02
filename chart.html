@@ -485,6 +485,18 @@
     .stock-title { font-size: var(--fs-h2); }
     .r10-ends > span > b { font-size: var(--fs-caption); }
     .r10-cur-pct { font-size: var(--fs-caption); }
+    /* 2027-01-02 모바일 전수 점검: 보조지표 칩 5개가 360·390px에서도 한 줄에 다 들어오게 축소(잘림 0) · 범례 간격·점 정돈 */
+    #indChips { flex-wrap: nowrap; overflow-x: visible; gap: 4px; }
+    #indChips .chip { font-size: 11px; padding: 0 5px; letter-spacing: -0.02em; }
+    #legend { gap: 2px 12px; margin-top: 7px; align-items: center; }
+    #legend > span { line-height: 1.5; }
+    #legend .dot { flex: none; width: 9px; height: 3px; border-radius: 2px; }
+    #legend .rsi-leg { gap: 4px; }
+    #legend .rsi-leg b, #legend .rsi-leg em { margin-left: 0 !important; }
+  }
+  @media (max-width: 400px) {
+    #indChips .chip { font-size: 10px; padding: 0 4px; }
+    #legend { font-size: 11px; gap: 2px 8px; }
   }
   @media (max-width: 360px) {
     .r10-ends > span > b { font-size: var(--fs-caption); }

@@ -220,7 +220,10 @@
   .mixbar .lab { display: flex; justify-content: space-between; gap: 4px 8px; flex-wrap: wrap; font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); }
   .mixbar .lab b { color: var(--gold-cream); font-weight: 800; }
   .stack { display: flex; height: 28px; border-radius: 8px; overflow: hidden; margin-top: 5px; border: 1px solid rgba(255,255,255,0.08); background: rgba(7,12,24,0.6); }
-  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: var(--fs-caption); font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; }
+  .stack span { display: flex; align-items: center; justify-content: center; min-width: 0; font-size: var(--fs-caption); font-weight: 800; white-space: nowrap; overflow: hidden; letter-spacing: -0.01em; container-type: inline-size; }
+  .stack span .sl { font-style: normal; }
+  /* 세그먼트 칸이 라벨 글자보다 좁으면(모바일) 안쪽 % 라벨을 숨긴다 — 위 .lab 줄에 같은 %가 이미 있다 */
+  @container (max-width: 32px) { .stack span .sl { display: none; } }
   @media (max-width: 620px) { .stack span { font-size: var(--fs-micro-sm); letter-spacing: -0.02em; } }
   .stack .ice { background: linear-gradient(180deg, rgba(232, 236, 244, 0.58), rgba(150, 164, 186, 0.52)); color: #0c1424; }
   .stack .hev { background: linear-gradient(180deg, #e6cf9c, #c9ad6e); color: #17202f; }
@@ -408,12 +411,14 @@
   .crow + .crow { margin-top: 2px; }
   .crow .cn { font-size: var(--body-size); color: #c7d1df; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .crow .cbar { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.065); overflow: hidden; }
-  .crow .cbar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
-  .crow b { font-weight: 800; color: var(--gold-cream); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; font-size: var(--body-size); }
+  .crow .cbar i { display: block; height: 100%; max-width: 100%; border-radius: 999px; background: linear-gradient(90deg, rgba(154, 167, 189, 0.50), rgba(185, 196, 213, 0.82)); }
+  .crow b { font-weight: 800; color: var(--gold-cream); font-variant-numeric: tabular-nums; white-space: normal; text-align: right; line-height: 1.3; word-break: keep-all; font-size: var(--body-size); }
   .crow.me { background: linear-gradient(90deg, rgba(230, 207, 156, 0.14), rgba(230, 207, 156, 0.035)); box-shadow: inset 0 0 0 1px rgba(230, 207, 156, 0.24); }
   .crow.me .cn { color: var(--gold-light); }
   .crow.me .cbar i { background: linear-gradient(90deg, rgba(230, 207, 156, 0.60), #efdcae); box-shadow: 0 0 12px rgba(230, 207, 156, 0.35); }
   .crow.me b { color: var(--gold-cream); }
+  /* 음수 값 막대: 절댓값 최대 기준 정규화(≤100%) + 파랑 구분 색 (2027-01-02 모바일 전수 점검) */
+  .crow.neg .cbar i, .crow.neg.me .cbar i { background: linear-gradient(90deg, rgba(116, 179, 255, 0.40), rgba(116, 179, 255, 0.88)); box-shadow: none; }
   .cmpnote { margin-top: 11px; padding: 8px 12px; border-left: 2px solid rgba(230, 207, 156, 0.42); border-radius: 0 8px 8px 0; background: rgba(7, 12, 24, 0.38); font-size: var(--fs-caption); line-height: 1.6; color: var(--quiet); word-break: keep-all; }
 
   /* ── 해자 · 성장 · 리스크 ── */
@@ -552,6 +557,15 @@
     background: rgba(230, 207, 156, 0.20); border-color: var(--gold-light); color: var(--gold-cream); outline: none;
   }
   .chart-reset:active, .kf-detail-link:active, .toggle-btn:active, .tool-btn:active, .stk-bulk-btn:active, .sd-back-ses:active, .back-link:active, .sd-date:active, .mc-link:active, .study-back:active { transform: scale(0.97); }
+
+  /* ── 2027-01-02 모바일 전수 점검 보정: 목차 가로 스크롤 오른쪽 페이드 힌트 ── */
+  @media (max-width: 919px) {
+    .toc {
+      padding-right: 26px;
+      -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 24px), rgba(0, 0, 0, 0.35) calc(100% - 8px), transparent 100%);
+      mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 24px), rgba(0, 0, 0, 0.35) calc(100% - 8px), transparent 100%);
+    }
+  }
 </style>
 </head>
 <body>
@@ -594,7 +608,7 @@
     <p class="intro">포스코그룹 계열의 글로벌 종합사업회사로, 127개 해외 네트워크를 기반으로 철강·소재 트레이딩과 미얀마·호주 가스전, LNG 터미널·발전, 인도네시아 팜 사업을 운영합니다. 2025년 매출 32조 3,736억 원·영업이익 1조 1,653억 원·당기순이익 6,368억 원, 2026년 1~3분기 매출 27조 604억 원(+10.4%)·영업이익 1조 1,873억 원(+26.8%)·당기순이익 9,264억 원(+83.8%)을 기록했습니다. 에너지와 인도네시아 팜이 이익을 이끌며 1~3분기 영업이익이 이미 2025년 연간을 넘어섰습니다.</p>
     <div class="segs"><span class="seg">에너지 (미얀마·호주 가스전, 발전, LNG 터미널)</span><span class="seg">트레이딩 (철강·소재·구동모터코아)</span><span class="seg">식량·바이오 (인도네시아 팜)</span><span class="seg">기타 (광물·호텔 등)</span></div>
     <div class="blk-h" style="margin-top:16px">2025 · 2026 3분기 품목별 매출 비중</div>
-    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (32조 3,736억)</span><b>철강 70.2% · 식량·소재 17.4% · 에너지 12.3% · 기타 0.1%</b></div><div class="stack"><span style="width:70.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="철강 70.2%">70.2%</span><span style="width:17.4%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="식량·소재 17.4%">17.4%</span><span style="width:12.3%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="에너지 12.3%">12.3%</span><span style="width:0.1%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="기타 0.1%"></span></div></div><div class="row"><div class="lab"><span>2026년 3분기 (9조 268억)</span><b>철강 44.2% · 식량·소재 27.9% · 에너지 16.3% · 기타·조정 11.6%</b></div><div class="stack"><span style="width:44.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="철강 44.2%">44.2%</span><span style="width:27.9%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="식량·소재 27.9%">27.9%</span><span style="width:16.3%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="에너지 16.3%">16.3%</span><span style="width:11.6%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="기타·조정 11.6%">11.6%</span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>철강</span><span><i style="background:rgba(230, 207, 156, 0.72)"></i>식량·소재</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>에너지</span><span><i style="background:#8c764e"></i>기타</span><span><i style="background:rgba(185, 196, 213, 0.55)"></i>기타·조정</span></div></div>
+    <div class="mixbar"><div class="row"><div class="lab"><span>2025년 (32조 3,736억)</span><b>철강 70.2% · 식량·소재 17.4% · 에너지 12.3% · 기타 0.1%</b></div><div class="stack"><span style="width:70.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="철강 70.2%"><i class="sl">70.2%</i></span><span style="width:17.4%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="식량·소재 17.4%"><i class="sl">17.4%</i></span><span style="width:12.3%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="에너지 12.3%"><i class="sl">12.3%</i></span><span style="width:0.1%;background:linear-gradient(180deg, rgba(140, 118, 78, 0.90), rgba(100, 84, 56, 0.88));color:#f3ead6;" title="기타 0.1%"></span></div></div><div class="row"><div class="lab"><span>2026년 3분기 (9조 268억)</span><b>철강 44.2% · 식량·소재 27.9% · 에너지 16.3% · 기타·조정 11.6%</b></div><div class="stack"><span style="width:44.2%;background:linear-gradient(180deg, #e6cf9c, #c9ad6e);color:#17202f;" title="철강 44.2%"><i class="sl">44.2%</i></span><span style="width:27.9%;background:linear-gradient(180deg, rgba(230, 207, 156, 0.84), rgba(166, 140, 90, 0.72));color:#17202f;" title="식량·소재 27.9%"><i class="sl">27.9%</i></span><span style="width:16.3%;background:linear-gradient(180deg, rgba(232, 236, 244, 0.70), rgba(150, 164, 186, 0.58));color:#0c1424;" title="에너지 16.3%"><i class="sl">16.3%</i></span><span style="width:11.6%;background:linear-gradient(180deg, rgba(185, 196, 213, 0.64), rgba(120, 134, 156, 0.55));color:#101828;" title="기타·조정 11.6%"><i class="sl">11.6%</i></span></div></div><div class="mixlegend"><span><i style="background:#e6cf9c"></i>철강</span><span><i style="background:rgba(230, 207, 156, 0.72)"></i>식량·소재</span><span><i style="background:rgba(232, 236, 244, 0.62)"></i>에너지</span><span><i style="background:#8c764e"></i>기타</span><span><i style="background:rgba(185, 196, 213, 0.55)"></i>기타·조정</span></div></div>
     <div class="note">2025년 사업보고서의 품목별 순매출 비중(철강 70.2%·식량/소재 17.4%·에너지 12.3%·기타 0.1%)과 2026년 3분기 IR의 사업부문별 매출(철강 3조 9,934억·소재바이오 2조 4,412억·에너지 1조 4,720억·구동모터코아 753억)을 전사 매출 9조 268억 원 기준으로 계산한 비중입니다. 3분기 식량·소재는 소재바이오(2조 4,412억)와 구동모터코아(753억) 합계이며, 인도네시아 팜 매출 2,784억 원은 소재바이오에 포함된 것으로 보아 합산했습니다. 3분기 기타·조정 11.6%는 공시된 4개 사업 매출 합계(7조 9,819억 원)와 전사 매출의 차이입니다.</div>
   </section>
 
