@@ -263,6 +263,19 @@
     .src { line-height: 2.62; }
     .src a { display: inline-block; padding: 7px 1px; line-height: 1.4; }
   }
+  /* 2027-01-02 모바일(≤560px) 전 분기 변동 목록(.mlist): 1줄 칼정렬 — 티커 60px 고정열 · 종목명 1줄 말줄임 · 변화·비중 우측 끝 정렬 (데스크톱 >560px 기존 모양 유지) */
+  @media (max-width: 560px) {
+    .mlist { gap: 1px; }
+    .mlist li { display: grid; grid-template-columns: 60px minmax(0, 1fr) auto; flex-wrap: nowrap; align-items: center;
+      column-gap: 6px; row-gap: 0; padding: 5px 0; font-size: 13px; line-height: 1.35; }
+    .mlist:not(:has(.tkr)) li { grid-template-columns: minmax(0, 1fr) auto; }
+    .mlist .tkr { grid-column: 1; justify-self: start; font-size: 10.5px; padding: 1px 3px; letter-spacing: 0; line-height: 1.35; border-radius: 5px; }
+    .mlist .mn { grid-column: 2; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 13px; }
+    .mlist .mv { grid-column: 3; justify-self: end; margin-left: 0; text-align: right; font-size: var(--fs-caption); font-weight: 700;
+      white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .mlist:not(:has(.tkr)) .mn { grid-column: 1; }
+    .mlist:not(:has(.tkr)) .mv { grid-column: 2; }
+  }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
   @media (max-width: 640px) { :root { --fs-h2: 20px; } }
 
