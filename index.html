@@ -32,7 +32,7 @@
     --radius-sm: 12px;
     --shadow: 0 12px 32px rgba(2, 6, 16, 0.28);
     --header-h: 58px;
-    /* 타이포그래피 5단계 스케일 (2027-01-02 전 사이트 통일) */
+    /* 타이포그래피 토큰 (2027-01-02 전 사이트 통일: 기본 5단계 + 기능 예외 최소 토큰) */
     --gold-cream: #f6ecd3;
     --fs-h1: clamp(26px, 4.4vw, 38px);
     --fs-h2: 22px;
@@ -40,6 +40,13 @@
     --body-size: 14px;
     --body-lh: 1.65;
     --fs-caption: 12px;
+    --fs-brand: 17px;
+    --fs-num: 28px;
+    --fs-kpi: 24px;
+    --fs-stat: clamp(14px, 2.6vw, 16px);
+    --fs-micro-lg: 11.5px;
+    --fs-micro: 11px;
+    --fs-micro-sm: 10.5px;
   }
   * { box-sizing: border-box; }
   html {
@@ -91,7 +98,7 @@
     flex: 0 0 auto; width: 32px; height: 32px; border-radius: 9px;
     display: grid; place-items: center;
     border: 1px solid rgba(230, 207, 156, 0.75); color: var(--gold-light);
-    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 17px; line-height: 1;
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: var(--fs-brand); line-height: 1;
     background: linear-gradient(145deg, rgba(230, 207, 156, 0.22), rgba(230, 207, 156, 0.03));
   }
   .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
@@ -130,7 +137,7 @@
   .hero { padding: 52px 0 8px; }
   .eyebrow {
     margin: 0 0 10px; font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.18em;
-    text-transform: uppercase; color: var(--gold);
+    line-height: 1.65; text-transform: uppercase; color: var(--gold);
   }
   .hero h1 {
     margin: 0; font-size: var(--fs-h1); line-height: 1.22; font-weight: 800;
@@ -264,7 +271,7 @@
     padding: 9px 0; border-bottom: 1px solid var(--line-soft);
   }
   .mname { font-size: var(--body-size); color: var(--muted); }
-  .mval { font-size: 16.5px; font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; }
+  .mval { font-size: var(--fs-h3); font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; }
 
   .block-label {
     display: flex; align-items: center; gap: 9px;
@@ -350,7 +357,7 @@
   .spot-stats { margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
   .spot-stat { padding: 9px 11px; border-radius: var(--radius-sm); background: rgba(7, 12, 24, 0.55); border: 1px solid var(--line-soft); min-width: 0; }
   .spot-stat .k { display: block; font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.05em; color: var(--faint); }
-  .spot-stat .v { display: block; font-size: clamp(14px, 2.6vw, 17px); font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; white-space: nowrap; }
+  .spot-stat .v { display: block; font-size: var(--fs-stat); font-weight: 800; letter-spacing: -0.01em; color: #f4f6fb; white-space: nowrap; }
   .spot-cols { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .spot-label { margin: 0 0 7px; font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.06em; color: var(--gold); }
   .spot-label span { font-weight: 600; letter-spacing: 0; color: var(--faint); margin-left: 4px; }
@@ -496,7 +503,7 @@
   }
   .sp-kpi .k { display: block; font-size: var(--fs-caption); font-weight: 700; letter-spacing: 0.02em; color: var(--muted); }
   .sp-kpi .v {
-    display: block; margin-top: 3px; font-size: clamp(17px, 3.6vw, 21px); font-weight: 800;
+    display: block; margin-top: 3px; font-size: var(--fs-kpi); font-weight: 800;
     letter-spacing: -0.02em; line-height: 1.2; color: var(--gold-light); white-space: nowrap;
   }
   .sp-kpi .s { display: block; margin-top: 3px; font-size: var(--fs-caption); line-height: 1.5; color: var(--faint); }
@@ -598,7 +605,7 @@
   .visit-pill .vp-k { display: inline-flex; align-items: center; gap: 5px; font-size: var(--fs-caption); font-weight: 600; letter-spacing: 0.12em; color: #b6bccb; white-space: nowrap; }
   .visit-pill .vp-dot { width: 6px; height: 6px; border-radius: 50%; background: #e6cf9c; box-shadow: 0 0 0 2px rgba(230, 207, 156, 0.12), 0 0 8px rgba(230, 207, 156, 0.85); }
   .visit-pill .vp-sep { width: 1px; margin: 2px 0; background: linear-gradient(180deg, rgba(230, 207, 156, 0), rgba(230, 207, 156, 0.38) 18%, rgba(230, 207, 156, 0.38) 82%, rgba(230, 207, 156, 0)); }
-  .visit-pill b { font-size: 15px; font-weight: 700; letter-spacing: 0.01em; color: #ffffff; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .visit-pill b { font-size: var(--fs-h3); font-weight: 700; letter-spacing: 0.01em; color: #ffffff; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .visit-pill #visit-total { color: #e6cf9c; }
 
   /* ── Responsive ── */
@@ -612,17 +619,18 @@
   }
   /* 모바일 헤더 3단: 1단 로고 / 2단 페이지 탭(홈·종목분석·13F·스터디) / 3단 섹션 탭(분위기·마감·섹터·13F) */
   @media (max-width: 919px) {
-    :root { --header-h: 121px; }
+    :root { --header-h: 123px; --fs-brand: 15px; }
     .site-header .wrap {
       grid-template-columns: minmax(0, 1fr);
       grid-template-areas: "brand" "pages" "sections";
       column-gap: 0; row-gap: 0;
       min-height: 0;
-      padding: 0 12px;
+      padding: 0 20px;
     }
+    .hero { padding-top: 20px; }
     .brand { grid-area: brand; padding: 8px 0 4px; gap: 8px; }
     .brand-tag { display: none; }
-    .brand-mark { width: 28px; height: 28px; font-size: 15px; border-radius: 8px; }
+    .brand-mark { width: 28px; height: 28px; font-size: var(--fs-brand); border-radius: 8px; }
     .brand-name { font-size: var(--fs-h3); letter-spacing: 0.01em; }
     .site-nav, .page-nav {
       margin-left: 0; justify-content: space-between;
@@ -636,15 +644,14 @@
   }
   @media (max-width: 560px) {
     .wrap { padding: 0 16px; }
+    .site-header .wrap { padding: 0 16px; }
     .brand { min-width: 0; }
-    .hero { padding: 40px 0 4px; }
+    .hero { padding-bottom: 4px; }
     .section, .spot13f { padding-top: 46px; }
     .pill { font-size: var(--fs-caption); }
   }
   @media (max-width: 430px) {
-    .site-header .wrap { padding: 0 10px; }
     .brand { gap: 7px; }
-    .brand-mark { width: 26px; height: 26px; font-size: 14px; }
   }
   @media (max-width: 480px) {
     .metric-groups { gap: 13px; }
@@ -656,7 +663,7 @@
     .market-card, .sector-card { padding: 18px 16px 16px; }
     .spot-card { padding: 18px 15px 16px; }
     .mood-card { padding: 18px 16px 16px; }
-    .mval { font-size: 15.5px; }
+    .mval { font-size: var(--fs-h3); }
     .spot-stats { gap: 6px; }
     .spot-tbl th, .spot-tbl td { padding-left: 5px; padding-right: 5px; }
     .spot-tbl-top5 .c-rank { width: 30px; }
@@ -709,15 +716,15 @@
       position: relative; display: grid; grid-template-columns: minmax(0, 1fr);
       align-content: center; row-gap: 2px; column-gap: 0;
       width: 100%; min-width: 0; padding: 6px 8px; border-radius: 9px;
-      font-size: 11.5px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em;
+      font-size: var(--fs-micro-lg); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em;
     }
     .tickers li .tkr-val {
       grid-column: 1; grid-row: 2;
-      font-size: 10.5px; font-weight: 600; line-height: 1.25; letter-spacing: 0; white-space: nowrap;
+      font-size: var(--fs-micro-sm); font-weight: 600; line-height: 1.25; letter-spacing: 0; white-space: nowrap;
     }
     .tickers li .chg {
       position: absolute; right: 8px; bottom: 6px;
-      font-size: 10.5px; font-weight: 700; line-height: 1.25; padding: 1px 5px;
+      font-size: var(--fs-micro-sm); font-weight: 700; line-height: 1.25; padding: 1px 5px;
     }
   }
 </style>
