@@ -327,12 +327,15 @@
   }
   @media (max-width: 480px) {
     .spot-tbl th, .spot-tbl td { padding-left: 5px; padding-right: 5px; }
+    .spot-tbl th { letter-spacing: 0; }
     .spot-tbl-top5 .c-rank { width: 30px; }
-    .spot-tbl-top5 .w-pct { width: 62px; }
-    .spot-tbl-top5 .w-chg { width: 72px; }
+    .spot-tbl-top5 .w-pct { width: 64px; }
+    .spot-tbl-top5 .w-chg { width: 74px; }
     .spot-tbl-moves .w-type { width: 46px; }
-    .spot-tbl-moves .w-pct { width: 52px; }
-    .spot-tbl-moves .w-chg { width: 70px; }
+    .spot-tbl-moves .w-pct { width: 58px; }
+    .spot-tbl-moves .w-chg { width: 74px; }
+    /* 2027-01-02 모바일 390/360: 변동 표의 비중(%)·증감률이 고정 열 폭을 넘던 문제 — 12px 캡션 토큰으로 조정 */
+    .spot-tbl.spot-tbl-moves .spot-pct, .spot-tbl.spot-tbl-moves .spot-delta { font-size: var(--fs-caption); }
     .spot-tbl .spot-tag { font-size: var(--fs-caption); padding: 1px 5px; }
     .spot-stat, .stat { padding: 8px 9px; }
   }
@@ -348,6 +351,17 @@
     .spot-block:last-child > * { grid-column: 2; }
     .spot-tblbox { display: grid; }
     .spot-tbl { height: 100%; }
+  }
+  /* 2027-01-02 모바일(≤560px) 상세 보기 Top 10: 비중(%)이 평가액과 겹치고 종목명이 눌리던 그리드 재배치
+     (데스크톱 >560px의 2행 num/name/chg · num/bar/val 대칭 레이아웃은 그대로 유지) */
+  @media (max-width: 560px) {
+    .hrow { grid-template-columns: 22px minmax(0, 1fr) auto;
+      grid-template-areas: "num name chg" "num bar bar" "num val val"; row-gap: 4px; padding: 8px 10px 8px 8px; }
+    .hnum { padding-top: 2px; }
+    .hbarwrap { grid-area: bar; }
+    .hpct { flex: 0 0 auto; min-width: 46px; }
+    .hchg { grid-area: chg; align-self: start; }
+    .hval { grid-area: val; justify-self: start; font-size: var(--fs-caption); line-height: 1.45; white-space: normal; }
   }
 
   /* ── 컨트롤 통일 규격 (2027-01-02): 2) 세그먼트 · 3) 필터 칩 · 4) 보조 버튼 ── */
