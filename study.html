@@ -1411,7 +1411,7 @@
   const mktTabLabel = m => (m === 'KR' ? '한국' : '미국');
   const ROUND_BY_DATE = {};
   SESSIONS.forEach(se => { ROUND_BY_DATE[se.date] = se.round; });
-  const roundLabel = d => (ROUND_BY_DATE[d] ? ROUND_BY_DATE[d] + '회 · ' + d : d);
+  const roundLabel = d => (ROUND_BY_DATE[d] ? ROUND_BY_DATE[d] + '회' : d); // 종목 탭은 회차만 표시(날짜 제외)
   const dateShort = d => d.slice(5, 7) + '/' + d.slice(8, 10);
   if (mktGroup((byKey[state.stockKey] || {}).market || '') !== state.mkt) {
     const fk = STOCKS.find(s => mktGroup(s.market) === state.mkt) || STOCKS[0];
@@ -1490,7 +1490,7 @@
       const more = s.sessions.length > 1 ? '<span class="si-more"> · 외 ' + (s.sessions.length - 1) + '회</span>' : '';
       const tag = s.core ? '<span class="si-tag core">핵심</span>' : '<span class="si-tag men">언급</span>';
       const sub = s.latest
-        ? tag + '<span class="si-round">' + s.latest_round + '회</span> · ' + esc(s.latest) + more
+        ? tag + '<span class="si-round">' + s.latest_round + '회</span>' + more
         : tag + esc(mktLabel(s.market));
       return '<button type="button" class="stk-item' + act + '" data-key="' + esc(s.key) + '" aria-pressed="' + (s.key === state.stockKey ? 'true' : 'false') + '">'
         + '<span class="si-row"><span class="si-name">' + esc(s.name) + '</span><span class="si-tkr">' + esc(s.ticker || '미상장') + '</span></span>'
@@ -2831,7 +2831,7 @@
     const hasChart = s.chartStatus === 'ok' && !!s.chart;
     const d = hasChart ? (chartCache[s.chart] || null) : null;
     const dates = s.sessions.slice().sort().reverse();
-    const dateChips = dates.map(dt => '<button type="button" class="sd-date" data-date="' + esc(dt) + '" title="스터디 내용 탭에서 이 회차 보기"><span class="sd-date-r">' + (ROUND_BY_DATE[dt] || '') + '회</span> · ' + esc(dt) + '</button>').join('');
+    const dateChips = dates.map(dt => '<button type="button" class="sd-date" data-date="' + esc(dt) + '" title="스터디 내용 탭에서 이 회차 보기"><span class="sd-date-r">' + (ROUND_BY_DATE[dt] || '') + '회</span></button>').join('');
     const backPill = state.fromSession ? '<div class="sd-back-wrap"><button type="button" class="sd-back-ses" id="sdBackSes">← 스터디 내용(' + esc(roundLabel(state.fromSession)) + ')으로 돌아가기</button></div>' : '';
 
     let cur = 'KRW', f = null, gold = false, stats = null;
