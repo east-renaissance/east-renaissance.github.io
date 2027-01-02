@@ -886,6 +886,41 @@
   table.kf-tbl tbody tr:last-child td { border-bottom: 0; }
   table.kf-tbl td.est, table.kf-tbl th.est { color: var(--quiet); }
   table.kf-tbl td.dim { color: var(--faint); }
+  /* 재무 추이 표 1안(모바일 초압축 7개년) — 640px 이하에서만 적용, 데스크톱(>640px)은 기존 표 그대로 */
+  .kf-m-unit { display: none; }
+  #kfHist .v-m, #kfHist .lbl-m { display: none; }
+  @media (max-width: 640px) {
+    .kf-m-unit { display: block; margin: 7px 2px 0; font-size: 11px; font-weight: 600; color: var(--quiet); line-height: 1.4; letter-spacing: -0.01em; }
+    #kfHist { min-width: 0 !important; width: 100% !important; table-layout: fixed; font-size: 10px; letter-spacing: -0.02em; }
+    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 44px; }
+    #kfHist th, #kfHist td { padding: 6px 2px; }
+    #kfHist th:first-child, #kfHist td:first-child { padding-left: 6px; padding-right: 2px; }
+    #kfHist thead th { font-size: 10px; letter-spacing: -0.01em; }
+    #kfHist .v-d, #kfHist .lbl-d { display: none; }
+    #kfHist .v-m { display: inline; }
+    #kfHist .lbl-m { display: inline; }
+    #kfHist .v-m.xs { font-size: 8.8px; letter-spacing: -0.04em; }
+    .kf-tblwrap { overflow-x: hidden; }
+  }
+  @media (min-width: 561px) and (max-width: 640px) {
+    #kfHist { font-size: 11.5px; }
+    #kfHist thead th { font-size: 11px; }
+    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 58px; }
+  }
+  @media (max-width: 380px) {
+    #kfHist { font-size: 9.6px; }
+    #kfHist thead th { font-size: 9.6px; }
+    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 42px; }
+    #kfHist th, #kfHist td { padding: 6px 1.5px; }
+    #kfHist th:first-child, #kfHist td:first-child { padding-left: 5px; padding-right: 1px; }
+    #kfHist .v-m.xs { font-size: 8.4px; }
+  }
+  @media (max-width: 345px) {
+    #kfHist { font-size: 8.9px; }
+    #kfHist thead th { font-size: 8.9px; }
+    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 38px; }
+    #kfHist .v-m.xs { font-size: 7.8px; }
+  }
   @media (max-width: 559px) {
     .kf-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .kf-sec { padding: 11px 10px; }
@@ -1018,6 +1053,7 @@
                 <svg id="kfChart" viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid meet" aria-label="연간 추이 그래프"></svg>
                 <div class="kf-legend" id="kfChartLegend"></div>
               </div>
+              <div class="kf-m-unit" id="kfMUnit">단위: 조원 · 1천억 미만 억원 (배당: 원, 비율: %)</div>
               <div class="kf-tblwrap"><table class="kf-tbl" id="kfHist"></table></div>
             </div></div>
             <div class="kf-note" id="kfHistNote"></div>
@@ -1866,6 +1902,34 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const s = (txt > 0 ? '+' : '') + txt.toFixed(1) + '%';
     return { cls: txt > 0 ? 'cpos' : (txt < 0 ? 'cneg' : 'dim'), html: s };
   }
+  // 모바일(≤640px) 1안 초압축 7개년 표기 — 데스크톱 값(.v-d)과 별도 span으로 렌더해 CSS 미디어쿼리만으로 전환
+  function kfMAmt(v) {  // 억원 입력 → 1천억 미만 '억', 그 이상 '조' 소수 1자리
+    if (v == null || isNaN(v)) return '-';
+    if (v === 0) return '0.0';
+    if (Math.abs(v) < 1000) { const r = Math.round(v); return (r === 0 ? 0 : r).toLocaleString('ko-KR') + '억'; }
+    return (v / 10000).toLocaleString('ko-KR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  }
+  function kfMPct(v, unit) {  // 100 미만 1자리 소수, 100 이상 정수
+    if (v == null || isNaN(v)) return '-';
+    const s = Math.abs(v) < 0.05 ? '0.0' : (Math.abs(v) >= 100 ? String(Math.round(v)) : v.toFixed(1));
+    return s + (unit ? '%' : '');
+  }
+  function kfMGrowth(txt) {
+    if (txt == null) return '-';
+    if (typeof txt === 'string') return txt === '흑자전환' ? '흑전' : (txt === '적자전환' ? '적전' : '적지');
+    const r = Math.round(txt);
+    if (r === 0) return '0%';
+    return (r > 0 ? '+' : '') + r + '%';
+  }
+  function kfMDps(v) {
+    if (v == null || isNaN(v)) return '-';
+    if (v >= 10000) return (v / 10000).toLocaleString('ko-KR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '만';
+    return kfNum(v, 0);
+  }
+  function kfCell2(d, m, cls) {
+    const xs = String(m).length >= 6 ? ' xs' : '';
+    return `<td class="${cls}"><span class="v-d">${d}</span><span class="v-m${xs}">${m}</span></td>`;
+  }
 
   // 금색 하이라이트 2단계: 낮을수록 좋은 지표(PER·PBR) — 0 이하/결측은 기본 톤
   function kfTierLow(v, hi2, hi1) {
@@ -1997,32 +2061,32 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const opm = h.rev.map((r, i) => (r && h.op[i] != null) ? h.op[i] / r * 100 : null);
     const revG = h.rev.map((v, i) => i === 0 ? null : kfYoy(v, h.rev[i - 1]));
     const opG = h.op.map((v, i) => i === 0 ? null : kfYoy(v, h.op[i - 1]));
-    const rowEok = (label, arr, kind) => `<tr><td>${label}</td>` + arr.map((v, i) => {
+    const rowEok = (ld, lm, arr, kind) => `<tr><td><span class="lbl-d">${ld}</span><span class="lbl-m">${lm}</span></td>` + arr.map((v, i) => {
       const isLast = i === arr.length - 1;
       let cls = isLast ? 'est' : (v == null ? 'dim' : '');
       if (kind && v != null && !isLast) cls = cfCls(kind, v);
-      return `<td class="${cls}">${v == null ? '-' : kfEok(v)}</td>`;
+      return kfCell2(v == null ? '-' : kfEok(v), v == null ? '-' : kfMAmt(v), cls);
     }).join('') + '</tr>';
-    const rowPct = (label, arr, signed) => `<tr><td>${label}</td>` + arr.map((v, i) => {
+    const rowPct = (ld, lm, arr, signed, unit) => `<tr><td><span class="lbl-d">${ld}</span><span class="lbl-m">${lm}</span></td>` + arr.map((v, i) => {
       const isLast = i === arr.length - 1;
-      if (v == null) return `<td class="${isLast ? 'est' : 'dim'}">-</td>`;
-      if (signed) { const g = kfGrowthCell(v); const cls = isLast ? 'est' : g.cls; return `<td class="${cls}">${g.html}</td>`; }
+      if (v == null) return kfCell2('-', '-', isLast ? 'est' : 'dim');
+      if (signed) { const g = kfGrowthCell(v); const cls = isLast ? 'est' : g.cls; return kfCell2(g.html, kfMGrowth(v), cls); }
       const cls = isLast ? 'est' : (v < 0 ? 'neg' : '');
-      return `<td class="${cls}">${v.toFixed(1)}%</td>`;
+      return kfCell2(v.toFixed(1) + '%', kfMPct(v, unit), cls);
     }).join('') + '</tr>';
-    const rowDps = `<tr><td>주당배당금</td>` + h.dps.map((v, i) => `<td class="${i === h.dps.length - 1 ? 'est' : (v == null ? 'dim' : '')}">${v == null ? '-' : kfNum(v, 0) + '원'}</td>`).join('') + '</tr>';
-    const rowRoe = `<tr><td>ROE</td>` + h.roe.map((v, i) => `<td class="${i === h.roe.length - 1 ? 'est' : (v == null ? 'dim' : (v < 0 ? 'neg' : ''))}">${v == null ? '-' : v.toFixed(1) + '%'}</td>`).join('') + '</tr>';
+    const rowDps = `<tr><td><span class="lbl-d">주당배당금</span><span class="lbl-m">배당</span></td>` + h.dps.map((v, i) => kfCell2(v == null ? '-' : kfNum(v, 0) + '원', v == null ? '-' : kfMDps(v), i === h.dps.length - 1 ? 'est' : (v == null ? 'dim' : ''))).join('') + '</tr>';
+    const rowRoe = `<tr><td><span class="lbl-d">ROE</span><span class="lbl-m">ROE</span></td>` + h.roe.map((v, i) => kfCell2(v == null ? '-' : v.toFixed(1) + '%', v == null ? '-' : kfMPct(v, false), i === h.roe.length - 1 ? 'est' : (v == null ? 'dim' : (v < 0 ? 'neg' : '')))).join('') + '</tr>';
     const debtArr = h.debt_ratio || [];
-    const rowDebt = `<tr><td>부채비율</td>` + yrs.map((y, i) => {
+    const rowDebt = `<tr><td><span class="lbl-d">부채비율</span><span class="lbl-m">부채%</span></td>` + yrs.map((y, i) => {
       const v = debtArr[i];
       const isLast = i === yrs.length - 1;
-      return `<td class="${isLast ? 'est' : (v == null ? 'dim' : '')}">${v == null ? '-' : v.toFixed(1) + '%'}</td>`;
+      return kfCell2(v == null ? '-' : v.toFixed(1) + '%', v == null ? '-' : kfMPct(v, false), isLast ? 'est' : (v == null ? 'dim' : ''));
     }).join('') + '</tr>';
-    tbl.innerHTML = `<thead><tr><th>지표</th>${yrs.map((y, i) => `<th class="${i === yrs.length - 1 ? 'est' : ''}">${y}</th>`).join('')}</tr></thead><tbody>`
-      + rowEok('매출액', h.rev) + rowEok('영업이익', h.op) + rowEok('영업활동 (OCF)', h.ocf, 'ocf')
-      + rowEok('투자활동 (ICF)', h.icf, 'icf') + rowEok('재무활동 (CFF)', h.cff, 'cff')
-      + rowEok('잉여현금 (FCF)', h.fcf, 'fcf')
-      + rowPct('영업이익률', opm, false) + rowPct('매출증가율', revG, true) + rowPct('영업이익 증가율', opG, true)
+    tbl.innerHTML = `<thead><tr><th><span class="lbl-d">지표</span><span class="lbl-m">항목</span></th>${yrs.map((y, i) => `<th class="${i === yrs.length - 1 ? 'est' : ''}"><span class="lbl-d">${y}</span><span class="lbl-m">${y === '2026(E)' ? '26E' : y.slice(-2)}</span></th>`).join('')}</tr></thead><tbody>`
+      + rowEok('매출액', '매출', h.rev) + rowEok('영업이익', '영익', h.op) + rowEok('영업활동 (OCF)', 'OCF', h.ocf, 'ocf')
+      + rowEok('투자활동 (ICF)', 'ICF', h.icf, 'icf') + rowEok('재무활동 (CFF)', 'CFF', h.cff, 'cff')
+      + rowEok('잉여현금 (FCF)', 'FCF', h.fcf, 'fcf')
+      + rowPct('영업이익률', '영익률', opm, false, true) + rowPct('매출증가율', '매출↑', revG, true) + rowPct('영업이익 증가율', '영익↑', opG, true)
       + rowDps + rowRoe + rowDebt + '</tbody>';
     const fcfMissing = h.fcf.slice(0, -1).some(v => v == null);
     note.innerHTML = (isPref ? '우선주는 발행 기업(보통주)의 연결 실적과 보통주 주당배당금으로 표시합니다(위 평가지표의 주당배당금·배당수익률은 우선주 기준). ' : '')
@@ -2085,6 +2149,8 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     // 표 기준 좌표계 — 데스크톱은 논리 폭 1000, 모바일은 실제 픽셀 폭(글자 축소 방지)
     const kfSvgW = svg.getBoundingClientRect().width;
     const mob = kfSvgW > 0 && kfSvgW < 560;
+    // ≤640px 초압축 표에서는 연도 열이 좁아져 Y축 눈금 라벨 공간도 좁아진다 — 라벨이 왼쪽 밖으로 잘리지 않게 보정
+    const compact = mob && !!(window.matchMedia && window.matchMedia('(max-width: 640px)').matches);
     const W = mob ? Math.round(kfSvgW) : 1000;
     const cx = [], cw = [];
     for (let i = 0; i < n; i++) {
@@ -2095,7 +2161,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const fw = ths[0].getBoundingClientRect().width;
     const H = mob ? 276 : 420, padT = mob ? 24 : 30, padB = mob ? 30 : 46;
     const plotH = H - padT - padB;
-    const fsAx = mob ? 11 : 14, fsYr = mob ? 11 : 20, yrDy = mob ? 10 : 12;
+    const fsAx = mob ? (compact ? 10 : 11) : 14, fsYr = mob ? 11 : 20, yrDy = mob ? 10 : 12;
     const lwOuter = mob ? 4 : (5 * 1000 / tr.width), lwInner = mob ? 1.7 : (2 * 1000 / tr.width);
     const dotR = mob ? 3.8 : 6, dotSw = mob ? 2 : 3, haloR = mob ? 8.5 : 13;
     const d = kfSeriesData(h, kfTab);
@@ -2132,7 +2198,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const pushT = v => { if (!ticks.some(t => Math.abs(t - v) < 1e-9)) ticks.push(v); };
     pushT(bmax); pushT((bmax + bmin) / 2); pushT(bmin);
     const axFmt = v => (Math.abs(v) < 1e-9) ? '0' : (d.pct ? (Math.round(v) + '%') : kfEok(v));
-    const xLab = Math.max(10, ((fw - 12) / tr.width) * W);
+    const xLab = compact ? Math.max(10, ((fw - 4) / tr.width) * W) : Math.max(10, ((fw - 12) / tr.width) * W);
     const xL = (cx[0] - cw[0] / 2).toFixed(1), xR = (cx[n - 1] + cw[n - 1] / 2).toFixed(1);
     ticks.forEach(v => {
       const yy = yB(v);
