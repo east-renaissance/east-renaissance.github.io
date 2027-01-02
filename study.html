@@ -1149,6 +1149,11 @@
     #indChips .chip { font-size: 10px; padding: 0 4px; }
     #legend { font-size: 11px; gap: 2px 8px; }
   }
+  /* study는 좌우 여백이 chart.html보다 6px 좁아 360px에서도 칩 5개가 컨테이너 안에 완전히 들어오도록 추가 보정 */
+  @media (max-width: 380px) {
+    #indChips { gap: 3px; }
+    #indChips .chip { padding: 0 3px; }
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { transition: none !important; animation: none !important; }
