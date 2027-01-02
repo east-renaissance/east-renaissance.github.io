@@ -781,24 +781,24 @@
   table.kf-biz-tbl tbody tr:last-child td { border-bottom: 0; }
   table.kf-biz-tbl thead th { font-size: var(--fs-caption); font-weight: 700; color: var(--quiet); text-align: right; background: rgba(7, 12, 24, 0.72); border-bottom: 1px solid var(--line-soft); white-space: nowrap; }
   table.kf-biz-tbl thead th:first-child { text-align: left; color: var(--gold-light); }
-  table.kf-biz-tbl tbody td.seg { text-align: left; font-size: var(--body-size); font-weight: 700; line-height: 1.45; color: #e8edf6; word-break: keep-all; overflow-wrap: anywhere; }
+  table.kf-biz-tbl tbody td.kf-biz-seg { text-align: left; font-size: var(--body-size); font-weight: 700; line-height: 1.45; color: #e8edf6; word-break: keep-all; overflow-wrap: anywhere; }
   .kf-biz-seg-sub { display: block; margin-top: 1px; font-size: var(--fs-caption); font-weight: 600; color: var(--quiet); line-height: 1.4; }
-  table.kf-biz-tbl tbody td.num { text-align: right; white-space: nowrap; font-size: var(--body-size); font-weight: 800; line-height: 1.45; color: var(--gold-cream); letter-spacing: -0.01em; }
-  table.kf-biz-tbl tbody td.num .kf-biz-sub { display: block; margin-top: 1px; font-size: var(--fs-caption); font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; white-space: normal; word-break: keep-all; }
-  table.kf-biz-tbl tbody td.num.na { color: var(--faint); font-weight: 600; }
-  table.kf-biz-tbl tbody td.num.neg { color: var(--down); }
+  table.kf-biz-tbl tbody td.kf-biz-val { text-align: right; white-space: nowrap; font-size: var(--body-size); font-weight: 800; line-height: 1.45; color: var(--gold-cream); letter-spacing: -0.01em; }
+  table.kf-biz-tbl tbody td.kf-biz-val .kf-biz-sub { display: block; margin-top: 1px; font-size: var(--fs-caption); font-weight: 600; color: var(--quiet); letter-spacing: 0; line-height: 1.4; white-space: normal; word-break: keep-all; }
+  table.kf-biz-tbl tbody td.kf-biz-val.kf-biz-na { color: var(--faint); font-weight: 600; }
+  table.kf-biz-tbl tbody td.kf-biz-val.kf-biz-neg { color: var(--down); }
   .kf-biz-note { margin: 7px 2px 0; font-size: var(--fs-caption); line-height: 1.55; color: var(--faint); word-break: keep-all; }
   @media (max-width: 560px) {
     .kf-biz-basis { margin: 0 1px 5px; font-size: var(--fs-micro-lg); line-height: 1.5; }
     table.kf-biz-tbl col.c-val { width: 76px; }
     table.kf-biz-tbl th, table.kf-biz-tbl td { padding: 7px 5px; }
     table.kf-biz-tbl thead th { font-size: var(--fs-micro); line-height: 1.3; white-space: normal; }
-    table.kf-biz-tbl thead th:first-child, table.kf-biz-tbl tbody td.seg { padding-left: 8px; padding-right: 6px; }
-    table.kf-biz-tbl thead th:last-child, table.kf-biz-tbl tbody td.num:last-child { padding-right: 7px; }
-    table.kf-biz-tbl tbody td.seg { font-size: var(--fs-caption); line-height: 1.4; }
+    table.kf-biz-tbl thead th:first-child, table.kf-biz-tbl tbody td.kf-biz-seg { padding-left: 8px; padding-right: 6px; }
+    table.kf-biz-tbl thead th:last-child, table.kf-biz-tbl tbody td.kf-biz-val:last-child { padding-right: 7px; }
+    table.kf-biz-tbl tbody td.kf-biz-seg { font-size: var(--fs-caption); line-height: 1.4; }
     .kf-biz-seg-sub { font-size: var(--fs-micro); font-weight: 500; line-height: 1.35; }
-    table.kf-biz-tbl tbody td.num { font-size: var(--fs-caption); line-height: 1.4; }
-    table.kf-biz-tbl tbody td.num .kf-biz-sub { font-size: var(--fs-micro-sm); line-height: 1.35; }
+    table.kf-biz-tbl tbody td.kf-biz-val { font-size: var(--fs-caption); line-height: 1.4; }
+    table.kf-biz-tbl tbody td.kf-biz-val .kf-biz-sub { font-size: var(--fs-micro-sm); line-height: 1.35; }
     .kf-biz-note { margin: 6px 1px 0; font-size: var(--fs-micro); line-height: 1.5; }
   }
 
@@ -2170,11 +2170,11 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
   // 사업분야별 매출·영업이익 기여도 표 (우선주는 발행기업 m.co 기준)
   function kfBizCellHTML(v) {
     const t = String(v == null ? '' : v).trim();
-    if (!t || t === '비공개') return `<td class="num na">${t || '비공개'}</td>`;
+    if (!t || t === '비공개') return `<td class="kf-biz-val kf-biz-na">${t || '비공개'}</td>`;
     const mm = t.match(/^([+-]?\d+(?:\.\d+)?%)\s*(.*)$/);
-    if (!mm) return `<td class="num na">${t}</td>`;
+    if (!mm) return `<td class="kf-biz-val kf-biz-na">${t}</td>`;
     const num = parseFloat(mm[1]);
-    const cls = 'num' + (num < 0 ? ' neg' : '');
+    const cls = 'kf-biz-val' + (num < 0 ? ' kf-biz-neg' : '');
     return `<td class="${cls}">${mm[1]}${mm[2] ? `<span class="kf-biz-sub">${mm[2]}</span>` : ''}</td>`;
   }
   function kfBizSegHTML(seg) {
@@ -2188,7 +2188,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     return `<div class="kf-biz-basis"><b>기준</b>${d.basis || ''}</div>`
       + `<div class="kf-biz-tblwrap"><table class="kf-biz-tbl"><colgroup><col class="c-seg"><col class="c-val"><col class="c-val"></colgroup>`
       + `<thead><tr><th>사업부문</th><th>매출 기여도</th><th>영업이익 기여도</th></tr></thead><tbody>`
-      + d.rows.map(r => `<tr><td class="seg">${kfBizSegHTML(r.seg)}</td>${kfBizCellHTML(r.rev_pct)}${kfBizCellHTML(r.op_pct)}</tr>`).join('')
+      + d.rows.map(r => `<tr><td class="kf-biz-seg">${kfBizSegHTML(r.seg)}</td>${kfBizCellHTML(r.rev_pct)}${kfBizCellHTML(r.op_pct)}</tr>`).join('')
       + `</tbody></table></div>`
       + (d.note ? `<div class="kf-biz-note">※ ${d.note}</div>` : '');
   }
