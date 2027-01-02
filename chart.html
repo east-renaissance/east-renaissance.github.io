@@ -311,30 +311,6 @@
   }
   .tooltip-strip b { color: var(--gold-cream); font-weight: 800; }
 
-  .toggle-btn {
-    display: block;
-    width: auto;
-    margin: 6px 2px 0 auto;
-    padding: 2px 4px;
-    height: auto;
-    border: none;
-    border-radius: 0;
-    background: transparent;
-    color: var(--quiet);
-    font: inherit;
-    font-size: var(--fs-caption);
-    font-weight: 600;
-    cursor: pointer;
-  }
-  .toggle-btn:hover { color: var(--gold-light); background: transparent; }
-  .toggle-btn:active { transform: none; }
-
-  .table-wrap { margin-top: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-  table.ohlc { width: 100%; border-collapse: collapse; font-size: var(--body-size); min-width: 450px; }
-  table.ohlc th { text-align: right; font-weight: 600; color: var(--quiet); padding: 6px 5px 8px; border-bottom: 1px solid var(--line-soft); }
-  table.ohlc th:first-child, table.ohlc td:first-child { text-align: left; }
-  table.ohlc td { text-align: right; padding: 7px 5px; white-space: nowrap; border-bottom: 1px solid rgba(255, 255, 255, 0.04); color: var(--text); }
-
   .list-card { padding: 14px; }
   .controls { display: flex; flex-direction: column; gap: 9px; margin-bottom: 10px; }
   .seg {
@@ -964,6 +940,9 @@
     #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 38px; }
     #kfHist .v-m.xs { font-size: var(--fs-ctbl-val-xs); }
   }
+  @media (max-width: 640px) {
+    .kf-note { display: none; }
+  }
   @media (max-width: 559px) {
     .kf-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .kf-sec { padding: 11px 10px; }
@@ -1035,7 +1014,6 @@
   .controls .seg { display: flex; width: 100%; }
   .controls .seg button { flex: 1 1 0; }
   .chart-reset { margin-left: auto; }
-  .toggle-btn { display: flex; width: fit-content; margin: 8px 0 0 auto; }
 </style>
 </head>
 <body data-page="chart">
@@ -1126,15 +1104,6 @@
           <div class="tooltip-strip" id="tipStrip">차트를 터치하거나 마우스를 올리면 해당 봉의 시·고·저·종·거래량·RSI(14)가 표시됩니다.</div>
         </div>
 
-        <button class="toggle-btn" id="tblToggle" type="button">최근 봉 데이터 ▸</button>
-        <div class="table-wrap" id="tblWrap" hidden>
-          <table class="ohlc">
-            <thead>
-              <tr><th>날짜</th><th>시가</th><th>고가</th><th>저가</th><th>종가</th><th>등락률</th><th>거래량</th></tr>
-            </thead>
-            <tbody id="tblBody"></tbody>
-          </table>
-        </div>
 
 
         <div class="kf-wrap" id="kfWrap" style="display:none">
@@ -1335,7 +1304,6 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     tf: sessionStorage.getItem('sw_tf') || 'W',
     rng: Number(sessionStorage.getItem('sw_rng') || 9999),
     ind: { ma: true, bb: true, ichi: true, rsi: true, vol: true },
-    showTable: false,
     hoverIdx: -1,
     view: null   // 확대/이동 뷰 { start, count } — null이면 기간 버튼 기본 뷰(최신 끝 정렬)
   };
@@ -2036,21 +2004,6 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     svg.onpointerdown = svg.onpointermove;
 
     renderTip(state.hoverIdx);
-
-    // Table (most recent 30 bars)
-    const tb = document.getElementById('tblBody');
-    tb.innerHTML = [...bars].slice(-30).reverse().map(b => {
-      const [d, o, h, l, c, pct, v] = b;
-      return `<tr>
-        <td>${fullDate(d)}</td>
-        <td>${fmtPrice(o, s.cur)}</td>
-        <td>${fmtPrice(h, s.cur)}</td>
-        <td>${fmtPrice(l, s.cur)}</td>
-        <td class="${dirCls(pct)}" style="font-weight:600">${fmtPrice(c, s.cur)}</td>
-        <td class="${dirCls(pct)}">${fmtPct(pct)}</td>
-        <td>${fmtVol(v)}</td>
-      </tr>`;
-    }).join('');
 
     if (chartOnly) return;   // 확대/이동 중에는 평가지표(재무 추이)를 다시 그리지 않는다
     renderFund(s);
@@ -2828,11 +2781,6 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
   }));
   document.getElementById('searchInput').addEventListener('input', e => {
     state.q = e.target.value; renderList();
-  });
-  document.getElementById('tblToggle').addEventListener('click', () => {
-    state.showTable = !state.showTable;
-    document.getElementById('tblWrap').hidden = !state.showTable;
-    document.getElementById('tblToggle').textContent = state.showTable ? '최근 봉 데이터 ▾' : '최근 봉 데이터 ▸';
   });
 
   document.querySelectorAll('#kfTabs button').forEach(b => b.addEventListener('click', () => {
