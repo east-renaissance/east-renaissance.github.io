@@ -488,6 +488,7 @@
   @media (max-width: 560px) {
     .wrap { padding: 16px 12px calc(30px + env(safe-area-inset-bottom)); }
     .card { padding: 13px; }
+    .chart-box { padding-left: 4px; padding-right: 4px; }
     .list-card { padding: 12px; }
     .big-price { font-size: 28px; }
     .stock-title { font-size: var(--fs-h2); }
@@ -1702,8 +1703,9 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const svgW = svg.getBoundingClientRect().width;
     const mob = svgW > 0 && svgW < 520;
     const W = mob ? Math.round(svgW) : 640;
-    const padL = 6, padR = mob ? 60 : 62, padT = mob ? 18 : 16;
+    const padL = 6, padR = mob ? 36 : 56, padT = mob ? 18 : 16;
     const plotW = W - padL - padR;
+    const axOff = mob ? 3 : 4;   // 오른쪽 축 라벨을 플롯 경계에 바짝 붙인다
     const priceH = mob ? 196 : 228;
     let curY = padT + priceH + 10;
     const showVol = state.ind.vol;
@@ -1713,7 +1715,30 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const rsiTop = curY, rsiH = showRsi ? (mob ? 64 : 68) : 0;
     if (showRsi) curY += rsiH + 8;
     const H = curY + 18;
-    const fsPrice = mob ? 11 : 10, fsVol = mob ? 10.5 : 9.5, fsRsi = mob ? 10.5 : 8.5, fsRsiT = mob ? 11 : 9.5;
+    const fsPrice = mob ? 9.5 : 10, fsVol = mob ? 9 : 9.5, fsRsi = mob ? 9.5 : 8.5, fsRsiT = 9.5;
+    // 오른쪽 축 라벨: 모바일은 좁아진 여백에 들어가도록 큰 금액을 한국식으로 압축한다
+    const fmtAxisPrice = v => {
+      if (v == null || isNaN(v)) return '-';
+      if (s.cur === 'KRW') {
+        const r = Math.round(v);
+        if (mob && r >= 1000000) return Math.round(r / 10000) + '만';
+        if (mob && r >= 100000) return (r / 10000).toFixed(1) + '만';
+        return fmtPrice(r, s.cur);
+      }
+      if (mob) return v >= 100 ? Math.round(v).toLocaleString('en-US') : Number(v).toFixed(2);
+      return fmtPrice(v, s.cur);
+    };
+    const fmtAxisVol = v => {
+      if (!v) return '0';
+      if (v >= 1e8) return (v / 1e8).toFixed(2) + '억';
+      if (v >= 1e4) {
+        const m = v / 1e4;
+        if (m >= 1000) return Math.round(m).toLocaleString('ko-KR') + '만';
+        if (m >= 100) return Math.round(m) + '만';
+        return m.toFixed(1) + '만';
+      }
+      return Math.round(v).toLocaleString('ko-KR');
+    };
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
 
     // Price Y bounds (candles + overlays visible)
@@ -1757,7 +1782,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       const val = lo + ((hi - lo) * i) / 4;
       const y = yP(val).toFixed(1);
       out += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="var(--grid)" stroke-width="1"/>`;
-      out += `<text x="${W - padR + 5}" y="${Number(y)+3.5}" fill="var(--quiet)" font-size="${fsPrice}" font-family="inherit">${fmtPrice(val, s.cur)}</text>`;
+      out += `<text x="${W - padR + axOff}" y="${Number(y)+3.5}" fill="var(--quiet)" font-size="${fsPrice}" font-family="inherit">${fmtAxisPrice(val)}</text>`;
     }
 
     // Ichimoku Cloud (segments colored bull/bear)
@@ -1855,7 +1880,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     if (showVol) {
       const maxV = Math.max(...bars.map(b => b[6] || 0), 1);
       out += `<line x1="${padL}" y1="${volTop + volH}" x2="${W - padR}" y2="${volTop + volH}" stroke="var(--grid)" stroke-width="1"/>`;
-      out += `<text x="${W - padR + 5}" y="${volTop + 10}" fill="var(--quiet)" font-size="${fsVol}" font-family="inherit">${fmtVol(maxV)}</text>`;
+      out += `<text x="${W - padR + axOff}" y="${volTop + 10}" fill="var(--quiet)" font-size="${fsVol}" font-family="inherit">${fmtAxisVol(maxV)}</text>`;
       for (let i = 0; i < bars.length; i++) {
         const v = bars[i][6] || 0;
         const vh = Math.max(0.8, (v / maxV) * volH);
@@ -1873,13 +1898,21 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       out += `<line x1="${padL}" y1="${yR(70).toFixed(1)}" x2="${W - padR}" y2="${yR(70).toFixed(1)}" stroke="rgba(232, 236, 244, 0.38)" stroke-width="1" stroke-dasharray="4 3"/>`;
       out += `<line x1="${padL}" y1="${yR(50).toFixed(1)}" x2="${W - padR}" y2="${yR(50).toFixed(1)}" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>`;
       out += `<line x1="${padL}" y1="${yR(30).toFixed(1)}" x2="${W - padR}" y2="${yR(30).toFixed(1)}" stroke="rgba(232, 236, 244, 0.38)" stroke-width="1" stroke-dasharray="4 3"/>`;
-      out += `<text x="${W - padR + 5}" y="${(yR(70) + 3).toFixed(1)}" fill="#e8ecf4" font-size="${fsRsi}" font-family="inherit">70</text>`;
-      out += `<text x="${W - padR + 5}" y="${(yR(50) + 3).toFixed(1)}" fill="var(--quiet)" font-size="${fsRsi}" font-family="inherit">50</text>`;
-      out += `<text x="${W - padR + 5}" y="${(yR(30) + 3).toFixed(1)}" fill="#e8ecf4" font-size="${fsRsi}" font-family="inherit">30</text>`;
-      out += `<text x="${W - padR + 5}" y="${rsiTop - 4}" fill="#e6cf9c" font-size="${fsRsiT}" font-weight="600" font-family="inherit">RSI(14)</text>`;
-      if (rsi[li] != null) {
-        const rz = rsiZone(rsi[li]);
-        out += `<text x="${W - padR + 5}" y="${rsiTop + 10}" fill="${rz.color}" font-size="${fsRsi}" font-weight="700" font-family="inherit">${rsi[li].toFixed(1)} · ${rz.label}</text>`;
+      out += `<text x="${W - padR + axOff}" y="${(yR(70) + 3).toFixed(1)}" fill="#e8ecf4" font-size="${fsRsi}" font-family="inherit">70</text>`;
+      out += `<text x="${W - padR + axOff}" y="${(yR(50) + 3).toFixed(1)}" fill="var(--quiet)" font-size="${fsRsi}" font-family="inherit">50</text>`;
+      out += `<text x="${W - padR + axOff}" y="${(yR(30) + 3).toFixed(1)}" fill="#e8ecf4" font-size="${fsRsi}" font-family="inherit">30</text>`;
+      if (mob) {
+        // 모바일: 오른쪽 여백에는 70·50·30 숫자만 두고, RSI(14) 값은 패널 안쪽 좌상단 한 줄 배지로
+        if (rsi[li] != null) {
+          const rz = rsiZone(rsi[li]);
+          out += `<text x="${padL + 5}" y="${rsiTop + 11}" fill="${rz.color}" font-size="${fsRsi}" font-family="inherit"><tspan fill="#e6cf9c" font-weight="600">RSI(14)</tspan><tspan font-weight="700"> ${rsi[li].toFixed(1)} · ${rz.label}</tspan></text>`;
+        }
+      } else {
+        out += `<text x="${W - padR + axOff}" y="${rsiTop - 4}" fill="#e6cf9c" font-size="${fsRsiT}" font-weight="600" font-family="inherit">RSI(14)</text>`;
+        if (rsi[li] != null) {
+          const rz = rsiZone(rsi[li]);
+          out += `<text x="${W - padR + axOff}" y="${rsiTop + 10}" fill="${rz.color}" font-size="${fsRsi}" font-weight="700" font-family="inherit">${rsi[li].toFixed(1)} · ${rz.label}</text>`;
+        }
       }
       let rd = '', pen = false;
       for (let i = 0; i < bars.length; i++) {
@@ -1893,8 +1926,8 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       if (rsi[li] != null) out += `<circle cx="${xOf(li).toFixed(1)}" cy="${yR(rsi[li]).toFixed(1)}" r="2.4" fill="var(--rsi)"/>`;
     }
 
-    // Crosshair
-    if (state.hoverIdx >= 0 && state.hoverIdx < bars.length) {
+    // Crosshair — 세로 점선은 원래 차트(기본 뷰)에서만. 확대·좌우 이동 상태에서는 그리지 않고 툴팁만 유지한다
+    if (!isMod && state.hoverIdx >= 0 && state.hoverIdx < bars.length) {
       const cx = xOf(state.hoverIdx).toFixed(1);
       out += `<line x1="${cx}" y1="${padT}" x2="${cx}" y2="${curY - 8}" stroke="var(--cross)" stroke-width="1" stroke-dasharray="3 3"/>`;
     }
