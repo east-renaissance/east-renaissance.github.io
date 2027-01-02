@@ -1179,7 +1179,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     };
   });
 
-  // 초기 종목 우선순위: ① location.hash(#종목코드) ② history.state.sw_code ③ sessionStorage ④ 005930(삼성전자)
+  // 초기 종목 우선순위: ① location.hash(#종목코드) ② history.state.sw_code ③ sessionStorage ④ 105560(KB금융)
   const swHashCode = (() => { try { return decodeURIComponent((location.hash || '').replace(/^#/, '')); } catch (e) { return ''; } })();
   const swHashOk = !!(swHashCode && STOCKS.some(s => s.code === swHashCode));
   const swStateCode = (() => { try { const c = history.state && history.state.sw_code; return (c && STOCKS.some(s => s.code === c)) ? c : ''; } catch (e) { return ''; } })();
@@ -1187,7 +1187,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
   const state = {
     market: swStateMkt || (sessionStorage.getItem('sw_mkt') === 'US' ? 'US' : 'KR'),
     q: '',
-    code: swHashOk ? swHashCode : (swStateCode || sessionStorage.getItem('sw_code') || '005930'),
+    code: swHashOk ? swHashCode : (swStateCode || sessionStorage.getItem('sw_code') || '105560'),
     tf: sessionStorage.getItem('sw_tf') || 'W',
     rng: Number(sessionStorage.getItem('sw_rng') || 9999),
     ind: { ma: true, bb: true, ichi: true, rsi: true, vol: true },
