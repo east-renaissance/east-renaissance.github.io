@@ -2585,7 +2585,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     if (!svgEl || !box) return { active: () => false };
     const HOLD = 'hold';   // 핀치·팬 중 손가락 일부만 떨어진 상태(남은 손가락은 무시)
     let mode = null;       // null | 'undecided' | 'pan' | 'pinch' | 'scroll' | 'hold'
-    let pinchD0 = 1, pinchRatio = 0, pinchAbs = 0, pinchAll = 0;
+    let pinchD0 = 1, pinchRatio = 0, pinchAbs = 0, pinchAll = 0, pinchCount0 = 1;
     let panX0 = 0, panY0 = 0, panStart0 = 0, panCount0 = 0, panAll = 0, panStepPx = 1;
     let downT = 0, lastTapT = 0, lastTapX = 0, lastTapY = 0;
 
@@ -2609,6 +2609,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       pinchRatio = b / Math.max(1, g.count);   // 핀치 중심이 가리키는 봉 위치 비율(0=첫 봉, 1=마지막 봉 다음)
       pinchAbs = g.start + b;                  // 핀치 중심의 절대 봉 좌표
       pinchAll = g.allLen;
+      pinchCount0 = g.count;                   // 핀치 시작 시 표시 봉 수
       mode = 'pinch';
       state.hoverIdx = -1;
     }
@@ -2638,7 +2639,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         const t0 = e.touches[0], t1 = e.touches[1];
         const d = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY) || 1;
         // 손가락을 벌리면(d 증가) 표시 봉 수가 줄어 확대, 오므리면 늘어 축소 (15봉 ~ 전체 봉)
-        const count = pinchAll * (pinchD0 / d);
+        const count = pinchCount0 * (pinchD0 / d);
         setView(pinchAbs - pinchRatio * count, count, pinchAll);
         queueChartRender();
         return;
