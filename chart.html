@@ -2639,7 +2639,9 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
         const t0 = e.touches[0], t1 = e.touches[1];
         const d = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY) || 1;
         // 손가락을 벌리면(d 증가) 표시 봉 수가 줄어 확대, 오므리면 늘어 축소 (15봉 ~ 전체 봉)
-        const count = pinchCount0 * (pinchD0 / d);
+        let count = pinchCount0 * (pinchD0 / d);
+        const minC = Math.min(MIN_VIEW_BARS, pinchAll);
+        if (count < minC) count = minC; else if (count > pinchAll) count = pinchAll;
         setView(pinchAbs - pinchRatio * count, count, pinchAll);
         queueChartRender();
         return;
