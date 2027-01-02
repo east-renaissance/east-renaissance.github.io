@@ -2903,8 +2903,9 @@
       + (s.stance ? `<p class="sd-stance">${esc(s.stance)}</p>` : '')
       + (dates.length ? `<div class="sd-dates"><span class="sd-dates-k">스터디</span>${dateChips}</div>` : '')
       + priceHTML
+      + `<div class="kf-wrap">${studySec}</div>`
       + chartHTML
-      + `<div class="kf-wrap">${studySec}${evalSec}${finSec}</div>`;
+      + ((evalSec || finSec) ? `<div class="kf-wrap">${evalSec}${finSec}</div>` : '');
 
     if (hasChart && !d) { loadStockData(s, token); return; }
     chartState.hoverIdx = -1;
