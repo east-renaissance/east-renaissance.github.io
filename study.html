@@ -931,9 +931,9 @@
   @media (max-width: 640px) {
     .kf-m-unit { display: block; margin: 7px 2px 0; font-size: var(--fs-micro); font-weight: 600; color: var(--quiet); line-height: 1.4; letter-spacing: -0.01em; }
     #kfHist { min-width: 0 !important; width: 100% !important; table-layout: fixed; font-size: var(--fs-ctbl); letter-spacing: -0.02em; }
-    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 44px; }
+    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 39px; }
     #kfHist th, #kfHist td { padding: 6px 2px; }
-    #kfHist th:first-child, #kfHist td:first-child { padding-left: 6px; padding-right: 2px; }
+    #kfHist th:first-child, #kfHist td:first-child { padding-left: 5px; padding-right: 1px; }
     #kfHist thead th { font-size: var(--fs-ctbl); letter-spacing: -0.01em; }
     #kfHist .v-d, #kfHist .lbl-d { display: none; }
     #kfHist .v-m { display: inline; }
@@ -949,7 +949,7 @@
   @media (max-width: 380px) {
     #kfHist { font-size: var(--fs-ctbl-sm); }
     #kfHist thead th { font-size: var(--fs-ctbl-sm); }
-    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 42px; }
+    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 38px; }
     #kfHist th, #kfHist td { padding: 6px 1.5px; }
     #kfHist th:first-child, #kfHist td:first-child { padding-left: 5px; padding-right: 1px; }
     #kfHist .v-m.xs { font-size: var(--fs-ctbl-val-sm); }
@@ -957,7 +957,7 @@
   @media (max-width: 345px) {
     #kfHist { font-size: var(--fs-ctbl-xs); }
     #kfHist thead th { font-size: var(--fs-ctbl-xs); }
-    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 38px; }
+    #kfHist thead th:first-child, #kfHist tbody td:first-child { width: 37px; }
     #kfHist .v-m.xs { font-size: var(--fs-ctbl-val-xs); }
   }
   @media (max-width: 640px) {
@@ -1134,6 +1134,20 @@
     .kpi .s { font-size: var(--fs-caption); }
     .mstock-seg button { padding: 0 10px; font-size: var(--fs-caption); }
     .mstock-pick-btn { gap: 6px; padding: 0 8px 0 11px; }
+  }
+  /* 2027-01-02 모바일 전수 점검: 보조지표 칩 5개가 360·390px에서도 한 줄에 다 들어오게 축소(잘림 0) · 범례 간격·점 정돈 (chart.html과 동일) */
+  @media (max-width: 560px) {
+    #indChips { flex-wrap: nowrap; overflow-x: visible; gap: 4px; }
+    #indChips .chip { font-size: 11px; padding: 0 5px; letter-spacing: -0.02em; }
+    #legend { gap: 2px 12px; margin-top: 7px; align-items: center; }
+    #legend > span { line-height: 1.5; }
+    #legend .dot { flex: none; width: 9px; height: 3px; border-radius: 2px; }
+    #legend .rsi-leg { gap: 4px; }
+    #legend .rsi-leg b, #legend .rsi-leg em { margin-left: 0 !important; }
+  }
+  @media (max-width: 400px) {
+    #indChips .chip { font-size: 10px; padding: 0 4px; }
+    #legend { font-size: 11px; gap: 2px 8px; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -1673,17 +1687,30 @@
 
   const fullDate = d => `20${d.slice(0,2)}-${d.slice(2,4)}-${d.slice(4,6)}`;
   const shortDate = d => `${d.slice(0,2)}/${d.slice(2,4)}/${d.slice(4,6)}`;
+  const CUR_META = {
+    KRW: { sym: '', dec: 0 },
+    USD: { sym: '$', dec: 2 },
+    JPY: { sym: '¥', dec: 0 },
+    EUR: { sym: '€', dec: 2 },
+    CNY: { sym: 'CN¥', dec: 2 },
+    HKD: { sym: 'HK$', dec: 2 },
+    TWD: { sym: 'NT$', dec: 2 },
+    CHF: { sym: 'CHF ', dec: 2 },
+    NOK: { sym: 'kr ', dec: 2 },
+    DKK: { sym: 'kr ', dec: 2 }
+  };
+  function curMeta(cur) { return CUR_META[cur] || { sym: (cur ? String(cur).toUpperCase() + ' ' : 'US$ '), dec: 2 }; }
   function fmtPrice(v, cur) {
     if (v == null || isNaN(v)) return '-';
     if (cur === 'KRW') return Math.round(v).toLocaleString('ko-KR');
+    if (cur === 'JPY') return Math.round(v).toLocaleString('en-US');
     return Number(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
   function fmtPriceUnit(v, cur) {
     if (cur === 'KRW') return fmtPrice(v, cur) + '원';
-    if (cur === 'CHF') return 'CHF ' + fmtPrice(v, cur);
-    return '$' + fmtPrice(v, cur);
+    return curMeta(cur).sym + fmtPrice(v, cur);
   }
-  function fmtUnit(cur) { return cur === 'KRW' ? '원' : (cur === 'CHF' ? 'CHF' : '$'); }
+  function fmtUnit(cur) { return cur === 'KRW' ? '원' : curMeta(cur).sym.trim(); }
   function fmtVol(v) {
     if (!v) return '0';
     if (v >= 1e8) return (v / 1e8).toFixed(2) + '억';
@@ -2328,6 +2355,27 @@
     if (a >= 10000) return (v / 10000).toLocaleString('ko-KR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '조';
     return Math.round(v).toLocaleString('ko-KR') + '억';
   }
+  /* 통화별 금액 축약: KRW는 조/억, 그 외 통화는 $B/$M/$·¥B/¥M·€B/€M 등 (값 단위: 비-KRW는 재무제표 통화 백만) */
+  function kfAmt(v, cur) {
+    if (v == null || isNaN(v)) return '-';
+    if (!cur || cur === 'KRW') return kfEok(v);
+    const cm = curMeta(cur), a = Math.abs(v), sign = v < 0 ? '-' : '';
+    if (a >= 1e6) return sign + cm.sym + (a / 1e6).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 2 }) + 'T';
+    if (a >= 1000) return sign + cm.sym + (a / 1000).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + 'B';
+    if (a >= 1) return sign + cm.sym + Math.round(a).toLocaleString('en-US') + 'M';
+    return sign + cm.sym + '0';
+  }
+  function kfShareCur(v, cur) {
+    if (v == null || isNaN(v)) return '-';
+    if (!cur || cur === 'KRW') return kfNum(v, 0) + '원';
+    const cm = curMeta(cur), a = Math.abs(v);
+    return (v < 0 ? '-' : '') + cm.sym + a.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function finUnitText(cur) {
+    if (!cur || cur === 'KRW') return '단위: 조원 · 1천억 미만 억원 (배당: 원, 비율: %)';
+    const s = curMeta(cur).sym;
+    return '단위: ' + s + 'B · 10억 미만 ' + s + 'M (배당: ' + s.trim() + ', 비율: %)';
+  }
   function kfNum(v, d) {
     if (v == null || isNaN(v)) return '-';
     return Number(v).toLocaleString('ko-KR', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
@@ -2346,11 +2394,18 @@
     const s = (txt > 0 ? '+' : '') + txt.toFixed(1) + '%';
     return { cls: txt > 0 ? 'cpos' : (txt < 0 ? 'cneg' : 'dim'), html: s };
   }
-  function kfMAmt(v) {
+  function kfMAmt(v, cur) {
     if (v == null || isNaN(v)) return '-';
-    if (v === 0) return '0.0';
-    if (Math.abs(v) < 1000) { const r = Math.round(v); return (r === 0 ? 0 : r).toLocaleString('ko-KR') + '억'; }
-    return (v / 10000).toLocaleString('ko-KR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    if (!cur || cur === 'KRW') {
+      if (v === 0) return '0.0';
+      if (Math.abs(v) < 1000) { const r = Math.round(v); return (r === 0 ? 0 : r).toLocaleString('ko-KR') + '억'; }
+      return (v / 10000).toLocaleString('ko-KR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    }
+    const a = Math.abs(v), sign = v < 0 ? '-' : '';
+    if (a === 0) return '0.0';
+    if (a >= 1e6) return sign + (a / 1e6).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 2 });
+    if (a >= 1000) return sign + (a / 1000).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    return sign + Math.max(1, Math.round(a)) + 'M';
   }
   function kfMPct(v, unit) {
     if (v == null || isNaN(v)) return '-';
@@ -2364,8 +2419,9 @@
     if (r === 0) return '0%';
     return (r > 0 ? '+' : '') + r + '%';
   }
-  function kfMDps(v) {
+  function kfMDps(v, cur) {
     if (v == null || isNaN(v)) return '-';
+    if (cur && cur !== 'KRW') return Number(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     if (v >= 10000) return (v / 10000).toLocaleString('ko-KR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '만';
     return kfNum(v, 0);
   }
@@ -2382,6 +2438,10 @@
     return v >= hi2 ? 'g2' : (v >= hi1 ? 'g1' : '');
   }
   function metricCardsHTML(m) {
+    const cur = m.cur || 'KRW', dcur = m.dcur || cur;
+    const isK = cur === 'KRW';
+    const cm = curMeta(cur), dm = curMeta(dcur);
+    const ps = (v, cmx) => (v < 0 ? '-' : '') + cmx.sym + Math.abs(Number(v)).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     const perTxt = m.per != null ? kfNum(m.per, 2) : (m.eps != null && m.eps < 0 ? '적자' : '-');
     const negv = (v) => (v != null && v < 0) ? 'negv' : '';
     const join = (...c) => c.filter(Boolean).join(' ');
@@ -2390,23 +2450,31 @@
       ['PBR', m.pbr != null ? kfNum(m.pbr, 2) : '-', '배', kfTierLow(m.pbr, 0.5, 1)],
       ['ROE', m.roe != null ? kfNum(m.roe, 2) : '-', '%', join(kfTierHigh(m.roe, 20, 10), negv(m.roe))],
       ['ROA', m.roa != null ? kfNum(m.roa, 2) : '-', '%', negv(m.roa)],
-      ['EPS', m.eps != null ? kfNum(m.eps, 0) : '-', '원', negv(m.eps)],
-      ['BPS', m.bps != null ? kfNum(m.bps, 0) : '-', '원', ''],
-      ['주당배당금', m.dps != null ? kfNum(m.dps, 0) : '-', '원', ''],
+      ['EPS', m.eps != null ? (isK ? kfNum(m.eps, 0) : ps(m.eps, cm)) : '-', isK ? '원' : '', negv(m.eps)],
+      ['BPS', m.bps != null ? (isK ? kfNum(m.bps, 0) : ps(m.bps, cm)) : '-', isK ? '원' : '', ''],
+      ['주당배당금', m.dps != null ? (isK ? kfNum(m.dps, 0) : ps(m.dps, dm)) : '-', isK ? '원' : '', ''],
       ['배당수익률', m.yld != null ? kfNum(m.yld, 2) : '-', '%', kfTierHigh(m.yld, 8, 5)],
       ['부채비율', m.debt != null ? kfNum(m.debt, 1) : '-', '%', '']
     ];
-    return cards.map(a => `<div class="kf-m ${a[3]}" data-k="${a[0]}"><div class="k">${a[0]}</div><div class="v">${a[1]}${(a[1] === '-' || a[1] === '적자') ? '' : `<small>${a[2]}</small>`}</div></div>`).join('');
+    return cards.map(a => `<div class="kf-m ${a[3]}" data-k="${a[0]}"><div class="k">${a[0]}</div><div class="v">${a[1]}${((a[1] === '-' || a[1] === '적자') || !a[2]) ? '' : `<small>${a[2]}</small>`}</div></div>`).join('');
   }
   function metricNoteText(d, f) {
     let perTxt = '';
     if (f.per_asof) {
-      const mm = /^(\d{4})\.(\d{1,2})/.exec(String(f.per_asof));
-      perTxt = mm ? (mm[1] + '년 ' + Math.ceil(Number(mm[2]) / 3) + '분기') : String(f.per_asof);
+      const tt = /^TTM\((\d{4})-(\d{2})-(\d{2})\)$/.exec(String(f.per_asof));
+      if (tt) perTxt = '최근 4개 분기(TTM, ' + tt[1] + '.' + tt[2] + '.' + tt[3] + ' 마감)';
+      else {
+        const mm = /^(\d{4})\.(\d{1,2})/.exec(String(f.per_asof));
+        perTxt = mm ? (mm[1] + '년 ' + Math.ceil(Number(mm[2]) / 3) + '분기') : String(f.per_asof);
+      }
     }
     let t = '기준 ' + (d.asof || '') + ' 종가입니다. ';
     t += perTxt ? ('PER·PBR·EPS·BPS는 ' + perTxt + ' 실적 기준이고, ') : 'PER·PBR·EPS·BPS는 최근 실적 기준이고, ';
-    t += 'ROE·부채비율은 연간 실적 기준입니다.';
+    t += f.fy ? ('ROE·부채비율은 ' + f.fy + ' 회계연도 실적 기준입니다.') : 'ROE·부채비율은 연간 실적 기준입니다.';
+    if (f.cur && f.cur !== 'KRW') {
+      if (f.pcur && f.cur !== f.pcur) t += ' EPS·BPS는 재무제표 통화(' + f.cur + '), PER·PBR·시가총액은 주가 통화(' + f.pcur + ') 기준입니다.';
+      if (f.dcur && f.dcur !== f.cur) t += ' 주당배당금·배당수익률은 ' + f.dcur + ' 기준입니다.';
+    }
     if (f.div_basis) t += ' 배당수익률은 ' + f.div_basis + '입니다.';
     t += ' 금색 테두리는 저평가·고수익 지표(PER 10배 이하·PBR 1배 이하·ROE 10% 이상·배당수익률 5% 이상), 왼쪽 골드 바는 PER 5배 이하·PBR 0.5배 이하·ROE 20% 이상·배당수익률 8% 이상입니다.';
     return t;
@@ -2455,7 +2523,7 @@
     const cons = (fin.consensus || []).map(Number);
     const arr = a => years.map((_, i) => (a && a[i] != null && a[i] !== '' && !isNaN(a[i])) ? Number(a[i]) : null);
     return {
-      years: years, cons: cons, est: years.map(y => cons.indexOf(y) !== -1),
+      years: years, cons: cons, est: years.map(y => cons.indexOf(y) !== -1), cur: fin.currency || 'KRW', dcur: fin.dividend_currency || fin.currency || 'KRW',
       rev: arr(fin.rev), op: arr(fin.op), net: arr(fin.net),
       debt_ratio: arr(fin.debt_ratio), roe: arr(fin.roe), dps: arr(fin.dps),
       ocf: arr(fin.ocf), icf: arr(fin.icf), cff: arr(fin.cff), fcf: arr(fin.fcf)
@@ -2479,7 +2547,7 @@
       + `</div>`
       + `<div class="kf-scroll"><div class="kf-scroll-in">`
       + `<div class="kf-chartbox" id="kfChartBox"><div class="kf-tip" id="kfTip" hidden></div><svg id="kfChart" viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid meet" aria-label="연간 추이 그래프"></svg><div class="kf-legend" id="kfChartLegend"></div></div>`
-      + `<div class="kf-m-unit" id="kfMUnit">단위: 조원 · 1천억 미만 억원 (배당: 원, 비율: %)</div>`
+      + `<div class="kf-m-unit" id="kfMUnit">${esc(finUnitText(h.cur))}</div>`
       + `<div class="kf-tblwrap"><table class="kf-tbl" id="kfHist"></table></div>`
       + `</div></div>`
       + `<div class="kf-note" id="kfHistNote"></div>`
@@ -2493,7 +2561,7 @@
     const rowEok = (ld, lm, arr, kind) => `<tr><td><span class="lbl-d">${ld}</span><span class="lbl-m">${lm}</span></td>` + arr.map((v, i) => {
       let cls = h.est[i] ? 'est' : (v == null ? 'dim' : '');
       if (kind && v != null && !h.est[i]) cls = cfCls(kind, v);
-      return kfCell2(v == null ? '-' : kfEok(v), v == null ? '-' : kfMAmt(v), cls);
+      return kfCell2(v == null ? '-' : kfAmt(v, h.cur), v == null ? '-' : kfMAmt(v, h.cur), cls);
     }).join('') + '</tr>';
     const rowPct = (ld, lm, arr, signed, unit) => `<tr><td><span class="lbl-d">${ld}</span><span class="lbl-m">${lm}</span></td>` + arr.map((v, i) => {
       const isEst = h.est[i];
@@ -2502,7 +2570,7 @@
       const cls = isEst ? 'est' : (v < 0 ? 'neg' : '');
       return kfCell2(v.toFixed(1) + '%', kfMPct(v, unit), cls);
     }).join('') + '</tr>';
-    const rowDps = `<tr><td><span class="lbl-d">주당배당금</span><span class="lbl-m">배당</span></td>` + h.dps.map((v, i) => kfCell2(v == null ? '-' : kfNum(v, 0) + '원', v == null ? '-' : kfMDps(v), h.est[i] ? 'est' : (v == null ? 'dim' : ''))).join('') + '</tr>';
+    const rowDps = `<tr><td><span class="lbl-d">주당배당금</span><span class="lbl-m">배당</span></td>` + h.dps.map((v, i) => kfCell2(v == null ? '-' : kfShareCur(v, h.cur), v == null ? '-' : kfMDps(v, h.cur), h.est[i] ? 'est' : (v == null ? 'dim' : ''))).join('') + '</tr>';
     const rowRoe = `<tr><td><span class="lbl-d">ROE</span><span class="lbl-m">ROE</span></td>` + h.roe.map((v, i) => kfCell2(v == null ? '-' : v.toFixed(1) + '%', v == null ? '-' : kfMPct(v, false), h.est[i] ? 'est' : (v == null ? 'dim' : (v < 0 ? 'neg' : '')))).join('') + '</tr>';
     const rowDebt = `<tr><td><span class="lbl-d">부채비율</span><span class="lbl-m">부채%</span></td>` + h.debt_ratio.map((v, i) => kfCell2(v == null ? '-' : v.toFixed(1) + '%', v == null ? '-' : kfMPct(v, false), h.est[i] ? 'est' : (v == null ? 'dim' : ''))).join('') + '</tr>';
     return `<thead><tr><th><span class="lbl-d">지표</span><span class="lbl-m">항목</span></th>${h.years.map((y, i) => `<th class="${h.est[i] ? 'est' : ''}"><span class="lbl-d">${yrs[i]}</span><span class="lbl-m">${h.est[i] ? "'" + String(y).slice(-2) + "E" : "'" + String(y).slice(-2)}</span></th>`).join('')}</tr></thead><tbody>`
@@ -2514,17 +2582,32 @@
   }
   function histNoteText(h) {
     const fcfMissing = !!(h && h.fcf && h.fcf.slice(0, -1).some(v => v == null));
-    return '확정 연도는 연간 실적, (E) 표시 연도는 최근 증권사 전망 평균(컨센서스)입니다. '
-      + '잉여현금 (FCF)은 영업활동 (OCF)에서 설비투자(CAPEX)를 뺀 값이며, 투자활동 (ICF)·재무활동 (CFF)·부채비율은 확정 연도만 표시하고 2026년(E)은 제공하지 않습니다. '
-      + '부채비율(%)은 대차대조표의 총부채÷총자본 기준(StockAnalysis 집계)입니다. '
+    const estTxt = h.years.filter((y, i) => h.est[i]).map(y => y + '년(E)').join('·');
+    const cur = h.cur || 'KRW';
+    const yrs = h.years;
+    const actYears = yrs.filter((y, i) => !h.est[i]);
+    const range = actYears[0] + '~' + actYears[actYears.length - 1];
+    if (cur === 'KRW') {
+      return '확정 연도는 연간 실적, (E) 표시 연도는 최근 증권사 전망 평균(컨센서스)입니다. '
+        + '잉여현금 (FCF)은 영업활동 (OCF)에서 설비투자(CAPEX)를 뺀 값이며, 투자활동 (ICF)·재무활동 (CFF)·부채비율은 확정 연도만 표시하고 ' + (estTxt ? estTxt + '은' : '전망 연도는') + ' 제공하지 않습니다. '
+        + '부채비율(%)은 대차대조표의 총부채÷총자본 기준(StockAnalysis 집계)입니다. '
+        + (fcfMissing ? '일부 연도는 공개된 현금흐름 데이터가 없어 FCF를 표시하지 않았습니다. ' : '')
+        + '금융회사는 수익 정의가 기관마다 달라 2023년 이후 매출·영업이익만 표시합니다. '
+        + '자료: Naver 금융(2023~2026) · StockAnalysis(DART 공시 집계, ' + range + ').';
+    }
+    return '확정 연도는 연간 실적(StockAnalysis), (E) 표시 연도는 최근 증권사 전망 평균(컨센서스)입니다. '
+      + (estTxt ? '전망 연도(' + estTxt + ')는 매출 전망만 제공합니다. ' : '')
+      + '잉여현금 (FCF)은 영업활동 (OCF)에서 설비투자(CAPEX)를 뺀 값이며, 투자활동 (ICF)·재무활동 (CFF)·부채비율은 확정 연도만 표시합니다. '
+      + '부채비율(%)은 대차대조표의 총부채÷총자본 기준입니다. '
       + (fcfMissing ? '일부 연도는 공개된 현금흐름 데이터가 없어 FCF를 표시하지 않았습니다. ' : '')
-      + '금융회사는 수익 정의가 기관마다 달라 2023년 이후 매출·영업이익만 표시합니다. '
-      + '자료: Naver 금융(2023~2026) · StockAnalysis(DART 공시 집계, 2020~2025).';
+      + '재무제표 통화는 ' + cur + '이며, 금액은 B(10억)·M(백만)·T(1조) 단위로 축약했습니다. '
+      + ((h.dcur && h.dcur !== cur) ? ('표의 주당배당금(DPS)은 보통주 1주 기준(' + cur + '), 평가지표의 주당배당금·배당수익률은 ' + h.dcur + ' 기준입니다. ') : '')
+      + '자료: StockAnalysis (S&P Global Market Intelligence, ' + range + ').';
   }
   function kfSeriesData(h, tab) {
     const opm = h.rev.map((r, i) => (r && h.op[i] != null) ? h.op[i] / r * 100 : null);
     if (tab === 'pl') return { bars: h.rev, bars2: null, line: h.op, barName: '매출액', bar2Name: '', lineName: '영업이익',
-      barFmt: v => kfEok(v), lineFmt: v => kfEok(v), barColor: '#e6cf9c', lineColor: '#f4f1ea', pct: false };
+      barFmt: v => kfAmt(v, h.cur), lineFmt: v => kfAmt(v, h.cur), barColor: '#e6cf9c', lineColor: '#f4f1ea', pct: false };
     if (tab === 'margin') return { bars: opm, bars2: null, line: h.roe, barName: '영업이익률', bar2Name: '', lineName: 'ROE',
       barFmt: v => v.toFixed(1) + '%', lineFmt: v => v.toFixed(1) + '%', barColor: '#c9ad6e', lineColor: '#f4f1ea', pct: true };
     return { groups: [
@@ -2532,7 +2615,7 @@
         { name: '투자활동 (ICF)', arr: h.icf, color: '#9e8452', neg: null },
         { name: '재무활동 (CFF)', arr: h.cff, color: '#73654e', neg: null },
         { name: '잉여현금 (FCF)', arr: h.fcf, color: '#c9ad6e', neg: '#e8ecf4' }
-      ], line: h.dps, lineName: '주당배당금', lineFmt: v => kfNum(v, 0) + '원', barFmt: v => kfEok(v), lineColor: '#f4f1ea', pct: false };
+      ], line: h.dps, lineName: '주당배당금', lineFmt: v => kfShareCur(v, h.cur), barFmt: v => kfAmt(v, h.cur), lineColor: '#f4f1ea', pct: false };
   }
   function kfBarPath(x, y, w, h, r, roundTop) {
     if (!(h > 0) || !(w > 0)) return '';
@@ -2575,7 +2658,7 @@
     const fw = ths[0].getBoundingClientRect().width;
     const H = mob ? 276 : 420, padT = mob ? 24 : 30, padB = mob ? 30 : 46;
     const plotH = H - padT - padB;
-    const fsAx = mob ? (compact ? 9.5 : 11) : 14, fsYr = mob ? 11 : 20, yrDy = mob ? 10 : 12;
+    const fsAx = mob ? (compact ? 8.5 : 11) : 14, fsYr = mob ? 11 : 20, yrDy = mob ? 10 : 12;
     const lwOuter = mob ? 4 : (5 * 1000 / tr.width), lwInner = mob ? 1.7 : (2 * 1000 / tr.width);
     const dotR = mob ? 3.8 : 6, dotSw = mob ? 2 : 3, haloR = mob ? 8.5 : 13;
     const d = kfSeriesData(h, kfTab);
@@ -2609,7 +2692,7 @@
     const ticks = [];
     const pushT = v => { if (!ticks.some(t => Math.abs(t - v) < 1e-9)) ticks.push(v); };
     if (hasBarData) { pushT(bmax); pushT((bmax + bmin) / 2); pushT(bmin); }
-    const axFmt = v => (Math.abs(v) < 1e-9) ? '0' : (d.pct ? (Math.round(v) + '%') : kfEok(v));
+    const axFmt = v => (Math.abs(v) < 1e-9) ? '0' : (d.pct ? (Math.round(v) + '%') : kfAmt(v, h.cur));
     const xLab = compact ? Math.max(10, ((fw - 2) / tr.width) * W) : Math.max(10, ((fw - 12) / tr.width) * W);
     const xL = (cx[0] - cw[0] / 2).toFixed(1), xR = (cx[n - 1] + cw[n - 1] / 2).toFixed(1);
     if (hasBarData) {
@@ -2618,7 +2701,7 @@
         if (Math.abs(yy - yZero) > 1.5) {
           out += `<line x1="${xL}" y1="${yy.toFixed(1)}" x2="${xR}" y2="${yy.toFixed(1)}" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="3,4"/>`;
         }
-        out += `<text x="${xLab.toFixed(1)}" y="${(yy + (mob ? 4 : 5)).toFixed(1)}" fill="#7f8ba0" font-size="${fsAx}" font-weight="600" text-anchor="end" font-family="inherit" style="font-variant-numeric:tabular-nums">${axFmt(v)}</text>`;
+        out += `<text x="${xLab.toFixed(1)}" y="${(yy + (compact ? 3.2 : (mob ? 4 : 5))).toFixed(1)}" fill="#7f8ba0" font-size="${fsAx}" font-weight="600" text-anchor="end" font-family="inherit" style="font-variant-numeric:tabular-nums">${axFmt(v)}</text>`;
       });
       out += `<line x1="${xL}" y1="${yZero.toFixed(1)}" x2="${xR}" y2="${yZero.toFixed(1)}" stroke="rgba(255,255,255,0.18)" stroke-width="1.4"/>`;
     }
@@ -2732,14 +2815,14 @@
     const parts = [];
     const add = (name, v, fmt) => { if (v != null && !isNaN(v)) parts.push(`<span><em>${name}</em><b>${fmt(v)}</b></span>`); };
     if (kfTab === 'cf') {
-      add('매출액', h.rev[i], kfEok);
+      add('매출액', h.rev[i], v => kfAmt(v, h.cur));
       d.groups.forEach(g => {
         const v = g.arr[i];
         if (v == null || isNaN(v)) return;
         const negv = (v < 0 && g.neg);
         parts.push(`<span><em><i style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${negv ? g.neg : g.color};margin-right:5px;vertical-align:-0.5px"></i>${g.name}</em><b${negv ? ' style="color:' + g.neg + '"' : ''}>${d.barFmt(v)}</b></span>`);
       });
-      add('주당배당금', h.dps[i], v => kfNum(v, 0) + '원');
+      add('주당배당금', h.dps[i], v => kfShareCur(v, h.cur));
     } else {
       add(d.barName, d.bars[i], d.barFmt);
       add(d.lineName, d.line[i], d.lineFmt);
