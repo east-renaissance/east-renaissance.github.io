@@ -134,6 +134,10 @@
   .tool-btn { cursor: pointer; font: inherit; font-size: var(--fs-caption); font-weight: 600; color: var(--muted);
     background: transparent; border: 1px solid var(--line-soft); border-radius: 999px; padding: 5px 10px; }
   .tool-btn:hover { color: var(--gold-light); border-color: var(--line); }
+  /* 2027-01-02 모바일(≤560px) 상단 고정 높이 축소: .controls sticky 해제 — 스크롤 시 위로 넘어가고 .site-header(82px)만 상단 고정 */
+  @media (max-width: 560px) {
+    .controls { position: static; box-shadow: none; }
+  }
 
   /* ── Cards ── */
   .cards { display: flex; flex-direction: column; gap: 16px; margin-top: 4px; padding-bottom: 10px; }
@@ -351,6 +355,10 @@
     .spot-tbl.spot-tbl-moves .spot-pct, .spot-tbl.spot-tbl-moves .spot-delta { font-size: var(--fs-caption); }
     .spot-tbl .spot-tag { font-size: var(--fs-caption); padding: 1px 5px; }
     .spot-stat, .stat { padding: 8px 9px; }
+  }
+  /* 2027-01-02 모바일(≤390px) 요약 변동 표(.spot-tbl-moves): 종목명 최대 2줄 제한 + 2줄 고정 높이로 행 높이 균일화 */
+  @media (max-width: 390px) {
+    .spot-tbl-moves .spot-hname { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; max-height: 2.6em; min-height: 2.6em; }
   }
   @media (min-width: 860px) {
     /* 13F 표 2종: 50:50 동일 폭 + 헤드·표 박스·각주 3행을 양쪽이 공유해 위·아래를 칼정렬 */
