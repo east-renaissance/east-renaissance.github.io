@@ -257,6 +257,32 @@
     display: block;
     overflow: visible;
   }
+  /* ── 캔들차트 확대·이동 초기화 버튼(확대/과거 이동 상태에서만 툴바 오른쪽에 표시) ── */
+  .chart-reset {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    height: 34px;
+    padding: 0 13px;
+    border-radius: 11px;
+    border: 1px solid rgba(230, 207, 156, 0.62);
+    background: rgba(230, 207, 156, 0.12);
+    color: var(--gold-cream);
+    font: inherit;
+    font-size: var(--fs-caption);
+    font-weight: 800;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    touch-action: manipulation;
+    transition: transform 120ms ease-out, background .15s;
+  }
+  .chart-reset[hidden] { display: none !important; }
+  .chart-reset:active { transform: scale(0.96); background: rgba(230, 207, 156, 0.22); }
+  .chart-reset:focus-visible { outline: none; border-color: var(--gold-light); box-shadow: 0 0 0 2px rgba(230, 207, 156, 0.3); }
   .tooltip-strip {
     background: rgba(7, 12, 24, 0.55);
     border: 1px solid var(--line-soft);
@@ -1001,6 +1027,7 @@
             <button type="button" data-rng="255">1Y</button>
             <button type="button" data-rng="9999">전체</button>
           </div>
+          <button type="button" class="chart-reset" id="chartReset" aria-label="차트 확대·이동 초기화" hidden>↺ 초기화</button>
         </div>
 
         <div class="chips" style="margin-top:8px" id="indChips">
@@ -1013,7 +1040,7 @@
 
         <div class="legend" id="legend"></div>
 
-        <div class="chart-box">
+        <div class="chart-box" id="chartBox" data-no-swipe>
           <svg id="candleSvg" class="main-chart" viewBox="0 0 640 390" preserveAspectRatio="xMidYMid meet"></svg>
           <div class="tooltip-strip" id="tipStrip">차트를 터치하거나 마우스를 올리면 해당 봉의 시·고·저·종·거래량·RSI(14)가 표시됩니다.</div>
         </div>
@@ -1228,7 +1255,8 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     rng: Number(sessionStorage.getItem('sw_rng') || 9999),
     ind: { ma: true, bb: true, ichi: true, rsi: true, vol: true },
     showTable: false,
-    hoverIdx: -1
+    hoverIdx: -1,
+    view: null   // 확대/이동 뷰 { start, count } — null이면 기간 버튼 기본 뷰(최신 끝 정렬)
   };
   try {
     const saved = JSON.parse(sessionStorage.getItem('sw_ind') || 'null');
@@ -1270,7 +1298,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       try { hCode = decodeURIComponent((location.hash || '').replace(/^#/, '')); } catch (err) { hCode = ''; }
     }
     if (hMkt === 'KR' || hMkt === 'US') { state.market = hMkt; sessionStorage.setItem('sw_mkt', state.market); }
-    if (hCode && STOCKS.some(s => s.code === hCode)) { state.code = hCode; sessionStorage.setItem('sw_code', state.code); }
+    if (hCode && STOCKS.some(s => s.code === hCode)) { state.code = hCode; state.view = null; sessionStorage.setItem('sw_code', state.code); }
     state.hoverIdx = -1;
     renderControls(); renderList(); renderDetail();
     swHistLock = false;
@@ -1491,6 +1519,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       btn.addEventListener('click', () => {
         state.code = btn.dataset.code;
         state.hoverIdx = -1;
+        state.view = null;
         sessionStorage.setItem('sw_code', state.code);
         swPushHist();
         renderList();
@@ -1502,6 +1531,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
   }
 
   let currentCtx = null;
+  let candleGeom = null, viewFrame = 0;
 
   function renderTip(idx) {
     const tip = document.getElementById('tipStrip');
@@ -1526,27 +1556,70 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     tip.innerHTML = html;
   }
 
-  function renderDetail() {
-    const s = STOCKS.find(x => x.code === state.code) || STOCKS[0];
-    const allBars = aggregateBars(s.bars, state.tf);
-    const closesAll = allBars.map(b => b[4]);
-    const ma5All = calcSMA(closesAll, 5);
-    const ma20All = calcSMA(closesAll, 20);
-    const ma60All = calcSMA(closesAll, 60);
-    const ma120All = calcSMA(closesAll, 120);
-    const bbAll = calcBB(closesAll, 20, 2);
-    const ichiAll = calcIchimoku(allBars);
-    const rsiAll = calcRSI(closesAll, 14);
+  // ── 캔들차트 확대·축소·드래그 뷰 상태 (state.view = { start, count }, null이면 기간 버튼 기본 뷰) ──
+  const MIN_VIEW_BARS = 15;   // 최대 확대 시 표시 봉 수 (15봉 이하로 찌그러지지 않게)
+  function defaultViewCount(allLen) {
+    return state.tf === 'D' ? Math.min(allLen, state.rng)
+      : (state.tf === 'W' ? Math.min(allLen, Math.max(20, Math.round(state.rng / 5))) : allLen);
+  }
+  function viewBounds(allLen) {
+    const defCount = Math.max(1, Math.min(allLen, defaultViewCount(allLen)));
+    const defStart = Math.max(0, allLen - defCount);
+    const minC = Math.max(1, Math.min(MIN_VIEW_BARS, allLen));
+    if (!state.view) return { start: defStart, count: defCount, defStart, defCount, minC };
+    const count = Math.max(minC, Math.min(allLen, Math.round(state.view.count)));
+    const start = Math.max(0, Math.min(allLen - count, Math.round(state.view.start)));
+    return { start, count, defStart, defCount, minC };
+  }
+  function setView(start, count, allLen) {
+    const b = viewBounds(allLen);
+    const c = Math.max(b.minC, Math.min(allLen, Math.round(count)));
+    const st = Math.max(0, Math.min(allLen - c, Math.round(start)));
+    if (c === b.defCount && st === b.defStart) state.view = null;
+    else state.view = { start: st, count: c };
+  }
+  function resetView() {
+    if (!state.view) return;
+    state.view = null;
+    state.hoverIdx = -1;
+    renderDetail({ chartOnly: true });
+  }
 
-    const viewCount = state.tf === 'D' ? Math.min(allBars.length, state.rng)
-      : (state.tf === 'W' ? Math.min(allBars.length, Math.max(20, Math.round(state.rng / 5))) : allBars.length);
-    const start = Math.max(0, allBars.length - viewCount);
-    const bars = allBars.slice(start);
-    const slice = arr => arr.slice(start);
-    const ma5 = slice(ma5All), ma20 = slice(ma20All), ma60 = slice(ma60All), ma120 = slice(ma120All);
-    const bbUp = slice(bbAll.up), bbLo = slice(bbAll.lo);
-    const s1 = slice(ichiAll.s1), s2 = slice(ichiAll.s2);
-    const rsi = slice(rsiAll);
+  // ── 캔들차트 시리즈 캐시: 종목·주기가 같으면 allBars·지표 배열을 매 프레임 다시 계산하지 않는다 ──
+  let seriesCacheKey = '', seriesCache = null;
+  function getSeries(s, tf) {
+    const key = s.code + '|' + tf;
+    if (seriesCache && seriesCacheKey === key) return seriesCache;
+    const allBars = aggregateBars(s.bars, tf);
+    const closesAll = allBars.map(b => b[4]);
+    seriesCache = {
+      allBars,
+      ma5: calcSMA(closesAll, 5), ma20: calcSMA(closesAll, 20), ma60: calcSMA(closesAll, 60), ma120: calcSMA(closesAll, 120),
+      bb: calcBB(closesAll, 20, 2), ichi: calcIchimoku(allBars), rsi: calcRSI(closesAll, 14)
+    };
+    seriesCacheKey = key;
+    return seriesCache;
+  }
+
+  function renderDetail(opts) {
+    const chartOnly = !!(opts && opts.chartOnly);   // 확대·이동 중: 캔들차트만 다시 그리고 표·평가지표는 유지
+    const s = STOCKS.find(x => x.code === state.code) || STOCKS[0];
+    const ser = getSeries(s, state.tf);
+    const allBars = ser.allBars;
+    const ma5All = ser.ma5, ma20All = ser.ma20, ma60All = ser.ma60, ma120All = ser.ma120;
+    const bbAll = ser.bb, ichiAll = ser.ichi, rsiAll = ser.rsi;
+    const vb = viewBounds(allBars.length);
+    const viewCount = vb.count;
+    const start = vb.start;
+    const viewEnd = start + viewCount;
+    const isMod = viewCount !== vb.defCount || start !== vb.defStart;   // 확대 또는 과거 구간으로 이동한 상태
+    const bars = allBars.slice(start, viewEnd);
+    const ma5 = ma5All.slice(start, viewEnd), ma20 = ma20All.slice(start, viewEnd), ma60 = ma60All.slice(start, viewEnd), ma120 = ma120All.slice(start, viewEnd);
+    const bbUp = bbAll.up.slice(start, viewEnd), bbLo = bbAll.lo.slice(start, viewEnd);
+    // 일목구름 선행스팬: 최신 봉 끝을 보는 기본 뷰일 때만 오른쪽 여백(1/4)으로 25칸 확장
+    const ichiTail = state.ind.ichi && viewEnd >= allBars.length ? 25 : 0;
+    const s1 = ichiAll.s1.slice(start, viewEnd + ichiTail), s2 = ichiAll.s2.slice(start, viewEnd + ichiTail);
+    const rsi = rsiAll.slice(start, viewEnd);
 
     currentCtx = { s, bars, rsi };
 
@@ -1676,6 +1749,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     const step = plotW / Math.max(bars.length + rightSlots, 1);
     const xOf = i => padL + i * step + step / 2;
     const bodyW = Math.max(mob ? 1.1 : 1.8, Math.min(11, step * 0.62));
+    candleGeom = { W, padL, padR, plotW, step, count: bars.length, start, allLen: allBars.length, mob };
 
     let out = '';
     // Grid lines
@@ -1836,11 +1910,14 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     });
 
     svg.innerHTML = out;
+    const resetBtnEl = document.getElementById('chartReset');
+    if (resetBtnEl) resetBtnEl.hidden = !isMod;
     svg.onpointermove = e => {
+      if (chartGestures.active()) return;   // 핀치·드래그 중에는 십자선 툴팁을 갱신하지 않는다
       const rect = svg.getBoundingClientRect();
       const relX = ((e.clientX - rect.left) / rect.width) * W;
       const idx = Math.max(0, Math.min(bars.length - 1, Math.floor((relX - padL) / step)));
-      if (idx !== state.hoverIdx) { state.hoverIdx = idx; renderDetail(); }
+      if (idx !== state.hoverIdx) { state.hoverIdx = idx; renderDetail({ chartOnly: true }); }
     };
     svg.onpointerdown = svg.onpointermove;
 
@@ -1861,6 +1938,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
       </tr>`;
     }).join('');
 
+    if (chartOnly) return;   // 확대/이동 중에는 평가지표(재무 추이)를 다시 그리지 않는다
     renderFund(s);
   }
 
@@ -2432,7 +2510,7 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     }
     function pick(code) {
       if (code && STOCKS.some(s => s.code === code) && code !== state.code) {
-        state.code = code; state.hoverIdx = -1;
+        state.code = code; state.hoverIdx = -1; state.view = null;
         try { sessionStorage.setItem('sw_code', state.code); } catch (e) {}
         swPushHist();
         renderControls(); renderList(); renderDetail();
@@ -2495,12 +2573,135 @@ window.STOCK_DATA={"u":"2026-12-31","r":"2025-01-02 ~ 2026-12-31","st":[{"m":"KR
     });
     window.addEventListener('resize', () => { if (open && window.innerWidth >= 920) closeSheet(); });
   })();
+  // ── 캔들차트 터치 제스처: 두 손가락 핀치 확대/축소 · 한 손가락 좌우 드래그(팬) · 더블탭/버튼 초기화 ──
+  function queueChartRender() {
+    if (viewFrame) return;
+    viewFrame = requestAnimationFrame(() => { viewFrame = 0; renderDetail({ chartOnly: true }); });
+  }
+  const chartGestures = (function () {
+    const svgEl = document.getElementById('candleSvg');
+    const box = document.getElementById('chartBox');
+    const resetBtn = document.getElementById('chartReset');
+    if (!svgEl || !box) return { active: () => false };
+    const HOLD = 'hold';   // 핀치·팬 중 손가락 일부만 떨어진 상태(남은 손가락은 무시)
+    let mode = null;       // null | 'undecided' | 'pan' | 'pinch' | 'scroll' | 'hold'
+    let pinchD0 = 1, pinchRatio = 0, pinchAbs = 0, pinchAll = 0;
+    let panX0 = 0, panY0 = 0, panStart0 = 0, panCount0 = 0, panAll = 0, panStepPx = 1;
+    let downT = 0, lastTapT = 0, lastTapX = 0, lastTapY = 0;
+
+    function isActive() { return mode === 'pan' || mode === 'pinch'; }
+    function barCoordAt(clientX) {
+      const g = candleGeom; if (!g) return 0;
+      const rect = svgEl.getBoundingClientRect(); if (!rect.width) return 0;
+      const vbX = ((clientX - rect.left) / rect.width) * g.W;
+      return (vbX - g.padL) / g.step - 0.5;   // 봉 중심 = 정수
+    }
+    function pxPerBar() {
+      const g = candleGeom; if (!g) return 1;
+      const rect = svgEl.getBoundingClientRect(); if (!rect.width) return 1;
+      return g.step * (rect.width / g.W);
+    }
+    function startPinch(t0, t1) {
+      const g = candleGeom; if (!g) return;
+      const midX = (t0.clientX + t1.clientX) / 2;
+      const b = Math.max(0, Math.min(g.count, barCoordAt(midX)));
+      pinchD0 = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY) || 1;
+      pinchRatio = b / Math.max(1, g.count);   // 핀치 중심이 가리키는 봉 위치 비율(0=첫 봉, 1=마지막 봉 다음)
+      pinchAbs = g.start + b;                  // 핀치 중심의 절대 봉 좌표
+      pinchAll = g.allLen;
+      mode = 'pinch';
+      state.hoverIdx = -1;
+    }
+    function onStart(e) {
+      e.stopPropagation();   // swipe-nav.js 탭 전환에 차트 터치를 넘기지 않는다
+      if (resetBtn && (e.target === resetBtn || resetBtn.contains(e.target))) return;
+      if (!candleGeom) return;
+      if (e.touches.length >= 2) {
+        if (e.cancelable) e.preventDefault();
+        startPinch(e.touches[0], e.touches[1]);
+        return;
+      }
+      if (e.touches.length !== 1 || mode === HOLD) return;
+      const t = e.touches[0], g = candleGeom;
+      mode = 'undecided';
+      panX0 = t.clientX; panY0 = t.clientY; downT = Date.now();
+      panStart0 = g.start; panCount0 = g.count; panAll = g.allLen;
+      panStepPx = pxPerBar();
+    }
+    function onMove(e) {
+      e.stopPropagation();
+      if (resetBtn && (e.target === resetBtn || resetBtn.contains(e.target))) return;
+      if (!candleGeom) return;
+      if (e.touches.length >= 2) {
+        if (mode !== 'pinch') startPinch(e.touches[0], e.touches[1]);
+        if (e.cancelable) e.preventDefault();
+        const t0 = e.touches[0], t1 = e.touches[1];
+        const d = Math.hypot(t0.clientX - t1.clientX, t0.clientY - t1.clientY) || 1;
+        // 손가락을 벌리면(d 증가) 표시 봉 수가 줄어 확대, 오므리면 늘어 축소 (15봉 ~ 전체 봉)
+        const count = pinchAll * (pinchD0 / d);
+        setView(pinchAbs - pinchRatio * count, count, pinchAll);
+        queueChartRender();
+        return;
+      }
+      if (e.touches.length !== 1) return;
+      const t = e.touches[0];
+      if (mode === 'undecided') {
+        const dx = t.clientX - panX0, dy = t.clientY - panY0;
+        if (Math.abs(dx) >= 8 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+          mode = 'pan';
+          state.hoverIdx = -1;
+        } else if (Math.abs(dy) >= 8 && Math.abs(dy) > Math.abs(dx)) {
+          mode = 'scroll';   // 세로 스크롤은 브라우저 기본 동작에 맡긴다
+          return;
+        } else return;
+      }
+      if (mode === 'pan') {
+        if (e.cancelable) e.preventDefault();
+        const dx = t.clientX - panX0;
+        // 오른쪽으로 끌면 과거 구간이 보이도록 start 감소 (0 ~ 전체-표시봉 수 클램프)
+        setView(panStart0 - dx / panStepPx, panCount0, panAll);
+        queueChartRender();
+      }
+    }
+    function onEnd(e) {
+      e.stopPropagation();
+      if (resetBtn && (e.target === resetBtn || resetBtn.contains(e.target))) return;
+      const wasMode = mode;
+      if (e.touches.length === 0) mode = null;
+      else if (wasMode === 'pinch' || wasMode === 'pan') mode = HOLD;
+      if (wasMode === 'undecided' && e.changedTouches && e.changedTouches.length) {
+        const t = e.changedTouches[0];
+        const dx = t.clientX - panX0, dy = t.clientY - panY0;
+        const dt = Date.now() - downT;
+        if (dt < 320 && Math.abs(dx) < 10 && Math.abs(dy) < 10) {
+          const nowT = Date.now();
+          if (nowT - lastTapT < 320 && Math.abs(t.clientX - lastTapX) < 32 && Math.abs(t.clientY - lastTapY) < 32) {
+            lastTapT = 0;
+            resetView();   // 더블탭 초기화(확대·이동 상태일 때만 동작)
+          } else {
+            lastTapT = nowT; lastTapX = t.clientX; lastTapY = t.clientY;
+          }
+        }
+      }
+    }
+    function onCancel(e) {
+      e.stopPropagation();
+      mode = null;
+    }
+    box.addEventListener('touchstart', onStart, { passive: false });
+    box.addEventListener('touchmove', onMove, { passive: false });
+    box.addEventListener('touchend', onEnd, { passive: false });
+    box.addEventListener('touchcancel', onCancel, { passive: false });
+    if (resetBtn) resetBtn.addEventListener('click', () => { resetView(); });
+    return { active: isActive };
+  })();
+
   document.querySelectorAll('#tfGroup button').forEach(b => b.addEventListener('click', () => {
-    state.tf = b.dataset.tf; state.hoverIdx = -1; sessionStorage.setItem('sw_tf', state.tf);
+    state.tf = b.dataset.tf; state.hoverIdx = -1; state.view = null; sessionStorage.setItem('sw_tf', state.tf);
     renderControls(); renderDetail();
   }));
   document.querySelectorAll('#rngGroup button').forEach(b => b.addEventListener('click', () => {
-    state.rng = Number(b.dataset.rng); state.hoverIdx = -1; sessionStorage.setItem('sw_rng', state.rng);
+    state.rng = Number(b.dataset.rng); state.hoverIdx = -1; state.view = null; sessionStorage.setItem('sw_rng', state.rng);
     renderControls(); renderDetail();
   }));
   document.querySelectorAll('#indChips button').forEach(b => b.addEventListener('click', () => {
